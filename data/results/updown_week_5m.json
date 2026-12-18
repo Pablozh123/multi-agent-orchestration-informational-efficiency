@@ -1,0 +1,7837 @@
+{
+  "start_s": 1796814000,
+  "end_s": 1797418800,
+  "scheduled": 2016,
+  "complete": true,
+  "minutes": 5,
+  "activity": {
+    "markets": 1329,
+    "trades": 4219,
+    "markets_ge": {
+      "10": 378,
+      "50": 107,
+      "100": 23
+    },
+    "trades_ge": {
+      "10": 493,
+      "50": 131,
+      "100": 24
+    },
+    "pct_active": 65.92262,
+    "pct_all_ge": {
+      "10": 18.75,
+      "50": 5.30754,
+      "100": 1.14087
+    },
+    "pct_active_ge": {
+      "10": 28.44244,
+      "50": 8.05117,
+      "100": 1.73062
+    },
+    "shares": {
+      "p25": 0.01,
+      "p50": 0.1,
+      "p75": 4.074,
+      "p90": 10.0,
+      "p95": 25.2566,
+      "p99": 75.48534
+    },
+    "trades_per_market": {
+      "p25": 0.0,
+      "p50": 1.0,
+      "p75": 3.0,
+      "p90": 6.0,
+      "p95": 8.0,
+      "p99": 13.0
+    },
+    "active_market_median_shares": {
+      "p25": 0.01,
+      "p50": 1.051,
+      "p75": 5.0,
+      "p90": 12.2522,
+      "p95": 30.8445014,
+      "p99": 74.82738
+    },
+    "active_market_max_shares": {
+      "p25": 0.1,
+      "p50": 3.281,
+      "p75": 10.0,
+      "p90": 38.192,
+      "p95": 60.0,
+      "p99": 105.658
+    }
+  },
+  "strikes": {
+    "comparable": 2016,
+    "equal_decimal": 137,
+    "within_tolerance": 2016,
+    "outside": []
+  },
+  "by_remaining_s": {
+    "30": {
+      "markets": 61,
+      "trades": 76,
+      "markets_ge": {
+        "10": 26,
+        "50": 11,
+        "100": 1
+      },
+      "trades_ge": {
+        "10": 28,
+        "50": 12,
+        "100": 1
+      },
+      "pct_active": 3.02579
+    },
+    "60": {
+      "markets": 158,
+      "trades": 238,
+      "markets_ge": {
+        "10": 67,
+        "50": 25,
+        "100": 3
+      },
+      "trades_ge": {
+        "10": 76,
+        "50": 26,
+        "100": 3
+      },
+      "pct_active": 7.8373
+    },
+    "120": {
+      "markets": 400,
+      "trades": 616,
+      "markets_ge": {
+        "10": 128,
+        "50": 43,
+        "100": 6
+      },
+      "trades_ge": {
+        "10": 143,
+        "50": 43,
+        "100": 6
+      },
+      "pct_active": 19.84127
+    },
+    "300": {
+      "markets": 1137,
+      "trades": 3289,
+      "markets_ge": {
+        "10": 195,
+        "50": 36,
+        "100": 13
+      },
+      "trades_ge": {
+        "10": 246,
+        "50": 50,
+        "100": 14
+      },
+      "pct_active": 56.39881
+    }
+  },
+  "complete_markets": 2016,
+  "missing_markets": 0,
+  "anchors": 454,
+  "missing_pm_anchors": 0,
+  "covered": 297,
+  "missing_prior": 157,
+  "selected": 78,
+  "unscored": 0,
+  "later": {
+    "anchors": 78,
+    "paired": 75,
+    "missing": 3,
+    "positive": 7,
+    "negative": 68,
+    "zero": 0,
+    "paired_net": -259.16796514,
+    "paired_floor": -259.22896514,
+    "missing_lm_net": 43.460774,
+    "including_unhedged": -215.70719114,
+    "only_first": {
+      "anchors": 78,
+      "paired": 68,
+      "missing": 10,
+      "positive": 6,
+      "negative": 62,
+      "zero": 0,
+      "paired_net": -213.04102496,
+      "paired_floor": -213.09602496,
+      "missing_lm_net": -118.03108618,
+      "including_unhedged": -331.07211114
+    },
+    "lm_only": -136.40138114
+  },
+  "counters": {
+    "http_responses": 11440,
+    "markets": 2016,
+    "lm_prints": 4220,
+    "same_outcome": 2016,
+    "same_strike": 2016,
+    "overlaps": 31,
+    "eligible": 454,
+    "markets_with_buys": 378,
+    "tapes": 378,
+    "pages": 5391,
+    "scanned": 269361,
+    "covered": 297,
+    "missing_prior": 157,
+    "selected": 78
+  },
+  "sha256": "31023d1d8ba4b6ce9e9277b23aae1c1d81ea90407276277d7fdb021eb793e7b7",
+  "cases": [
+    {
+      "slug": "btc-updown-5m-1796814000",
+      "lm_ms": 1796814274766,
+      "side": "Down",
+      "price": 0.75,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": -1766,
+        "floor": -0.69875,
+        "pm_q": 10.0,
+        "limit": 0.3,
+        "pm_cost": 3.105,
+        "pm_available": 346.062189
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796814300",
+      "lm_ms": 1796814497036,
+      "side": "Up",
+      "price": 0.854,
+      "quantity": 31.755,
+      "prior": {
+        "delta_ms": -1036,
+        "floor": -2.49479,
+        "pm_q": 31.76,
+        "limit": 0.21,
+        "pm_cost": 6.93305,
+        "pm_available": 68.942704
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796814900",
+      "lm_ms": 1796815147492,
+      "side": "Down",
+      "price": 0.072,
+      "quantity": 32.0,
+      "prior": {
+        "delta_ms": -1492,
+        "floor": 0.33805,
+        "pm_q": 32.0,
+        "limit": 0.91,
+        "pm_cost": 29.25104,
+        "pm_available": 77.0
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 1508,
+        "delta_ms": 1508,
+        "net": -1.80227,
+        "floor": -1.80227,
+        "unhedged": 29.58909,
+        "pm_q": 32.0,
+        "limit": 0.98,
+        "pm_cost": 31.39136,
+        "pm_available": 261.18365,
+        "cost_with_fees": 33.80227
+      },
+      "winner": "Down"
+    },
+    {
+      "slug": "btc-updown-5m-1796815200",
+      "lm_ms": 1796815452414,
+      "side": "Down",
+      "price": 0.75,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": -2414,
+        "floor": -0.69875,
+        "pm_q": 10.0,
+        "limit": 0.3,
+        "pm_cost": 3.105,
+        "pm_available": 915.733334
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796815500",
+      "lm_ms": 1796815650884,
+      "side": "Down",
+      "price": 0.295,
+      "quantity": 42.643,
+      "prior": {
+        "delta_ms": -2884,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796817300",
+      "lm_ms": 1796817382872,
+      "side": "Down",
+      "price": 0.545,
+      "quantity": 10.543,
+      "prior": {
+        "delta_ms": -1872,
+        "floor": -1.056555,
+        "pm_q": 10.55,
+        "limit": 0.53,
+        "pm_cost": 5.7229,
+        "pm_available": 49.396227
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796822100",
+      "lm_ms": 1796822266319,
+      "side": "Up",
+      "price": 0.587,
+      "quantity": 17.034,
+      "prior": {
+        "delta_ms": -1319,
+        "floor": -1.733948,
+        "pm_q": 17.04,
+        "limit": 0.49,
+        "pm_cost": 8.56251,
+        "pm_available": 76.448827
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796826900",
+      "lm_ms": 1796826983210,
+      "side": "Up",
+      "price": 0.553,
+      "quantity": 37.0,
+      "prior": {
+        "delta_ms": -2210,
+        "floor": -9.11734,
+        "pm_q": 37.0,
+        "limit": 0.67,
+        "pm_cost": 25.19904,
+        "pm_available": 45.959868
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796829900",
+      "lm_ms": 1796830000259,
+      "side": "Up",
+      "price": 0.463,
+      "quantity": 45.0,
+      "prior": {
+        "delta_ms": -1259,
+        "floor": -7.04189,
+        "pm_q": 45.0,
+        "limit": 0.67,
+        "pm_cost": 30.64747,
+        "pm_available": 79.242251
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796831400",
+      "lm_ms": 1796831474105,
+      "side": "Up",
+      "price": 0.468079,
+      "quantity": 10.02,
+      "prior": {
+        "delta_ms": -1105,
+        "floor": -0.72853158,
+        "pm_q": 10.02,
+        "limit": 0.58,
+        "pm_cost": 5.93364,
+        "pm_available": 21.967981
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796832000",
+      "lm_ms": 1796832250011,
+      "side": "Up",
+      "price": 0.328,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": -1011,
+        "floor": -1.17876,
+        "pm_q": 10.0,
+        "limit": 0.77,
+        "pm_cost": 7.78855,
+        "pm_available": 173.034041
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796832900",
+      "lm_ms": 1796833060263,
+      "side": "Up",
+      "price": 0.345272,
+      "quantity": 55.0,
+      "prior": {
+        "delta_ms": -1263,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796833200",
+      "lm_ms": 1796833370078,
+      "side": "Up",
+      "price": 0.749,
+      "quantity": 10.267,
+      "prior": {
+        "delta_ms": null,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796834400",
+      "lm_ms": 1796834683486,
+      "side": "Down",
+      "price": 0.9,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": -1486,
+        "floor": -5.52075,
+        "pm_q": 10.0,
+        "limit": 0.636,
+        "pm_cost": 6.47575,
+        "pm_available": 2581.757666
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796839200",
+      "lm_ms": 1796839241281,
+      "side": "Up",
+      "price": 0.5,
+      "quantity": 19.999,
+      "prior": {
+        "delta_ms": -2281,
+        "floor": -1.69689,
+        "pm_q": 20.0,
+        "limit": 0.56,
+        "pm_cost": 11.4464,
+        "pm_available": 416.792395
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796840400",
+      "lm_ms": 1796840555448,
+      "side": "Up",
+      "price": 0.455,
+      "quantity": 10.988,
+      "prior": {
+        "delta_ms": -2448,
+        "floor": -0.77569,
+        "pm_q": 10.99,
+        "limit": 0.591,
+        "pm_cost": 6.62791,
+        "pm_available": 96.281559
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796841300",
+      "lm_ms": 1796841344717,
+      "side": "Up",
+      "price": 0.529,
+      "quantity": 18.902,
+      "prior": {
+        "delta_ms": -2717,
+        "floor": -1.665858,
+        "pm_q": 18.91,
+        "limit": 0.534,
+        "pm_cost": 10.33322,
+        "pm_available": 226.811228
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796842500",
+      "lm_ms": 1796842757825,
+      "side": "Up",
+      "price": 0.317,
+      "quantity": 59.99,
+      "prior": {
+        "delta_ms": -2825,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796842800",
+      "lm_ms": 1796842806818,
+      "side": "Down",
+      "price": 0.9,
+      "quantity": 10.222,
+      "prior": {
+        "delta_ms": null,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796846400",
+      "lm_ms": 1796846537731,
+      "side": "Down",
+      "price": 0.549,
+      "quantity": 18.214,
+      "prior": {
+        "delta_ms": -2731,
+        "floor": -1.166436,
+        "pm_q": 18.22,
+        "limit": 0.49,
+        "pm_cost": 9.15546,
+        "pm_available": 37.28
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796847600",
+      "lm_ms": 1796847837340,
+      "side": "Up",
+      "price": 0.511,
+      "quantity": 10.224,
+      "prior": {
+        "delta_ms": -1340,
+        "floor": -2.195904,
+        "pm_q": 10.23,
+        "limit": 0.68,
+        "pm_cost": 7.0677,
+        "pm_available": 133.405001
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796850000",
+      "lm_ms": 1796850061909,
+      "side": "Up",
+      "price": 0.767,
+      "quantity": 11.733,
+      "prior": {
+        "delta_ms": -2909,
+        "floor": -0.896511,
+        "pm_q": 11.74,
+        "limit": 0.29,
+        "pm_cost": 3.52546,
+        "pm_available": 128.134138
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796850000",
+      "lm_ms": 1796850277323,
+      "side": "Up",
+      "price": 0.598,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": -2323,
+        "floor": 0.1846,
+        "pm_q": 10.0,
+        "limit": 0.36,
+        "pm_cost": 3.7152,
+        "pm_available": 103.041161
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 2677,
+        "delta_ms": 2677,
+        "net": -0.422,
+        "floor": -0.422,
+        "unhedged": -6.1002,
+        "pm_q": 10.0,
+        "limit": 0.42,
+        "pm_cost": 4.3218,
+        "pm_available": 82.92683,
+        "cost_with_fees": 10.422
+      },
+      "winner": "Down"
+    },
+    {
+      "slug": "btc-updown-5m-1796851500",
+      "lm_ms": 1796851725048,
+      "side": "Up",
+      "price": 0.076,
+      "quantity": 13.157,
+      "prior": {
+        "delta_ms": -1048,
+        "floor": -0.673482,
+        "pm_q": 13.16,
+        "limit": 0.97,
+        "pm_cost": 12.78435,
+        "pm_available": 55.665066
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796853000",
+      "lm_ms": 1796853035108,
+      "side": "Down",
+      "price": 0.644,
+      "quantity": 15.527,
+      "prior": {
+        "delta_ms": -1108,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796854500",
+      "lm_ms": 1796854704602,
+      "side": "Down",
+      "price": 0.187,
+      "quantity": 50.0,
+      "prior": {
+        "delta_ms": -1602,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796854800",
+      "lm_ms": 1796854971320,
+      "side": "Up",
+      "price": 0.508,
+      "quantity": 25.589,
+      "prior": {
+        "delta_ms": -1320,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796856000",
+      "lm_ms": 1796856245219,
+      "side": "Down",
+      "price": 0.23876,
+      "quantity": 86.546,
+      "prior": {
+        "delta_ms": -1219,
+        "floor": 6.15046704,
+        "pm_q": 86.55,
+        "limit": 0.67,
+        "pm_cost": 58.94531,
+        "pm_available": 485.516377
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 1781,
+        "delta_ms": 1781,
+        "net": -8.18784296,
+        "floor": -8.18784296,
+        "unhedged": 65.09577704,
+        "pm_q": 86.55,
+        "limit": 0.84,
+        "pm_cost": 73.28362,
+        "pm_available": 117.917887,
+        "cost_with_fees": 94.73384296
+      },
+      "winner": "Down"
+    },
+    {
+      "slug": "btc-updown-5m-1796859600",
+      "lm_ms": 1796859871060,
+      "side": "Down",
+      "price": 0.163923,
+      "quantity": 65.0,
+      "prior": {
+        "delta_ms": -2060,
+        "floor": 10.270285,
+        "pm_q": 65.0,
+        "limit": 0.66,
+        "pm_cost": 43.6293,
+        "pm_available": 224.0
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 2940,
+        "delta_ms": 3940,
+        "net": -3.643615,
+        "floor": -3.643615,
+        "unhedged": -11.100415,
+        "pm_q": 65.0,
+        "limit": 0.88,
+        "pm_cost": 57.5432,
+        "pm_available": 200.409074,
+        "cost_with_fees": 68.643615
+      },
+      "winner": "Up"
+    },
+    {
+      "slug": "btc-updown-5m-1796859900",
+      "lm_ms": 1796860160624,
+      "side": "Up",
+      "price": 0.898,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": null,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796860500",
+      "lm_ms": 1796860749805,
+      "side": "Up",
+      "price": 0.366214,
+      "quantity": 76.37,
+      "prior": {
+        "delta_ms": -1805,
+        "floor": 1.53395682,
+        "pm_q": 76.37,
+        "limit": 0.59,
+        "pm_cost": 45.982,
+        "pm_available": 180.446101
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 1195,
+        "delta_ms": 3195,
+        "net": -5.99612318,
+        "floor": -5.99612318,
+        "unhedged": -28.85404318,
+        "pm_q": 76.37,
+        "limit": 0.69,
+        "pm_cost": 53.51208,
+        "pm_available": 230.412859,
+        "cost_with_fees": 82.36612318
+      },
+      "winner": "Down"
+    },
+    {
+      "slug": "btc-updown-5m-1796867400",
+      "lm_ms": 1796867627070,
+      "side": "Down",
+      "price": 0.081187,
+      "quantity": 12.315,
+      "prior": {
+        "delta_ms": -1070,
+        "floor": -0.58159791,
+        "pm_q": 12.32,
+        "limit": 0.96,
+        "pm_cost": 11.85085,
+        "pm_available": 153.274258
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796868000",
+      "lm_ms": 1796868167751,
+      "side": "Down",
+      "price": 0.565,
+      "quantity": 26.06,
+      "prior": {
+        "delta_ms": -1751,
+        "floor": -1.81817,
+        "pm_q": 26.06,
+        "limit": 0.48,
+        "pm_cost": 12.83403,
+        "pm_available": 381.742065
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796868900",
+      "lm_ms": 1796869028200,
+      "side": "Down",
+      "price": 0.75,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": -1200,
+        "floor": 0.12045,
+        "pm_q": 10.0,
+        "limit": 0.22,
+        "pm_cost": 2.2858,
+        "pm_available": 37.181819
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 3800,
+        "delta_ms": 3800,
+        "net": -0.58649,
+        "floor": -0.58649,
+        "unhedged": -7.59375,
+        "pm_q": 10.0,
+        "limit": 0.289,
+        "pm_cost": 2.99274,
+        "pm_available": 873.533267,
+        "cost_with_fees": 10.58649
+      },
+      "winner": "Up"
+    },
+    {
+      "slug": "btc-updown-5m-1796870400",
+      "lm_ms": 1796870617750,
+      "side": "Up",
+      "price": 0.082,
+      "quantity": 31.657,
+      "prior": {
+        "delta_ms": -1750,
+        "floor": -0.301734,
+        "pm_q": 31.66,
+        "limit": 0.92,
+        "pm_cost": 29.24371,
+        "pm_available": 417.730161
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796870700",
+      "lm_ms": 1796870918710,
+      "side": "Up",
+      "price": 0.36617,
+      "quantity": 72.359,
+      "prior": {
+        "delta_ms": -4710,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796872200",
+      "lm_ms": 1796872237476,
+      "side": "Up",
+      "price": 0.246236,
+      "quantity": 78.558,
+      "prior": {
+        "delta_ms": -1476,
+        "floor": -5.75295769,
+        "pm_q": 78.56,
+        "limit": 0.81,
+        "pm_cost": 64.23812,
+        "pm_available": 277.92
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796872200",
+      "lm_ms": 1796872257444,
+      "side": "Up",
+      "price": 0.108,
+      "quantity": 89.0,
+      "prior": {
+        "delta_ms": -2444,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796872200",
+      "lm_ms": 1796872277459,
+      "side": "Up",
+      "price": 0.098521,
+      "quantity": 115.0,
+      "prior": {
+        "delta_ms": -1459,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796872500",
+      "lm_ms": 1796872509678,
+      "side": "Up",
+      "price": 0.651,
+      "quantity": 44.337,
+      "prior": {
+        "delta_ms": -2678,
+        "floor": -3.745747,
+        "pm_q": 44.34,
+        "limit": 0.41,
+        "pm_cost": 18.71569,
+        "pm_available": 975.609757
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796872500",
+      "lm_ms": 1796872529368,
+      "side": "Up",
+      "price": 0.654,
+      "quantity": 44.269,
+      "prior": {
+        "delta_ms": -2368,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796873100",
+      "lm_ms": 1796873109544,
+      "side": "Down",
+      "price": 0.446,
+      "quantity": 63.852,
+      "prior": {
+        "delta_ms": -3544,
+        "floor": -3.864622,
+        "pm_q": 63.86,
+        "limit": 0.59,
+        "pm_cost": 38.44979,
+        "pm_available": 162.618043
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796873100",
+      "lm_ms": 1796873133278,
+      "side": "Down",
+      "price": 0.3714,
+      "quantity": 50.0,
+      "prior": {
+        "delta_ms": -2278,
+        "floor": -4.18841,
+        "pm_q": 50.0,
+        "limit": 0.69,
+        "pm_cost": 35.03475,
+        "pm_available": 770.062077
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796873100",
+      "lm_ms": 1796873153402,
+      "side": "Down",
+      "price": 0.276,
+      "quantity": 99.963,
+      "prior": {
+        "delta_ms": -1402,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796874300",
+      "lm_ms": 1796874323497,
+      "side": "Up",
+      "price": 0.579,
+      "quantity": 10.362694,
+      "prior": {
+        "delta_ms": -1497,
+        "floor": -0.76666583,
+        "pm_q": 10.37,
+        "limit": 0.47,
+        "pm_cost": 5.00306,
+        "pm_available": 81.51
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796874600",
+      "lm_ms": 1796874805078,
+      "side": "Up",
+      "price": 0.315,
+      "quantity": 28.536,
+      "prior": {
+        "delta_ms": -1078,
+        "floor": -2.15486,
+        "pm_q": 28.54,
+        "limit": 0.74,
+        "pm_cost": 21.39415,
+        "pm_available": 203.745491
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796876700",
+      "lm_ms": 1796876780234,
+      "side": "Down",
+      "price": 0.75,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": -1234,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796877900",
+      "lm_ms": 1796878173358,
+      "side": "Up",
+      "price": 0.336142,
+      "quantity": 70.0,
+      "prior": {
+        "delta_ms": -2358,
+        "floor": 3.54238,
+        "pm_q": 70.0,
+        "limit": 0.59,
+        "pm_cost": 42.14665,
+        "pm_available": 623.559602
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 2642,
+        "delta_ms": 2642,
+        "net": -8.83082,
+        "floor": -8.83082,
+        "unhedged": 45.68903,
+        "pm_q": 70.0,
+        "limit": 0.77,
+        "pm_cost": 54.51985,
+        "pm_available": 276.503449,
+        "cost_with_fees": 78.83082
+      },
+      "winner": "Up"
+    },
+    {
+      "slug": "btc-updown-5m-1796880300",
+      "lm_ms": 1796880411071,
+      "side": "Down",
+      "price": 0.442,
+      "quantity": 60.0,
+      "prior": {
+        "delta_ms": -2071,
+        "floor": -15.15761,
+        "pm_q": 60.0,
+        "limit": 0.79,
+        "pm_cost": 47.8977,
+        "pm_available": 280.065815
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796881200",
+      "lm_ms": 1796881390714,
+      "side": "Up",
+      "price": 0.204,
+      "quantity": 49.019,
+      "prior": {
+        "delta_ms": -1714,
+        "floor": -3.831176,
+        "pm_q": 49.02,
+        "limit": 0.86,
+        "pm_cost": 42.4523,
+        "pm_available": 81.395348
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796883600",
+      "lm_ms": 1796883696950,
+      "side": "Up",
+      "price": 0.373,
+      "quantity": 26.809,
+      "prior": {
+        "delta_ms": -2950,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796883900",
+      "lm_ms": 1796884099740,
+      "side": "Up",
+      "price": 0.177,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": -1740,
+        "floor": -0.59939,
+        "pm_q": 10.0,
+        "limit": 0.87,
+        "pm_cost": 8.75655,
+        "pm_available": 72.937346
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796884200",
+      "lm_ms": 1796884461985,
+      "side": "Down",
+      "price": 0.925,
+      "quantity": 12.012,
+      "prior": {
+        "delta_ms": -2985,
+        "floor": -4.93988,
+        "pm_q": 12.02,
+        "limit": 0.47,
+        "pm_cost": 5.79911,
+        "pm_available": 146.974544
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796884800",
+      "lm_ms": 1796884940923,
+      "side": "Down",
+      "price": 0.5,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": -2923,
+        "floor": -0.14995,
+        "pm_q": 10.0,
+        "limit": 0.49,
+        "pm_cost": 5.02495,
+        "pm_available": 180.115647
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796890800",
+      "lm_ms": 1796891050177,
+      "side": "Up",
+      "price": 0.688,
+      "quantity": 41.0,
+      "prior": {
+        "delta_ms": -1177,
+        "floor": -4.95394,
+        "pm_q": 41.0,
+        "limit": 0.41,
+        "pm_cost": 17.3059,
+        "pm_available": 131.647788
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796891100",
+      "lm_ms": 1796891374398,
+      "side": "Down",
+      "price": 0.223218,
+      "quantity": 128.013,
+      "prior": {
+        "delta_ms": -1398,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796909700",
+      "lm_ms": 1796909871595,
+      "side": "Down",
+      "price": 0.647,
+      "quantity": 15.455,
+      "prior": {
+        "delta_ms": -1595,
+        "floor": -2.489445,
+        "pm_q": 15.46,
+        "limit": 0.49,
+        "pm_cost": 7.76857,
+        "pm_available": 38.908608
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796910000",
+      "lm_ms": 1796910165911,
+      "side": "Down",
+      "price": 0.75,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": -1911,
+        "floor": 0.6357,
+        "pm_q": 10.0,
+        "limit": 0.17,
+        "pm_cost": 1.77055,
+        "pm_available": 235.991906
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 1089,
+        "delta_ms": 2089,
+        "net": 0.32625,
+        "floor": 0.32625,
+        "unhedged": -7.59375,
+        "pm_q": 10.0,
+        "limit": 0.2,
+        "pm_cost": 2.08,
+        "pm_available": 519.95,
+        "cost_with_fees": 9.67375
+      },
+      "winner": "Up"
+    },
+    {
+      "slug": "btc-updown-5m-1796913300",
+      "lm_ms": 1796913531128,
+      "side": "Up",
+      "price": 0.713,
+      "quantity": 25.25,
+      "prior": {
+        "delta_ms": -1128,
+        "floor": -6.25504,
+        "pm_q": 25.25,
+        "limit": 0.512,
+        "pm_cost": 13.24344,
+        "pm_available": 216.221333
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796916900",
+      "lm_ms": 1796916971776,
+      "side": "Up",
+      "price": 0.715,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": -3776,
+        "floor": -0.74377,
+        "pm_q": 10.0,
+        "limit": 0.338,
+        "pm_cost": 3.49188,
+        "pm_available": 88.538792
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796922000",
+      "lm_ms": 1796922201656,
+      "side": "Down",
+      "price": 0.032,
+      "quantity": 30.303,
+      "prior": {
+        "delta_ms": null,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796928600",
+      "lm_ms": 1796928777458,
+      "side": "Down",
+      "price": 0.361,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": -1458,
+        "floor": -1.41654,
+        "pm_q": 10.0,
+        "limit": 0.76,
+        "pm_cost": 7.6912,
+        "pm_available": 38.245609
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796930700",
+      "lm_ms": 1796930822287,
+      "side": "Up",
+      "price": 0.869,
+      "quantity": 12.0,
+      "prior": {
+        "delta_ms": -2287,
+        "floor": 0.2497,
+        "pm_q": 12.0,
+        "limit": 0.1,
+        "pm_cost": 1.254,
+        "pm_available": 104.0
+      },
+      "selected": true,
+      "later": {
+        "first_ms": null,
+        "delta_ms": null,
+        "net": null,
+        "floor": null,
+        "unhedged": 1.5037
+      },
+      "winner": "Up"
+    },
+    {
+      "slug": "btc-updown-5m-1796931000",
+      "lm_ms": 1796931285953,
+      "side": "Up",
+      "price": 0.058,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": -1953,
+        "floor": -0.41712,
+        "pm_q": 10.0,
+        "limit": 0.98,
+        "pm_cost": 9.8098,
+        "pm_available": 526.400264
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796931300",
+      "lm_ms": 1796931366202,
+      "side": "Down",
+      "price": 0.75,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": -3202,
+        "floor": 0.53245,
+        "pm_q": 10.0,
+        "limit": 0.18,
+        "pm_cost": 1.8738,
+        "pm_available": 219.997779
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 2798,
+        "delta_ms": 2798,
+        "net": -1.51155,
+        "floor": -1.51155,
+        "unhedged": 2.40625,
+        "pm_q": 10.0,
+        "limit": 0.38,
+        "pm_cost": 3.9178,
+        "pm_available": 507.480463,
+        "cost_with_fees": 11.51155
+      },
+      "winner": "Down"
+    },
+    {
+      "slug": "btc-updown-5m-1796935500",
+      "lm_ms": 1796935720680,
+      "side": "Down",
+      "price": 0.061,
+      "quantity": 60.0,
+      "prior": {
+        "delta_ms": -1680,
+        "floor": -2.69064,
+        "pm_q": 60.0,
+        "limit": 0.98,
+        "pm_cost": 58.8588,
+        "pm_available": 292.489199
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796938800",
+      "lm_ms": 1796938964044,
+      "side": "Down",
+      "price": 0.75,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": -2044,
+        "floor": 0.67703,
+        "pm_q": 10.0,
+        "limit": 0.166,
+        "pm_cost": 1.72922,
+        "pm_available": 470.238679
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 2956,
+        "delta_ms": 2956,
+        "net": -1.30895,
+        "floor": -1.30895,
+        "unhedged": 2.40625,
+        "pm_q": 10.0,
+        "limit": 0.36,
+        "pm_cost": 3.7152,
+        "pm_available": 347.210015,
+        "cost_with_fees": 11.30895
+      },
+      "winner": "Down"
+    },
+    {
+      "slug": "btc-updown-5m-1796941200",
+      "lm_ms": 1796941407628,
+      "side": "Down",
+      "price": 0.145135,
+      "quantity": 69.39,
+      "prior": {
+        "delta_ms": -1628,
+        "floor": -4.54042765,
+        "pm_q": 69.39,
+        "limit": 0.91,
+        "pm_cost": 63.42905,
+        "pm_available": 268.76921
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796941500",
+      "lm_ms": 1796941527932,
+      "side": "Up",
+      "price": 0.236,
+      "quantity": 60.0,
+      "prior": {
+        "delta_ms": -3932,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796941500",
+      "lm_ms": 1796941568658,
+      "side": "Up",
+      "price": 0.185,
+      "quantity": 60.0,
+      "prior": {
+        "delta_ms": -2658,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796941500",
+      "lm_ms": 1796941599992,
+      "side": "Up",
+      "price": 0.153,
+      "quantity": 60.0,
+      "prior": {
+        "delta_ms": -1992,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796941500",
+      "lm_ms": 1796941620597,
+      "side": "Up",
+      "price": 0.205642,
+      "quantity": 14.0,
+      "prior": {
+        "delta_ms": -1597,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796941800",
+      "lm_ms": 1796942049129,
+      "side": "Up",
+      "price": 0.203147,
+      "quantity": 70.37,
+      "prior": {
+        "delta_ms": -2129,
+        "floor": -5.43685439,
+        "pm_q": 70.37,
+        "limit": 0.86,
+        "pm_cost": 60.94183,
+        "pm_available": 161.627793
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796946900",
+      "lm_ms": 1796947034489,
+      "side": "Up",
+      "price": 0.061,
+      "quantity": 60.0,
+      "prior": {
+        "delta_ms": -2489,
+        "floor": -3.26154,
+        "pm_q": 60.0,
+        "limit": 0.99,
+        "pm_cost": 59.4297,
+        "pm_available": 601.0
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796947800",
+      "lm_ms": 1796948005496,
+      "side": "Up",
+      "price": 0.113,
+      "quantity": 60.0,
+      "prior": {
+        "delta_ms": -1496,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796951400",
+      "lm_ms": 1796951685277,
+      "side": "Down",
+      "price": 0.236,
+      "quantity": 60.0,
+      "prior": {
+        "delta_ms": -2277,
+        "floor": -9.54661,
+        "pm_q": 60.0,
+        "limit": 0.91,
+        "pm_cost": 54.8457,
+        "pm_available": 132.283801
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796960700",
+      "lm_ms": 1796960927969,
+      "side": "Up",
+      "price": 0.092,
+      "quantity": 60.0,
+      "prior": {
+        "delta_ms": -4969,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796963700",
+      "lm_ms": 1796963827266,
+      "side": "Down",
+      "price": 0.75,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": -1266,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796965500",
+      "lm_ms": 1796965671125,
+      "side": "Up",
+      "price": 0.75,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": -2125,
+        "floor": 0.94605,
+        "pm_q": 10.0,
+        "limit": 0.14,
+        "pm_cost": 1.4602,
+        "pm_available": 224.029307
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 2875,
+        "delta_ms": 2875,
+        "net": -0.3923,
+        "floor": -0.3923,
+        "unhedged": -7.59375,
+        "pm_q": 10.0,
+        "limit": 0.27,
+        "pm_cost": 2.79855,
+        "pm_available": 156.530367,
+        "cost_with_fees": 10.3923
+      },
+      "winner": "Down"
+    },
+    {
+      "slug": "btc-updown-5m-1796967300",
+      "lm_ms": 1796967564571,
+      "side": "Up",
+      "price": 0.568,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": -2571,
+        "floor": -1.22724,
+        "pm_q": 10.0,
+        "limit": 0.53,
+        "pm_cost": 5.42455,
+        "pm_available": 312.799856
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796968200",
+      "lm_ms": 1796968337081,
+      "side": "Up",
+      "price": 0.918,
+      "quantity": 10.893,
+      "prior": {
+        "delta_ms": null,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796968800",
+      "lm_ms": 1796968893522,
+      "side": "Down",
+      "price": 0.645,
+      "quantity": 15.503,
+      "prior": {
+        "delta_ms": -2522,
+        "floor": -1.064045,
+        "pm_q": 15.51,
+        "limit": 0.4,
+        "pm_cost": 6.39012,
+        "pm_available": 36.6
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796970900",
+      "lm_ms": 1796971090815,
+      "side": "Up",
+      "price": 0.821,
+      "quantity": 14.615,
+      "prior": {
+        "delta_ms": -3815,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796971500",
+      "lm_ms": 1796971734822,
+      "side": "Down",
+      "price": 0.609,
+      "quantity": 16.42,
+      "prior": {
+        "delta_ms": -2822,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796972400",
+      "lm_ms": 1796972573842,
+      "side": "Down",
+      "price": 0.445,
+      "quantity": 19.332,
+      "prior": {
+        "delta_ms": -1842,
+        "floor": -1.53692,
+        "pm_q": 19.34,
+        "limit": 0.61,
+        "pm_cost": 12.02745,
+        "pm_available": 139.936745
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796973300",
+      "lm_ms": 1796973337408,
+      "side": "Up",
+      "price": 0.325,
+      "quantity": 30.768,
+      "prior": {
+        "delta_ms": -1408,
+        "floor": -2.03365,
+        "pm_q": 30.77,
+        "limit": 0.72,
+        "pm_cost": 22.46456,
+        "pm_available": 130.915884
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796974200",
+      "lm_ms": 1796974279563,
+      "side": "Up",
+      "price": 0.275,
+      "quantity": 18.181,
+      "prior": {
+        "delta_ms": -1563,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796975400",
+      "lm_ms": 1796975457371,
+      "side": "Up",
+      "price": 0.326,
+      "quantity": 12.441,
+      "prior": {
+        "delta_ms": -2371,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796975400",
+      "lm_ms": 1796975530271,
+      "side": "Down",
+      "price": 0.76622,
+      "quantity": 76.909,
+      "prior": {
+        "delta_ms": -1271,
+        "floor": -3.44550398,
+        "pm_q": 76.91,
+        "limit": 0.26,
+        "pm_cost": 20.73647,
+        "pm_available": 98.31077
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796976000",
+      "lm_ms": 1796976039350,
+      "side": "Down",
+      "price": 0.387,
+      "quantity": 31.394,
+      "prior": {
+        "delta_ms": -2350,
+        "floor": -2.204168,
+        "pm_q": 31.4,
+        "limit": 0.66,
+        "pm_cost": 21.07631,
+        "pm_available": 183.424241
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796976000",
+      "lm_ms": 1796976123967,
+      "side": "Up",
+      "price": 0.977,
+      "quantity": 75.045,
+      "prior": {
+        "delta_ms": null,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796976600",
+      "lm_ms": 1796976637771,
+      "side": "Down",
+      "price": 0.75,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": -1771,
+        "floor": 0.4293,
+        "pm_q": 10.0,
+        "limit": 0.19,
+        "pm_cost": 1.97695,
+        "pm_available": 15.263158
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 1229,
+        "delta_ms": 1229,
+        "net": -1.2075,
+        "floor": -1.2075,
+        "unhedged": 2.40625,
+        "pm_q": 10.0,
+        "limit": 0.35,
+        "pm_cost": 3.61375,
+        "pm_available": 429.13137,
+        "cost_with_fees": 11.2075
+      },
+      "winner": "Down"
+    },
+    {
+      "slug": "btc-updown-5m-1796978100",
+      "lm_ms": 1796978314035,
+      "side": "Down",
+      "price": 0.509,
+      "quantity": 19.645,
+      "prior": {
+        "delta_ms": -1035,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796978700",
+      "lm_ms": 1796978834332,
+      "side": "Down",
+      "price": 0.248,
+      "quantity": 11.34,
+      "prior": {
+        "delta_ms": -1332,
+        "floor": -1.61714,
+        "pm_q": 11.34,
+        "limit": 0.88,
+        "pm_cost": 10.03908,
+        "pm_available": 250.334349
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796979300",
+      "lm_ms": 1796979458053,
+      "side": "Up",
+      "price": 0.096,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": -1053,
+        "floor": -0.04839,
+        "pm_q": 10.0,
+        "limit": 0.9,
+        "pm_cost": 9.045,
+        "pm_available": 119.405779
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796979900",
+      "lm_ms": 1796979930811,
+      "side": "Down",
+      "price": 0.813,
+      "quantity": 12.299,
+      "prior": {
+        "delta_ms": -3811,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796979900",
+      "lm_ms": 1796980129554,
+      "side": "Up",
+      "price": 0.071,
+      "quantity": 60.0,
+      "prior": {
+        "delta_ms": -1554,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796982900",
+      "lm_ms": 1796983158046,
+      "side": "Down",
+      "price": 0.059,
+      "quantity": 16.948,
+      "prior": {
+        "delta_ms": -2046,
+        "floor": -0.565142,
+        "pm_q": 16.95,
+        "limit": 0.97,
+        "pm_cost": 16.46616,
+        "pm_available": 608.423048
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796985300",
+      "lm_ms": 1796985547553,
+      "side": "Up",
+      "price": 0.046,
+      "quantity": 20.0,
+      "prior": {
+        "delta_ms": -1553,
+        "floor": -0.77378,
+        "pm_q": 20.0,
+        "limit": 0.99,
+        "pm_cost": 19.8099,
+        "pm_available": 233.0808
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796985600",
+      "lm_ms": 1796985818316,
+      "side": "Down",
+      "price": 0.215,
+      "quantity": 60.0,
+      "prior": {
+        "delta_ms": -1316,
+        "floor": -7.67633,
+        "pm_q": 60.0,
+        "limit": 0.9,
+        "pm_cost": 54.27,
+        "pm_available": 92.964112
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796985600",
+      "lm_ms": 1796985851331,
+      "side": "Down",
+      "price": 0.317,
+      "quantity": 60.0,
+      "prior": {
+        "delta_ms": -1331,
+        "floor": -4.64673,
+        "pm_q": 60.0,
+        "limit": 0.74,
+        "pm_cost": 44.9772,
+        "pm_available": 376.455484
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1796991600",
+      "lm_ms": 1796991650696,
+      "side": "Up",
+      "price": 0.138,
+      "quantity": 21.738,
+      "prior": {
+        "delta_ms": -1696,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797000000",
+      "lm_ms": 1797000020280,
+      "side": "Down",
+      "price": 0.712,
+      "quantity": 38.0,
+      "prior": {
+        "delta_ms": -1280,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797000300",
+      "lm_ms": 1797000421009,
+      "side": "Down",
+      "price": 0.643,
+      "quantity": 42.0,
+      "prior": {
+        "delta_ms": -1009,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797000600",
+      "lm_ms": 1797000801728,
+      "side": "Down",
+      "price": 0.643,
+      "quantity": 38.0,
+      "prior": {
+        "delta_ms": -2728,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797007800",
+      "lm_ms": 1797008046717,
+      "side": "Up",
+      "price": 0.072,
+      "quantity": 13.888,
+      "prior": {
+        "delta_ms": -2717,
+        "floor": -0.916316,
+        "pm_q": 13.89,
+        "limit": 0.99,
+        "pm_cost": 13.75798,
+        "pm_available": 621.212714
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797008400",
+      "lm_ms": 1797008505952,
+      "side": "Up",
+      "price": 0.692,
+      "quantity": 41.0,
+      "prior": {
+        "delta_ms": null,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797009300",
+      "lm_ms": 1797009477181,
+      "side": "Down",
+      "price": 0.75,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": -2181,
+        "floor": 0.32625,
+        "pm_q": 10.0,
+        "limit": 0.2,
+        "pm_cost": 2.08,
+        "pm_available": 23.427948
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 2819,
+        "delta_ms": 2819,
+        "net": -0.69875,
+        "floor": -0.69875,
+        "unhedged": 2.40625,
+        "pm_q": 10.0,
+        "limit": 0.3,
+        "pm_cost": 3.105,
+        "pm_available": 77.098902,
+        "cost_with_fees": 10.69875
+      },
+      "winner": "Down"
+    },
+    {
+      "slug": "btc-updown-5m-1797010500",
+      "lm_ms": 1797010769024,
+      "side": "Up",
+      "price": 0.236,
+      "quantity": 60.0,
+      "prior": {
+        "delta_ms": -1024,
+        "floor": -6.66211,
+        "pm_q": 60.0,
+        "limit": 0.86,
+        "pm_cost": 51.9612,
+        "pm_available": 100.033129
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797012300",
+      "lm_ms": 1797012408825,
+      "side": "Down",
+      "price": 0.688,
+      "quantity": 72.674,
+      "prior": {
+        "delta_ms": -2825,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797012600",
+      "lm_ms": 1797012762903,
+      "side": "Down",
+      "price": 0.784058,
+      "quantity": 17.0,
+      "prior": {
+        "delta_ms": -2903,
+        "floor": -1.924706,
+        "pm_q": 17.0,
+        "limit": 0.31,
+        "pm_cost": 5.45181,
+        "pm_available": 127.310756
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797013500",
+      "lm_ms": 1797013514864,
+      "side": "Down",
+      "price": 0.149,
+      "quantity": 20.133,
+      "prior": {
+        "delta_ms": -1864,
+        "floor": -1.211087,
+        "pm_q": 20.14,
+        "limit": 0.9,
+        "pm_cost": 18.21663,
+        "pm_available": 49.932043
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797014100",
+      "lm_ms": 1797014225624,
+      "side": "Down",
+      "price": 0.357,
+      "quantity": 25.84,
+      "prior": {
+        "delta_ms": -1624,
+        "floor": -3.05164,
+        "pm_q": 25.84,
+        "limit": 0.74,
+        "pm_cost": 19.37018,
+        "pm_available": 97.314309
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797014100",
+      "lm_ms": 1797014264441,
+      "side": "Up",
+      "price": 0.603465,
+      "quantity": 165.708,
+      "prior": {
+        "delta_ms": -1441,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797014700",
+      "lm_ms": 1797014715254,
+      "side": "Up",
+      "price": 0.683,
+      "quantity": 23.426,
+      "prior": {
+        "delta_ms": -2254,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797014700",
+      "lm_ms": 1797014818359,
+      "side": "Up",
+      "price": 0.252,
+      "quantity": 37.459,
+      "prior": {
+        "delta_ms": -4359,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797015300",
+      "lm_ms": 1797015407444,
+      "side": "Up",
+      "price": 0.75,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": -2444,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797015300",
+      "lm_ms": 1797015451407,
+      "side": "Down",
+      "price": 0.672,
+      "quantity": 86.457,
+      "prior": {
+        "delta_ms": -4407,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797015600",
+      "lm_ms": 1797015821052,
+      "side": "Down",
+      "price": 0.103,
+      "quantity": 100.0,
+      "prior": {
+        "delta_ms": -1052,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797018300",
+      "lm_ms": 1797018531707,
+      "side": "Down",
+      "price": 0.469,
+      "quantity": 60.0,
+      "prior": {
+        "delta_ms": -2707,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797018600",
+      "lm_ms": 1797018636228,
+      "side": "Down",
+      "price": 0.549,
+      "quantity": 60.0,
+      "prior": {
+        "delta_ms": -2228,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797020400",
+      "lm_ms": 1797020407445,
+      "side": "Down",
+      "price": 0.633,
+      "quantity": 53.0,
+      "prior": {
+        "delta_ms": -1445,
+        "floor": -4.60414,
+        "pm_q": 53.0,
+        "limit": 0.43,
+        "pm_cost": 23.43952,
+        "pm_available": 235.418606
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797020700",
+      "lm_ms": 1797020961304,
+      "side": "Up",
+      "price": 0.519,
+      "quantity": 60.0,
+      "prior": {
+        "delta_ms": -2304,
+        "floor": 8.31936,
+        "pm_q": 60.0,
+        "limit": 0.319,
+        "pm_cost": 19.79172,
+        "pm_available": 251.124508
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 2696,
+        "delta_ms": null,
+        "net": null,
+        "floor": null,
+        "unhedged": 28.11108
+      },
+      "winner": "Up"
+    },
+    {
+      "slug": "btc-updown-5m-1797022200",
+      "lm_ms": 1797022402085,
+      "side": "Down",
+      "price": 0.569,
+      "quantity": 58.0,
+      "prior": {
+        "delta_ms": -1085,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797025200",
+      "lm_ms": 1797025427500,
+      "side": "Down",
+      "price": 0.91,
+      "quantity": 100.0,
+      "prior": {
+        "delta_ms": -1500,
+        "floor": -64.4175,
+        "pm_q": 100.0,
+        "limit": 0.72,
+        "pm_cost": 73.008,
+        "pm_available": 377.435232
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797027000",
+      "lm_ms": 1797027251613,
+      "side": "Down",
+      "price": 0.483,
+      "quantity": 70.815,
+      "prior": {
+        "delta_ms": -1613,
+        "floor": -4.804505,
+        "pm_q": 70.82,
+        "limit": 0.56,
+        "pm_cost": 40.5317,
+        "pm_available": 238.48242
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797029100",
+      "lm_ms": 1797029232650,
+      "side": "Down",
+      "price": 0.467,
+      "quantity": 10.706,
+      "prior": {
+        "delta_ms": -1650,
+        "floor": -0.981462,
+        "pm_q": 10.71,
+        "limit": 0.6,
+        "pm_cost": 6.55452,
+        "pm_available": 61.666667
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797029100",
+      "lm_ms": 1797029300249,
+      "side": "Down",
+      "price": 0.498666,
+      "quantity": 10.026,
+      "prior": {
+        "delta_ms": -1249,
+        "floor": -1.23730532,
+        "pm_q": 10.03,
+        "limit": 0.6,
+        "pm_cost": 6.13836,
+        "pm_available": 129.361592
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797030000",
+      "lm_ms": 1797030146518,
+      "side": "Up",
+      "price": 0.692,
+      "quantity": 18.169,
+      "prior": {
+        "delta_ms": -1518,
+        "floor": -0.609658,
+        "pm_q": 18.17,
+        "limit": 0.32,
+        "pm_cost": 6.01209,
+        "pm_available": 82.8175
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797033600",
+      "lm_ms": 1797033801120,
+      "side": "Up",
+      "price": 0.367,
+      "quantity": 15.79,
+      "prior": {
+        "delta_ms": -1120,
+        "floor": -1.25231,
+        "pm_q": 15.79,
+        "limit": 0.69,
+        "pm_cost": 11.06397,
+        "pm_available": 240.505706
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797037500",
+      "lm_ms": 1797037506481,
+      "side": "Up",
+      "price": 0.89,
+      "quantity": 10.224,
+      "prior": {
+        "delta_ms": -2481,
+        "floor": -2.51839,
+        "pm_q": 10.23,
+        "limit": 0.34,
+        "pm_cost": 3.59298,
+        "pm_available": 51.006089
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797041100",
+      "lm_ms": 1797041317587,
+      "side": "Down",
+      "price": 0.061,
+      "quantity": 60.0,
+      "prior": {
+        "delta_ms": null,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797041700",
+      "lm_ms": 1797041893658,
+      "side": "Up",
+      "price": 0.03434,
+      "quantity": 27.29,
+      "prior": {
+        "delta_ms": -2658,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797042000",
+      "lm_ms": 1797042012265,
+      "side": "Up",
+      "price": 0.463,
+      "quantity": 25.862,
+      "prior": {
+        "delta_ms": -1265,
+        "floor": -1.753306,
+        "pm_q": 25.87,
+        "limit": 0.58,
+        "pm_cost": 15.3197,
+        "pm_available": 31.034483
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797042000",
+      "lm_ms": 1797042170801,
+      "side": "Down",
+      "price": 0.158,
+      "quantity": 25.316,
+      "prior": {
+        "delta_ms": -3801,
+        "floor": -1.267618,
+        "pm_q": 25.32,
+        "limit": 0.88,
+        "pm_cost": 22.41529,
+        "pm_available": 28.409082
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797042300",
+      "lm_ms": 1797042460069,
+      "side": "Down",
+      "price": 0.185,
+      "quantity": 17.391,
+      "prior": {
+        "delta_ms": -2069,
+        "floor": -0.134745,
+        "pm_q": 17.4,
+        "limit": 0.807,
+        "pm_cost": 14.1773,
+        "pm_available": 380.218982
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797042300",
+      "lm_ms": 1797042507125,
+      "side": "Down",
+      "price": 0.145,
+      "quantity": 27.585,
+      "prior": {
+        "delta_ms": -1125,
+        "floor": -1.540965,
+        "pm_q": 27.59,
+        "limit": 0.9,
+        "pm_cost": 24.95515,
+        "pm_available": 444.78886
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797042600",
+      "lm_ms": 1797042793626,
+      "side": "Down",
+      "price": 0.145,
+      "quantity": 96.551,
+      "prior": {
+        "delta_ms": -2626,
+        "floor": -7.237935,
+        "pm_q": 96.56,
+        "limit": 0.92,
+        "pm_cost": 89.19054,
+        "pm_available": 400.389312
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797042600",
+      "lm_ms": 1797042855892,
+      "side": "Down",
+      "price": 0.171,
+      "quantity": 12.07,
+      "prior": {
+        "delta_ms": -1892,
+        "floor": -0.29943,
+        "pm_q": 12.07,
+        "limit": 0.84,
+        "pm_cost": 10.21991,
+        "pm_available": 97.184264
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797043200",
+      "lm_ms": 1797043405533,
+      "side": "Down",
+      "price": 0.226,
+      "quantity": 60.0,
+      "prior": {
+        "delta_ms": -2533,
+        "floor": 8.3049,
+        "pm_q": 60.0,
+        "limit": 0.615,
+        "pm_cost": 37.61033,
+        "pm_available": 149.391471
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 2467,
+        "delta_ms": 3467,
+        "net": -4.30807,
+        "floor": -4.30807,
+        "unhedged": -14.08477,
+        "pm_q": 60.0,
+        "limit": 0.83,
+        "pm_cost": 50.2233,
+        "pm_available": 141.740845,
+        "cost_with_fees": 64.30807
+      },
+      "winner": "Up"
+    },
+    {
+      "slug": "btc-updown-5m-1797043500",
+      "lm_ms": 1797043514140,
+      "side": "Down",
+      "price": 0.392004,
+      "quantity": 100.049,
+      "prior": {
+        "delta_ms": -1140,
+        "floor": -8.5024282,
+        "pm_q": 100.05,
+        "limit": 0.67,
+        "pm_cost": 68.13955,
+        "pm_available": 150.895522
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797043800",
+      "lm_ms": 1797043877313,
+      "side": "Down",
+      "price": 0.692,
+      "quantity": 94.884,
+      "prior": {
+        "delta_ms": -1313,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797044700",
+      "lm_ms": 1797044880937,
+      "side": "Down",
+      "price": 0.483,
+      "quantity": 20.703,
+      "prior": {
+        "delta_ms": -1937,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797045000",
+      "lm_ms": 1797045096137,
+      "side": "Up",
+      "price": 0.238,
+      "quantity": 15.0,
+      "prior": {
+        "delta_ms": -2137,
+        "floor": -0.97144,
+        "pm_q": 15.0,
+        "limit": 0.81,
+        "pm_cost": 12.26542,
+        "pm_available": 100.0
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797045000",
+      "lm_ms": 1797045173401,
+      "side": "Down",
+      "price": 0.846,
+      "quantity": 12.0,
+      "prior": {
+        "delta_ms": -1401,
+        "floor": -0.23081,
+        "pm_q": 12.0,
+        "limit": 0.16,
+        "pm_cost": 2.00064,
+        "pm_available": 12.5
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797045300",
+      "lm_ms": 1797045507667,
+      "side": "Up",
+      "price": 0.248,
+      "quantity": 20.161,
+      "prior": {
+        "delta_ms": -3667,
+        "floor": -1.519838,
+        "pm_q": 20.17,
+        "limit": 0.81,
+        "pm_cost": 16.49291,
+        "pm_available": 32.456636
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797045600",
+      "lm_ms": 1797045711494,
+      "side": "Down",
+      "price": 0.203,
+      "quantity": 24.63,
+      "prior": {
+        "delta_ms": -2494,
+        "floor": -1.66166,
+        "pm_q": 24.63,
+        "limit": 0.85,
+        "pm_cost": 21.09252,
+        "pm_available": 25.588236
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797045600",
+      "lm_ms": 1797045822002,
+      "side": "Down",
+      "price": 0.145,
+      "quantity": 34.482,
+      "prior": {
+        "delta_ms": -2002,
+        "floor": -2.25878,
+        "pm_q": 34.49,
+        "limit": 0.91,
+        "pm_cost": 31.52714,
+        "pm_available": 35.075155
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797045600",
+      "lm_ms": 1797045849013,
+      "side": "Up",
+      "price": 0.402,
+      "quantity": 75.582,
+      "prior": {
+        "delta_ms": -2013,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797045900",
+      "lm_ms": 1797046139053,
+      "side": "Down",
+      "price": 0.829,
+      "quantity": 99.951,
+      "prior": {
+        "delta_ms": -1053,
+        "floor": -11.591139,
+        "pm_q": 99.96,
+        "limit": 0.27,
+        "pm_cost": 27.97431,
+        "pm_available": 305.899852
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797046500",
+      "lm_ms": 1797046595061,
+      "side": "Up",
+      "price": 0.816,
+      "quantity": 10.024,
+      "prior": {
+        "delta_ms": -1061,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797049200",
+      "lm_ms": 1797049424116,
+      "side": "Down",
+      "price": 0.603,
+      "quantity": 58.0,
+      "prior": {
+        "delta_ms": -1116,
+        "floor": 0.78361,
+        "pm_q": 58.0,
+        "limit": 0.36,
+        "pm_cost": 21.54816,
+        "pm_available": 331.334483
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 1884,
+        "delta_ms": 2884,
+        "net": -18.87723,
+        "floor": -18.87723,
+        "unhedged": -35.66823,
+        "pm_q": 58.0,
+        "limit": 0.7,
+        "pm_cost": 41.209,
+        "pm_available": 166.874217,
+        "cost_with_fees": 76.87723
+      },
+      "winner": "Up"
+    },
+    {
+      "slug": "btc-updown-5m-1797049200",
+      "lm_ms": 1797049444706,
+      "side": "Up",
+      "price": 0.422,
+      "quantity": 79.0,
+      "prior": {
+        "delta_ms": -2706,
+        "floor": 12.15053,
+        "pm_q": 79.0,
+        "limit": 0.4,
+        "pm_cost": 32.548,
+        "pm_available": 125.192309
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 2294,
+        "delta_ms": 2294,
+        "net": -6.77155,
+        "floor": -6.77155,
+        "unhedged": 44.69853,
+        "pm_q": 79.0,
+        "limit": 0.64,
+        "pm_cost": 51.47008,
+        "pm_available": 164.546875,
+        "cost_with_fees": 85.77155
+      },
+      "winner": "Up"
+    },
+    {
+      "slug": "btc-updown-5m-1797050400",
+      "lm_ms": 1797050674700,
+      "side": "Up",
+      "price": 0.624687,
+      "quantity": 32.0,
+      "prior": {
+        "delta_ms": -2700,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797054600",
+      "lm_ms": 1797054871001,
+      "side": "Up",
+      "price": 0.463,
+      "quantity": 77.73,
+      "prior": {
+        "delta_ms": -2001,
+        "floor": -10.63397,
+        "pm_q": 77.73,
+        "limit": 0.65,
+        "pm_cost": 51.40868,
+        "pm_available": 99.583574
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797056700",
+      "lm_ms": 1797056939859,
+      "side": "Down",
+      "price": 0.331,
+      "quantity": 95.0,
+      "prior": {
+        "delta_ms": -1859,
+        "floor": 15.71756,
+        "pm_q": 95.0,
+        "limit": 0.48,
+        "pm_cost": 46.7856,
+        "pm_available": 147.10215
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 1141,
+        "delta_ms": 1141,
+        "net": -8.71074,
+        "floor": -8.71074,
+        "unhedged": -32.49684,
+        "pm_q": 95.0,
+        "limit": 0.74,
+        "pm_cost": 71.2139,
+        "pm_available": 268.855836,
+        "cost_with_fees": 103.71074
+      },
+      "winner": "Up"
+    },
+    {
+      "slug": "btc-updown-5m-1797056700",
+      "lm_ms": 1797056969364,
+      "side": "Down",
+      "price": 0.553,
+      "quantity": 62.0,
+      "prior": {
+        "delta_ms": -1364,
+        "floor": -18.31725,
+        "pm_q": 62.0,
+        "limit": 0.72,
+        "pm_cost": 45.26496,
+        "pm_available": 453.610436
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797057600",
+      "lm_ms": 1797057822489,
+      "side": "Up",
+      "price": 0.137,
+      "quantity": 10.39,
+      "prior": {
+        "delta_ms": -1489,
+        "floor": -1.18827,
+        "pm_q": 10.39,
+        "limit": 0.97,
+        "pm_cost": 10.09342,
+        "pm_available": 37.426986
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797065100",
+      "lm_ms": 1797065375852,
+      "side": "Down",
+      "price": 0.529,
+      "quantity": 58.077,
+      "prior": {
+        "delta_ms": -1852,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797068400",
+      "lm_ms": 1797068551467,
+      "side": "Down",
+      "price": 0.639,
+      "quantity": 50.383,
+      "prior": {
+        "delta_ms": -3467,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797069300",
+      "lm_ms": 1797069549369,
+      "side": "Up",
+      "price": 0.95,
+      "quantity": 12.0,
+      "prior": {
+        "delta_ms": -2369,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797069900",
+      "lm_ms": 1797070131271,
+      "side": "Up",
+      "price": 0.558,
+      "quantity": 59.105,
+      "prior": {
+        "delta_ms": -2271,
+        "floor": -3.12238,
+        "pm_q": 59.11,
+        "limit": 0.47,
+        "pm_cost": 28.51792,
+        "pm_available": 343.715729
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797070500",
+      "lm_ms": 1797070729558,
+      "side": "Up",
+      "price": 0.121,
+      "quantity": 10.4,
+      "prior": {
+        "delta_ms": -1558,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797070500",
+      "lm_ms": 1797070752180,
+      "side": "Down",
+      "price": 0.245,
+      "quantity": 138.367,
+      "prior": {
+        "delta_ms": -2180,
+        "floor": 17.135755,
+        "pm_q": 138.37,
+        "limit": 0.61,
+        "pm_cost": 86.05161,
+        "pm_available": 318.653238
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 2820,
+        "delta_ms": 2820,
+        "net": -20.636255,
+        "floor": -20.639255,
+        "unhedged": -35.179635,
+        "pm_q": 138.37,
+        "limit": 0.89,
+        "pm_cost": 123.82662,
+        "pm_available": 181.089827,
+        "cost_with_fees": 159.006255
+      },
+      "winner": "Up"
+    },
+    {
+      "slug": "btc-updown-5m-1797075300",
+      "lm_ms": 1797075461360,
+      "side": "Up",
+      "price": 0.75,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": -1360,
+        "floor": 0.53245,
+        "pm_q": 10.0,
+        "limit": 0.18,
+        "pm_cost": 1.8738,
+        "pm_available": 68.88889
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 1640,
+        "delta_ms": 1640,
+        "net": -1.2075,
+        "floor": -1.2075,
+        "unhedged": -7.59375,
+        "pm_q": 10.0,
+        "limit": 0.35,
+        "pm_cost": 3.61375,
+        "pm_available": 353.74259,
+        "cost_with_fees": 11.2075
+      },
+      "winner": "Down"
+    },
+    {
+      "slug": "btc-updown-5m-1797075600",
+      "lm_ms": 1797075836725,
+      "side": "Up",
+      "price": 0.038411,
+      "quantity": 34.0,
+      "prior": {
+        "delta_ms": null,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797076200",
+      "lm_ms": 1797076368281,
+      "side": "Down",
+      "price": 0.485107,
+      "quantity": 67.261,
+      "prior": {
+        "delta_ms": -1281,
+        "floor": -6.04375193,
+        "pm_q": 67.27,
+        "limit": 0.58,
+        "pm_cost": 39.83595,
+        "pm_available": 280.194853
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797076800",
+      "lm_ms": 1797077037009,
+      "side": "Up",
+      "price": 0.361,
+      "quantity": 79.0,
+      "prior": {
+        "delta_ms": -1009,
+        "floor": -3.45656,
+        "pm_q": 79.0,
+        "limit": 0.66,
+        "pm_cost": 53.02638,
+        "pm_available": 106.060605
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797077100",
+      "lm_ms": 1797077330166,
+      "side": "Up",
+      "price": 0.523,
+      "quantity": 62.294,
+      "prior": {
+        "delta_ms": -2166,
+        "floor": 5.160098,
+        "pm_q": 62.3,
+        "limit": 0.37,
+        "pm_cost": 23.77711,
+        "pm_available": 75.82
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 2834,
+        "delta_ms": 3834,
+        "net": -12.260452,
+        "floor": -12.266452,
+        "unhedged": -33.356792,
+        "pm_q": 62.3,
+        "limit": 0.65,
+        "pm_cost": 41.20366,
+        "pm_available": 113.696063,
+        "cost_with_fees": 74.560452
+      },
+      "winner": "Down"
+    },
+    {
+      "slug": "btc-updown-5m-1797077700",
+      "lm_ms": 1797077941403,
+      "side": "Down",
+      "price": 0.679,
+      "quantity": 46.677,
+      "prior": {
+        "delta_ms": -1403,
+        "floor": -2.394343,
+        "pm_q": 46.68,
+        "limit": 0.35,
+        "pm_cost": 16.86898,
+        "pm_available": 179.331381
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797078300",
+      "lm_ms": 1797078509372,
+      "side": "Up",
+      "price": 0.102,
+      "quantity": 12.0,
+      "prior": {
+        "delta_ms": -2372,
+        "floor": -0.13296,
+        "pm_q": 12.0,
+        "limit": 0.9,
+        "pm_cost": 10.854,
+        "pm_available": 116.111112
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797078300",
+      "lm_ms": 1797078564312,
+      "side": "Up",
+      "price": 0.129661,
+      "quantity": 225.664,
+      "prior": {
+        "delta_ms": -1312,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797082200",
+      "lm_ms": 1797082294636,
+      "side": "Up",
+      "price": 0.677,
+      "quantity": 42.124,
+      "prior": {
+        "delta_ms": -2636,
+        "floor": -3.786348,
+        "pm_q": 42.13,
+        "limit": 0.39,
+        "pm_cost": 16.93184,
+        "pm_available": 236.760315
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797084900",
+      "lm_ms": 1797084963606,
+      "side": "Up",
+      "price": 0.549,
+      "quantity": 53.0,
+      "prior": {
+        "delta_ms": -2606,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797084900",
+      "lm_ms": 1797084984381,
+      "side": "Up",
+      "price": 0.545868,
+      "quantity": 53.206,
+      "prior": {
+        "delta_ms": -2381,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797084900",
+      "lm_ms": 1797085080996,
+      "side": "Up",
+      "price": 0.987,
+      "quantity": 19.29,
+      "prior": {
+        "delta_ms": -1996,
+        "floor": -0.97341,
+        "pm_q": 19.29,
+        "limit": 0.06,
+        "pm_cost": 1.2118,
+        "pm_available": 36.666667
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797085500",
+      "lm_ms": 1797085759899,
+      "side": "Up",
+      "price": 0.99,
+      "quantity": 19.24,
+      "prior": {
+        "delta_ms": -3899,
+        "floor": -4.23478,
+        "pm_q": 19.24,
+        "limit": 0.221,
+        "pm_cost": 4.41766,
+        "pm_available": 189.88673
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797087000",
+      "lm_ms": 1797087193060,
+      "side": "Down",
+      "price": 0.579,
+      "quantity": 54.0,
+      "prior": {
+        "delta_ms": null,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797089100",
+      "lm_ms": 1797089357848,
+      "side": "Down",
+      "price": 0.414,
+      "quantity": 23.0,
+      "prior": {
+        "delta_ms": -1848,
+        "floor": 12.14951,
+        "pm_q": 100.0,
+        "limit": 0.01,
+        "pm_cost": 1.0495,
+        "pm_available": 200.0
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 1152,
+        "delta_ms": 1152,
+        "net": 0.95197,
+        "floor": 0.95197,
+        "unhedged": -9.80099,
+        "pm_q": 23.0,
+        "limit": 0.52,
+        "pm_cost": 12.24704,
+        "pm_available": 800.698462,
+        "cost_with_fees": 22.04803
+      },
+      "winner": "Up"
+    },
+    {
+      "slug": "btc-updown-5m-1797089700",
+      "lm_ms": 1797089948499,
+      "side": "Down",
+      "price": 0.449,
+      "quantity": 60.0,
+      "prior": {
+        "delta_ms": -1499,
+        "floor": -5.589,
+        "pm_q": 60.0,
+        "limit": 0.62,
+        "pm_cost": 37.9068,
+        "pm_available": 85.128447
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797090600",
+      "lm_ms": 1797090779188,
+      "side": "Up",
+      "price": 0.573,
+      "quantity": 54.0,
+      "prior": {
+        "delta_ms": -1188,
+        "floor": -5.81734,
+        "pm_q": 54.0,
+        "limit": 0.51,
+        "pm_cost": 28.21473,
+        "pm_available": 58.540197
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797094800",
+      "lm_ms": 1797095056942,
+      "side": "Down",
+      "price": 0.99,
+      "quantity": 19.24,
+      "prior": {
+        "delta_ms": -2942,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797095100",
+      "lm_ms": 1797095220528,
+      "side": "Up",
+      "price": 0.588,
+      "quantity": 12.13,
+      "prior": {
+        "delta_ms": -1528,
+        "floor": -1.00155,
+        "pm_q": 12.13,
+        "limit": 0.47,
+        "pm_cost": 5.85218,
+        "pm_available": 15.680853
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797098400",
+      "lm_ms": 1797098611567,
+      "side": "Down",
+      "price": 0.569,
+      "quantity": 56.0,
+      "prior": {
+        "delta_ms": -2567,
+        "floor": -22.88395,
+        "pm_q": 56.0,
+        "limit": 0.82,
+        "pm_cost": 46.33328,
+        "pm_available": 582.342183
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797102600",
+      "lm_ms": 1797102804565,
+      "side": "Up",
+      "price": 0.78,
+      "quantity": 43.0,
+      "prior": {
+        "delta_ms": -1565,
+        "floor": -9.05903,
+        "pm_q": 43.0,
+        "limit": 0.41,
+        "pm_cost": 18.15009,
+        "pm_available": 1946.54
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797103200",
+      "lm_ms": 1797103422257,
+      "side": "Down",
+      "price": 0.239465,
+      "quantity": 101.359,
+      "prior": {
+        "delta_ms": -1257,
+        "floor": -5.73479294,
+        "pm_q": 101.36,
+        "limit": 0.8,
+        "pm_cost": 81.89888,
+        "pm_available": 189.030935
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797103500",
+      "lm_ms": 1797103604145,
+      "side": "Up",
+      "price": 0.354,
+      "quantity": 12.0,
+      "prior": {
+        "delta_ms": -1145,
+        "floor": -0.43985,
+        "pm_q": 12.0,
+        "limit": 0.66,
+        "pm_cost": 8.05464,
+        "pm_available": 859.277483
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797103500",
+      "lm_ms": 1797103618262,
+      "side": "Down",
+      "price": 0.500985,
+      "quantity": 64.41,
+      "prior": {
+        "delta_ms": -2262,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797103500",
+      "lm_ms": 1797103648683,
+      "side": "Down",
+      "price": 0.361,
+      "quantity": 80.0,
+      "prior": {
+        "delta_ms": -2683,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797103800",
+      "lm_ms": 1797103937762,
+      "side": "Up",
+      "price": 0.909,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": -1762,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797105000",
+      "lm_ms": 1797105186547,
+      "side": "Down",
+      "price": 0.529,
+      "quantity": 55.0,
+      "prior": {
+        "delta_ms": -1547,
+        "floor": -4.06659,
+        "pm_q": 55.0,
+        "limit": 0.52,
+        "pm_cost": 29.2864,
+        "pm_available": 593.099654
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797105300",
+      "lm_ms": 1797105495787,
+      "side": "Up",
+      "price": 0.699,
+      "quantity": 40.0,
+      "prior": {
+        "delta_ms": -4787,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797105300",
+      "lm_ms": 1797105515302,
+      "side": "Up",
+      "price": 0.548,
+      "quantity": 50.277,
+      "prior": {
+        "delta_ms": -1302,
+        "floor": 0.068524,
+        "pm_q": 50.28,
+        "limit": 0.426,
+        "pm_cost": 22.03401,
+        "pm_available": 148.718526
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 1698,
+        "delta_ms": 1698,
+        "net": -4.165516,
+        "floor": -4.168516,
+        "unhedged": -28.174466,
+        "pm_q": 50.28,
+        "limit": 0.51,
+        "pm_cost": 26.27105,
+        "pm_available": 124.096028,
+        "cost_with_fees": 54.445516
+      },
+      "winner": "Down"
+    },
+    {
+      "slug": "btc-updown-5m-1797105300",
+      "lm_ms": 1797105561732,
+      "side": "Down",
+      "price": 0.99,
+      "quantity": 16.26,
+      "prior": {
+        "delta_ms": -1732,
+        "floor": -0.89416,
+        "pm_q": 33.34,
+        "limit": 0.03,
+        "pm_cost": 1.04871,
+        "pm_available": 63.333334
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797107700",
+      "lm_ms": 1797107811547,
+      "side": "Down",
+      "price": 0.697,
+      "quantity": 36.051,
+      "prior": {
+        "delta_ms": -1547,
+        "floor": -1.388757,
+        "pm_q": 36.06,
+        "limit": 0.32,
+        "pm_cost": 11.93153,
+        "pm_available": 12230.663285
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797107700",
+      "lm_ms": 1797107831311,
+      "side": "Down",
+      "price": 0.607,
+      "quantity": 40.817,
+      "prior": {
+        "delta_ms": -1311,
+        "floor": -5.366019,
+        "pm_q": 40.82,
+        "limit": 0.5,
+        "pm_cost": 20.92025,
+        "pm_available": 74.379966
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797113400",
+      "lm_ms": 1797113613553,
+      "side": "Down",
+      "price": 0.559,
+      "quantity": 46.822,
+      "prior": {
+        "delta_ms": -1553,
+        "floor": -13.660038,
+        "pm_q": 46.83,
+        "limit": 0.71,
+        "pm_cost": 33.73141,
+        "pm_available": 1071.851506
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797113400",
+      "lm_ms": 1797113645115,
+      "side": "Up",
+      "price": 0.99,
+      "quantity": 15.82,
+      "prior": {
+        "delta_ms": -1115,
+        "floor": -1.50282,
+        "pm_q": 15.82,
+        "limit": 0.1,
+        "pm_cost": 1.65319,
+        "pm_available": 48.825
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797114900",
+      "lm_ms": 1797115130676,
+      "side": "Down",
+      "price": 0.503,
+      "quantity": 49.526,
+      "prior": {
+        "delta_ms": -2676,
+        "floor": -0.148958,
+        "pm_q": 49.53,
+        "limit": 0.475,
+        "pm_cost": 24.14433,
+        "pm_available": 197.385413
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797115200",
+      "lm_ms": 1797115436095,
+      "side": "Down",
+      "price": 0.708,
+      "quantity": 37.209,
+      "prior": {
+        "delta_ms": -2095,
+        "floor": 3.507998,
+        "pm_q": 37.21,
+        "limit": 0.18,
+        "pm_cost": 6.97241,
+        "pm_available": 70.844446
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 2905,
+        "delta_ms": 2905,
+        "net": -4.474102,
+        "floor": -4.474102,
+        "unhedged": 10.480408,
+        "pm_q": 37.21,
+        "limit": 0.39,
+        "pm_cost": 14.95451,
+        "pm_available": 38.948241,
+        "cost_with_fees": 41.683102
+      },
+      "winner": "Down"
+    },
+    {
+      "slug": "btc-updown-5m-1797116100",
+      "lm_ms": 1797116207409,
+      "side": "Up",
+      "price": 0.919,
+      "quantity": 12.104,
+      "prior": {
+        "delta_ms": -2409,
+        "floor": -0.112626,
+        "pm_q": 25.0,
+        "limit": 0.04,
+        "pm_cost": 1.048,
+        "pm_available": 98.333334
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797117600",
+      "lm_ms": 1797117680573,
+      "side": "Down",
+      "price": 0.643,
+      "quantity": 42.0,
+      "prior": {
+        "delta_ms": -2573,
+        "floor": -4.06277,
+        "pm_q": 42.0,
+        "limit": 0.43,
+        "pm_cost": 18.57471,
+        "pm_available": 1162.906977
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797117900",
+      "lm_ms": 1797118176109,
+      "side": "Up",
+      "price": 0.498,
+      "quantity": 55.11,
+      "prior": {
+        "delta_ms": -1109,
+        "floor": 2.049,
+        "pm_q": 55.11,
+        "limit": 0.44,
+        "pm_cost": 24.92736,
+        "pm_available": 115.700319
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 1891,
+        "delta_ms": 1891,
+        "net": -13.25835,
+        "floor": -13.25835,
+        "unhedged": 26.97636,
+        "pm_q": 55.11,
+        "limit": 0.72,
+        "pm_cost": 40.23471,
+        "pm_available": 255.082569,
+        "cost_with_fees": 68.36835
+      },
+      "winner": "Up"
+    },
+    {
+      "slug": "btc-updown-5m-1797120600",
+      "lm_ms": 1797120635107,
+      "side": "Down",
+      "price": 0.816,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": -1107,
+        "floor": -0.62362,
+        "pm_q": 10.0,
+        "limit": 0.23,
+        "pm_cost": 2.38855,
+        "pm_available": 118.893282
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797121200",
+      "lm_ms": 1797121279912,
+      "side": "Down",
+      "price": 0.674,
+      "quantity": 15.0,
+      "prior": {
+        "delta_ms": -3912,
+        "floor": -1.90862,
+        "pm_q": 15.0,
+        "limit": 0.43,
+        "pm_cost": 6.63383,
+        "pm_available": 91.11628
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797122400",
+      "lm_ms": 1797122480956,
+      "side": "Down",
+      "price": 0.749,
+      "quantity": 35.856,
+      "prior": {
+        "delta_ms": -1956,
+        "floor": -15.407134,
+        "pm_q": 35.86,
+        "limit": 0.66,
+        "pm_cost": 24.06995,
+        "pm_available": 150.887302
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797123300",
+      "lm_ms": 1797123565693,
+      "side": "Down",
+      "price": 0.388107,
+      "quantity": 63.144,
+      "prior": {
+        "delta_ms": -2693,
+        "floor": -5.74146841,
+        "pm_q": 63.15,
+        "limit": 0.68,
+        "pm_cost": 43.62907,
+        "pm_available": 73.001515
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797123600",
+      "lm_ms": 1797123829958,
+      "side": "Down",
+      "price": 0.469,
+      "quantity": 60.0,
+      "prior": {
+        "delta_ms": -2958,
+        "floor": 11.87118,
+        "pm_q": 60.0,
+        "limit": 0.31,
+        "pm_cost": 19.2417,
+        "pm_available": 110.787097
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 2042,
+        "delta_ms": 2042,
+        "net": -4.41792,
+        "floor": -4.41792,
+        "unhedged": 31.11288,
+        "pm_q": 60.0,
+        "limit": 0.58,
+        "pm_cost": 35.5308,
+        "pm_available": 144.866275,
+        "cost_with_fees": 64.41792
+      },
+      "winner": "Down"
+    },
+    {
+      "slug": "btc-updown-5m-1797123900",
+      "lm_ms": 1797124151379,
+      "side": "Up",
+      "price": 0.569,
+      "quantity": 58.0,
+      "prior": {
+        "delta_ms": -3379,
+        "floor": 6.27781,
+        "pm_q": 58.0,
+        "limit": 0.3,
+        "pm_cost": 18.009,
+        "pm_available": 106.998478
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 1621,
+        "delta_ms": 1621,
+        "net": -1.36398,
+        "floor": -1.36398,
+        "unhedged": 24.28681,
+        "pm_q": 58.0,
+        "limit": 0.43,
+        "pm_cost": 25.65079,
+        "pm_available": 92.266745,
+        "cost_with_fees": 59.36398
+      },
+      "winner": "Up"
+    },
+    {
+      "slug": "btc-updown-5m-1797125100",
+      "lm_ms": 1797125352210,
+      "side": "Up",
+      "price": 0.429,
+      "quantity": 60.0,
+      "prior": {
+        "delta_ms": -1210,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797125100",
+      "lm_ms": 1797125372403,
+      "side": "Up",
+      "price": 0.532583,
+      "quantity": 12.0,
+      "prior": {
+        "delta_ms": -1403,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797125700",
+      "lm_ms": 1797125917770,
+      "side": "Up",
+      "price": 0.279,
+      "quantity": 100.0,
+      "prior": {
+        "delta_ms": -2770,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797126600",
+      "lm_ms": 1797126880095,
+      "side": "Up",
+      "price": 0.569,
+      "quantity": 29.0,
+      "prior": {
+        "delta_ms": -2095,
+        "floor": -4.45388,
+        "pm_q": 29.0,
+        "limit": 0.56,
+        "pm_cost": 16.59728,
+        "pm_available": 431.501525
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797128700",
+      "lm_ms": 1797128824156,
+      "side": "Up",
+      "price": 0.869,
+      "quantity": 12.013,
+      "prior": {
+        "delta_ms": null,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797130200",
+      "lm_ms": 1797130402834,
+      "side": "Down",
+      "price": 0.248,
+      "quantity": 100.0,
+      "prior": {
+        "delta_ms": -2834,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797133200",
+      "lm_ms": 1797133423327,
+      "side": "Up",
+      "price": 0.493,
+      "quantity": 66.0,
+      "prior": {
+        "delta_ms": -3327,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797134700",
+      "lm_ms": 1797134939274,
+      "side": "Up",
+      "price": 0.583,
+      "quantity": 53.0,
+      "prior": {
+        "delta_ms": -1274,
+        "floor": -6.50014,
+        "pm_q": 53.0,
+        "limit": 0.515,
+        "pm_cost": 27.9569,
+        "pm_available": 192.557502
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797134700",
+      "lm_ms": 1797134959411,
+      "side": "Up",
+      "price": 0.155,
+      "quantity": 100.0,
+      "prior": {
+        "delta_ms": -2411,
+        "floor": -4.68288,
+        "pm_q": 100.0,
+        "limit": 0.88,
+        "pm_cost": 88.528,
+        "pm_available": 117.352228
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797135000",
+      "lm_ms": 1797135175806,
+      "side": "Down",
+      "price": 0.452,
+      "quantity": 62.0,
+      "prior": {
+        "delta_ms": -2806,
+        "floor": -3.50702,
+        "pm_q": 62.0,
+        "limit": 0.58,
+        "pm_cost": 36.71516,
+        "pm_available": 65.242593
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797135000",
+      "lm_ms": 1797135224741,
+      "side": "Down",
+      "price": 0.523,
+      "quantity": 54.0,
+      "prior": {
+        "delta_ms": -1741,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797135900",
+      "lm_ms": 1797135984708,
+      "side": "Up",
+      "price": 0.498501,
+      "quantity": 10.03006,
+      "prior": {
+        "delta_ms": -1708,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797136800",
+      "lm_ms": 1797137033390,
+      "side": "Up",
+      "price": 0.563,
+      "quantity": 56.0,
+      "prior": {
+        "delta_ms": -1390,
+        "floor": -6.59437,
+        "pm_q": 56.0,
+        "limit": 0.53,
+        "pm_cost": 30.37748,
+        "pm_available": 290.768052
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797136800",
+      "lm_ms": 1797137069162,
+      "side": "Down",
+      "price": 0.776,
+      "quantity": 12.886597,
+      "prior": {
+        "delta_ms": -1162,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797136800",
+      "lm_ms": 1797137081409,
+      "side": "Down",
+      "price": 0.341,
+      "quantity": 25.0,
+      "prior": {
+        "delta_ms": -1409,
+        "floor": 0.8941,
+        "pm_q": 25.0,
+        "limit": 0.6,
+        "pm_cost": 15.3,
+        "pm_available": 102.532979
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 1591,
+        "delta_ms": 1591,
+        "net": -3.0339,
+        "floor": -3.0339,
+        "unhedged": -8.8059,
+        "pm_q": 25.0,
+        "limit": 0.76,
+        "pm_cost": 19.228,
+        "pm_available": 69.566424,
+        "cost_with_fees": 28.0339
+      },
+      "winner": "Up"
+    },
+    {
+      "slug": "btc-updown-5m-1797137400",
+      "lm_ms": 1797137465729,
+      "side": "Down",
+      "price": 0.711722,
+      "quantity": 14.050421,
+      "prior": {
+        "delta_ms": -3729,
+        "floor": -5.53106273,
+        "pm_q": 14.06,
+        "limit": 0.66,
+        "pm_cost": 9.43735,
+        "pm_available": 65.323543
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797138600",
+      "lm_ms": 1797138645555,
+      "side": "Up",
+      "price": 0.643,
+      "quantity": 50.388,
+      "prior": {
+        "delta_ms": -2555,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797140700",
+      "lm_ms": 1797140979595,
+      "side": "Down",
+      "price": 0.933,
+      "quantity": 36.077,
+      "prior": {
+        "delta_ms": -1595,
+        "floor": -7.053851,
+        "pm_q": 36.08,
+        "limit": 0.25,
+        "pm_cost": 9.35825,
+        "pm_available": 521.265004
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797141000",
+      "lm_ms": 1797141251924,
+      "side": "Up",
+      "price": 0.579,
+      "quantity": 56.967,
+      "prior": {
+        "delta_ms": -1924,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797149100",
+      "lm_ms": 1797149370766,
+      "side": "Down",
+      "price": 0.348,
+      "quantity": 60.0,
+      "prior": {
+        "delta_ms": -1766,
+        "floor": -10.62239,
+        "pm_q": 60.0,
+        "limit": 0.81,
+        "pm_cost": 49.0617,
+        "pm_available": 193.286623
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797150300",
+      "lm_ms": 1797150409898,
+      "side": "Up",
+      "price": 0.505,
+      "quantity": 19.801,
+      "prior": {
+        "delta_ms": -2898,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797150600",
+      "lm_ms": 1797150789638,
+      "side": "Down",
+      "price": 0.594,
+      "quantity": 167.693,
+      "prior": {
+        "delta_ms": -1638,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797150900",
+      "lm_ms": 1797150937349,
+      "side": "Down",
+      "price": 0.27,
+      "quantity": 10.407,
+      "prior": {
+        "delta_ms": -2349,
+        "floor": -0.61333,
+        "pm_q": 10.41,
+        "limit": 0.77,
+        "pm_cost": 8.10788,
+        "pm_available": 32.46753
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797151800",
+      "lm_ms": 1797152081725,
+      "side": "Up",
+      "price": 0.277153,
+      "quantity": 65.0,
+      "prior": {
+        "delta_ms": -1725,
+        "floor": 12.371785,
+        "pm_q": 65.0,
+        "limit": 0.51,
+        "pm_cost": 33.96217,
+        "pm_available": 923.204549
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 1275,
+        "delta_ms": 1275,
+        "net": -6.186045,
+        "floor": -6.186045,
+        "unhedged": -18.666045,
+        "pm_q": 65.0,
+        "limit": 0.8,
+        "pm_cost": 52.52,
+        "pm_available": 249.735542,
+        "cost_with_fees": 71.186045
+      },
+      "winner": "Down"
+    },
+    {
+      "slug": "btc-updown-5m-1797152400",
+      "lm_ms": 1797152419426,
+      "side": "Down",
+      "price": 0.657,
+      "quantity": 14.57,
+      "prior": {
+        "delta_ms": -2426,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797153600",
+      "lm_ms": 1797153649357,
+      "side": "Down",
+      "price": 0.261,
+      "quantity": 49.08,
+      "prior": {
+        "delta_ms": -2357,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797153900",
+      "lm_ms": 1797153933457,
+      "side": "Up",
+      "price": 0.37187,
+      "quantity": 61.338,
+      "prior": {
+        "delta_ms": -1457,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797154200",
+      "lm_ms": 1797154210045,
+      "side": "Up",
+      "price": 0.531777,
+      "quantity": 89.905,
+      "prior": {
+        "delta_ms": -2045,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797154200",
+      "lm_ms": 1797154350262,
+      "side": "Up",
+      "price": 0.098,
+      "quantity": 102.04,
+      "prior": {
+        "delta_ms": -2262,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797157800",
+      "lm_ms": 1797157830254,
+      "side": "Down",
+      "price": 0.727,
+      "quantity": 18.31,
+      "prior": {
+        "delta_ms": -1254,
+        "floor": -2.54177,
+        "pm_q": 18.31,
+        "limit": 0.39,
+        "pm_cost": 7.3587,
+        "pm_available": 377.785903
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797159600",
+      "lm_ms": 1797159854710,
+      "side": "Down",
+      "price": 0.944385,
+      "quantity": 20.169,
+      "prior": {
+        "delta_ms": -1710,
+        "floor": -14.24786107,
+        "pm_q": 20.17,
+        "limit": 0.75,
+        "pm_cost": 15.31659,
+        "pm_available": 54.341669
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797160800",
+      "lm_ms": 1797160978160,
+      "side": "Up",
+      "price": 0.683,
+      "quantity": 20.029,
+      "prior": {
+        "delta_ms": -2160,
+        "floor": -1.105967,
+        "pm_q": 20.03,
+        "limit": 0.35,
+        "pm_cost": 7.23834,
+        "pm_available": 31.285715
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797161400",
+      "lm_ms": 1797161648612,
+      "side": "Down",
+      "price": 0.899,
+      "quantity": 36.04,
+      "prior": {
+        "delta_ms": -1612,
+        "floor": -14.6335,
+        "pm_q": 36.04,
+        "limit": 0.49,
+        "pm_cost": 18.10992,
+        "pm_available": 227.400762
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797162300",
+      "lm_ms": 1797162562467,
+      "side": "Down",
+      "price": 0.599,
+      "quantity": 53.894,
+      "prior": {
+        "delta_ms": -2467,
+        "floor": -0.697906,
+        "pm_q": 53.9,
+        "limit": 0.39,
+        "pm_cost": 21.66214,
+        "pm_available": 106.180838
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797164100",
+      "lm_ms": 1797164345725,
+      "side": "Down",
+      "price": 0.483122,
+      "quantity": 68.404,
+      "prior": {
+        "delta_ms": -1725,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797164400",
+      "lm_ms": 1797164655952,
+      "side": "Down",
+      "price": 0.042195,
+      "quantity": 34.694,
+      "prior": {
+        "delta_ms": -2952,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797168600",
+      "lm_ms": 1797168845871,
+      "side": "Down",
+      "price": 0.429,
+      "quantity": 58.808,
+      "prior": {
+        "delta_ms": -1871,
+        "floor": -0.214182,
+        "pm_q": 58.81,
+        "limit": 0.55,
+        "pm_cost": 33.07327,
+        "pm_available": 447.113001
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797168600",
+      "lm_ms": 1797168875576,
+      "side": "Down",
+      "price": 0.154,
+      "quantity": 60.0,
+      "prior": {
+        "delta_ms": -1576,
+        "floor": -8.48965,
+        "pm_q": 60.0,
+        "limit": 0.98,
+        "pm_cost": 58.8588,
+        "pm_available": 597.462866
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797169200",
+      "lm_ms": 1797169332492,
+      "side": "Up",
+      "price": 0.437,
+      "quantity": 11.44,
+      "prior": {
+        "delta_ms": -1492,
+        "floor": -0.58798,
+        "pm_q": 11.44,
+        "limit": 0.59,
+        "pm_cost": 6.88797,
+        "pm_available": 12.040061
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797171900",
+      "lm_ms": 1797172138451,
+      "side": "Down",
+      "price": 0.164,
+      "quantity": 53.422,
+      "prior": {
+        "delta_ms": -2451,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797171900",
+      "lm_ms": 1797172167775,
+      "side": "Down",
+      "price": 0.99,
+      "quantity": 19.24,
+      "prior": {
+        "delta_ms": -4775,
+        "floor": -0.86612,
+        "pm_q": 50.0,
+        "limit": 0.02,
+        "pm_cost": 1.049,
+        "pm_available": 550.0
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797172200",
+      "lm_ms": 1797172423976,
+      "side": "Down",
+      "price": 0.745,
+      "quantity": 43.115,
+      "prior": {
+        "delta_ms": -2976,
+        "floor": -0.599465,
+        "pm_q": 43.12,
+        "limit": 0.25,
+        "pm_cost": 11.18425,
+        "pm_available": 54.07
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797172200",
+      "lm_ms": 1797172439922,
+      "side": "Up",
+      "price": 0.897,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": -1922,
+        "floor": -4.04115,
+        "pm_q": 10.0,
+        "limit": 0.49,
+        "pm_cost": 5.02495,
+        "pm_available": 153.631416
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797172200",
+      "lm_ms": 1797172463686,
+      "side": "Up",
+      "price": 0.99,
+      "quantity": 19.24,
+      "prior": {
+        "delta_ms": -1686,
+        "floor": -0.86662,
+        "pm_q": 100.0,
+        "limit": 0.01,
+        "pm_cost": 1.0495,
+        "pm_available": 1000.0
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797173100",
+      "lm_ms": 1797173329838,
+      "side": "Up",
+      "price": 0.657,
+      "quantity": 46.14,
+      "prior": {
+        "delta_ms": -2838,
+        "floor": 1.45053,
+        "pm_q": 46.14,
+        "limit": 0.29,
+        "pm_cost": 13.85561,
+        "pm_available": 177.413794
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 2162,
+        "delta_ms": 3162,
+        "net": -1.3677,
+        "floor": -1.3677,
+        "unhedged": -30.83386,
+        "pm_q": 46.14,
+        "limit": 0.35,
+        "pm_cost": 16.67384,
+        "pm_available": 76.837431,
+        "cost_with_fees": 47.5077
+      },
+      "winner": "Down"
+    },
+    {
+      "slug": "btc-updown-5m-1797173400",
+      "lm_ms": 1797173628245,
+      "side": "Up",
+      "price": 0.98,
+      "quantity": 19.43,
+      "prior": {
+        "delta_ms": -2245,
+        "floor": -0.67944,
+        "pm_q": 50.0,
+        "limit": 0.02,
+        "pm_cost": 1.049,
+        "pm_available": 92.0
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797173700",
+      "lm_ms": 1797173869372,
+      "side": "Up",
+      "price": 0.75,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": -2372,
+        "floor": 0.53245,
+        "pm_q": 10.0,
+        "limit": 0.18,
+        "pm_cost": 1.8738,
+        "pm_available": 297.014833
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 2628,
+        "delta_ms": 2628,
+        "net": 0.32625,
+        "floor": 0.32625,
+        "unhedged": 2.40625,
+        "pm_q": 10.0,
+        "limit": 0.2,
+        "pm_cost": 2.08,
+        "pm_available": 1190.05,
+        "cost_with_fees": 9.67375
+      },
+      "winner": "Up"
+    },
+    {
+      "slug": "btc-updown-5m-1797174600",
+      "lm_ms": 1797174693951,
+      "side": "Down",
+      "price": 0.458,
+      "quantity": 61.133,
+      "prior": {
+        "delta_ms": -1951,
+        "floor": -2.616324,
+        "pm_q": 61.14,
+        "limit": 0.56,
+        "pm_cost": 34.99164,
+        "pm_available": 2444.581787
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797174600",
+      "lm_ms": 1797174715865,
+      "side": "Down",
+      "price": 0.358494,
+      "quantity": 71.855,
+      "prior": {
+        "delta_ms": -2865,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797174900",
+      "lm_ms": 1797175016195,
+      "side": "Down",
+      "price": 0.75,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": -1195,
+        "floor": 1.35991,
+        "pm_q": 11.12,
+        "limit": 0.09,
+        "pm_cost": 1.04634,
+        "pm_available": 415.333334
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 1805,
+        "delta_ms": 1805,
+        "net": 0.8425,
+        "floor": 0.8425,
+        "unhedged": -7.59375,
+        "pm_q": 10.0,
+        "limit": 0.15,
+        "pm_cost": 1.56375,
+        "pm_available": 481.10091,
+        "cost_with_fees": 9.1575
+      },
+      "winner": "Up"
+    },
+    {
+      "slug": "btc-updown-5m-1797174900",
+      "lm_ms": 1797175028104,
+      "side": "Up",
+      "price": 0.328,
+      "quantity": 42.804,
+      "prior": {
+        "delta_ms": -3104,
+        "floor": -7.541762,
+        "pm_q": 42.81,
+        "limit": 0.83,
+        "pm_cost": 35.83432,
+        "pm_available": 148.044269
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797176400",
+      "lm_ms": 1797176605981,
+      "side": "Down",
+      "price": 0.143,
+      "quantity": 26.363636,
+      "prior": {
+        "delta_ms": -2981,
+        "floor": -1.92534395,
+        "pm_q": 26.37,
+        "limit": 0.92,
+        "pm_cost": 24.35744,
+        "pm_available": 154.785551
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797179400",
+      "lm_ms": 1797179675503,
+      "side": "Up",
+      "price": 0.96,
+      "quantity": 34.0,
+      "prior": {
+        "delta_ms": -1503,
+        "floor": -2.9648,
+        "pm_q": 34.0,
+        "limit": 0.12,
+        "pm_cost": 4.25952,
+        "pm_available": 319.92172
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797180600",
+      "lm_ms": 1797180731523,
+      "side": "Up",
+      "price": 0.75,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": -3523,
+        "floor": 0.2233,
+        "pm_q": 10.0,
+        "limit": 0.21,
+        "pm_cost": 2.18295,
+        "pm_available": 10.0
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 2477,
+        "delta_ms": 2477,
+        "net": 0.23359,
+        "floor": 0.23359,
+        "unhedged": 2.40625,
+        "pm_q": 10.0,
+        "limit": 0.209,
+        "pm_cost": 2.17266,
+        "pm_available": 40.0,
+        "cost_with_fees": 9.76641
+      },
+      "winner": "Up"
+    },
+    {
+      "slug": "btc-updown-5m-1797183300",
+      "lm_ms": 1797183505747,
+      "side": "Down",
+      "price": 0.351,
+      "quantity": 86.0,
+      "prior": {
+        "delta_ms": -2747,
+        "floor": 4.2483,
+        "pm_q": 86.0,
+        "limit": 0.576,
+        "pm_cost": 50.58616,
+        "pm_available": 854.295083
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 2253,
+        "delta_ms": 2253,
+        "net": -11.30986,
+        "floor": -11.30986,
+        "unhedged": -31.16554,
+        "pm_q": 86.0,
+        "limit": 0.76,
+        "pm_cost": 66.14432,
+        "pm_available": 699.518583,
+        "cost_with_fees": 97.30986
+      },
+      "winner": "Up"
+    },
+    {
+      "slug": "btc-updown-5m-1797183900",
+      "lm_ms": 1797184107707,
+      "side": "Up",
+      "price": 0.509,
+      "quantity": 57.0,
+      "prior": {
+        "delta_ms": -1707,
+        "floor": 0.69026,
+        "pm_q": 57.0,
+        "limit": 0.454,
+        "pm_cost": 26.58447,
+        "pm_available": 3706.803453
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 1293,
+        "delta_ms": 1293,
+        "net": -7.60927,
+        "floor": -7.60927,
+        "unhedged": -29.72527,
+        "pm_q": 57.0,
+        "limit": 0.6,
+        "pm_cost": 34.884,
+        "pm_available": 1502.25814,
+        "cost_with_fees": 64.60927
+      },
+      "winner": "Down"
+    },
+    {
+      "slug": "btc-updown-5m-1797185700",
+      "lm_ms": 1797185984437,
+      "side": "Down",
+      "price": 0.786,
+      "quantity": 35.178,
+      "prior": {
+        "delta_ms": -4437,
+        "floor": -4.049808,
+        "pm_q": 35.18,
+        "limit": 0.31,
+        "pm_cost": 11.28205,
+        "pm_available": 80.645162
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797186900",
+      "lm_ms": 1797187114096,
+      "side": "Up",
+      "price": 0.619,
+      "quantity": 44.995,
+      "prior": {
+        "delta_ms": -2096,
+        "floor": -11.328255,
+        "pm_q": 45.0,
+        "limit": 0.609,
+        "pm_cost": 27.94077,
+        "pm_available": 586.549664
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797188100",
+      "lm_ms": 1797188264649,
+      "side": "Up",
+      "price": 0.098039,
+      "quantity": 10.199,
+      "prior": {
+        "delta_ms": -1649,
+        "floor": -0.75482976,
+        "pm_q": 10.2,
+        "limit": 0.97,
+        "pm_cost": 9.90884,
+        "pm_available": 339.664605
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797188700",
+      "lm_ms": 1797188846093,
+      "side": "Down",
+      "price": 0.246,
+      "quantity": 16.462,
+      "prior": {
+        "delta_ms": -1093,
+        "floor": -0.568062,
+        "pm_q": 16.47,
+        "limit": 0.77,
+        "pm_cost": 12.82774,
+        "pm_available": 18.63636
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797189600",
+      "lm_ms": 1797189868328,
+      "side": "Up",
+      "price": 0.558857,
+      "quantity": 35.0,
+      "prior": {
+        "delta_ms": -2328,
+        "floor": 8.089235,
+        "pm_q": 35.0,
+        "limit": 0.19,
+        "pm_cost": 6.91933,
+        "pm_available": 124.100265
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 2672,
+        "delta_ms": 2672,
+        "net": -7.794635,
+        "floor": -7.794635,
+        "unhedged": 15.008565,
+        "pm_q": 35.0,
+        "limit": 0.64,
+        "pm_cost": 22.8032,
+        "pm_available": 177.977143,
+        "cost_with_fees": 42.794635
+      },
+      "winner": "Up"
+    },
+    {
+      "slug": "btc-updown-5m-1797191700",
+      "lm_ms": 1797191913416,
+      "side": "Up",
+      "price": 0.609,
+      "quantity": 45.0,
+      "prior": {
+        "delta_ms": -1416,
+        "floor": -3.74765,
+        "pm_q": 45.0,
+        "limit": 0.45,
+        "pm_cost": 20.80688,
+        "pm_available": 86.391305
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797192600",
+      "lm_ms": 1797192813419,
+      "side": "Up",
+      "price": 0.125,
+      "quantity": 75.0,
+      "prior": {
+        "delta_ms": -1419,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797195300",
+      "lm_ms": 1797195460676,
+      "side": "Up",
+      "price": 0.75,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": null,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797196800",
+      "lm_ms": 1797197014073,
+      "side": "Down",
+      "price": 0.174,
+      "quantity": 57.47,
+      "prior": {
+        "delta_ms": -2073,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797201900",
+      "lm_ms": 1797202148477,
+      "side": "Down",
+      "price": 0.966,
+      "quantity": 29.03,
+      "prior": {
+        "delta_ms": -1477,
+        "floor": -1.18724,
+        "pm_q": 29.03,
+        "limit": 0.07,
+        "pm_cost": 2.12659,
+        "pm_available": 893.23
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797211500",
+      "lm_ms": 1797211752187,
+      "side": "Up",
+      "price": 0.866,
+      "quantity": 20.0,
+      "prior": {
+        "delta_ms": -1187,
+        "floor": -2.21314,
+        "pm_q": 20.0,
+        "limit": 0.23,
+        "pm_cost": 4.7771,
+        "pm_available": 78.544167
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797213900",
+      "lm_ms": 1797213999518,
+      "side": "Up",
+      "price": 0.75,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": -1518,
+        "floor": -1.0043,
+        "pm_q": 10.0,
+        "limit": 0.33,
+        "pm_cost": 3.41055,
+        "pm_available": 84.393943
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797217200",
+      "lm_ms": 1797217378587,
+      "side": "Down",
+      "price": 0.963,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": -3587,
+        "floor": -0.69463,
+        "pm_q": 14.29,
+        "limit": 0.07,
+        "pm_cost": 1.04681,
+        "pm_available": 212.0
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797226800",
+      "lm_ms": 1797226888081,
+      "side": "Down",
+      "price": 0.899,
+      "quantity": 20.0,
+      "prior": {
+        "delta_ms": -1081,
+        "floor": -0.5764,
+        "pm_q": 20.0,
+        "limit": 0.12,
+        "pm_cost": 2.5056,
+        "pm_available": 175.0
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797231900",
+      "lm_ms": 1797231962766,
+      "side": "Up",
+      "price": 0.898,
+      "quantity": 11.134,
+      "prior": {
+        "delta_ms": null,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797233700",
+      "lm_ms": 1797233839443,
+      "side": "Down",
+      "price": 0.445227,
+      "quantity": 10.477333,
+      "prior": {
+        "delta_ms": null,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797236700",
+      "lm_ms": 1797236724942,
+      "side": "Down",
+      "price": 0.721,
+      "quantity": 17.0,
+      "prior": {
+        "delta_ms": -3942,
+        "floor": -1.39873,
+        "pm_q": 17.0,
+        "limit": 0.34,
+        "pm_cost": 5.97074,
+        "pm_available": 45.625
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797237900",
+      "lm_ms": 1797238118513,
+      "side": "Up",
+      "price": 0.9,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": -1513,
+        "floor": -3.7692,
+        "pm_q": 10.0,
+        "limit": 0.46,
+        "pm_cost": 4.7242,
+        "pm_available": 59.007409
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797238200",
+      "lm_ms": 1797238278945,
+      "side": "Down",
+      "price": 0.093,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": -2945,
+        "floor": -0.49593,
+        "pm_q": 10.0,
+        "limit": 0.95,
+        "pm_cost": 9.52375,
+        "pm_available": 28.15788
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797240600",
+      "lm_ms": 1797240728629,
+      "side": "Up",
+      "price": 0.098,
+      "quantity": 10.204,
+      "prior": {
+        "delta_ms": -1629,
+        "floor": -0.467282,
+        "pm_q": 10.21,
+        "limit": 0.94,
+        "pm_cost": 9.62619,
+        "pm_available": 21.0
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797240600",
+      "lm_ms": 1797240823342,
+      "side": "Up",
+      "price": 0.044818,
+      "quantity": 11.0,
+      "prior": {
+        "delta_ms": -1342,
+        "floor": -0.411998,
+        "pm_q": 11.0,
+        "limit": 0.99,
+        "pm_cost": 10.89545,
+        "pm_available": 1117.5306
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797240900",
+      "lm_ms": 1797241110881,
+      "side": "Down",
+      "price": 0.708,
+      "quantity": 20.0,
+      "prior": {
+        "delta_ms": -2881,
+        "floor": 2.92016,
+        "pm_q": 20.0,
+        "limit": 0.13,
+        "pm_cost": 2.7131,
+        "pm_available": 140.53147
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 2119,
+        "delta_ms": 2119,
+        "net": -3.21184,
+        "floor": -3.21184,
+        "unhedged": 5.63326,
+        "pm_q": 20.0,
+        "limit": 0.43,
+        "pm_cost": 8.8451,
+        "pm_available": 175.017283,
+        "cost_with_fees": 23.21184
+      },
+      "winner": "Down"
+    },
+    {
+      "slug": "btc-updown-5m-1797241200",
+      "lm_ms": 1797241403416,
+      "side": "Up",
+      "price": 0.679,
+      "quantity": 20.0,
+      "prior": {
+        "delta_ms": -1416,
+        "floor": 1.83614,
+        "pm_q": 20.0,
+        "limit": 0.21,
+        "pm_cost": 4.3659,
+        "pm_available": 75.0
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 1584,
+        "delta_ms": 1584,
+        "net": -2.44156,
+        "floor": -2.44156,
+        "unhedged": 6.20204,
+        "pm_q": 20.0,
+        "limit": 0.42,
+        "pm_cost": 8.6436,
+        "pm_available": 86.941393,
+        "cost_with_fees": 22.44156
+      },
+      "winner": "Up"
+    },
+    {
+      "slug": "btc-updown-5m-1797241500",
+      "lm_ms": 1797241666402,
+      "side": "Up",
+      "price": 0.508,
+      "quantity": 10.61,
+      "prior": {
+        "delta_ms": -1402,
+        "floor": 1.03817,
+        "pm_q": 10.61,
+        "limit": 0.37,
+        "pm_cost": 4.04936,
+        "pm_available": 13.486487
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 1598,
+        "delta_ms": 1598,
+        "net": -1.3007,
+        "floor": -1.3007,
+        "unhedged": -5.52247,
+        "pm_q": 10.61,
+        "limit": 0.59,
+        "pm_cost": 6.38823,
+        "pm_available": 114.392418,
+        "cost_with_fees": 11.9107
+      },
+      "winner": "Down"
+    },
+    {
+      "slug": "btc-updown-5m-1797241500",
+      "lm_ms": 1797241706825,
+      "side": "Up",
+      "price": 0.246,
+      "quantity": 20.0,
+      "prior": {
+        "delta_ms": -1825,
+        "floor": 0.29292,
+        "pm_q": 20.0,
+        "limit": 0.72,
+        "pm_cost": 14.6016,
+        "pm_available": 20.49296
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 1175,
+        "delta_ms": 1175,
+        "net": -1.45938,
+        "floor": -1.45938,
+        "unhedged": -5.10548,
+        "pm_q": 20.0,
+        "limit": 0.81,
+        "pm_cost": 16.3539,
+        "pm_available": 88.010044,
+        "cost_with_fees": 21.45938
+      },
+      "winner": "Down"
+    },
+    {
+      "slug": "btc-updown-5m-1797241500",
+      "lm_ms": 1797241751027,
+      "side": "Up",
+      "price": 0.102,
+      "quantity": 20.0,
+      "prior": {
+        "delta_ms": -1027,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797241800",
+      "lm_ms": 1797242036117,
+      "side": "Up",
+      "price": 0.483,
+      "quantity": 20.828,
+      "prior": {
+        "delta_ms": -1117,
+        "floor": 0.041056,
+        "pm_q": 20.83,
+        "limit": 0.49,
+        "pm_cost": 10.46697,
+        "pm_available": 198.329999
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 1883,
+        "delta_ms": 1883,
+        "net": -2.855644,
+        "floor": -2.857644,
+        "unhedged": -10.319974,
+        "pm_q": 20.83,
+        "limit": 0.63,
+        "pm_cost": 13.36567,
+        "pm_available": 72.073013,
+        "cost_with_fees": 23.685644
+      },
+      "winner": "Down"
+    },
+    {
+      "slug": "btc-updown-5m-1797243300",
+      "lm_ms": 1797243532799,
+      "side": "Down",
+      "price": 0.819,
+      "quantity": 20.073,
+      "prior": {
+        "delta_ms": -1799,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797243600",
+      "lm_ms": 1797243711482,
+      "side": "Up",
+      "price": 0.269,
+      "quantity": 20.0,
+      "prior": {
+        "delta_ms": -2482,
+        "floor": 1.39296,
+        "pm_q": 20.0,
+        "limit": 0.64,
+        "pm_cost": 13.0304,
+        "pm_available": 42.1875
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 2518,
+        "delta_ms": 2518,
+        "net": -2.51104,
+        "floor": -2.51104,
+        "unhedged": 14.42336,
+        "pm_q": 20.0,
+        "limit": 0.84,
+        "pm_cost": 16.9344,
+        "pm_available": 196.752678,
+        "cost_with_fees": 22.51104
+      },
+      "winner": "Up"
+    },
+    {
+      "slug": "btc-updown-5m-1797243600",
+      "lm_ms": 1797243729669,
+      "side": "Down",
+      "price": 0.835,
+      "quantity": 20.023,
+      "prior": {
+        "delta_ms": -2669,
+        "floor": -1.412595,
+        "pm_q": 20.03,
+        "limit": 0.22,
+        "pm_cost": 4.57846,
+        "pm_available": 112.045455
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797245700",
+      "lm_ms": 1797245949439,
+      "side": "Down",
+      "price": 0.569,
+      "quantity": 20.0,
+      "prior": {
+        "delta_ms": -2439,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797246300",
+      "lm_ms": 1797246437304,
+      "side": "Down",
+      "price": 0.061092,
+      "quantity": 16.367,
+      "prior": {
+        "delta_ms": -1304,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797246900",
+      "lm_ms": 1797247090283,
+      "side": "Up",
+      "price": 0.489,
+      "quantity": 20.0,
+      "prior": {
+        "delta_ms": -1283,
+        "floor": 2.13452,
+        "pm_q": 20.0,
+        "limit": 0.38,
+        "pm_cost": 7.8356,
+        "pm_available": 111.815792
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 1717,
+        "delta_ms": 1717,
+        "net": -1.47628,
+        "floor": -1.47628,
+        "unhedged": 9.97012,
+        "pm_q": 20.0,
+        "limit": 0.56,
+        "pm_cost": 11.4464,
+        "pm_available": 118.842535,
+        "cost_with_fees": 21.47628
+      },
+      "winner": "Up"
+    },
+    {
+      "slug": "btc-updown-5m-1797247500",
+      "lm_ms": 1797247704463,
+      "side": "Down",
+      "price": 0.077,
+      "quantity": 38.96,
+      "prior": {
+        "delta_ms": -2463,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797247800",
+      "lm_ms": 1797247906435,
+      "side": "Up",
+      "price": 0.217275,
+      "quantity": 13.807,
+      "prior": {
+        "delta_ms": -1435,
+        "floor": -0.87005592,
+        "pm_q": 13.81,
+        "limit": 0.83,
+        "pm_cost": 11.55973,
+        "pm_available": 367.49202
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797248100",
+      "lm_ms": 1797248152020,
+      "side": "Up",
+      "price": 0.41,
+      "quantity": 14.634,
+      "prior": {
+        "delta_ms": -1020,
+        "floor": -1.41281,
+        "pm_q": 14.64,
+        "limit": 0.663,
+        "pm_cost": 9.86987,
+        "pm_available": 40.473881
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797248400",
+      "lm_ms": 1797248548487,
+      "side": "Up",
+      "price": 0.523,
+      "quantity": 51.0,
+      "prior": {
+        "delta_ms": -1487,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797249600",
+      "lm_ms": 1797249806923,
+      "side": "Up",
+      "price": 0.07,
+      "quantity": 14.285,
+      "prior": {
+        "delta_ms": -1923,
+        "floor": -0.64354,
+        "pm_q": 14.29,
+        "limit": 0.97,
+        "pm_cost": 13.88209,
+        "pm_available": 339.690673
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797249900",
+      "lm_ms": 1797249977627,
+      "side": "Up",
+      "price": 0.187,
+      "quantity": 10.694,
+      "prior": {
+        "delta_ms": -1627,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797249900",
+      "lm_ms": 1797250036436,
+      "side": "Up",
+      "price": 0.177,
+      "quantity": 11.298,
+      "prior": {
+        "delta_ms": -1436,
+        "floor": -0.678936,
+        "pm_q": 11.3,
+        "limit": 0.87,
+        "pm_cost": 9.8949,
+        "pm_available": 40.632175
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797250200",
+      "lm_ms": 1797250329980,
+      "side": "Up",
+      "price": 0.502306,
+      "quantity": 11.944,
+      "prior": {
+        "delta_ms": -2980,
+        "floor": -2.57815286,
+        "pm_q": 11.95,
+        "limit": 0.69,
+        "pm_cost": 8.37331,
+        "pm_available": 73.458495
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797250500",
+      "lm_ms": 1797250633253,
+      "side": "Down",
+      "price": 0.142495,
+      "quantity": 63.158,
+      "prior": {
+        "delta_ms": -1253,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797253500",
+      "lm_ms": 1797253745606,
+      "side": "Up",
+      "price": 0.429,
+      "quantity": 20.0,
+      "prior": {
+        "delta_ms": -1606,
+        "floor": 3.74464,
+        "pm_q": 20.0,
+        "limit": 0.36,
+        "pm_cost": 7.4304,
+        "pm_available": 76.946126
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 1394,
+        "delta_ms": 1394,
+        "net": -2.05246,
+        "floor": -2.05246,
+        "unhedged": -8.82496,
+        "pm_q": 20.0,
+        "limit": 0.65,
+        "pm_cost": 13.2275,
+        "pm_available": 94.406784,
+        "cost_with_fees": 22.05246
+      },
+      "winner": "Down"
+    },
+    {
+      "slug": "btc-updown-5m-1797253500",
+      "lm_ms": 1797253759614,
+      "side": "Up",
+      "price": 0.236,
+      "quantity": 20.0,
+      "prior": {
+        "delta_ms": -1614,
+        "floor": -1.8347,
+        "pm_q": 20.0,
+        "limit": 0.84,
+        "pm_cost": 16.9344,
+        "pm_available": 178.545151
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797255300",
+      "lm_ms": 1797255485388,
+      "side": "Up",
+      "price": 0.836,
+      "quantity": 20.0,
+      "prior": {
+        "delta_ms": -1388,
+        "floor": 0.6373,
+        "pm_q": 20.0,
+        "limit": 0.12,
+        "pm_cost": 2.5056,
+        "pm_available": 36.675
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 1612,
+        "delta_ms": 1612,
+        "net": -10.6747,
+        "floor": -10.6747,
+        "unhedged": -16.8571,
+        "pm_q": 20.0,
+        "limit": 0.68,
+        "pm_cost": 13.8176,
+        "pm_available": 184.53393,
+        "cost_with_fees": 30.6747
+      },
+      "winner": "Down"
+    },
+    {
+      "slug": "btc-updown-5m-1797255900",
+      "lm_ms": 1797256127942,
+      "side": "Up",
+      "price": 0.953,
+      "quantity": 20.0,
+      "prior": {
+        "delta_ms": -2942,
+        "floor": -0.15379,
+        "pm_q": 50.0,
+        "limit": 0.02,
+        "pm_cost": 1.049,
+        "pm_available": 275.0
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797258000",
+      "lm_ms": 1797258232209,
+      "side": "Up",
+      "price": 0.718,
+      "quantity": 20.0,
+      "prior": {
+        "delta_ms": -1209,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797258600",
+      "lm_ms": 1797258891778,
+      "side": "Up",
+      "price": 0.99,
+      "quantity": 25.83,
+      "prior": {
+        "delta_ms": -2778,
+        "floor": -0.80399,
+        "pm_q": 100.0,
+        "limit": 0.01,
+        "pm_cost": 1.0495,
+        "pm_available": 108.0
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797260100",
+      "lm_ms": 1797260170430,
+      "side": "Up",
+      "price": 0.721985,
+      "quantity": 13.85,
+      "prior": {
+        "delta_ms": -1430,
+        "floor": -2.27418225,
+        "pm_q": 13.85,
+        "limit": 0.42,
+        "pm_cost": 5.98569,
+        "pm_available": 14.285715
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797260700",
+      "lm_ms": 1797260757852,
+      "side": "Down",
+      "price": 0.75,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": null,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797261900",
+      "lm_ms": 1797262145463,
+      "side": "Up",
+      "price": 0.99,
+      "quantity": 26.35,
+      "prior": {
+        "delta_ms": -1463,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797262200",
+      "lm_ms": 1797262419781,
+      "side": "Down",
+      "price": 0.88,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": -2781,
+        "floor": -0.82975,
+        "pm_q": 10.0,
+        "limit": 0.19,
+        "pm_cost": 1.97695,
+        "pm_available": 30.0
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797264900",
+      "lm_ms": 1797265013428,
+      "side": "Down",
+      "price": 0.382,
+      "quantity": 21.465,
+      "prior": {
+        "delta_ms": -1428,
+        "floor": 0.51099,
+        "pm_q": 21.47,
+        "limit": 0.57,
+        "pm_cost": 12.50101,
+        "pm_available": 787.403509
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 1572,
+        "delta_ms": 1572,
+        "net": -2.44773,
+        "floor": -2.45273,
+        "unhedged": -8.453,
+        "pm_q": 21.47,
+        "limit": 0.71,
+        "pm_cost": 15.46473,
+        "pm_available": 79.45674,
+        "cost_with_fees": 23.91773
+      },
+      "winner": "Up"
+    },
+    {
+      "slug": "btc-updown-5m-1797268500",
+      "lm_ms": 1797268771702,
+      "side": "Up",
+      "price": 0.99,
+      "quantity": 26.6,
+      "prior": {
+        "delta_ms": -1702,
+        "floor": -0.79588,
+        "pm_q": 33.34,
+        "limit": 0.03,
+        "pm_cost": 1.04871,
+        "pm_available": 138.333334
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797270000",
+      "lm_ms": 1797270099654,
+      "side": "Down",
+      "price": 0.709,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": -2654,
+        "floor": -0.90836,
+        "pm_q": 10.0,
+        "limit": 0.36,
+        "pm_cost": 3.7152,
+        "pm_available": 90.139999
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797270300",
+      "lm_ms": 1797270407630,
+      "side": "Down",
+      "price": 0.579,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": -1630,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797271200",
+      "lm_ms": 1797271330521,
+      "side": "Down",
+      "price": 0.625,
+      "quantity": 13.0,
+      "prior": {
+        "delta_ms": -1521,
+        "floor": -0.37048,
+        "pm_q": 13.0,
+        "limit": 0.38,
+        "pm_cost": 5.09314,
+        "pm_available": 47.368422
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797272700",
+      "lm_ms": 1797272827601,
+      "side": "Up",
+      "price": 0.568,
+      "quantity": 20.422,
+      "prior": {
+        "delta_ms": -1601,
+        "floor": 0.567684,
+        "pm_q": 20.43,
+        "limit": 0.38,
+        "pm_cost": 8.00407,
+        "pm_available": 170.714913
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 1399,
+        "delta_ms": 1399,
+        "net": -1.686216,
+        "floor": -1.694216,
+        "unhedged": -11.850246,
+        "pm_q": 20.43,
+        "limit": 0.49,
+        "pm_cost": 10.26597,
+        "pm_available": 299.489228,
+        "cost_with_fees": 22.116216
+      },
+      "winner": "Down"
+    },
+    {
+      "slug": "btc-updown-5m-1797272700",
+      "lm_ms": 1797272901894,
+      "side": "Down",
+      "price": 0.765,
+      "quantity": 20.0,
+      "prior": {
+        "delta_ms": -2894,
+        "floor": -1.28138,
+        "pm_q": 20.0,
+        "limit": 0.28,
+        "pm_cost": 5.8016,
+        "pm_available": 78.0
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797273300",
+      "lm_ms": 1797273364699,
+      "side": "Down",
+      "price": 0.19619,
+      "quantity": 21.0,
+      "prior": {
+        "delta_ms": -1699,
+        "floor": -0.45716,
+        "pm_q": 21.0,
+        "limit": 0.81,
+        "pm_cost": 17.17159,
+        "pm_available": 162.527926
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797273300",
+      "lm_ms": 1797273422658,
+      "side": "Down",
+      "price": 0.324454,
+      "quantity": 11.0,
+      "prior": {
+        "delta_ms": -1658,
+        "floor": -0.935364,
+        "pm_q": 11.0,
+        "limit": 0.74,
+        "pm_cost": 8.24582,
+        "pm_available": 130.0
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797274500",
+      "lm_ms": 1797274705649,
+      "side": "Up",
+      "price": 0.439,
+      "quantity": 20.501,
+      "prior": {
+        "delta_ms": -1649,
+        "floor": 0.532241,
+        "pm_q": 20.51,
+        "limit": 0.51,
+        "pm_cost": 10.71637,
+        "pm_available": 433.579151
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 1351,
+        "delta_ms": 1351,
+        "net": -1.700199,
+        "floor": -1.709199,
+        "unhedged": -9.252389,
+        "pm_q": 20.51,
+        "limit": 0.62,
+        "pm_cost": 12.95781,
+        "pm_available": 48.0,
+        "cost_with_fees": 22.210199
+      },
+      "winner": "Down"
+    },
+    {
+      "slug": "btc-updown-5m-1797275100",
+      "lm_ms": 1797275302344,
+      "side": "Up",
+      "price": 0.338,
+      "quantity": 21.893,
+      "prior": {
+        "delta_ms": -1344,
+        "floor": -1.954584,
+        "pm_q": 21.9,
+        "limit": 0.73,
+        "pm_cost": 16.20282,
+        "pm_available": 183.131004
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797277200",
+      "lm_ms": 1797277233384,
+      "side": "Up",
+      "price": 0.306,
+      "quantity": 20.261,
+      "prior": {
+        "delta_ms": -2384,
+        "floor": 0.041014,
+        "pm_q": 20.27,
+        "limit": 0.67,
+        "pm_cost": 13.80498,
+        "pm_available": 83.343284
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 2616,
+        "delta_ms": null,
+        "net": null,
+        "floor": null,
+        "unhedged": 13.845994
+      },
+      "winner": "Up"
+    },
+    {
+      "slug": "btc-updown-5m-1797277800",
+      "lm_ms": 1797278063958,
+      "side": "Up",
+      "price": 0.236,
+      "quantity": 60.0,
+      "prior": {
+        "delta_ms": -1958,
+        "floor": -7.81771,
+        "pm_q": 60.0,
+        "limit": 0.88,
+        "pm_cost": 53.1168,
+        "pm_available": 249.726027
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797278400",
+      "lm_ms": 1797278613185,
+      "side": "Down",
+      "price": 0.407,
+      "quantity": 21.13,
+      "prior": {
+        "delta_ms": -2185,
+        "floor": 0.81303,
+        "pm_q": 21.13,
+        "limit": 0.53,
+        "pm_cost": 11.46207,
+        "pm_available": 30.0
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 3815,
+        "delta_ms": 3815,
+        "net": 1.65738,
+        "floor": 1.65738,
+        "unhedged": 12.2751,
+        "pm_q": 21.13,
+        "limit": 0.49,
+        "pm_cost": 10.61772,
+        "pm_available": 24.056123,
+        "cost_with_fees": 19.47262
+      },
+      "winner": "Down"
+    },
+    {
+      "slug": "btc-updown-5m-1797278400",
+      "lm_ms": 1797278641570,
+      "side": "Up",
+      "price": 0.807,
+      "quantity": 21.313,
+      "prior": {
+        "delta_ms": -1570,
+        "floor": 0.392959,
+        "pm_q": 21.32,
+        "limit": 0.16,
+        "pm_cost": 3.55447,
+        "pm_available": 33.75
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 1430,
+        "delta_ms": 1430,
+        "net": -1.575451,
+        "floor": -1.582451,
+        "unhedged": -17.365571,
+        "pm_q": 21.32,
+        "limit": 0.25,
+        "pm_cost": 5.52988,
+        "pm_available": 187.84,
+        "cost_with_fees": 22.895451
+      },
+      "winner": "Down"
+    },
+    {
+      "slug": "btc-updown-5m-1797280200",
+      "lm_ms": 1797280452341,
+      "side": "Down",
+      "price": 0.246,
+      "quantity": 20.081,
+      "prior": {
+        "delta_ms": -2341,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797281100",
+      "lm_ms": 1797281283973,
+      "side": "Up",
+      "price": 0.814,
+      "quantity": 60.0,
+      "prior": {
+        "delta_ms": -3973,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797282000",
+      "lm_ms": 1797282024587,
+      "side": "Up",
+      "price": 0.398,
+      "quantity": 20.603,
+      "prior": {
+        "delta_ms": -2587,
+        "floor": 0.155906,
+        "pm_q": 20.61,
+        "limit": 0.57,
+        "pm_cost": 12.00028,
+        "pm_available": 384.087722
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 2413,
+        "delta_ms": 2413,
+        "net": -2.075854,
+        "floor": -2.082854,
+        "unhedged": -8.446814,
+        "pm_q": 20.61,
+        "limit": 0.68,
+        "pm_cost": 14.23904,
+        "pm_available": 440.731343,
+        "cost_with_fees": 22.685854
+      },
+      "winner": "Down"
+    },
+    {
+      "slug": "btc-updown-5m-1797282600",
+      "lm_ms": 1797282770456,
+      "side": "Down",
+      "price": 0.431,
+      "quantity": 12.278,
+      "prior": {
+        "delta_ms": -1456,
+        "floor": -0.801238,
+        "pm_q": 12.28,
+        "limit": 0.61,
+        "pm_cost": 7.63687,
+        "pm_available": 84.60956
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797282900",
+      "lm_ms": 1797282990632,
+      "side": "Up",
+      "price": 0.365,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": -2632,
+        "floor": -0.37964,
+        "pm_q": 10.0,
+        "limit": 0.65,
+        "pm_cost": 6.61375,
+        "pm_available": 102.42846
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797283500",
+      "lm_ms": 1797283732162,
+      "side": "Up",
+      "price": 0.777,
+      "quantity": 50.0,
+      "prior": {
+        "delta_ms": -1162,
+        "floor": 1.81242,
+        "pm_q": 50.0,
+        "limit": 0.171,
+        "pm_cost": 8.9044,
+        "pm_available": 690.169423
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 1838,
+        "delta_ms": 1838,
+        "net": -3.78718,
+        "floor": -3.78718,
+        "unhedged": 10.71682,
+        "pm_q": 50.0,
+        "limit": 0.28,
+        "pm_cost": 14.504,
+        "pm_available": 188.093297,
+        "cost_with_fees": 53.78718
+      },
+      "winner": "Up"
+    },
+    {
+      "slug": "btc-updown-5m-1797284100",
+      "lm_ms": 1797284291416,
+      "side": "Up",
+      "price": 0.348,
+      "quantity": 30.086,
+      "prior": {
+        "delta_ms": -1416,
+        "floor": -0.922258,
+        "pm_q": 30.09,
+        "limit": 0.66,
+        "pm_cost": 20.19701,
+        "pm_available": 72.576924
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797284100",
+      "lm_ms": 1797284332595,
+      "side": "Down",
+      "price": 0.866,
+      "quantity": 20.092,
+      "prior": {
+        "delta_ms": -1595,
+        "floor": 0.266358,
+        "pm_q": 20.1,
+        "limit": 0.11,
+        "pm_cost": 2.30939,
+        "pm_available": 115.909092
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 1405,
+        "delta_ms": 1405,
+        "net": -2.225242,
+        "floor": -2.225242,
+        "unhedged": 2.575748,
+        "pm_q": 20.1,
+        "limit": 0.23,
+        "pm_cost": 4.80099,
+        "pm_available": 123.391306,
+        "cost_with_fees": 22.317242
+      },
+      "winner": "Down"
+    },
+    {
+      "slug": "btc-updown-5m-1797285300",
+      "lm_ms": 1797285482535,
+      "side": "Up",
+      "price": 0.422,
+      "quantity": 25.592,
+      "prior": {
+        "delta_ms": -1535,
+        "floor": 3.158336,
+        "pm_q": 25.6,
+        "limit": 0.43,
+        "pm_cost": 11.32173,
+        "pm_available": 82.966609
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 1465,
+        "delta_ms": 1465,
+        "net": -2.443134,
+        "floor": -2.451134,
+        "unhedged": -11.111934,
+        "pm_q": 25.6,
+        "limit": 0.65,
+        "pm_cost": 16.9312,
+        "pm_available": 285.466345,
+        "cost_with_fees": 28.043134
+      },
+      "winner": "Down"
+    },
+    {
+      "slug": "btc-updown-5m-1797286500",
+      "lm_ms": 1797286741091,
+      "side": "Down",
+      "price": 0.164,
+      "quantity": 11.613,
+      "prior": {
+        "delta_ms": -1091,
+        "floor": -0.322222,
+        "pm_q": 11.62,
+        "limit": 0.85,
+        "pm_cost": 9.95108,
+        "pm_available": 152.925654
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797287100",
+      "lm_ms": 1797287148284,
+      "side": "Up",
+      "price": 0.319,
+      "quantity": 20.062,
+      "prior": {
+        "delta_ms": -1284,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797287100",
+      "lm_ms": 1797287322519,
+      "side": "Up",
+      "price": 0.093,
+      "quantity": 10.752,
+      "prior": {
+        "delta_ms": -1519,
+        "floor": -0.335106,
+        "pm_q": 10.76,
+        "limit": 0.93,
+        "pm_cost": 10.04182,
+        "pm_available": 142.548369
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797287700",
+      "lm_ms": 1797287763705,
+      "side": "Down",
+      "price": 0.578,
+      "quantity": 17.3,
+      "prior": {
+        "delta_ms": -1705,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797288000",
+      "lm_ms": 1797288079990,
+      "side": "Down",
+      "price": 0.648648,
+      "quantity": 15.416,
+      "prior": {
+        "delta_ms": -1990,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797288900",
+      "lm_ms": 1797289130488,
+      "side": "Down",
+      "price": 0.63,
+      "quantity": 15.0,
+      "prior": {
+        "delta_ms": -2488,
+        "floor": -0.04546,
+        "pm_q": 15.0,
+        "limit": 0.35,
+        "pm_cost": 5.42063,
+        "pm_available": 164.915295
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797290700",
+      "lm_ms": 1797290767072,
+      "side": "Up",
+      "price": 0.445,
+      "quantity": 20.0,
+      "prior": {
+        "delta_ms": -1072,
+        "floor": -1.38698,
+        "pm_q": 20.0,
+        "limit": 0.6,
+        "pm_cost": 12.24,
+        "pm_available": 21.752385
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797292800",
+      "lm_ms": 1797292999610,
+      "side": "Down",
+      "price": 0.164,
+      "quantity": 20.731,
+      "prior": {
+        "delta_ms": -1610,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797294000",
+      "lm_ms": 1797294081773,
+      "side": "Down",
+      "price": 0.37,
+      "quantity": 15.0,
+      "prior": {
+        "delta_ms": -1773,
+        "floor": -1.23526,
+        "pm_q": 15.0,
+        "limit": 0.69,
+        "pm_cost": 10.51043,
+        "pm_available": 121.202897
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797294900",
+      "lm_ms": 1797295137310,
+      "side": "Up",
+      "price": 0.072,
+      "quantity": 60.0,
+      "prior": {
+        "delta_ms": -1310,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797295200",
+      "lm_ms": 1797295380918,
+      "side": "Up",
+      "price": 0.351,
+      "quantity": 43.196,
+      "prior": {
+        "delta_ms": -1918,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797295200",
+      "lm_ms": 1797295406249,
+      "side": "Down",
+      "price": 0.658,
+      "quantity": 13.0,
+      "prior": {
+        "delta_ms": -2249,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797295200",
+      "lm_ms": 1797295438106,
+      "side": "Down",
+      "price": 0.623,
+      "quantity": 37.237,
+      "prior": {
+        "delta_ms": -1106,
+        "floor": 5.855139,
+        "pm_q": 37.24,
+        "limit": 0.2,
+        "pm_cost": 7.74592,
+        "pm_available": 2970.178457
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 1894,
+        "delta_ms": 1894,
+        "net": -13.219731,
+        "floor": -13.222731,
+        "unhedged": -23.635941,
+        "pm_q": 37.24,
+        "limit": 0.71,
+        "pm_cost": 26.82379,
+        "pm_available": 1122.773133,
+        "cost_with_fees": 50.459731
+      },
+      "winner": "Up"
+    },
+    {
+      "slug": "btc-updown-5m-1797297300",
+      "lm_ms": 1797297476570,
+      "side": "Down",
+      "price": 0.866,
+      "quantity": 40.092,
+      "prior": {
+        "delta_ms": null,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797300900",
+      "lm_ms": 1797300964845,
+      "side": "Down",
+      "price": 0.509707,
+      "quantity": 19.618,
+      "prior": {
+        "delta_ms": -2845,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797303300",
+      "lm_ms": 1797303547347,
+      "side": "Up",
+      "price": 0.248,
+      "quantity": 25.0,
+      "prior": {
+        "delta_ms": -1347,
+        "floor": 3.78718,
+        "pm_q": 25.0,
+        "limit": 0.579,
+        "pm_cost": 14.7797,
+        "pm_available": 335.729734
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 1653,
+        "delta_ms": 1653,
+        "net": -4.02162,
+        "floor": -4.02162,
+        "unhedged": -6.43312,
+        "pm_q": 25.0,
+        "limit": 0.899,
+        "pm_cost": 22.5885,
+        "pm_available": 246.616682,
+        "cost_with_fees": 29.02162
+      },
+      "winner": "Down"
+    },
+    {
+      "slug": "btc-updown-5m-1797303600",
+      "lm_ms": 1797303876678,
+      "side": "Up",
+      "price": 0.049662,
+      "quantity": 20.132,
+      "prior": {
+        "delta_ms": null,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797306000",
+      "lm_ms": 1797306014412,
+      "side": "Down",
+      "price": 0.398,
+      "quantity": 22.11,
+      "prior": {
+        "delta_ms": -2412,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797306000",
+      "lm_ms": 1797306243600,
+      "side": "Up",
+      "price": 0.866,
+      "quantity": 21.247,
+      "prior": {
+        "delta_ms": -1600,
+        "floor": 1.167148,
+        "pm_q": 21.25,
+        "limit": 0.07,
+        "pm_cost": 1.55667,
+        "pm_available": 100.0
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 1400,
+        "delta_ms": 1400,
+        "net": -1.477202,
+        "floor": -1.477202,
+        "unhedged": 2.723818,
+        "pm_q": 21.25,
+        "limit": 0.19,
+        "pm_cost": 4.20102,
+        "pm_available": 55.526316,
+        "cost_with_fees": 22.724202
+      },
+      "winner": "Up"
+    },
+    {
+      "slug": "btc-updown-5m-1797306000",
+      "lm_ms": 1797306258122,
+      "side": "Down",
+      "price": 0.569,
+      "quantity": 24.0,
+      "prior": {
+        "delta_ms": -1122,
+        "floor": 0.64699,
+        "pm_q": 24.0,
+        "limit": 0.38,
+        "pm_cost": 9.40272,
+        "pm_available": 24.236844
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 1878,
+        "delta_ms": 1878,
+        "net": -4.87577,
+        "floor": -4.87577,
+        "unhedged": -13.95029,
+        "pm_q": 24.0,
+        "limit": 0.61,
+        "pm_cost": 14.92548,
+        "pm_available": 370.583338,
+        "cost_with_fees": 28.87577
+      },
+      "winner": "Up"
+    },
+    {
+      "slug": "btc-updown-5m-1797307200",
+      "lm_ms": 1797307429588,
+      "side": "Down",
+      "price": 0.934,
+      "quantity": 20.556,
+      "prior": {
+        "delta_ms": -1588,
+        "floor": 0.243836,
+        "pm_q": 100.0,
+        "limit": 0.01,
+        "pm_cost": 1.0495,
+        "pm_available": 215.0
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 1412,
+        "delta_ms": 1412,
+        "net": -3.638634,
+        "floor": -3.638634,
+        "unhedged": 1.293336,
+        "pm_q": 20.56,
+        "limit": 0.231,
+        "pm_cost": 4.93197,
+        "pm_available": 1126.806374,
+        "cost_with_fees": 24.194634
+      },
+      "winner": "Down"
+    },
+    {
+      "slug": "btc-updown-5m-1797307500",
+      "lm_ms": 1797307578647,
+      "side": "Up",
+      "price": 0.256,
+      "quantity": 20.312,
+      "prior": {
+        "delta_ms": -1647,
+        "floor": -1.105262,
+        "pm_q": 20.32,
+        "limit": 0.78,
+        "pm_cost": 16.02395,
+        "pm_available": 88.991003
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797308400",
+      "lm_ms": 1797308652456,
+      "side": "Up",
+      "price": 0.698,
+      "quantity": 22.349,
+      "prior": {
+        "delta_ms": -1456,
+        "floor": 2.787658,
+        "pm_q": 22.35,
+        "limit": 0.16,
+        "pm_cost": 3.72619,
+        "pm_available": 111.375
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 1544,
+        "delta_ms": 1544,
+        "net": -2.016142,
+        "floor": -2.016142,
+        "unhedged": 6.513848,
+        "pm_q": 22.35,
+        "limit": 0.37,
+        "pm_cost": 8.52999,
+        "pm_available": 278.669668,
+        "cost_with_fees": 24.365142
+      },
+      "winner": "Up"
+    },
+    {
+      "slug": "btc-updown-5m-1797308700",
+      "lm_ms": 1797308870132,
+      "side": "Down",
+      "price": 0.946,
+      "quantity": 18.518,
+      "prior": {
+        "delta_ms": null,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797309300",
+      "lm_ms": 1797309432339,
+      "side": "Up",
+      "price": 0.785,
+      "quantity": 20.0,
+      "prior": {
+        "delta_ms": -1339,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797309900",
+      "lm_ms": 1797309966615,
+      "side": "Down",
+      "price": 0.891623,
+      "quantity": 11.214,
+      "prior": {
+        "delta_ms": -1615,
+        "floor": -0.47718032,
+        "pm_q": 11.22,
+        "limit": 0.14,
+        "pm_cost": 1.63834,
+        "pm_available": 20.0
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797312000",
+      "lm_ms": 1797312148714,
+      "side": "Down",
+      "price": 0.669,
+      "quantity": 20.328,
+      "prior": {
+        "delta_ms": -1714,
+        "floor": 1.022128,
+        "pm_q": 20.33,
+        "limit": 0.26,
+        "pm_cost": 5.48137,
+        "pm_available": 67.646924
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 1286,
+        "delta_ms": 1286,
+        "net": -1.049502,
+        "floor": -1.049502,
+        "unhedged": 6.503498,
+        "pm_q": 20.33,
+        "limit": 0.36,
+        "pm_cost": 7.553,
+        "pm_available": 151.858631,
+        "cost_with_fees": 21.377502
+      },
+      "winner": "Down"
+    },
+    {
+      "slug": "btc-updown-5m-1797313800",
+      "lm_ms": 1797313886277,
+      "side": "Down",
+      "price": 0.285,
+      "quantity": 20.35,
+      "prior": {
+        "delta_ms": -2277,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797314100",
+      "lm_ms": 1797314339430,
+      "side": "Up",
+      "price": 0.125,
+      "quantity": 15.0,
+      "prior": {
+        "delta_ms": -2430,
+        "floor": -0.23623,
+        "pm_q": 15.0,
+        "limit": 0.88,
+        "pm_cost": 13.2792,
+        "pm_available": 155.752269
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797314400",
+      "lm_ms": 1797314586989,
+      "side": "Up",
+      "price": 0.144,
+      "quantity": 25.0,
+      "prior": {
+        "delta_ms": -1989,
+        "floor": 1.53142,
+        "pm_q": 25.0,
+        "limit": 0.78,
+        "pm_cost": 19.7145,
+        "pm_available": 132.051281
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 1011,
+        "delta_ms": 1011,
+        "net": -2.08545,
+        "floor": -2.08545,
+        "unhedged": -3.75408,
+        "pm_q": 25.0,
+        "limit": 0.93,
+        "pm_cost": 23.33137,
+        "pm_available": 316.044776,
+        "cost_with_fees": 27.08545
+      },
+      "winner": "Down"
+    },
+    {
+      "slug": "btc-updown-5m-1797316200",
+      "lm_ms": 1797316440704,
+      "side": "Down",
+      "price": 0.21,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": -1704,
+        "floor": 0.32085,
+        "pm_q": 10.0,
+        "limit": 0.74,
+        "pm_cost": 7.4962,
+        "pm_available": 18.783783
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 1296,
+        "delta_ms": 1296,
+        "net": -1.03575,
+        "floor": -1.03575,
+        "unhedged": -2.18295,
+        "pm_q": 10.0,
+        "limit": 0.88,
+        "pm_cost": 8.8528,
+        "pm_available": 37.240651,
+        "cost_with_fees": 11.03575
+      },
+      "winner": "Up"
+    },
+    {
+      "slug": "btc-updown-5m-1797321900",
+      "lm_ms": 1797322075829,
+      "side": "Up",
+      "price": 0.297,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": -1829,
+        "floor": 0.2134,
+        "pm_q": 10.0,
+        "limit": 0.66,
+        "pm_cost": 6.7122,
+        "pm_available": 205.510762
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 1171,
+        "delta_ms": 1171,
+        "net": -0.7656,
+        "floor": -0.7656,
+        "unhedged": -3.0744,
+        "pm_q": 10.0,
+        "limit": 0.76,
+        "pm_cost": 7.6912,
+        "pm_available": 211.160704,
+        "cost_with_fees": 10.7656
+      },
+      "winner": "Down"
+    },
+    {
+      "slug": "btc-updown-5m-1797322500",
+      "lm_ms": 1797322729724,
+      "side": "Down",
+      "price": 0.99,
+      "quantity": 24.82,
+      "prior": {
+        "delta_ms": -1724,
+        "floor": -4.1586,
+        "pm_q": 24.82,
+        "limit": 0.17,
+        "pm_cost": 4.39451,
+        "pm_available": 75.0
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797322800",
+      "lm_ms": 1797322961333,
+      "side": "Down",
+      "price": 0.73,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": -2333,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797324900",
+      "lm_ms": 1797325103823,
+      "side": "Down",
+      "price": 0.797,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": -2823,
+        "floor": 0.9031,
+        "pm_q": 12.5,
+        "limit": 0.08,
+        "pm_cost": 1.046,
+        "pm_available": 15.0
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 2177,
+        "delta_ms": 2177,
+        "net": -0.43945,
+        "floor": -0.43945,
+        "unhedged": 1.9491,
+        "pm_q": 10.0,
+        "limit": 0.23,
+        "pm_cost": 2.38855,
+        "pm_available": 150.824618,
+        "cost_with_fees": 10.43945
+      },
+      "winner": "Down"
+    },
+    {
+      "slug": "btc-updown-5m-1797325200",
+      "lm_ms": 1797325332431,
+      "side": "Up",
+      "price": 0.758,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": -3431,
+        "floor": 0.55773,
+        "pm_q": 10.0,
+        "limit": 0.17,
+        "pm_cost": 1.77055,
+        "pm_available": 24.215687
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 1569,
+        "delta_ms": 1569,
+        "net": -0.67467,
+        "floor": -0.67467,
+        "unhedged": 2.32828,
+        "pm_q": 10.0,
+        "limit": 0.29,
+        "pm_cost": 3.00295,
+        "pm_available": 14.206897,
+        "cost_with_fees": 10.67467
+      },
+      "winner": "Up"
+    },
+    {
+      "slug": "btc-updown-5m-1797325500",
+      "lm_ms": 1797325660269,
+      "side": "Up",
+      "price": 0.31325,
+      "quantity": 12.0,
+      "prior": {
+        "delta_ms": -1269,
+        "floor": -1.23433,
+        "pm_q": 12.0,
+        "limit": 0.77,
+        "pm_cost": 9.34626,
+        "pm_available": 91.818176
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797326400",
+      "lm_ms": 1797326609744,
+      "side": "Up",
+      "price": 0.449,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": -2744,
+        "floor": -2.01225,
+        "pm_q": 10.0,
+        "limit": 0.73,
+        "pm_cost": 7.39855,
+        "pm_available": 10.369862
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797330300",
+      "lm_ms": 1797330508495,
+      "side": "Up",
+      "price": 0.537,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": -2495,
+        "floor": 0.28473,
+        "pm_q": 10.0,
+        "limit": 0.41,
+        "pm_cost": 4.22095,
+        "pm_available": 70.76956
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 1505,
+        "delta_ms": 1505,
+        "net": -1.71327,
+        "floor": -1.71327,
+        "unhedged": 4.50568,
+        "pm_q": 10.0,
+        "limit": 0.61,
+        "pm_cost": 6.21895,
+        "pm_available": 24.131147,
+        "cost_with_fees": 11.71327
+      },
+      "winner": "Up"
+    },
+    {
+      "slug": "btc-updown-5m-1797330600",
+      "lm_ms": 1797330755777,
+      "side": "Up",
+      "price": 0.68,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": -2777,
+        "floor": -1.0288,
+        "pm_q": 10.0,
+        "limit": 0.4,
+        "pm_cost": 4.12,
+        "pm_available": 166.175
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797331500",
+      "lm_ms": 1797331729373,
+      "side": "Down",
+      "price": 0.371,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": -1373,
+        "floor": 0.35077,
+        "pm_q": 10.0,
+        "limit": 0.57,
+        "pm_cost": 5.82255,
+        "pm_available": 73.620859
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 1627,
+        "delta_ms": 1627,
+        "net": -1.02963,
+        "floor": -1.02963,
+        "unhedged": 6.17332,
+        "pm_q": 10.0,
+        "limit": 0.71,
+        "pm_cost": 7.20295,
+        "pm_available": 217.820772,
+        "cost_with_fees": 11.02963
+      },
+      "winner": "Down"
+    },
+    {
+      "slug": "btc-updown-5m-1797332700",
+      "lm_ms": 1797332847626,
+      "side": "Down",
+      "price": 0.752,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": -1626,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797332700",
+      "lm_ms": 1797332971766,
+      "side": "Up",
+      "price": 0.718,
+      "quantity": 19.0,
+      "prior": {
+        "delta_ms": -1766,
+        "floor": -2.66235,
+        "pm_q": 19.0,
+        "limit": 0.4,
+        "pm_cost": 7.828,
+        "pm_available": 694.440363
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797334800",
+      "lm_ms": 1797334882129,
+      "side": "Down",
+      "price": 0.543,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": -1129,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797334800",
+      "lm_ms": 1797335069501,
+      "side": "Up",
+      "price": 0.153,
+      "quantity": 56.862,
+      "prior": {
+        "delta_ms": -2501,
+        "floor": -3.044346,
+        "pm_q": 56.87,
+        "limit": 0.889,
+        "pm_cost": 50.83802,
+        "pm_available": 97.919682
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797335100",
+      "lm_ms": 1797335264162,
+      "side": "Down",
+      "price": 0.51023,
+      "quantity": 13.0,
+      "prior": {
+        "delta_ms": -2162,
+        "floor": -1.23558,
+        "pm_q": 13.0,
+        "limit": 0.56,
+        "pm_cost": 7.44016,
+        "pm_available": 13.928572
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797337200",
+      "lm_ms": 1797337389041,
+      "side": "Up",
+      "price": 0.917,
+      "quantity": 16.251,
+      "prior": {
+        "delta_ms": -1041,
+        "floor": -0.581197,
+        "pm_q": 16.26,
+        "limit": 0.11,
+        "pm_cost": 1.86819,
+        "pm_available": 166.912637
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797337500",
+      "lm_ms": 1797337617876,
+      "side": "Down",
+      "price": 0.25,
+      "quantity": 15.0,
+      "prior": {
+        "delta_ms": -1876,
+        "floor": -0.86504,
+        "pm_q": 15.0,
+        "limit": 0.79,
+        "pm_cost": 11.97442,
+        "pm_available": 177.332388
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797338100",
+      "lm_ms": 1797338333033,
+      "side": "Up",
+      "price": 0.039,
+      "quantity": 25.641,
+      "prior": {
+        "delta_ms": null,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797342300",
+      "lm_ms": 1797342421544,
+      "side": "Down",
+      "price": 0.702,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": -1544,
+        "floor": 1.51885,
+        "pm_q": 10.0,
+        "limit": 0.13,
+        "pm_cost": 1.35655,
+        "pm_available": 367.48
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 1456,
+        "delta_ms": 1456,
+        "net": -0.0254,
+        "floor": -0.0254,
+        "unhedged": -7.1246,
+        "pm_q": 10.0,
+        "limit": 0.28,
+        "pm_cost": 2.9008,
+        "pm_available": 98.46643,
+        "cost_with_fees": 10.0254
+      },
+      "winner": "Up"
+    },
+    {
+      "slug": "btc-updown-5m-1797342300",
+      "lm_ms": 1797342447151,
+      "side": "Down",
+      "price": 0.75,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": -1151,
+        "floor": 0.0177,
+        "pm_q": 10.0,
+        "limit": 0.23,
+        "pm_cost": 2.38855,
+        "pm_available": 65.977395
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 2849,
+        "delta_ms": 2849,
+        "net": 0.0177,
+        "floor": 0.0177,
+        "unhedged": -7.59375,
+        "pm_q": 10.0,
+        "limit": 0.23,
+        "pm_cost": 2.38855,
+        "pm_available": 16.086957,
+        "cost_with_fees": 9.9823
+      },
+      "winner": "Up"
+    },
+    {
+      "slug": "btc-updown-5m-1797344100",
+      "lm_ms": 1797344300791,
+      "side": "Down",
+      "price": 0.041246,
+      "quantity": 81.0,
+      "prior": {
+        "delta_ms": -2791,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797346800",
+      "lm_ms": 1797346891139,
+      "side": "Up",
+      "price": 0.737,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": -1139,
+        "floor": -0.77572,
+        "pm_q": 10.0,
+        "limit": 0.32,
+        "pm_cost": 3.3088,
+        "pm_available": 62.722786
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797348900",
+      "lm_ms": 1797349092652,
+      "side": "Up",
+      "price": 0.969,
+      "quantity": 29.14,
+      "prior": {
+        "delta_ms": null,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797350400",
+      "lm_ms": 1797350582317,
+      "side": "Up",
+      "price": 0.44,
+      "quantity": 24.0,
+      "prior": {
+        "delta_ms": null,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797350400",
+      "lm_ms": 1797350613600,
+      "side": "Down",
+      "price": 0.968,
+      "quantity": 20.07,
+      "prior": {
+        "delta_ms": null,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797353700",
+      "lm_ms": 1797353759197,
+      "side": "Up",
+      "price": 0.208,
+      "quantity": 20.92,
+      "prior": {
+        "delta_ms": -2197,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797354000",
+      "lm_ms": 1797354045061,
+      "side": "Up",
+      "price": 0.719,
+      "quantity": 20.861,
+      "prior": {
+        "delta_ms": -1061,
+        "floor": -0.828929,
+        "pm_q": 20.87,
+        "limit": 0.3,
+        "pm_cost": 6.48013,
+        "pm_available": 171.702383
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797354300",
+      "lm_ms": 1797354530578,
+      "side": "Down",
+      "price": 0.593,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": -2578,
+        "floor": 0.43712,
+        "pm_q": 10.0,
+        "limit": 0.34,
+        "pm_cost": 3.5122,
+        "pm_available": 236.66485
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 2422,
+        "delta_ms": 2422,
+        "net": -0.57388,
+        "floor": -0.57388,
+        "unhedged": -6.05068,
+        "pm_q": 10.0,
+        "limit": 0.44,
+        "pm_cost": 4.5232,
+        "pm_available": 102.505287,
+        "cost_with_fees": 10.57388
+      },
+      "winner": "Up"
+    },
+    {
+      "slug": "btc-updown-5m-1797356400",
+      "lm_ms": 1797356457210,
+      "side": "Down",
+      "price": 0.299,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": -1210,
+        "floor": 0.193,
+        "pm_q": 10.0,
+        "limit": 0.66,
+        "pm_cost": 6.7122,
+        "pm_available": 18.435747
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 1790,
+        "delta_ms": 1790,
+        "net": -0.786,
+        "floor": -0.786,
+        "unhedged": -3.0948,
+        "pm_q": 10.0,
+        "limit": 0.76,
+        "pm_cost": 7.6912,
+        "pm_available": 159.562915,
+        "cost_with_fees": 10.786
+      },
+      "winner": "Up"
+    },
+    {
+      "slug": "btc-updown-5m-1797356700",
+      "lm_ms": 1797356863141,
+      "side": "Up",
+      "price": 0.543,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": -2141,
+        "floor": 0.02337,
+        "pm_q": 10.0,
+        "limit": 0.43,
+        "pm_cost": 4.42255,
+        "pm_available": 57.365582
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 1859,
+        "delta_ms": 1859,
+        "net": -1.07828,
+        "floor": -1.07828,
+        "unhedged": 4.44592,
+        "pm_q": 10.0,
+        "limit": 0.54,
+        "pm_cost": 5.5242,
+        "pm_available": 287.0,
+        "cost_with_fees": 11.07828
+      },
+      "winner": "Up"
+    },
+    {
+      "slug": "btc-updown-5m-1797358200",
+      "lm_ms": 1797358346208,
+      "side": "Up",
+      "price": 0.508,
+      "quantity": 10.16,
+      "prior": {
+        "delta_ms": -2208,
+        "floor": -0.63959,
+        "pm_q": 10.16,
+        "limit": 0.53,
+        "pm_cost": 5.51134,
+        "pm_available": 142.693195
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797358500",
+      "lm_ms": 1797358556968,
+      "side": "Down",
+      "price": 0.473,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": -2968,
+        "floor": 1.12641,
+        "pm_q": 10.0,
+        "limit": 0.39,
+        "pm_cost": 4.01895,
+        "pm_available": 10.256411
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 2032,
+        "delta_ms": 2032,
+        "net": -2.44839,
+        "floor": -2.44839,
+        "unhedged": -4.85464,
+        "pm_q": 10.0,
+        "limit": 0.75,
+        "pm_cost": 7.59375,
+        "pm_available": 1227.204115,
+        "cost_with_fees": 12.44839
+      },
+      "winner": "Up"
+    },
+    {
+      "slug": "btc-updown-5m-1797358800",
+      "lm_ms": 1797358818977,
+      "side": "Up",
+      "price": 0.518,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": -1977,
+        "floor": -0.72939,
+        "pm_q": 10.0,
+        "limit": 0.53,
+        "pm_cost": 5.42455,
+        "pm_available": 250.064586
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797358800",
+      "lm_ms": 1797358942629,
+      "side": "Up",
+      "price": 0.53,
+      "quantity": 18.867,
+      "prior": {
+        "delta_ms": -1629,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797360600",
+      "lm_ms": 1797360737585,
+      "side": "Up",
+      "price": 0.52,
+      "quantity": 19.23,
+      "prior": {
+        "delta_ms": -2585,
+        "floor": -1.441,
+        "pm_q": 19.23,
+        "limit": 0.53,
+        "pm_cost": 10.43141,
+        "pm_available": 26.54428
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797361500",
+      "lm_ms": 1797361680536,
+      "side": "Up",
+      "price": 0.739,
+      "quantity": 20.986,
+      "prior": {
+        "delta_ms": -1536,
+        "floor": -10.868874,
+        "pm_q": 20.99,
+        "limit": 0.76,
+        "pm_cost": 16.14383,
+        "pm_available": 177.896311
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797361800",
+      "lm_ms": 1797361931931,
+      "side": "Down",
+      "price": 0.67,
+      "quantity": 14.925,
+      "prior": {
+        "delta_ms": -3931,
+        "floor": -1.39091,
+        "pm_q": 14.93,
+        "limit": 0.4,
+        "pm_cost": 6.15116,
+        "pm_available": 29.23077
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797363300",
+      "lm_ms": 1797363484628,
+      "side": "Up",
+      "price": 0.19,
+      "quantity": 20.0,
+      "prior": {
+        "delta_ms": -1628,
+        "floor": -1.467,
+        "pm_q": 20.0,
+        "limit": 0.87,
+        "pm_cost": 17.5131,
+        "pm_available": 142.573992
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797364800",
+      "lm_ms": 1797364813042,
+      "side": "Up",
+      "price": 0.92,
+      "quantity": 20.0,
+      "prior": {
+        "delta_ms": -2042,
+        "floor": -1.1867,
+        "pm_q": 20.0,
+        "limit": 0.13,
+        "pm_cost": 2.7131,
+        "pm_available": 250.769233
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797365100",
+      "lm_ms": 1797365245923,
+      "side": "Up",
+      "price": 0.23,
+      "quantity": 20.0,
+      "prior": {
+        "delta_ms": -1923,
+        "floor": -0.9371,
+        "pm_q": 20.0,
+        "limit": 0.8,
+        "pm_cost": 16.16,
+        "pm_available": 34.1875
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797365700",
+      "lm_ms": 1797365727517,
+      "side": "Down",
+      "price": 0.465739,
+      "quantity": 111.048,
+      "prior": {
+        "delta_ms": -1517,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797366000",
+      "lm_ms": 1797366041308,
+      "side": "Down",
+      "price": 0.367,
+      "quantity": 136.239,
+      "prior": {
+        "delta_ms": -2308,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797366300",
+      "lm_ms": 1797366334774,
+      "side": "Down",
+      "price": 0.397299,
+      "quantity": 228.3,
+      "prior": {
+        "delta_ms": -1774,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797367200",
+      "lm_ms": 1797367283322,
+      "side": "Down",
+      "price": 0.38,
+      "quantity": 20.0,
+      "prior": {
+        "delta_ms": -2322,
+        "floor": -3.218,
+        "pm_q": 20.0,
+        "limit": 0.76,
+        "pm_cost": 15.3824,
+        "pm_available": 107.266662
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797367200",
+      "lm_ms": 1797367368342,
+      "side": "Down",
+      "price": 0.298951,
+      "quantity": 130.208,
+      "prior": {
+        "delta_ms": -1342,
+        "floor": -10.22938181,
+        "pm_q": 130.21,
+        "limit": 0.76,
+        "pm_cost": 100.14712,
+        "pm_available": 251.847249
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797367500",
+      "lm_ms": 1797367541038,
+      "side": "Down",
+      "price": 0.259,
+      "quantity": 100.0,
+      "prior": {
+        "delta_ms": -2038,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797368400",
+      "lm_ms": 1797368472324,
+      "side": "Down",
+      "price": 0.36,
+      "quantity": 20.0,
+      "prior": {
+        "delta_ms": -1324,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797368700",
+      "lm_ms": 1797368890874,
+      "side": "Down",
+      "price": 0.490599,
+      "quantity": 20.382,
+      "prior": {
+        "delta_ms": -1874,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797369300",
+      "lm_ms": 1797369361134,
+      "side": "Down",
+      "price": 0.39,
+      "quantity": 20.0,
+      "prior": {
+        "delta_ms": -1134,
+        "floor": -1.2654,
+        "pm_q": 20.0,
+        "limit": 0.65,
+        "pm_cost": 13.2275,
+        "pm_available": 63.510379
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797369300",
+      "lm_ms": 1797369551464,
+      "side": "Down",
+      "price": 0.944,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": -2464,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797369600",
+      "lm_ms": 1797369784365,
+      "side": "Up",
+      "price": 0.719,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": -1365,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797369600",
+      "lm_ms": 1797369821206,
+      "side": "Up",
+      "price": 0.388,
+      "quantity": 10.206,
+      "prior": {
+        "delta_ms": -2206,
+        "floor": 0.180082,
+        "pm_q": 10.21,
+        "limit": 0.57,
+        "pm_cost": 5.94482,
+        "pm_available": 219.912154
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 2794,
+        "delta_ms": 2794,
+        "net": -1.429018,
+        "floor": -1.429018,
+        "unhedged": 6.124902,
+        "pm_q": 10.21,
+        "limit": 0.73,
+        "pm_cost": 7.55392,
+        "pm_available": 165.0,
+        "cost_with_fees": 11.635018
+      },
+      "winner": "Up"
+    },
+    {
+      "slug": "btc-updown-5m-1797369900",
+      "lm_ms": 1797369926353,
+      "side": "Down",
+      "price": 0.427,
+      "quantity": 117.095,
+      "prior": {
+        "delta_ms": -2353,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797370200",
+      "lm_ms": 1797370398069,
+      "side": "Down",
+      "price": 0.4,
+      "quantity": 20.0,
+      "prior": {
+        "delta_ms": -1069,
+        "floor": -1.8611,
+        "pm_q": 20.0,
+        "limit": 0.67,
+        "pm_cost": 13.6211,
+        "pm_available": 909.610877
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797370500",
+      "lm_ms": 1797370544858,
+      "side": "Down",
+      "price": 0.249,
+      "quantity": 149.253,
+      "prior": {
+        "delta_ms": -2858,
+        "floor": -7.009957,
+        "pm_q": 149.26,
+        "limit": 0.78,
+        "pm_cost": 117.70345,
+        "pm_available": 279.886776
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797370500",
+      "lm_ms": 1797370658889,
+      "side": "Down",
+      "price": 0.8,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": null,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797371100",
+      "lm_ms": 1797371171220,
+      "side": "Down",
+      "price": 0.467,
+      "quantity": 107.065,
+      "prior": {
+        "delta_ms": -2220,
+        "floor": -6.608875,
+        "pm_q": 107.07,
+        "limit": 0.57,
+        "pm_cost": 62.34204,
+        "pm_available": 110.08772
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797373800",
+      "lm_ms": 1797373867590,
+      "side": "Up",
+      "price": 0.24,
+      "quantity": 20.0,
+      "prior": {
+        "delta_ms": -1590,
+        "floor": -1.1424,
+        "pm_q": 20.0,
+        "limit": 0.8,
+        "pm_cost": 16.16,
+        "pm_available": 71.247903
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797374400",
+      "lm_ms": 1797374511947,
+      "side": "Down",
+      "price": 0.24,
+      "quantity": 20.0,
+      "prior": {
+        "delta_ms": -1947,
+        "floor": -1.1424,
+        "pm_q": 20.0,
+        "limit": 0.8,
+        "pm_cost": 16.16,
+        "pm_available": 41.25
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797374700",
+      "lm_ms": 1797374812818,
+      "side": "Up",
+      "price": 0.905571,
+      "quantity": 49.0,
+      "prior": {
+        "delta_ms": -1818,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797375000",
+      "lm_ms": 1797375013247,
+      "side": "Down",
+      "price": 0.463,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": -2247,
+        "floor": 0.42113,
+        "pm_q": 10.0,
+        "limit": 0.47,
+        "pm_cost": 4.82455,
+        "pm_available": 29.787235
+      },
+      "selected": true,
+      "later": {
+        "first_ms": 1753,
+        "delta_ms": 1753,
+        "net": -0.87432,
+        "floor": -0.87432,
+        "unhedged": -4.75432,
+        "pm_q": 10.0,
+        "limit": 0.6,
+        "pm_cost": 6.12,
+        "pm_available": 39.987007,
+        "cost_with_fees": 10.87432
+      },
+      "winner": "Up"
+    },
+    {
+      "slug": "btc-updown-5m-1797376500",
+      "lm_ms": 1797376660163,
+      "side": "Down",
+      "price": 0.66,
+      "quantity": 15.151,
+      "prior": {
+        "delta_ms": -1163,
+        "floor": -1.11138,
+        "pm_q": 15.16,
+        "limit": 0.39,
+        "pm_cost": 6.09273,
+        "pm_available": 321.025643
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797376800",
+      "lm_ms": 1797377002805,
+      "side": "Up",
+      "price": 0.24,
+      "quantity": 20.0,
+      "prior": {
+        "delta_ms": -1805,
+        "floor": -1.9168,
+        "pm_q": 20.0,
+        "limit": 0.84,
+        "pm_cost": 16.9344,
+        "pm_available": 38.785412
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797377100",
+      "lm_ms": 1797377327932,
+      "side": "Down",
+      "price": 0.52,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": -2932,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797382200",
+      "lm_ms": 1797382303394,
+      "side": "Up",
+      "price": 0.099,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": -1394,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797384900",
+      "lm_ms": 1797385101869,
+      "side": "Down",
+      "price": 0.35,
+      "quantity": 20.0,
+      "prior": {
+        "delta_ms": -1869,
+        "floor": -2.9991,
+        "pm_q": 20.0,
+        "limit": 0.78,
+        "pm_cost": 15.7716,
+        "pm_available": 289.904936
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797384900",
+      "lm_ms": 1797385123071,
+      "side": "Up",
+      "price": 0.652,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": -1071,
+        "floor": -1.2572,
+        "pm_q": 10.0,
+        "limit": 0.45,
+        "pm_cost": 4.62375,
+        "pm_available": 177.494446
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797386400",
+      "lm_ms": 1797386615627,
+      "side": "Up",
+      "price": 0.99,
+      "quantity": 40.21,
+      "prior": {
+        "delta_ms": -2627,
+        "floor": -2.98257,
+        "pm_q": 40.21,
+        "limit": 0.08,
+        "pm_cost": 3.36477,
+        "pm_available": 138.211429
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797389700",
+      "lm_ms": 1797389817221,
+      "side": "Up",
+      "price": 0.715207,
+      "quantity": 18.399,
+      "prior": {
+        "delta_ms": -1221,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797391500",
+      "lm_ms": 1797391545313,
+      "side": "Up",
+      "price": 0.558,
+      "quantity": 17.0,
+      "prior": {
+        "delta_ms": -3313,
+        "floor": -0.0427,
+        "pm_q": 17.0,
+        "limit": 0.42,
+        "pm_cost": 7.34706,
+        "pm_available": 91.974762
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797391500",
+      "lm_ms": 1797391593111,
+      "side": "Down",
+      "price": 0.695,
+      "quantity": 37.0,
+      "prior": {
+        "delta_ms": -1111,
+        "floor": -0.97287,
+        "pm_q": 37.0,
+        "limit": 0.31,
+        "pm_cost": 11.86572,
+        "pm_available": 57.451614
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797394200",
+      "lm_ms": 1797394368066,
+      "side": "Down",
+      "price": 0.89,
+      "quantity": 15.007,
+      "prior": {
+        "delta_ms": -3066,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797394500",
+      "lm_ms": 1797394519691,
+      "side": "Up",
+      "price": 0.61,
+      "quantity": 24.0,
+      "prior": {
+        "delta_ms": -1691,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797394500",
+      "lm_ms": 1797394732594,
+      "side": "Up",
+      "price": 0.685,
+      "quantity": 39.0,
+      "prior": {
+        "delta_ms": null,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797398100",
+      "lm_ms": 1797398225732,
+      "side": "Down",
+      "price": 0.75,
+      "quantity": 10.0,
+      "prior": {
+        "delta_ms": -2732,
+        "floor": -0.90255,
+        "pm_q": 10.0,
+        "limit": 0.32,
+        "pm_cost": 3.3088,
+        "pm_available": 75.625
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797398100",
+      "lm_ms": 1797398347602,
+      "side": "Down",
+      "price": 0.757892,
+      "quantity": 28.0,
+      "prior": {
+        "delta_ms": null,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797398700",
+      "lm_ms": 1797398863689,
+      "side": "Down",
+      "price": 0.879,
+      "quantity": 15.007,
+      "prior": {
+        "delta_ms": null,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797399000",
+      "lm_ms": 1797399238712,
+      "side": "Down",
+      "price": 0.89,
+      "quantity": 20.044,
+      "prior": {
+        "delta_ms": -1712,
+        "floor": -0.40514,
+        "pm_q": 20.05,
+        "limit": 0.12,
+        "pm_cost": 2.51186,
+        "pm_available": 55.0
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797399600",
+      "lm_ms": 1797399732780,
+      "side": "Down",
+      "price": 0.738,
+      "quantity": 10.162,
+      "prior": {
+        "delta_ms": -1780,
+        "floor": -0.489796,
+        "pm_q": 10.17,
+        "limit": 0.29,
+        "pm_cost": 3.054,
+        "pm_available": 21.448276
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797399600",
+      "lm_ms": 1797399744089,
+      "side": "Down",
+      "price": 0.75,
+      "quantity": 10.003,
+      "prior": {
+        "delta_ms": -3089,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797401400",
+      "lm_ms": 1797401647674,
+      "side": "Up",
+      "price": 0.89,
+      "quantity": 15.415,
+      "prior": {
+        "delta_ms": null,
+        "floor": null
+      },
+      "selected": false
+    },
+    {
+      "slug": "btc-updown-5m-1797402000",
+      "lm_ms": 1797402196644,
+      "side": "Down",
+      "price": 0.89,
+      "quantity": 28.26,
+      "prior": {
+        "delta_ms": null,
+        "floor": null
+      },
+      "selected": false
+    }
+  ],
+  "freeze": {
+    "at_ms": 1797594494201,
+    "rules": {
+      "start": 1796814000,
+      "end": 1797418800,
+      "asset": "BTC",
+      "minutes": 5,
+      "selection": "LM taker BUY >=10 inside round, earliest wins overlapping +/-5s. Last opposite PM second -5..-1s has full size and floor >0. First full opposite PM second +1..+5s or LM alone at resolution. No transfers across seconds. Count missing data separately.",
+      "sha256": {
+        "anchors": "04b0b7bf5fe49bcffcfa77bb62de2359a7cef4c4c57e7020ebbbfb87dda9f114",
+        "prior_signal": "12d7a98bb11145a6708b85d65a15fdb903738bad99efdd3f9cf8ac81daa12718",
+        "hedge": "6dfad1be4b70f5c265a89d116a060792a62db6ea84a05dcac2802c4256ba8368",
+        "first_full": "42fe40149bedef1cc15334b31b929f1eba03c3c9d9c18761a6fb08fd6d5a33bb",
+        "totals": "b644ebeaebd63545957ac5e9d3f20a5ca75c8e928a90f90b03efd5172905da1b",
+        "in_round": "bdb1f20cdbfe11de2704c06330808ef5d298df56cc0035b924e373a036588935"
+      }
+    }
+  }
+}

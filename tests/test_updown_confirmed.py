@@ -61,6 +61,19 @@ def test_unconfirmed_and_unknown_legs():
     assert simulate(tape, 1200, pm, dex, "up", 50)["status"] == "unknown_pm"
 
 
+def test_fixed_decision_is_repriced_with_independent_network_delays():
+    from operations.analysis.updown_confirmed import scan
+
+    pm, dex, tape = books()
+    dex["external_slug"] = pm["slug"]
+    entry = scan(tape, {"p": pm, "d": dex}, 50, set())[0]
+    assert entry["network_ms"][50] == ["partial", entry["adverse_usd"]]
+    assert entry["network_ms"][0] == ["unknown_pm", -5.225]
+    assert entry["network_ms"][850] == ["unknown_pm", -5.225]
+    assert entry["full_at_limits_usd"] == pytest.approx(50 - 5.225 - 42.81875)
+    assert entry["pm_at_limit_usd"] == 5.225
+
+
 def test_changes_in_contract_and_liquidity_reset_confirmation():
     pm, dex, tape = books()
     assert not candidate(tape, 1200, dict(pm, strike_at=100), dex, "up", 50)

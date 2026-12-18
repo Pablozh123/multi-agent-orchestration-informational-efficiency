@@ -21,6 +21,7 @@ from operations.analysis.updown_pairs import (
 from operations.analysis.updown_retention import retention, summarize as depth_summary
 
 LOTS = (5, *SIZES)
+NETWORK = (0, 50, 200, 350, 850)
 HOLDOUT = 1797593400  # market starts from 11:30 UTC on 18 December
 
 
@@ -70,7 +71,9 @@ def candidate(tape: dict, t: int, pm: dict, dex: dict, side: str, n: int) -> boo
     )
 
 
-def simulate(tape: dict, t: int, pm: dict, dex: dict, side: str, n: int) -> dict:
+def simulate(
+    tape: dict, t: int, pm: dict, dex: dict, side: str, n: int, network_ms: int = 50
+) -> dict:
     a, b = pm[side], dex["down" if side == "up" else "up"]
     limit, hedge_limit = tape[t][a][1], tape[t][b][1]
     cap = limit_cost(pm, limit, n)
@@ -84,11 +87,13 @@ def simulate(tape: dict, t: int, pm: dict, dex: dict, side: str, n: int) -> dict
         remaining_s=(pm["end"] * 1000 - t) / 1000,
         pm_limit=limit,
         dex_limit=hedge_limit,
+        pm_at_limit_usd=cap,
+        full_at_limits_usd=round(n - cap - limit_cost(dex, hedge_limit, n), 6),
         status="unknown_pm",
         adverse_usd=-cap,
         no_hedge_usd=-cap,
     )
-    _, p = delayed(tape, t, a, 200)
+    _, p = delayed(tape, t, a, 150 + network_ms)
     if not p or below_minimum(p, limit, n):
         return record
     if p[0] is None or p[1] > limit:
@@ -97,7 +102,7 @@ def simulate(tape: dict, t: int, pm: dict, dex: dict, side: str, n: int) -> dict
     record.update(
         status="unknown_hedge", pm_cost=cost, adverse_usd=-cost, no_hedge_usd=-cost
     )
-    due = 200 + 250 + dex["delay_ms"] + 50
+    due = 150 + network_ms + 250 + dex["delay_ms"] + network_ms
     _, d = delayed(tape, t, b, due)
     if not d:
         return record
@@ -142,7 +147,14 @@ def scan(tape: dict, markets: dict, n: int, seen: set) -> list[dict]:
             for side in ("up", "down"):
                 if candidate(tape, t, m, other, side, n):
                     seen.add(key)
-                    result.append(simulate(tape, t, m, other, side, n))
+                    costs = {
+                        ms: simulate(tape, t, m, other, side, n, ms) for ms in NETWORK
+                    }
+                    base = costs[50]
+                    base["network_ms"] = {
+                        ms: [r["status"], r["adverse_usd"]] for ms, r in costs.items()
+                    }
+                    result.append(base)
                     break
             if key in seen:
                 break
@@ -232,7 +244,7 @@ def asymmetric(tape: dict, pm: dict, dex: dict, side: str, t: int) -> dict | Non
         pm_loss_usd=-caps[0],
         ack_scenarios=scenarios,
         net_at_limits=round(50 - sum(caps), 6),
-        network_ms={n: order(True, n) for n in (0, 50, 200, 350, 850)},
+        network_ms={n: order(True, n) for n in NETWORK},
         pm_first=order(True),
         dex_first=order(False),
     )

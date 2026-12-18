@@ -14,13 +14,14 @@ import requests
 from websockets.sync.client import connect
 
 from operations.pipeline.orderbook import MarketBooks
+from operations.collectors.updown_clock import Anchor, now as seconds_now, ms
 
 ROOT = Path("data/live/updown")
 COINS = ("btc", "eth", "sol", "xrp", "doge", "bnb", "hype")
 PM = "wss://ws-subscriptions-clob.polymarket.com/ws/market"
 
 
-def market(coin: str, duration: int, start: int, get=requests.get) -> dict:
+def market(coin: str, duration: int, start: int, get=requests.get, ref: Anchor | None = None) -> dict:
     slug = f"{coin}-updown-{duration // 60}m-{start}"
     r = get("https://gamma-api.polymarket.com/markets/slug/" + slug, timeout=5)
     r.raise_for_status()
@@ -44,11 +45,11 @@ def market(coin: str, duration: int, start: int, get=requests.get) -> dict:
         raise ValueError("invalid strike")
     return dict(slug=slug, start=start, end=start + duration, up=tokens["Up"], down=tokens["Down"],
                 strike=strike, minimum=m["orderMinSize"], rate=m["feeSchedule"]["rate"],
-                rules=m["description"], source=m["resolutionSource"], received_ms=time.time_ns() // 10**6)
+                rules=m["description"], source=m["resolutionSource"], received_ms=ms(ref))
 
 
-def confirm(coin: str, m: dict, get=requests.get) -> None:
-    proof = market(coin, m["end"] - m["start"], m["start"], get)
+def confirm(coin: str, m: dict, get=requests.get, ref: Anchor | None = None) -> None:
+    proof = market(coin, m["end"] - m["start"], m["start"], get, ref)
     if any(proof[k] != m[k] for k in ("up", "down", "source", "rate", "slug")):
         raise ValueError("contract changed")
     if proof["strike"] is not None:
@@ -87,19 +88,36 @@ def cex(raw: str, coin: str) -> list:
     return [int(msg["T"]), float(msg["p"])]
 
 
-def capture(path: Path, coin: str, until: float, tokens: set | None) -> dict:
+def trades(payload: dict | list, tokens: set) -> list:
+    result = []
+    for event in payload if isinstance(payload, list) else [payload]:
+        if (event.get("event_type") != "last_trade_price" or event.get("asset_id") not in tokens
+                or event.get("side") not in ("BUY", "SELL")):
+            continue
+        try:
+            price, size = MarketBooks._level(event)
+            stamp = int(event["timestamp"])
+        except (ValueError, KeyError, TypeError, OverflowError):
+            continue
+        if 0 < size < 1e10 and 0 < stamp < 4102444800000:
+            result.append([event["asset_id"], stamp, event["side"], price, size])
+    return result
+
+
+def capture(path: Path, coin: str, until: float, tokens: set | None, ref: Anchor | None = None) -> dict:
     url = PM if tokens else f"wss://stream.binance.com:443/ws/{coin}usdt@aggTrade"
     count = size = 0
     errors = []
+    prints = []
     with gzip.open(path, "xt", encoding="ascii", compresslevel=1) as out:
-        while time.time() < until and len(errors) < 4 and size < 400_000_000:
+        while seconds_now(ref) < until and len(errors) < 4 and size < 400_000_000:
             books = {}
             try:
                 with connect(url, open_timeout=5, close_timeout=1, max_size=4000000) as ws:
                     if tokens:
                         ws.send(json.dumps(dict(assets_ids=sorted(tokens), type="market")))
                     ping = time.monotonic()
-                    while time.time() < until and size < 400_000_000:
+                    while seconds_now(ref) < until and size < 400_000_000:
                         if tokens and time.monotonic() - ping >= 8:
                             ws.send("PING")
                             ping = time.monotonic()
@@ -107,41 +125,62 @@ def capture(path: Path, coin: str, until: float, tokens: set | None) -> dict:
                             raw = ws.recv(timeout=1)
                         except TimeoutError:
                             continue
-                        now = time.time_ns() // 10**6
+                        now = ms(ref)
                         if raw == "PONG" or now >= until * 1000:
                             continue
-                        rows = frame(books, json.loads(raw), tokens) if tokens else cex(raw, coin)
+                        if tokens:
+                            payload = json.loads(raw)
+                            if ref and len(prints) < 100_000:
+                                prints.extend([now, len(errors), t] for t in trades(payload, tokens))
+                            rows = frame(books, payload, tokens)
+                        else:
+                            rows = cex(raw, coin)
                         if rows:
                             line = json.dumps([now, len(errors), rows], separators=(",", ":")) + "\n"
                             size += out.write(line)
                             count += 1
             except Exception as exc:
-                errors.append([time.time_ns() // 10**6, type(exc).__name__, str(exc)[:90]])
+                errors.append([ms(ref), type(exc).__name__, str(exc)[:90]])
                 time.sleep(.5)
     with path.open("rb") as src:
         digest = hashlib.file_digest(src, "sha256").hexdigest()
-    return dict(rows=count, errors=errors, capped=size >= 400_000_000, sha256=digest)
+    report = dict(rows=count, errors=errors, capped=size >= 400_000_000, sha256=digest)
+    if ref and tokens:
+        raw = json.dumps(prints, separators=(",", ":"), allow_nan=False).encode()
+        path.with_suffix(".prints").write_bytes(raw)
+        report.update(prints=len(prints), prints_sha256=hashlib.sha256(raw).hexdigest(),
+                      prints_capped=len(prints) >= 100_000)
+    return report
 
 
-def record(coin: str, path: Path, start: int, until: float) -> None:
+def fresh(url: str, **options):
+    return requests.get(url, params={"_": time.monotonic_ns()}, headers={"Cache-Control": "no-cache"},
+                        allow_redirects=False, **options)
+
+
+def record(coin: str, path: Path, start: int, until: float, ref: Anchor | None = None) -> None:
     markets = []
     failed = []
     for seconds in (300, 900):
         try:
-            markets.append(market(coin, seconds, start // seconds * seconds))
+            markets.append(market(coin, seconds, start // seconds * seconds, ref=ref))
         except (requests.RequestException, ValueError, KeyError, TypeError, IndexError) as exc:
             failed.append([seconds, type(exc).__name__, str(exc)[:100]])
     tokens = {m[k] for m in markets for k in ("up", "down")}
     manifest = dict(markets=markets, rejected=failed)
     if tokens:
         with ThreadPoolExecutor(2) as pool:
-            jobs = {k: pool.submit(capture, path / f"{coin}.{k}.gz", coin, until, t)
+            jobs = {k: pool.submit(capture, path / f"{coin}.{k}.gz", coin, until, t, ref)
                     for k, t in (("pm", tokens), ("cex", None))}
-            for m in markets:
-                if m["strike"] is None and until > m["start"] + 60:
-                    time.sleep(max(0, m["start"] + 60 - time.time()))
+            for retry in ((15, 30, 60, 100, 150) if ref else (60,)):
+                if not any(m["strike"] is None for m in markets):
+                    break
+                time.sleep(max(0, min(until, start + retry) - seconds_now(ref)))
+                for m in markets:
+                    if m["strike"] is not None or seconds_now(ref) >= until:
+                        continue
                     try:
-                        confirm(coin, m)
+                        confirm(coin, m, get=fresh if ref else requests.get, ref=ref)
                     except (requests.RequestException, ValueError, KeyError, TypeError, IndexError):
                         pass  # Missing strike excludes cross-contract pairs.
             manifest.update({k: j.result() for k, j in jobs.items()})

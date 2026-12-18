@@ -123,7 +123,21 @@ def execution(tape: dict, t: int, a: str, b: str, da: int, db: int, q: int) -> t
     return ("single", -costs[0]) if costs else ("miss", 0.)
 
 
-def read_block(path: Path, venue: str, market_map: dict, tape: dict, sources: dict, offset: int) -> None:
+def streams(frames: Iterable, errors: list, markets: list, isolate: bool) -> Iterator:
+    """Independent REST requests can fail on just one slug. Global failures reset all."""
+    if not isolate:
+        yield [e[0] for e in errors], frames
+        return
+    by_token = defaultdict(list)
+    for now, _, updates in frames:
+        by_token[updates[0][0]].append((now, updates))
+    for market in markets:
+        times = [e[0] for e in errors if len(e) < 4 or e[3] == market["slug"]]
+        yield times, [(now, bisect_right(times, now), data) for now, data in by_token[market["up"]]]
+
+
+def read_block(path: Path, venue: str, market_map: dict, tape: dict, sources: dict, offset: int,
+               isolate: bool = False) -> None:
     manifest = json.loads(path.read_text())
     report = manifest[venue]
     markets = manifest["markets"]
@@ -145,16 +159,18 @@ def read_block(path: Path, venue: str, market_map: dict, tape: dict, sources: di
         for label in ("up", "down"):
             market_map[m[label]] = m
     frames = rows(path.with_suffix(f".{venue}.gz"), report)
-    errors = [item[0] for item in report["errors"]]
-    for t, quotes in snapshots(frames, audit, offset):
-        for token, (now, levels, session, request, _) in quotes.items():
-            m = market_map[token]
-            if (t < m["received_ms"] or t + offset >= m["end"] * 1000
-                    or bisect_right(errors, t) != session):
-                continue
-            for q in SIZES:
-                cost, limit = ask(m, levels, q) or (None, None)
-                tape[q][t][token] = (cost, limit, (path.name, path.parent.name, session), request, now, levels)
+    if isolate and report.get("transport") != "rest":
+        raise ValueError("Only REST books support isolated failures")
+    for errors, segment in streams(frames, report["errors"], markets, isolate):
+        for t, quotes in snapshots(segment, audit, offset):
+            for token, (now, levels, session, request, _) in quotes.items():
+                m = market_map[token]
+                if (t < m["received_ms"] or t + offset >= m["end"] * 1000
+                        or bisect_right(errors, t) != session):
+                    continue
+                for q in tape:
+                    cost, limit = ask(m, levels, q) or (None, None)
+                    tape[q][t][token] = (cost, limit, (path.name, path.parent.name, session), request, now, levels)
 
 
 def scan(tape: dict, markets: list, q: int, summary: dict, details: list, seen: set, offset: int = 600) -> None:
@@ -233,13 +249,33 @@ def scan(tape: dict, markets: list, q: int, summary: dict, details: list, seen: 
                         result["floor_if_observed"] = round(result["floor_if_observed"] + net, 6)
 
 
+def eligible_blocks(root: Path) -> set[int] | None:
+    """Anchored blocks require the closing independent check before use."""
+    directory = root / "updown_timing"
+    if not directory.exists():
+        return None
+    valid = set()
+    for path in directory.glob("*.json"):
+        item = json.loads(path.read_bytes())
+        t = int(path.stem)
+        if item["start"] != t or item["until"] != (t // 300 + 1) * 300:
+            raise ValueError("Inconsistent block timing")
+        correction = item["end_minus_anchor_ms"]
+        if correction is not None and abs(correction) <= 10:
+            valid.add(t)
+    return valid
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--clock-ms", type=int, default=600)
+    valid = eligible_blocks(ROOT)
+    parser.add_argument("--clock-ms", type=int, default=600 if valid is None else 0)
     offset = parser.parse_args().clock_ms
     inputs = defaultdict(list)
     for folder, venue in [("updown", "pm"), ("updown_limitless/rest", "limitless")]:
         for path in sorted((ROOT / folder).glob("*/*.json")):
+            if valid is not None and int(path.parent.name) not in valid:
+                continue
             inputs[int(path.parent.name) // 300, path.stem].append((path, venue))
     sources, summary, details, seen = {}, {}, [], set()
     for key, paths in sorted(inputs.items()):

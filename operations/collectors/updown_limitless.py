@@ -15,6 +15,7 @@ import requests
 from websockets.sync.client import connect
 
 from operations.pipeline.orderbook import MarketBooks
+from operations.collectors.updown_clock import Anchor, now as seconds_now, ms
 
 ROOT = Path("data/live/updown_limitless")
 COINS = ("btc", "eth", "sol", "xrp")
@@ -22,7 +23,7 @@ WS = "wss://ws.limitless.exchange/socket.io/?EIO=4&transport=websocket"
 CAP = 100_000_000
 
 
-def market(coin: str, duration: int, start: int, get=requests.get) -> dict:
+def market(coin: str, duration: int, start: int, get=requests.get, ref: Anchor | None = None) -> dict:
     if coin not in COINS or duration not in (300, 900) or start % duration:
         raise ValueError("invalid interval")
     slug = f"{coin}-up-or-down-{duration // 60}-min-{start}"
@@ -54,15 +55,15 @@ def market(coin: str, duration: int, start: int, get=requests.get) -> dict:
     return dict(slug=slug, external_slug=ext, start=start, end=start + duration, up=up, down=down,
                 strike=float(match[1]), strike_text=match[1], delay_ms=delay, minimum=None,
                 minimum_notional=.0001, rate=.05, rules=rules, source=source,
-                tolerance_s=stream.get("toleranceSeconds"), received_ms=int(time.time() * 1000))
+                tolerance_s=stream.get("toleranceSeconds"), received_ms=ms(ref))
 
 
-def snapshot(m: dict, get) -> list:
-    start_ms = time.time_ns() // 10**6
+def snapshot(m: dict, get, ref: Anchor | None = None) -> list:
+    start_ms = ms(ref)
     url = f"https://api.limitless.exchange/markets/{m['slug']}/orderbook"
     response = get(url, params={"_": start_ms}, timeout=3, allow_redirects=False,
                    headers={"Cache-Control": "no-cache, no-store", "Pragma": "no-cache"})
-    recv_ms = time.time_ns() // 10**6
+    recv_ms = ms(ref)
     response.raise_for_status()
     h = response.headers
     if (int(h.get("Age", 0)) or h.get("CF-Cache-Status", "").upper() in {"HIT", "STALE", "UPDATING"}
@@ -99,15 +100,15 @@ def frame(event: dict, market_data: dict) -> list:
              [(round(1 - p, 3), q) for p, q in asks]]]
 
 
-def stream(ws, targets: dict, until: float, session: int) -> None:
+def stream(ws, targets: dict, until: float, session: int, ref: Anchor | None = None) -> None:
     """Only Engine.IO ping and public Socket.IO market messages are needed."""
     versions = {}
-    while time.time() < until:
+    while seconds_now(ref) < until:
         try:
             msg = ws.recv(timeout=1)
         except TimeoutError:
             continue
-        now = int(time.time() * 1000)
+        now = ms(ref) if ref else int(time.time() * 1000)
         if now >= until * 1000 or msg.startswith("41/markets"):
             return
         if msg == "2":
@@ -136,17 +137,17 @@ def stream(ws, targets: dict, until: float, session: int) -> None:
                 return
 
 
-def poll(targets: dict, until: float) -> None:
+def poll(targets: dict, until: float, ref: Anchor | None = None) -> None:
     """Each request has a new cache key. Server-side book age remains unknown."""
     network_failures = 0
     with requests.Session() as session:
-        while time.time() < until:
+        while seconds_now(ref) < until:
             for m, out, report in targets.values():
-                if time.time() >= until or report["bytes"] >= CAP or network_failures >= 10:
+                if seconds_now(ref) >= until or report["bytes"] >= CAP or network_failures >= 10:
                     return
                 t0 = time.monotonic()
                 try:
-                    rows = snapshot(m, session.get)
+                    rows = snapshot(m, session.get, ref)
                     recv = rows[0][5]
                     if recv >= until * 1000:
                         return
@@ -154,24 +155,24 @@ def poll(targets: dict, until: float) -> None:
                     report["bytes"] += out.write(line + "\n")
                     report["rows"] += 1
                 except (requests.RequestException, ValueError, KeyError, TypeError) as exc:
-                    report["errors"].append([int(time.time()*1000), type(exc).__name__, str(exc)[:100], m["slug"]])
+                    report["errors"].append([ms(ref), type(exc).__name__, str(exc)[:100], m["slug"]])
                     if isinstance(exc, requests.RequestException):
                         network_failures += 1
                         time.sleep(min(10, 2 ** network_failures))
                 time.sleep(max(0, .125 - (time.monotonic() - t0)))
 
 
-def record(coin: str, path: Path, start: int, until: float, rest: bool) -> None:
+def record(coin: str, path: Path, start: int, until: float, rest: bool, ref: Anchor | None = None) -> None:
     markets, rejected = [], []
     for duration in (300, 900):
         for attempt in range(6):
-            if time.time() >= until:
+            if seconds_now(ref) >= until:
                 break
             try:
-                markets.append(market(coin, duration, start // duration * duration))
+                markets.append(market(coin, duration, start // duration * duration, ref=ref))
                 break
             except (requests.RequestException, KeyError, ValueError, TypeError) as exc:
-                if attempt == 5 or time.time() >= until or isinstance(exc, requests.HTTPError):
+                if attempt == 5 or seconds_now(ref) >= until or isinstance(exc, requests.HTTPError):
                     rejected.append([duration, type(exc).__name__, str(exc)[:100]])
                     break
                 time.sleep(2)
@@ -180,15 +181,15 @@ def record(coin: str, path: Path, start: int, until: float, rest: bool) -> None:
     with gzip.open(tape, "xt", encoding="ascii", compresslevel=1) as out:
         targets = {m["slug"]: (m, out, report) for m in markets}
         if rest and targets:
-            poll(targets, until)
+            poll(targets, until, ref)
         for session in range(0 if rest else 4):
-            if not targets or time.time() >= until or report["bytes"] >= CAP:
+            if not targets or seconds_now(ref) >= until or report["bytes"] >= CAP:
                 break
             try:
                 with connect(WS, open_timeout=5, close_timeout=1, max_size=2_000_000) as ws:
-                    stream(ws, targets, until, session)
+                    stream(ws, targets, until, session, ref)
             except Exception as exc:
-                report["errors"].append([int(time.time()*1000), type(exc).__name__, str(exc)[:100]])
+                report["errors"].append([ms(ref), type(exc).__name__, str(exc)[:100]])
                 time.sleep(.5)
     with tape.open("rb") as src:
         report.update(sha256=hashlib.file_digest(src, "sha256").hexdigest(), capped=report["bytes"] >= CAP)

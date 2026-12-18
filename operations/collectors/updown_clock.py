@@ -2,6 +2,8 @@
 from __future__ import annotations
 
 from concurrent.futures import ThreadPoolExecutor
+from dataclasses import dataclass
+from statistics import median
 import json
 from pathlib import Path
 import time
@@ -17,6 +19,55 @@ ENDPOINTS = {
     "coinbase": "https://api.exchange.coinbase.com/time",
     "deribit": "https://www.deribit.com/api/v2/public/get_time",
 }
+
+
+@dataclass(frozen=True)
+class Anchor:
+    """Same monotonic origin in both collectors. Recalibrate only between blocks."""
+    origin_ns: int
+    utc_ms: float
+
+    def ms(self) -> int:
+        return int(self.utc_ms + (time.monotonic_ns() - self.origin_ns) / 1e6)
+
+
+def now(ref: Anchor | None) -> float:
+    return ref.ms() / 1000 if ref else time.time()
+
+
+def ms(ref: Anchor | None) -> int:
+    return ref.ms() if ref else time.time_ns() // 10**6
+
+
+def consensus(values: dict[str, float]) -> float:
+    # Discard isolated sources. Require at least two within a 20 ms range.
+    center = median(values.values()) if values else 0
+    valid = [v for v in values.values() if abs(v - center) <= 10]
+    if len(valid) < 2:
+        raise ValueError("No agreement between independent UTC sources")
+    return median(valid)
+
+
+def probe(name: str, ref: Anchor) -> float | None:
+    warm = []
+    with requests.Session() as session:
+        for i in range(4):
+            try:
+                rtt, offset = sample(session, name, ref.ms)
+                if i and rtt <= 500:
+                    warm.append(offset)
+            except (requests.RequestException, KeyError, TypeError, ValueError):
+                return None
+    return median(warm) if len(warm) >= 2 else None
+
+
+def calibrate() -> tuple[Anchor, dict]:
+    local = Anchor(time.monotonic_ns(), time.time_ns() / 1e6)
+    sources = ("deribit", "coinbase", "binance")
+    with ThreadPoolExecutor(3) as pool:
+        offsets = dict(zip(sources, pool.map(lambda n: probe(n, local), sources), strict=True))
+    correction = consensus({n: value for n, value in offsets.items() if value is not None})
+    return Anchor(local.origin_ns, local.utc_ms + correction), offsets
 
 
 def sample(session: requests.Session, name: str, clock: Callable) -> tuple:

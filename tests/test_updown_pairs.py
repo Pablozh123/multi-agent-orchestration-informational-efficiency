@@ -5,6 +5,32 @@ import pytest
 from operations.analysis.updown_pairs import ask, compatible, execution, snapshots, scan, sequential, depth
 
 
+def test_monotonic_replay_rejects_unfinished_or_uncalibrated_block(tmp_path):
+    import json
+    from operations.analysis.updown_pairs import eligible_blocks
+
+    assert eligible_blocks(tmp_path) is None  # legacy tapes use their recorded offset
+    folder = tmp_path / "updown_timing"
+    folder.mkdir()
+    assert eligible_blocks(tmp_path) == set()
+    for stamp, correction in ((351, 4), (608, 11), (908, None)):
+        report = dict(start=stamp, until=(stamp//300+1)*300, end_minus_anchor_ms=correction)
+        (folder / f"{stamp}.json").write_text(json.dumps(report))
+    assert eligible_blocks(tmp_path) == {351}
+
+
+def test_isolated_stream_only_resets_for_its_own_rejections():
+    from operations.analysis.updown_pairs import streams
+
+    errors = [[1050, "ValueError", "crossed", "5m"], [1150, "Timeout", "connection"]]
+    markets = [dict(slug="5m", up="a"), dict(slug="15m", up="b")]
+    rows = [[1000, 0, [["b"]]], [1100, 1, [["b"]]], [1200, 2, [["b"]]]]
+    legs = list(streams(rows, errors, markets, True))
+    assert legs[0][0] == [1050, 1150] and legs[1][0] == [1150]
+    assert [x[1] for x in legs[1][1]] == [0, 0, 1]
+    assert list(streams(rows, errors, markets, False)) == [([1050, 1150], rows)]
+
+
 def instrument(strike=100, venue="pm"):
     return dict(source="chainlink", start=0, end=300, strike=strike,
                 minimum=5, rate=.05, venue=venue, received_ms=0, slug="market",

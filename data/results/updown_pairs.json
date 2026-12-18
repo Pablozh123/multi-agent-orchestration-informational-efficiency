@@ -1,0 +1,3913 @@
+{
+  "clock_ms": 600,
+  "sources": {
+    "data/live/updown/1797538407/bnb.json": {
+      "sha256": "8666297cc96eaeda95846c0bff4b600bdd3c25bf02d2bcd15e204a771954ac6b",
+      "tape_sha256": "e24351cc5e5b354f1cbcad52fd5486cd4f2cf025ef2dc73cb8357a57cb6dd93e",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 2678,
+        "lagged_token_updates": 174
+      }
+    },
+    "data/live/updown/1797538386/btc.json": {
+      "sha256": "e896725d9f163d74c105f59ab3f54c697a25721bf03be8d460dea1be44fcbf68",
+      "tape_sha256": "a9619403a29cf385357fc4a7e84a6b4ff0584ba4b55a022169841d69f05b2465",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 17661,
+        "lagged_token_updates": 25286
+      }
+    },
+    "data/live/updown/1797538407/btc.json": {
+      "sha256": "7d8811e29235c67867f71027c2bbd9dbc7175590a33531eea395737fb0456664",
+      "tape_sha256": "ab7882b25722623ede604ef454704cc3e6aaf77268b271285e1ef42d09b7d801",
+      "errors": 1,
+      "capped": false,
+      "audit": {
+        "frames": 79230,
+        "lagged_token_updates": 60600
+      }
+    },
+    "data/live/updown/1797538407/doge.json": {
+      "sha256": "9e92e1ceff2736ec3c220bc4b45fc7bce19ca9304c930e9b73b55622da461895",
+      "tape_sha256": "3683f6f573ac5d6460129b65951c3689788cc986ecf4de37e680f2a12f129d67",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 16294,
+        "lagged_token_updates": 1382
+      }
+    },
+    "data/live/updown/1797538386/eth.json": {
+      "sha256": "4944fc2e502233e00d9fe64bccf075231409011ed904970c38eeae272b3eae5c",
+      "tape_sha256": "3f1daf6f4157d73c5fbbbc1dd5e44645477b3ed9d5077f89fe732df4428f2b2e",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 8270,
+        "lagged_token_updates": 6702
+      }
+    },
+    "data/live/updown/1797538407/eth.json": {
+      "sha256": "7d9a031b5967baefb54a3aa6e8fdbdfb5d6c6b3118f1b5bb8e35a0ff8793482a",
+      "tape_sha256": "14fc002641687be1ef490677c8a1902f1ec202baf2af809777205ec1812fbe70",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 17634,
+        "lagged_token_updates": 1192
+      }
+    },
+    "data/live/updown/1797538407/hype.json": {
+      "sha256": "386763e8c38bb96fe108534fc59c4560523ffb597c2a4edabf86132e7928c63e",
+      "tape_sha256": "c6b53b0e632af449e80073615e1adf878b17d28401357d48dd4c55cd17ef29e2",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 3147,
+        "lagged_token_updates": 252
+      }
+    },
+    "data/live/updown/1797538386/sol.json": {
+      "sha256": "e3cce6384dc44a1f5d670e95cc06d37a5066427d5311502f9e1459b5bafec969",
+      "tape_sha256": "6d7f0817ff02b05767dcc0e858061d0ea27d9a94d1fb936a9a7527a5e014e07c",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 1007,
+        "lagged_token_updates": 178
+      }
+    },
+    "data/live/updown/1797538407/sol.json": {
+      "sha256": "b59fb9ca6f1f8b48d308d959fbd2ef39df124d0f93bf615aa35e2dcd68f7350f",
+      "tape_sha256": "ca239f8a2d501a415193e35e05a4bcfe7039a6ee65472c241e9750e0e09e7bbf",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 2210,
+        "lagged_token_updates": 394
+      }
+    },
+    "data/live/updown/1797538386/xrp.json": {
+      "sha256": "14f6669807b381b1ae0f4383662324ce2c6dbcc4623e292bbde290aedd867fed",
+      "tape_sha256": "795550797bb5a8771e1ca3c0e9acf84c20768f7832fe007449b10d821902beaf",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 3205,
+        "lagged_token_updates": 2368
+      }
+    },
+    "data/live/updown/1797538407/xrp.json": {
+      "sha256": "cfc649b0e8781d24c444634e1db3a048998eba9c80ff49f2f2a01e52c52db9e8",
+      "tape_sha256": "98ce5d67ce9f064244d0e63792047371600ce836ece38aa6eaa0f2eb7477c539",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 4347,
+        "lagged_token_updates": 890
+      }
+    },
+    "data/live/updown/1797538508/bnb.json": {
+      "sha256": "bc7e030cd74141c2c4ac23c3616395cd994ab8836d342673713e8f8046da5357",
+      "tape_sha256": "8f3b4c485ac62b8b088e61f6a7d04862895593eb5e0c337d4c9753d51b4c8825",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 22364,
+        "lagged_token_updates": 1994
+      },
+      "strike_proofs": {
+        "bnb-updown-15m-1797538500": "f2919c928dcd9dc385f5c56523d394ba6e3550a18eab1dd631bc4311d5b38fbd"
+      }
+    },
+    "data/live/updown/1797538508/btc.json": {
+      "sha256": "583e092ca81ba54dc6ab46f2711090961f884a035f71450bde70f464cac015d6",
+      "tape_sha256": "2c8c814e249233c0f1993c71c95fb02a07d404ef51eeab79874f1eb07e4ed339",
+      "errors": 1,
+      "capped": false,
+      "audit": {
+        "frames": 344973,
+        "lagged_token_updates": 388314
+      },
+      "strike_proofs": {
+        "btc-updown-15m-1797538500": "702e38db56f95eb08bc9f6295a81e5088117fa166e585152e29ecdcb28b753b2"
+      }
+    },
+    "data/live/updown_limitless/rest/1797538724/btc.json": {
+      "sha256": "26f29948805c456ae9327d1278db646726fa87d413cdaa507d5a3591d81229d3",
+      "tape_sha256": "30aed9c9ce226a5a0aa56a379f8bf5648471ac8d2243fb06fa34c687261ca72e",
+      "errors": 8,
+      "capped": false,
+      "audit": {
+        "frames": 496
+      }
+    },
+    "data/live/updown/1797538508/doge.json": {
+      "sha256": "c35c8e21d541907f2b63b45a57006dcc4fbde7c222aefb1be28b348cd8e7f5cd",
+      "tape_sha256": "ab00ae7110de9d320227b216b9dfc0f4b8631286739a6fbaae56b562a6a863f5",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 22428,
+        "lagged_token_updates": 3830
+      },
+      "strike_proofs": {
+        "doge-updown-15m-1797538500": "e31e745d75b3e6548354f9dc4bc0d3644443763ce82a4493a2899abdc0bedd5d"
+      }
+    },
+    "data/live/updown/1797538508/eth.json": {
+      "sha256": "7fdd9098f13525b1d10c6ab59a467661d70531a4432f0db39e75e772040614ab",
+      "tape_sha256": "e878160fb34be90f375e4255c6b713550662707a92762b78cbb398a23dbcf5ac",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 222343,
+        "lagged_token_updates": 87460
+      },
+      "strike_proofs": {
+        "eth-updown-15m-1797538500": "e35af37c453557f0594b66d56f2f4e61e97272e1ae84440f8da66688625796bb"
+      }
+    },
+    "data/live/updown_limitless/rest/1797538724/eth.json": {
+      "sha256": "d00c03052b3a27f1000718f75d39379a9ca59beaf5d30a7ff7ecde6fe99505df",
+      "tape_sha256": "c51c4ccdfb2be124067947846993f8ca955e6ec97f99cecdbc62d155cffb8b75",
+      "errors": 10,
+      "capped": false,
+      "audit": {
+        "frames": 152
+      }
+    },
+    "data/live/updown/1797538508/hype.json": {
+      "sha256": "725fb1fb96e3d9862490f7e6ef6812efddb4736c3859c45c6499737bbc22dce6",
+      "tape_sha256": "79ab49f7215017a624d154f620aa2af2129852f247a7955c2965076dc773907a",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 35833,
+        "lagged_token_updates": 1136
+      },
+      "strike_proofs": {
+        "hype-updown-15m-1797538500": "74cf5bffcd6faf38bff8abe1f21d0804414225d780b29f8b68101cbdd09954e7"
+      }
+    },
+    "data/live/updown/1797538508/sol.json": {
+      "sha256": "886c83116557c244e42ad02f7c39761a20dfac9fbda6a86af72c6d6098d34307",
+      "tape_sha256": "c1ac1dd5821dafd44b3baf73e4be527ce51a992b736506a64f9a1519bfad64fa",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 66698,
+        "lagged_token_updates": 33756
+      },
+      "strike_proofs": {
+        "sol-updown-15m-1797538500": "ea7a61b0429f1b3560fbefa6a32053390a063ee94fee6f22ae96177c598afbdb"
+      }
+    },
+    "data/live/updown/1797538508/xrp.json": {
+      "sha256": "2c0a276b179822ebaf0673868cf35fea389d033c816cb38789cedce70123c387",
+      "tape_sha256": "fbb5b38cee30ba9973c250c3f33839ee837d0514c9805a6cb35f14ecb0060c6c",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 44633,
+        "lagged_token_updates": 30891
+      },
+      "strike_proofs": {
+        "xrp-updown-15m-1797538500": "dcf0e6addeb66f900916b34878f5dba894f602af89bc7ebf77c47545f89a0a21"
+      }
+    },
+    "data/live/updown/1797538808/bnb.json": {
+      "sha256": "5b37116d747b2826091dc7a9f4e7e795c3a40b47b5bbffd6d5b6844d0fb9b215",
+      "tape_sha256": "26df7fa89c34b1e2176d5762b9e306c494607ed4b89962ad3f7358203d081914",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 21245,
+        "lagged_token_updates": 2636
+      },
+      "strike_proofs": {
+        "bnb-updown-5m-1797538800": "2755f817383968dbfb97ab022c3dc50d65ded2896912d304166c79daf63a9433"
+      }
+    },
+    "data/live/updown/1797538808/btc.json": {
+      "sha256": "a8b76fa28860a42161fa804ce302f80caba8b2c17d45f08617f868a543281105",
+      "tape_sha256": "5a0e92b125c7bbf7fd79fa471d8fe3c4d906f4d80fd2d9b3958e54cc62507497",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 197653,
+        "lagged_token_updates": 66738
+      },
+      "strike_proofs": {
+        "btc-updown-5m-1797538800": "7e06c2b751e4061c883c5f315fadb3cc6a8c5c6f84f09fd37deea724bbb54f5d"
+      }
+    },
+    "data/live/updown_limitless/rest/1797538800/btc.json": {
+      "sha256": "d287e404abc3ea83bc651143f040a0b1f18c9e3463fb153e92a258a224d4a18a",
+      "tape_sha256": "dc47bcf10db9109b714f7b799b187acb18ca486a689eff6a6134ddad6316583f",
+      "errors": 10,
+      "capped": false,
+      "audit": {}
+    },
+    "data/live/updown_limitless/rest/1797538865/btc.json": {
+      "sha256": "3891e3a71627d4dddd79ae62d127cf97dd9ee951b4b02e58e4cbd257faf25942",
+      "tape_sha256": "89e1ba84644267023f31e9cf867c652a0acb5b3f2fe2d1ecf6594784bc9edc41",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 1787
+      }
+    },
+    "data/live/updown/1797538808/doge.json": {
+      "sha256": "0104f32e64c6247e9ab152e811a8286e05e0305bc242cfe5d002f4f29c979007",
+      "tape_sha256": "cbdcd16446170fcb7bf84e4e81dad676c6a523fa7a09e74ba733461d1491f693",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 39486,
+        "lagged_token_updates": 3382
+      },
+      "strike_proofs": {
+        "doge-updown-5m-1797538800": "4e918886f3385ca303c0db823f73d6f835cb292ab679a128c9c2dffbd489a5c7"
+      }
+    },
+    "data/live/updown/1797538808/eth.json": {
+      "sha256": "e48be2f57e76eafdc80980262a58e0c22086d78837288623014de5d8885d1762",
+      "tape_sha256": "4ca384c535999bc0f557592db0c0afd34cbe71797cacc5d8521973d632439802",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 162494,
+        "lagged_token_updates": 92521
+      },
+      "strike_proofs": {
+        "eth-updown-5m-1797538800": "b5d85a41e8fefadc62d347d44a723e5ce2b2d907b2480363538b53daba508d74"
+      }
+    },
+    "data/live/updown_limitless/rest/1797538800/eth.json": {
+      "sha256": "8626cedd2568fbaec66ec5d731e65c5e7723deb77e047345cd38606c89a6a572",
+      "tape_sha256": "1a357287617ac07e6b71e2550f1c980fff6578831fd43bf4b3d918ea95a1436c",
+      "errors": 10,
+      "capped": false,
+      "audit": {
+        "frames": 108
+      }
+    },
+    "data/live/updown_limitless/rest/1797538865/eth.json": {
+      "sha256": "0295bf3f480e87c69198287166d5b628415f8b41a1c9bd4a6a71f53245eacc8f",
+      "tape_sha256": "52855430ea8e78aab01e7d381a1433b454eecb6c7f210eec536f880e462a3584",
+      "errors": 153,
+      "capped": false,
+      "audit": {
+        "frames": 1631
+      }
+    },
+    "data/live/updown/1797538808/hype.json": {
+      "sha256": "bf30a8d92ecc2a8fcd54ae1cf4b21a352583d8cb0abc69e1546ddff62d9fc0a0",
+      "tape_sha256": "6a75fafc697b6dd5b26b68fe7b749267da317da2371c6bea65072d144aaee77a",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 28773,
+        "lagged_token_updates": 9348
+      },
+      "strike_proofs": {
+        "hype-updown-5m-1797538800": "63ea5b8bbf6423de283e7913aaf30ee6efee359f0e5f9332e763a487d7b15daf"
+      }
+    },
+    "data/live/updown/1797538808/sol.json": {
+      "sha256": "9d9a7732510f3f808ab0001e0ea45b31d6a7955766435d79595a5a2c91bc608f",
+      "tape_sha256": "70e3f564dfabecc38048adb7f68e37378af7e03558fc747fe255bdd1559986f4",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 89881,
+        "lagged_token_updates": 16140
+      },
+      "strike_proofs": {
+        "sol-updown-5m-1797538800": "e7f372d867f9b222177cdfbd9bb96092f43ddee2a05a278f11101bb636beb898"
+      }
+    },
+    "data/live/updown/1797538808/xrp.json": {
+      "sha256": "707eb11ae3d8a1e03ec57dfd8d3ffbf80a4d7747f40d51abe29f057c4e20cfec",
+      "tape_sha256": "e7accb498d8b0a562b333bfb71011c609b0b530998de45559b12f98843abeafc",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 61341,
+        "lagged_token_updates": 13683
+      },
+      "strike_proofs": {
+        "xrp-updown-5m-1797538800": "637fd352db394865434b14d1c25cec2b26eea7c051e1806a3572822926e6d349"
+      }
+    },
+    "data/live/updown/1797539108/bnb.json": {
+      "sha256": "c402fdedd554a77843fe708639ef25afcc4bd4e3f6a355a8a321279ffdf2b761",
+      "tape_sha256": "c29a779e8e293fcf497586ccb1beee99724fcc0a7f4e632a6e83b8d4d942edb9",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 22695,
+        "lagged_token_updates": 39150
+      }
+    },
+    "data/live/updown/1797539108/btc.json": {
+      "sha256": "5912c2901e3c97042923d35c939720555cdc8ac3dd7989c9ec0a3ded8ca665e1",
+      "tape_sha256": "5a6809cae64501ae821c65d71176af1cb9d6a715eabf2141fcadd8ca9a8f940d",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 470896,
+        "lagged_token_updates": 854523
+      }
+    },
+    "data/live/updown_limitless/rest/1797539100/btc.json": {
+      "sha256": "cdbf7b2b67b3e5453ce65337375051cbcae42007954723373659610cde748f82",
+      "tape_sha256": "38ed83b31c71666e99ffb7bdacdebc23b637c6d343814e7c5ac78a8509d19e0d",
+      "errors": 1028,
+      "capped": false,
+      "audit": {
+        "frames": 1237
+      }
+    },
+    "data/live/updown/1797539108/doge.json": {
+      "sha256": "405b9b9a9f7617ec6a6311f3aba830dc8d50d8584d4e8c1a243065d7a7b51d4c",
+      "tape_sha256": "17a4fbfab57c3c3d0b0afc20b1c3e50ee894c77492d23301a22610f6fbc97738",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 49080,
+        "lagged_token_updates": 66756
+      }
+    },
+    "data/live/updown/1797539108/eth.json": {
+      "sha256": "57a13d9620989248631b9d24298b7851863351011123803c51bccf871765e759",
+      "tape_sha256": "66ec24ecaec08494f04e6c8ac138b7a03a78248979dd0339977052f511b55dd9",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 181793,
+        "lagged_token_updates": 271458
+      }
+    },
+    "data/live/updown_limitless/rest/1797539100/eth.json": {
+      "sha256": "2e41433082d6113c88b08b389e336d6959b980cc1e851aa2df4879fdaeacd355",
+      "tape_sha256": "bdebeff14e6ec5ba05403e05c3fda75c683ee1dbfe0f27d040246a8b92301a7b",
+      "errors": 289,
+      "capped": false,
+      "audit": {
+        "frames": 1907
+      }
+    },
+    "data/live/updown/1797539108/hype.json": {
+      "sha256": "b5c7a3628b4db54d3d0c8b9860d83c0205a5cd9d361a694ef66eeb54e927e924",
+      "tape_sha256": "0483386b20b9aabc96e8d62c224a7428b101675b9156c1421ef804f3c1ca0681",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 29403,
+        "lagged_token_updates": 43676
+      }
+    },
+    "data/live/updown/1797539108/sol.json": {
+      "sha256": "3cc6ea8a15bdfadc6b4e34f1816d795de6ba88116e23d7b25ea1082f8907868d",
+      "tape_sha256": "498b17f72334ef7c27b050a36eb9764ec6a00a3e9f447ea8d51cd84a78ec9e03",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 68910,
+        "lagged_token_updates": 94262
+      }
+    },
+    "data/live/updown/1797539108/xrp.json": {
+      "sha256": "ceaaa16b69dcf7e1600e4cc56a61ba29e0ec55a62cafdd396ff3c31f10de90a9",
+      "tape_sha256": "1b83d54f9b22474673bb6486b63cdfa267e09cfe283142a47c2f1f986617cd52",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 39892,
+        "lagged_token_updates": 49825
+      }
+    },
+    "data/live/updown/1797539408/bnb.json": {
+      "sha256": "8738c2ac75472eb4419a475e81e5984d4183a703b19df1b9666f5cefa5cbcf7d",
+      "tape_sha256": "b94bd3d9d9f1c7fcd942355c325c4816d8630618726863130598b7c8ea52ca56",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 15579,
+        "lagged_token_updates": 24046
+      }
+    },
+    "data/live/updown/1797539408/btc.json": {
+      "sha256": "4765f9a5722fcb884a2d1e2e777c8a4abc5f79bbc406bbf1351fcc3ff90b0a29",
+      "tape_sha256": "50e5198cd01a0993f43af3b3d565c40ccbb16c3dc40211a45e7ec100b8e663e8",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 257181,
+        "lagged_token_updates": 472006
+      }
+    },
+    "data/live/updown_limitless/rest/1797539400/btc.json": {
+      "sha256": "bf537b6593c84d73f1f87da442ae997ce505542ec20a5c60d42bd03589e2e2ab",
+      "tape_sha256": "ff6abd45b1e3b0d3bf1533aabeefed15eae033841f26b08331fa329a67c15f06",
+      "errors": 424,
+      "capped": false,
+      "audit": {
+        "frames": 426
+      }
+    },
+    "data/live/updown/1797539408/doge.json": {
+      "sha256": "fbbb3351176050d5a08dba58b36bfece0a38d0f04ee0a5184e4b481daff01df6",
+      "tape_sha256": "a54fca1ce60278747878569502669168202b9fb29365b79a506e8d1d470df4b8",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 20304,
+        "lagged_token_updates": 33665
+      }
+    },
+    "data/live/updown/1797539408/eth.json": {
+      "sha256": "8d52dc2fec360bb4e3334565fd4ee465947c65ec31a5dab30cf178ec698ab9e5",
+      "tape_sha256": "fb951cca3d23e3c92d0e40911f7284a54504def44b6e80ef80c51e2fb0740d2d",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 79267,
+        "lagged_token_updates": 116019
+      }
+    },
+    "data/live/updown_limitless/rest/1797539400/eth.json": {
+      "sha256": "e9feb90570069f67fd1936aef7bd6f669e549dd09d1e988264b32e3220d60c71",
+      "tape_sha256": "4e939814455528bf6ca8a88b1db100327430c5c3dbb55b4933c92268940741bf",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 821
+      }
+    },
+    "data/live/updown/1797539408/hype.json": {
+      "sha256": "85434216f1e396127140924a5c9eebeaa0786433aeed8dedd6dd2caac7f3a67d",
+      "tape_sha256": "f523e87ef8c5dc2face36f5de9b44d0d1318227c398034674ae125729e6f1894",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 13925,
+        "lagged_token_updates": 24890
+      }
+    },
+    "data/live/updown/1797539408/sol.json": {
+      "sha256": "e5a22b759c93238197907a172ba9cb9cf641d950a14f361ac275f4f22cf028f7",
+      "tape_sha256": "44fa08f379f81aea75b2c13793cbf4b432ed79e7343a82f3ec3154873289c59a",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 40757,
+        "lagged_token_updates": 60165
+      }
+    },
+    "data/live/updown/1797539408/xrp.json": {
+      "sha256": "c0e4c53dc4a5f0c91b55ae43b99462e483115eda99b39465e4535ae9a78d8723",
+      "tape_sha256": "7fababf75a65aac3a166bd3941f2655aee9673dd7f53c25bb1fc36f1ccdb3643",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 23376,
+        "lagged_token_updates": 34572
+      }
+    }
+  },
+  "summary": {
+    "complete_10": {
+      "visible": 132359,
+      "full": 74377,
+      "positive": 0,
+      "best": {
+        "net": -0.02792,
+        "t": 1797538961500,
+        "up": "sol-updown-5m-1797538800",
+        "down": "sol-updown-5m-1797538800",
+        "usd": [
+          9.01892,
+          1.009
+        ],
+        "ages_ms": [
+          1,
+          1
+        ]
+      },
+      "first_signals": 0,
+      "delays": {},
+      "all_quotes": {}
+    },
+    "ordered_10": {
+      "visible": 5214,
+      "full": 1746,
+      "positive": 0,
+      "best": {
+        "net": -0.9595,
+        "t": 1797538415500,
+        "up": "eth-updown-15m-1797537600",
+        "down": "eth-updown-5m-1797538200",
+        "usd": [
+          9.9505,
+          1.009
+        ],
+        "ages_ms": [
+          32,
+          32
+        ]
+      },
+      "first_signals": 0,
+      "delays": {},
+      "all_quotes": {}
+    },
+    "complete_50": {
+      "visible": 132359,
+      "full": 102436,
+      "positive": 0,
+      "best": {
+        "net": -0.07008,
+        "t": 1797538927750,
+        "up": "eth-updown-5m-1797538800",
+        "down": "eth-updown-5m-1797538800",
+        "usd": [
+          49.0098,
+          1.06028
+        ],
+        "ages_ms": [
+          0,
+          0
+        ]
+      },
+      "first_signals": 0,
+      "delays": {},
+      "all_quotes": {}
+    },
+    "ordered_50": {
+      "visible": 5214,
+      "full": 1641,
+      "positive": 0,
+      "best": {
+        "net": -2.45346,
+        "t": 1797538416500,
+        "up": "eth-updown-15m-1797537600",
+        "down": "eth-updown-5m-1797538200",
+        "usd": [
+          49.92971,
+          2.52375
+        ],
+        "ages_ms": [
+          0,
+          41
+        ]
+      },
+      "first_signals": 0,
+      "delays": {},
+      "all_quotes": {}
+    },
+    "complete_100": {
+      "visible": 132359,
+      "full": 106238,
+      "positive": 0,
+      "best": {
+        "net": -0.12078,
+        "t": 1797538960200,
+        "up": "eth-updown-5m-1797538800",
+        "down": "eth-updown-5m-1797538800",
+        "usd": [
+          99.0099,
+          1.11088
+        ],
+        "ages_ms": [
+          0,
+          0
+        ]
+      },
+      "first_signals": 0,
+      "delays": {},
+      "all_quotes": {}
+    },
+    "ordered_100": {
+      "visible": 5214,
+      "full": 1597,
+      "positive": 0,
+      "best": {
+        "net": -4.92771,
+        "t": 1797538416500,
+        "up": "eth-updown-15m-1797537600",
+        "down": "eth-updown-5m-1797538200",
+        "usd": [
+          99.88021,
+          5.0475
+        ],
+        "ages_ms": [
+          0,
+          41
+        ]
+      },
+      "first_signals": 0,
+      "delays": {},
+      "all_quotes": {}
+    },
+    "cross_equal_10": {
+      "visible": 32379,
+      "full": 16909,
+      "positive": 1275,
+      "best": {
+        "net": 2.83008,
+        "t": 1797539164700,
+        "up": "eth-updown-5m-1797539100",
+        "down": "eth-up-or-down-5-min-1797539100",
+        "usd": [
+          3.22176,
+          3.94816
+        ],
+        "ages_ms": [
+          2,
+          35
+        ]
+      },
+      "first_signals": 5,
+      "delays": {
+        "100": {
+          "pair": 2,
+          "floor_if_observed": 0.23699,
+          "unknown": 3
+        },
+        "150": {
+          "pair": 2,
+          "floor_if_observed": 0.23699,
+          "unknown": 3
+        },
+        "200": {
+          "pair": 3,
+          "floor_if_observed": 2.96672,
+          "unknown": 2
+        },
+        "350": {
+          "pair": 2,
+          "floor_if_observed": 0.23699,
+          "unknown": 3
+        },
+        "500": {
+          "pair": 2,
+          "floor_if_observed": 0.23699,
+          "unknown": 3
+        },
+        "1000": {
+          "unknown": 4,
+          "pair": 1,
+          "floor_if_observed": 0.10934
+        }
+      },
+      "all_quotes": {
+        "100": {
+          "pair": 678,
+          "unknown": 550,
+          "single": 47
+        },
+        "150": {
+          "pair": 634,
+          "unknown": 587,
+          "single": 54
+        },
+        "200": {
+          "pair": 608,
+          "unknown": 605,
+          "single": 62
+        },
+        "350": {
+          "pair": 551,
+          "unknown": 638,
+          "single": 86
+        },
+        "500": {
+          "pair": 531,
+          "unknown": 630,
+          "single": 114
+        },
+        "1000": {
+          "unknown": 658,
+          "pair": 443,
+          "single": 174
+        }
+      },
+      "strict_first": [
+        {
+          "kind": "cross_equal",
+          "q": 10,
+          "t": 1797538810400,
+          "net": 0.12765,
+          "up": "eth-up-or-down-15-min-1797538500",
+          "down": "eth-updown-15m-1797538500",
+          "remaining_s": 589.0,
+          "strikes": [
+            1490.25868021769,
+            1490.258680217692
+          ],
+          "cost": [
+            3.94816,
+            5.92419
+          ],
+          "limits": [
+            0.383,
+            0.59
+          ],
+          "ages_ms": [
+            85,
+            5
+          ],
+          "net_at_limits": 0.127655,
+          "max_leg_at_limit": 5.92419,
+          "results": {
+            "100": [
+              500,
+              100,
+              "pair",
+              0.12765
+            ],
+            "150": [
+              500,
+              150,
+              "pair",
+              0.12765
+            ],
+            "200": [
+              550,
+              200,
+              "pair",
+              0.12765
+            ],
+            "350": [
+              700,
+              350,
+              "pair",
+              0.12765
+            ],
+            "500": [
+              850,
+              500,
+              "pair",
+              0.12765
+            ],
+            "1000": [
+              1350,
+              1000,
+              "unknown",
+              null
+            ]
+          },
+          "request_ages_ms": [
+            134,
+            null
+          ],
+          "depth_at_limit": [
+            78.0,
+            26.0
+          ],
+          "rechecks": [
+            {
+              "due_ms": 750,
+              "received_ms": 716,
+              "depth": 78.0,
+              "cost": 3.94816
+            },
+            {
+              "due_ms": 200,
+              "received_ms": 199,
+              "depth": 170.09,
+              "cost": 5.92419
+            }
+          ],
+          "sequential": {
+            "net": null,
+            "recheck_ms": 750,
+            "hedge_ms": 950,
+            "dex_cost": 3.94816,
+            "request_ms": 618,
+            "receipt_ms": 716
+          }
+        },
+        {
+          "kind": "cross_equal",
+          "q": 10,
+          "t": 1797538866450,
+          "net": 0.10934,
+          "up": "eth-up-or-down-5-min-1797538800",
+          "down": "eth-updown-5m-1797538800",
+          "remaining_s": 232.95,
+          "strikes": [
+            1489.3450605624,
+            1489.345060562397
+          ],
+          "cost": [
+            8.88166,
+            1.009
+          ],
+          "limits": [
+            0.883,
+            0.1
+          ],
+          "ages_ms": [
+            26,
+            9
+          ],
+          "net_at_limits": 0.109345,
+          "max_leg_at_limit": 8.881655,
+          "results": {
+            "100": [
+              250,
+              100,
+              "pair",
+              0.10934
+            ],
+            "150": [
+              250,
+              150,
+              "pair",
+              0.10934
+            ],
+            "200": [
+              300,
+              200,
+              "pair",
+              0.10934
+            ],
+            "350": [
+              450,
+              350,
+              "pair",
+              0.10934
+            ],
+            "500": [
+              600,
+              500,
+              "pair",
+              0.10934
+            ],
+            "1000": [
+              1100,
+              1000,
+              "pair",
+              0.10934
+            ]
+          },
+          "request_ages_ms": [
+            471,
+            null
+          ],
+          "depth_at_limit": [
+            64.1,
+            474.92
+          ],
+          "rechecks": [
+            {
+              "due_ms": 450,
+              "received_ms": 414,
+              "depth": 64.1,
+              "cost": 8.88166
+            },
+            {
+              "due_ms": 200,
+              "received_ms": 195,
+              "depth": 444.92,
+              "cost": 1.009
+            }
+          ],
+          "sequential": {
+            "net": 0.10934,
+            "recheck_ms": 450,
+            "hedge_ms": 650,
+            "dex_cost": 8.88166,
+            "request_ms": 350,
+            "receipt_ms": 414,
+            "pm_cost": 1.009
+          }
+        },
+        {
+          "kind": "cross_equal",
+          "q": 10,
+          "t": 1797539161450,
+          "net": 2.72973,
+          "up": "eth-updown-5m-1797539100",
+          "down": "eth-up-or-down-5-min-1797539100",
+          "remaining_s": 237.95,
+          "strikes": [
+            1492.7564152829852,
+            1492.75641528299
+          ],
+          "cost": [
+            3.32211,
+            3.94816
+          ],
+          "limits": [
+            0.33,
+            0.383
+          ],
+          "ages_ms": [
+            8,
+            26
+          ],
+          "net_at_limits": 2.729734,
+          "max_leg_at_limit": 3.948156,
+          "results": {
+            "100": [
+              100,
+              250,
+              "unknown",
+              null
+            ],
+            "150": [
+              150,
+              250,
+              "unknown",
+              null
+            ],
+            "200": [
+              200,
+              300,
+              "pair",
+              2.72973
+            ],
+            "350": [
+              350,
+              450,
+              "unknown",
+              null
+            ],
+            "500": [
+              500,
+              600,
+              "unknown",
+              null
+            ],
+            "1000": [
+              1000,
+              1100,
+              "unknown",
+              null
+            ]
+          },
+          "request_ages_ms": [
+            null,
+            204
+          ],
+          "depth_at_limit": [
+            511.68,
+            200.0
+          ],
+          "rechecks": [
+            {
+              "due_ms": 200,
+              "received_ms": 198,
+              "depth": 596.68,
+              "cost": 3.32211
+            },
+            {
+              "due_ms": 450,
+              "received_ms": 408,
+              "depth": 200.0,
+              "cost": 3.94816
+            }
+          ],
+          "sequential": {
+            "net": null,
+            "recheck_ms": 450,
+            "hedge_ms": 650,
+            "dex_cost": 3.94816,
+            "request_ms": 351,
+            "receipt_ms": 408
+          }
+        },
+        {
+          "kind": "cross_equal",
+          "q": 10,
+          "t": 1797539514300,
+          "net": 0.13384,
+          "up": "btc-up-or-down-15-min-1797539400",
+          "down": "btc-updown-15m-1797539400",
+          "remaining_s": 785.1,
+          "strikes": [
+            46045.3720481198,
+            46045.37204811983
+          ],
+          "cost": [
+            4.34196,
+            5.5242
+          ],
+          "limits": [
+            0.422,
+            0.54
+          ],
+          "ages_ms": [
+            9,
+            2
+          ],
+          "net_at_limits": 0.133842,
+          "max_leg_at_limit": 5.5242,
+          "results": {
+            "100": [
+              500,
+              100,
+              "unknown",
+              null
+            ],
+            "150": [
+              500,
+              150,
+              "unknown",
+              null
+            ],
+            "200": [
+              550,
+              200,
+              "unknown",
+              null
+            ],
+            "350": [
+              700,
+              350,
+              "unknown",
+              null
+            ],
+            "500": [
+              850,
+              500,
+              "unknown",
+              null
+            ],
+            "1000": [
+              1350,
+              1000,
+              "unknown",
+              null
+            ]
+          },
+          "request_ages_ms": [
+            107,
+            null
+          ],
+          "depth_at_limit": [
+            47.0,
+            2369.0
+          ],
+          "rechecks": [
+            null,
+            null
+          ],
+          "sequential": {
+            "net": null,
+            "recheck_ms": 550,
+            "hedge_ms": 750
+          }
+        }
+      ],
+      "best_later_pair_200": {
+        "kind": "cross_equal",
+        "q": 10,
+        "t": 1797539161450,
+        "net": 2.72973,
+        "up": "eth-updown-5m-1797539100",
+        "down": "eth-up-or-down-5-min-1797539100",
+        "remaining_s": 237.95,
+        "strikes": [
+          1492.7564152829852,
+          1492.75641528299
+        ],
+        "cost": [
+          3.32211,
+          3.94816
+        ],
+        "limits": [
+          0.33,
+          0.383
+        ],
+        "ages_ms": [
+          8,
+          26
+        ],
+        "net_at_limits": 2.729734,
+        "max_leg_at_limit": 3.948156,
+        "results": {
+          "100": [
+            100,
+            250,
+            "unknown",
+            null
+          ],
+          "150": [
+            150,
+            250,
+            "unknown",
+            null
+          ],
+          "200": [
+            200,
+            300,
+            "pair",
+            2.72973
+          ],
+          "350": [
+            350,
+            450,
+            "unknown",
+            null
+          ],
+          "500": [
+            500,
+            600,
+            "unknown",
+            null
+          ],
+          "1000": [
+            1000,
+            1100,
+            "unknown",
+            null
+          ]
+        },
+        "request_ages_ms": [
+          null,
+          204
+        ],
+        "depth_at_limit": [
+          511.68,
+          200.0
+        ],
+        "rechecks": [
+          {
+            "due_ms": 200,
+            "received_ms": 198,
+            "depth": 596.68,
+            "cost": 3.32211
+          },
+          {
+            "due_ms": 450,
+            "received_ms": 408,
+            "depth": 200.0,
+            "cost": 3.94816
+          }
+        ],
+        "sequential": {
+          "net": null,
+          "recheck_ms": 450,
+          "hedge_ms": 650,
+          "dex_cost": 3.94816,
+          "request_ms": 351,
+          "receipt_ms": 408
+        },
+        "delayed_net": 2.72973
+      }
+    },
+    "cross_equal_50": {
+      "visible": 32379,
+      "full": 17441,
+      "positive": 2096,
+      "best": {
+        "net": 14.15042,
+        "t": 1797539164700,
+        "up": "eth-updown-5m-1797539100",
+        "down": "eth-up-or-down-5-min-1797539100",
+        "usd": [
+          16.1088,
+          19.74078
+        ],
+        "ages_ms": [
+          2,
+          35
+        ]
+      },
+      "first_signals": 5,
+      "delays": {
+        "100": {
+          "pair": 3,
+          "floor_if_observed": 3.86451,
+          "unknown": 2
+        },
+        "150": {
+          "pair": 3,
+          "floor_if_observed": 4.10405,
+          "unknown": 2
+        },
+        "200": {
+          "pair": 4,
+          "floor_if_observed": 17.75272,
+          "unknown": 1
+        },
+        "350": {
+          "pair": 3,
+          "floor_if_observed": 4.10405,
+          "unknown": 2
+        },
+        "500": {
+          "pair": 3,
+          "floor_if_observed": 4.10405,
+          "unknown": 2
+        },
+        "1000": {
+          "pair": 2,
+          "floor_if_observed": 3.46578,
+          "unknown": 3
+        }
+      },
+      "all_quotes": {
+        "100": {
+          "pair": 1138,
+          "single": 140,
+          "unknown": 817,
+          "miss": 1
+        },
+        "150": {
+          "pair": 1047,
+          "single": 140,
+          "unknown": 908,
+          "miss": 1
+        },
+        "200": {
+          "pair": 1004,
+          "single": 144,
+          "unknown": 947,
+          "miss": 1
+        },
+        "350": {
+          "pair": 940,
+          "single": 174,
+          "unknown": 980,
+          "miss": 2
+        },
+        "500": {
+          "pair": 891,
+          "single": 213,
+          "unknown": 991,
+          "miss": 1
+        },
+        "1000": {
+          "pair": 754,
+          "single": 322,
+          "unknown": 1019,
+          "miss": 1
+        }
+      },
+      "strict_first": [
+        {
+          "kind": "cross_equal",
+          "q": 50,
+          "t": 1797538866350,
+          "net": 2.91906,
+          "up": "btc-up-or-down-5-min-1797538800",
+          "down": "btc-updown-5m-1797538800",
+          "remaining_s": 233.05,
+          "strikes": [
+            45921.7569977142,
+            45921.756997714176
+          ],
+          "cost": [
+            44.98494,
+            2.096
+          ],
+          "limits": [
+            0.895,
+            0.04
+          ],
+          "ages_ms": [
+            9,
+            0
+          ],
+          "net_at_limits": 2.919062,
+          "max_leg_at_limit": 44.984938,
+          "results": {
+            "100": [
+              250,
+              100,
+              "pair",
+              2.91906
+            ],
+            "150": [
+              250,
+              150,
+              "pair",
+              2.91906
+            ],
+            "200": [
+              300,
+              200,
+              "pair",
+              2.91906
+            ],
+            "350": [
+              450,
+              350,
+              "pair",
+              2.91906
+            ],
+            "500": [
+              600,
+              500,
+              "pair",
+              2.91906
+            ],
+            "1000": [
+              1100,
+              1000,
+              "pair",
+              2.91906
+            ]
+          },
+          "request_ages_ms": [
+            443,
+            null
+          ],
+          "depth_at_limit": [
+            60.0,
+            2093.09
+          ],
+          "rechecks": [
+            {
+              "due_ms": 500,
+              "received_ms": 468,
+              "depth": 60.0,
+              "cost": 44.98494
+            },
+            {
+              "due_ms": 200,
+              "received_ms": 200,
+              "depth": 2132.53,
+              "cost": 2.096
+            }
+          ],
+          "sequential": {
+            "net": 2.91906,
+            "recheck_ms": 500,
+            "hedge_ms": 700,
+            "dex_cost": 44.98494,
+            "request_ms": 368,
+            "receipt_ms": 468,
+            "pm_cost": 2.096
+          }
+        },
+        {
+          "kind": "cross_equal",
+          "q": 50,
+          "t": 1797538810400,
+          "net": 0.39873,
+          "up": "eth-up-or-down-15-min-1797538500",
+          "down": "eth-updown-15m-1797538500",
+          "remaining_s": 589.0,
+          "strikes": [
+            1490.25868021769,
+            1490.258680217692
+          ],
+          "cost": [
+            19.74078,
+            29.86049
+          ],
+          "limits": [
+            0.383,
+            0.6
+          ],
+          "ages_ms": [
+            85,
+            5
+          ],
+          "net_at_limits": 0.139223,
+          "max_leg_at_limit": 30.12,
+          "results": {
+            "100": [
+              500,
+              100,
+              "pair",
+              0.39873
+            ],
+            "150": [
+              500,
+              150,
+              "pair",
+              0.63827
+            ],
+            "200": [
+              550,
+              200,
+              "pair",
+              0.63827
+            ],
+            "350": [
+              700,
+              350,
+              "pair",
+              0.63827
+            ],
+            "500": [
+              850,
+              500,
+              "pair",
+              0.63827
+            ],
+            "1000": [
+              1350,
+              1000,
+              "unknown",
+              null
+            ]
+          },
+          "request_ages_ms": [
+            134,
+            null
+          ],
+          "depth_at_limit": [
+            78.0,
+            227.0
+          ],
+          "rechecks": [
+            {
+              "due_ms": 750,
+              "received_ms": 716,
+              "depth": 78.0,
+              "cost": 19.74078
+            },
+            {
+              "due_ms": 200,
+              "received_ms": 199,
+              "depth": 416.09,
+              "cost": 29.62095
+            }
+          ],
+          "sequential": {
+            "net": null,
+            "recheck_ms": 750,
+            "hedge_ms": 950,
+            "dex_cost": 19.74078,
+            "request_ms": 618,
+            "receipt_ms": 716
+          }
+        },
+        {
+          "kind": "cross_equal",
+          "q": 50,
+          "t": 1797538866450,
+          "net": 0.54672,
+          "up": "eth-up-or-down-5-min-1797538800",
+          "down": "eth-updown-5m-1797538800",
+          "remaining_s": 232.95,
+          "strikes": [
+            1489.3450605624,
+            1489.345060562397
+          ],
+          "cost": [
+            44.40828,
+            5.045
+          ],
+          "limits": [
+            0.883,
+            0.1
+          ],
+          "ages_ms": [
+            26,
+            9
+          ],
+          "net_at_limits": 0.546723,
+          "max_leg_at_limit": 44.408277,
+          "results": {
+            "100": [
+              250,
+              100,
+              "pair",
+              0.54672
+            ],
+            "150": [
+              250,
+              150,
+              "pair",
+              0.54672
+            ],
+            "200": [
+              300,
+              200,
+              "pair",
+              0.54672
+            ],
+            "350": [
+              450,
+              350,
+              "pair",
+              0.54672
+            ],
+            "500": [
+              600,
+              500,
+              "pair",
+              0.54672
+            ],
+            "1000": [
+              1100,
+              1000,
+              "pair",
+              0.54672
+            ]
+          },
+          "request_ages_ms": [
+            471,
+            null
+          ],
+          "depth_at_limit": [
+            64.1,
+            474.92
+          ],
+          "rechecks": [
+            {
+              "due_ms": 450,
+              "received_ms": 414,
+              "depth": 64.1,
+              "cost": 44.40828
+            },
+            {
+              "due_ms": 200,
+              "received_ms": 195,
+              "depth": 444.92,
+              "cost": 5.045
+            }
+          ],
+          "sequential": {
+            "net": 0.54672,
+            "recheck_ms": 450,
+            "hedge_ms": 650,
+            "dex_cost": 44.40828,
+            "request_ms": 350,
+            "receipt_ms": 414,
+            "pm_cost": 5.045
+          }
+        },
+        {
+          "kind": "cross_equal",
+          "q": 50,
+          "t": 1797539161450,
+          "net": 13.64867,
+          "up": "eth-updown-5m-1797539100",
+          "down": "eth-up-or-down-5-min-1797539100",
+          "remaining_s": 237.95,
+          "strikes": [
+            1492.7564152829852,
+            1492.75641528299
+          ],
+          "cost": [
+            16.61055,
+            19.74078
+          ],
+          "limits": [
+            0.33,
+            0.383
+          ],
+          "ages_ms": [
+            8,
+            26
+          ],
+          "net_at_limits": 13.648673,
+          "max_leg_at_limit": 19.740778,
+          "results": {
+            "100": [
+              100,
+              250,
+              "unknown",
+              null
+            ],
+            "150": [
+              150,
+              250,
+              "unknown",
+              null
+            ],
+            "200": [
+              200,
+              300,
+              "pair",
+              13.64867
+            ],
+            "350": [
+              350,
+              450,
+              "unknown",
+              null
+            ],
+            "500": [
+              500,
+              600,
+              "unknown",
+              null
+            ],
+            "1000": [
+              1000,
+              1100,
+              "unknown",
+              null
+            ]
+          },
+          "request_ages_ms": [
+            null,
+            204
+          ],
+          "depth_at_limit": [
+            511.68,
+            200.0
+          ],
+          "rechecks": [
+            {
+              "due_ms": 200,
+              "received_ms": 198,
+              "depth": 596.68,
+              "cost": 16.61055
+            },
+            {
+              "due_ms": 450,
+              "received_ms": 408,
+              "depth": 200.0,
+              "cost": 19.74078
+            }
+          ],
+          "sequential": {
+            "net": null,
+            "recheck_ms": 450,
+            "hedge_ms": 650,
+            "dex_cost": 19.74078,
+            "request_ms": 351,
+            "receipt_ms": 408
+          }
+        }
+      ],
+      "best_later_pair_200": {
+        "kind": "cross_equal",
+        "q": 50,
+        "t": 1797539161450,
+        "net": 13.64867,
+        "up": "eth-updown-5m-1797539100",
+        "down": "eth-up-or-down-5-min-1797539100",
+        "remaining_s": 237.95,
+        "strikes": [
+          1492.7564152829852,
+          1492.75641528299
+        ],
+        "cost": [
+          16.61055,
+          19.74078
+        ],
+        "limits": [
+          0.33,
+          0.383
+        ],
+        "ages_ms": [
+          8,
+          26
+        ],
+        "net_at_limits": 13.648673,
+        "max_leg_at_limit": 19.740778,
+        "results": {
+          "100": [
+            100,
+            250,
+            "unknown",
+            null
+          ],
+          "150": [
+            150,
+            250,
+            "unknown",
+            null
+          ],
+          "200": [
+            200,
+            300,
+            "pair",
+            13.64867
+          ],
+          "350": [
+            350,
+            450,
+            "unknown",
+            null
+          ],
+          "500": [
+            500,
+            600,
+            "unknown",
+            null
+          ],
+          "1000": [
+            1000,
+            1100,
+            "unknown",
+            null
+          ]
+        },
+        "request_ages_ms": [
+          null,
+          204
+        ],
+        "depth_at_limit": [
+          511.68,
+          200.0
+        ],
+        "rechecks": [
+          {
+            "due_ms": 200,
+            "received_ms": 198,
+            "depth": 596.68,
+            "cost": 16.61055
+          },
+          {
+            "due_ms": 450,
+            "received_ms": 408,
+            "depth": 200.0,
+            "cost": 19.74078
+          }
+        ],
+        "sequential": {
+          "net": null,
+          "recheck_ms": 450,
+          "hedge_ms": 650,
+          "dex_cost": 19.74078,
+          "request_ms": 351,
+          "receipt_ms": 408
+        },
+        "delayed_net": 13.64867
+      }
+    },
+    "cross_equal_100": {
+      "visible": 32379,
+      "full": 17328,
+      "positive": 1758,
+      "best": {
+        "net": 28.30085,
+        "t": 1797539164700,
+        "up": "eth-updown-5m-1797539100",
+        "down": "eth-up-or-down-5-min-1797539100",
+        "usd": [
+          32.2176,
+          39.48155
+        ],
+        "ages_ms": [
+          2,
+          35
+        ]
+      },
+      "first_signals": 5,
+      "delays": {
+        "100": {
+          "pair": 3,
+          "floor_if_observed": 6.32127,
+          "unknown": 2
+        },
+        "150": {
+          "pair": 3,
+          "floor_if_observed": 6.32127,
+          "unknown": 2
+        },
+        "200": {
+          "pair": 4,
+          "floor_if_observed": 33.61862,
+          "unknown": 1
+        },
+        "350": {
+          "pair": 3,
+          "floor_if_observed": 6.32127,
+          "unknown": 2
+        },
+        "500": {
+          "pair": 3,
+          "floor_if_observed": 6.32127,
+          "unknown": 2
+        },
+        "1000": {
+          "pair": 3,
+          "floor_if_observed": 6.32127,
+          "unknown": 2
+        }
+      },
+      "all_quotes": {
+        "100": {
+          "pair": 856,
+          "single": 135,
+          "unknown": 767
+        },
+        "150": {
+          "pair": 773,
+          "single": 137,
+          "unknown": 848
+        },
+        "200": {
+          "pair": 737,
+          "single": 137,
+          "unknown": 884
+        },
+        "350": {
+          "pair": 679,
+          "single": 157,
+          "unknown": 920,
+          "miss": 2
+        },
+        "500": {
+          "pair": 647,
+          "single": 182,
+          "unknown": 927,
+          "miss": 2
+        },
+        "1000": {
+          "pair": 568,
+          "single": 240,
+          "unknown": 947,
+          "miss": 3
+        }
+      },
+      "strict_first": [
+        {
+          "kind": "cross_equal",
+          "q": 100,
+          "t": 1797538866350,
+          "net": 4.73997,
+          "up": "btc-up-or-down-5-min-1797538800",
+          "down": "btc-updown-5m-1797538800",
+          "remaining_s": 233.05,
+          "strikes": [
+            45921.7569977142,
+            45921.756997714176
+          ],
+          "cost": [
+            91.06803,
+            4.192
+          ],
+          "limits": [
+            0.924,
+            0.04
+          ],
+          "ages_ms": [
+            9,
+            0
+          ],
+          "net_at_limits": 3.05688,
+          "max_leg_at_limit": 92.75112,
+          "results": {
+            "100": [
+              250,
+              100,
+              "pair",
+              4.73997
+            ],
+            "150": [
+              250,
+              150,
+              "pair",
+              4.73997
+            ],
+            "200": [
+              300,
+              200,
+              "pair",
+              4.73997
+            ],
+            "350": [
+              450,
+              350,
+              "pair",
+              4.73997
+            ],
+            "500": [
+              600,
+              500,
+              "pair",
+              4.73997
+            ],
+            "1000": [
+              1100,
+              1000,
+              "pair",
+              4.73997
+            ]
+          },
+          "request_ages_ms": [
+            443,
+            null
+          ],
+          "depth_at_limit": [
+            122.0,
+            2093.09
+          ],
+          "rechecks": [
+            {
+              "due_ms": 500,
+              "received_ms": 468,
+              "depth": 122.0,
+              "cost": 91.06803
+            },
+            {
+              "due_ms": 200,
+              "received_ms": 200,
+              "depth": 2132.53,
+              "cost": 4.192
+            }
+          ],
+          "sequential": {
+            "net": 4.73997,
+            "recheck_ms": 500,
+            "hedge_ms": 700,
+            "dex_cost": 91.06803,
+            "request_ms": 368,
+            "receipt_ms": 468,
+            "pm_cost": 4.192
+          }
+        },
+        {
+          "kind": "cross_equal",
+          "q": 100,
+          "t": 1797538814600,
+          "net": 5.461,
+          "up": "eth-up-or-down-15-min-1797538500",
+          "down": "eth-updown-15m-1797538500",
+          "remaining_s": 584.8,
+          "strikes": [
+            1490.25868021769,
+            1490.258680217692
+          ],
+          "cost": [
+            40.2906,
+            54.2484
+          ],
+          "limits": [
+            0.443,
+            0.54
+          ],
+          "ages_ms": [
+            29,
+            5
+          ],
+          "net_at_limits": 0.217845,
+          "max_leg_at_limit": 54.2484,
+          "results": {
+            "100": [
+              500,
+              100,
+              "pair",
+              5.461
+            ],
+            "150": [
+              500,
+              150,
+              "pair",
+              5.461
+            ],
+            "200": [
+              550,
+              200,
+              "pair",
+              5.461
+            ],
+            "350": [
+              700,
+              350,
+              "pair",
+              5.461
+            ],
+            "500": [
+              850,
+              500,
+              "pair",
+              5.461
+            ],
+            "1000": [
+              1350,
+              1000,
+              "pair",
+              4.6122
+            ]
+          },
+          "request_ages_ms": [
+            73,
+            null
+          ],
+          "depth_at_limit": [
+            139.0,
+            221.0
+          ],
+          "rechecks": [
+            {
+              "due_ms": 600,
+              "received_ms": 599,
+              "depth": 139.0,
+              "cost": 40.2906
+            },
+            {
+              "due_ms": 200,
+              "received_ms": 149,
+              "depth": 348.93,
+              "cost": 54.2484
+            }
+          ],
+          "sequential": {
+            "net": 5.461,
+            "recheck_ms": 600,
+            "hedge_ms": 800,
+            "dex_cost": 40.2906,
+            "request_ms": 554,
+            "receipt_ms": 599,
+            "pm_cost": 54.2484
+          }
+        },
+        {
+          "kind": "cross_equal",
+          "q": 100,
+          "t": 1797538866450,
+          "net": 0.88632,
+          "up": "eth-up-or-down-5-min-1797538800",
+          "down": "eth-updown-5m-1797538800",
+          "remaining_s": 232.95,
+          "strikes": [
+            1489.3450605624,
+            1489.345060562397
+          ],
+          "cost": [
+            89.02368,
+            10.09
+          ],
+          "limits": [
+            0.889,
+            0.1
+          ],
+          "ages_ms": [
+            26,
+            9
+          ],
+          "net_at_limits": 0.516605,
+          "max_leg_at_limit": 89.393395,
+          "results": {
+            "100": [
+              250,
+              100,
+              "pair",
+              0.88632
+            ],
+            "150": [
+              250,
+              150,
+              "pair",
+              0.88632
+            ],
+            "200": [
+              300,
+              200,
+              "pair",
+              0.88632
+            ],
+            "350": [
+              450,
+              350,
+              "pair",
+              0.88632
+            ],
+            "500": [
+              600,
+              500,
+              "pair",
+              0.88632
+            ],
+            "1000": [
+              1100,
+              1000,
+              "pair",
+              0.88632
+            ]
+          },
+          "request_ages_ms": [
+            471,
+            null
+          ],
+          "depth_at_limit": [
+            290.1,
+            474.92
+          ],
+          "rechecks": [
+            {
+              "due_ms": 450,
+              "received_ms": 414,
+              "depth": 290.1,
+              "cost": 89.02368
+            },
+            {
+              "due_ms": 200,
+              "received_ms": 195,
+              "depth": 444.92,
+              "cost": 10.09
+            }
+          ],
+          "sequential": {
+            "net": 0.88632,
+            "recheck_ms": 450,
+            "hedge_ms": 650,
+            "dex_cost": 89.02368,
+            "request_ms": 350,
+            "receipt_ms": 414,
+            "pm_cost": 10.09
+          }
+        },
+        {
+          "kind": "cross_equal",
+          "q": 100,
+          "t": 1797539161450,
+          "net": 27.29735,
+          "up": "eth-updown-5m-1797539100",
+          "down": "eth-up-or-down-5-min-1797539100",
+          "remaining_s": 237.95,
+          "strikes": [
+            1492.7564152829852,
+            1492.75641528299
+          ],
+          "cost": [
+            33.2211,
+            39.48155
+          ],
+          "limits": [
+            0.33,
+            0.383
+          ],
+          "ages_ms": [
+            8,
+            26
+          ],
+          "net_at_limits": 27.297345,
+          "max_leg_at_limit": 39.481555,
+          "results": {
+            "100": [
+              100,
+              250,
+              "unknown",
+              null
+            ],
+            "150": [
+              150,
+              250,
+              "unknown",
+              null
+            ],
+            "200": [
+              200,
+              300,
+              "pair",
+              27.29735
+            ],
+            "350": [
+              350,
+              450,
+              "unknown",
+              null
+            ],
+            "500": [
+              500,
+              600,
+              "unknown",
+              null
+            ],
+            "1000": [
+              1000,
+              1100,
+              "unknown",
+              null
+            ]
+          },
+          "request_ages_ms": [
+            null,
+            204
+          ],
+          "depth_at_limit": [
+            511.68,
+            200.0
+          ],
+          "rechecks": [
+            {
+              "due_ms": 200,
+              "received_ms": 198,
+              "depth": 596.68,
+              "cost": 33.2211
+            },
+            {
+              "due_ms": 450,
+              "received_ms": 408,
+              "depth": 200.0,
+              "cost": 39.48155
+            }
+          ],
+          "sequential": {
+            "net": null,
+            "recheck_ms": 450,
+            "hedge_ms": 650,
+            "dex_cost": 39.48155,
+            "request_ms": 351,
+            "receipt_ms": 408
+          }
+        }
+      ],
+      "best_later_pair_200": {
+        "kind": "cross_equal",
+        "q": 100,
+        "t": 1797539161450,
+        "net": 27.29735,
+        "up": "eth-updown-5m-1797539100",
+        "down": "eth-up-or-down-5-min-1797539100",
+        "remaining_s": 237.95,
+        "strikes": [
+          1492.7564152829852,
+          1492.75641528299
+        ],
+        "cost": [
+          33.2211,
+          39.48155
+        ],
+        "limits": [
+          0.33,
+          0.383
+        ],
+        "ages_ms": [
+          8,
+          26
+        ],
+        "net_at_limits": 27.297345,
+        "max_leg_at_limit": 39.481555,
+        "results": {
+          "100": [
+            100,
+            250,
+            "unknown",
+            null
+          ],
+          "150": [
+            150,
+            250,
+            "unknown",
+            null
+          ],
+          "200": [
+            200,
+            300,
+            "pair",
+            27.29735
+          ],
+          "350": [
+            350,
+            450,
+            "unknown",
+            null
+          ],
+          "500": [
+            500,
+            600,
+            "unknown",
+            null
+          ],
+          "1000": [
+            1000,
+            1100,
+            "unknown",
+            null
+          ]
+        },
+        "request_ages_ms": [
+          null,
+          204
+        ],
+        "depth_at_limit": [
+          511.68,
+          200.0
+        ],
+        "rechecks": [
+          {
+            "due_ms": 200,
+            "received_ms": 198,
+            "depth": 596.68,
+            "cost": 33.2211
+          },
+          {
+            "due_ms": 450,
+            "received_ms": 408,
+            "depth": 200.0,
+            "cost": 39.48155
+          }
+        ],
+        "sequential": {
+          "net": null,
+          "recheck_ms": 450,
+          "hedge_ms": 650,
+          "dex_cost": 39.48155,
+          "request_ms": 351,
+          "receipt_ms": 408
+        },
+        "delayed_net": 27.29735
+      }
+    },
+    "cross_ordered_10": {
+      "visible": 1299,
+      "full": 1103,
+      "positive": 0,
+      "best": {
+        "net": -0.85945,
+        "t": 1797539356450,
+        "up": "eth-updown-15m-1797538500",
+        "down": "eth-up-or-down-5-min-1797539100",
+        "usd": [
+          1.23071,
+          9.62874
+        ],
+        "ages_ms": [
+          2,
+          132
+        ]
+      },
+      "first_signals": 0,
+      "delays": {},
+      "all_quotes": {}
+    },
+    "cross_ordered_50": {
+      "visible": 1299,
+      "full": 1096,
+      "positive": 0,
+      "best": {
+        "net": -4.31741,
+        "t": 1797539356450,
+        "up": "eth-updown-15m-1797538500",
+        "down": "eth-up-or-down-5-min-1797539100",
+        "usd": [
+          6.17371,
+          48.1437
+        ],
+        "ages_ms": [
+          2,
+          132
+        ]
+      },
+      "first_signals": 0,
+      "delays": {},
+      "all_quotes": {}
+    },
+    "cross_ordered_100": {
+      "visible": 1299,
+      "full": 1096,
+      "positive": 2,
+      "best": {
+        "net": 1.39532,
+        "t": 1797539367750,
+        "up": "eth-updown-15m-1797538500",
+        "down": "eth-up-or-down-5-min-1797539100",
+        "usd": [
+          2.31728,
+          96.2874
+        ],
+        "ages_ms": [
+          14,
+          71
+        ]
+      },
+      "first_signals": 1,
+      "delays": {
+        "100": {
+          "unknown": 1
+        },
+        "150": {
+          "unknown": 1
+        },
+        "200": {
+          "unknown": 1
+        },
+        "350": {
+          "unknown": 1
+        },
+        "500": {
+          "unknown": 1
+        },
+        "1000": {
+          "unknown": 1
+        }
+      },
+      "all_quotes": {
+        "100": {
+          "unknown": 2
+        },
+        "150": {
+          "unknown": 2
+        },
+        "200": {
+          "unknown": 2
+        },
+        "350": {
+          "unknown": 2
+        },
+        "500": {
+          "unknown": 2
+        },
+        "1000": {
+          "unknown": 2
+        }
+      }
+    }
+  },
+  "signals": [
+    {
+      "kind": "cross_equal",
+      "q": 50,
+      "t": 1797538866350,
+      "net": 2.91906,
+      "up": "btc-up-or-down-5-min-1797538800",
+      "down": "btc-updown-5m-1797538800",
+      "remaining_s": 233.05,
+      "strikes": [
+        45921.7569977142,
+        45921.756997714176
+      ],
+      "cost": [
+        44.98494,
+        2.096
+      ],
+      "limits": [
+        0.895,
+        0.04
+      ],
+      "ages_ms": [
+        9,
+        0
+      ],
+      "net_at_limits": 2.919062,
+      "max_leg_at_limit": 44.984938,
+      "results": {
+        "100": [
+          250,
+          100,
+          "pair",
+          2.91906
+        ],
+        "150": [
+          250,
+          150,
+          "pair",
+          2.91906
+        ],
+        "200": [
+          300,
+          200,
+          "pair",
+          2.91906
+        ],
+        "350": [
+          450,
+          350,
+          "pair",
+          2.91906
+        ],
+        "500": [
+          600,
+          500,
+          "pair",
+          2.91906
+        ],
+        "1000": [
+          1100,
+          1000,
+          "pair",
+          2.91906
+        ]
+      },
+      "request_ages_ms": [
+        443,
+        null
+      ],
+      "depth_at_limit": [
+        60.0,
+        2093.09
+      ],
+      "rechecks": [
+        {
+          "due_ms": 500,
+          "received_ms": 468,
+          "depth": 60.0,
+          "cost": 44.98494
+        },
+        {
+          "due_ms": 200,
+          "received_ms": 200,
+          "depth": 2132.53,
+          "cost": 2.096
+        }
+      ],
+      "sequential": {
+        "net": 2.91906,
+        "recheck_ms": 500,
+        "hedge_ms": 700,
+        "dex_cost": 44.98494,
+        "request_ms": 368,
+        "receipt_ms": 468,
+        "pm_cost": 2.096
+      }
+    },
+    {
+      "kind": "cross_equal",
+      "q": 100,
+      "t": 1797538866350,
+      "net": 4.73997,
+      "up": "btc-up-or-down-5-min-1797538800",
+      "down": "btc-updown-5m-1797538800",
+      "remaining_s": 233.05,
+      "strikes": [
+        45921.7569977142,
+        45921.756997714176
+      ],
+      "cost": [
+        91.06803,
+        4.192
+      ],
+      "limits": [
+        0.924,
+        0.04
+      ],
+      "ages_ms": [
+        9,
+        0
+      ],
+      "net_at_limits": 3.05688,
+      "max_leg_at_limit": 92.75112,
+      "results": {
+        "100": [
+          250,
+          100,
+          "pair",
+          4.73997
+        ],
+        "150": [
+          250,
+          150,
+          "pair",
+          4.73997
+        ],
+        "200": [
+          300,
+          200,
+          "pair",
+          4.73997
+        ],
+        "350": [
+          450,
+          350,
+          "pair",
+          4.73997
+        ],
+        "500": [
+          600,
+          500,
+          "pair",
+          4.73997
+        ],
+        "1000": [
+          1100,
+          1000,
+          "pair",
+          4.73997
+        ]
+      },
+      "request_ages_ms": [
+        443,
+        null
+      ],
+      "depth_at_limit": [
+        122.0,
+        2093.09
+      ],
+      "rechecks": [
+        {
+          "due_ms": 500,
+          "received_ms": 468,
+          "depth": 122.0,
+          "cost": 91.06803
+        },
+        {
+          "due_ms": 200,
+          "received_ms": 200,
+          "depth": 2132.53,
+          "cost": 4.192
+        }
+      ],
+      "sequential": {
+        "net": 4.73997,
+        "recheck_ms": 500,
+        "hedge_ms": 700,
+        "dex_cost": 91.06803,
+        "request_ms": 368,
+        "receipt_ms": 468,
+        "pm_cost": 4.192
+      }
+    },
+    {
+      "kind": "cross_equal",
+      "q": 10,
+      "t": 1797538810400,
+      "net": 0.12765,
+      "up": "eth-up-or-down-15-min-1797538500",
+      "down": "eth-updown-15m-1797538500",
+      "remaining_s": 589.0,
+      "strikes": [
+        1490.25868021769,
+        1490.258680217692
+      ],
+      "cost": [
+        3.94816,
+        5.92419
+      ],
+      "limits": [
+        0.383,
+        0.59
+      ],
+      "ages_ms": [
+        85,
+        5
+      ],
+      "net_at_limits": 0.127655,
+      "max_leg_at_limit": 5.92419,
+      "results": {
+        "100": [
+          500,
+          100,
+          "pair",
+          0.12765
+        ],
+        "150": [
+          500,
+          150,
+          "pair",
+          0.12765
+        ],
+        "200": [
+          550,
+          200,
+          "pair",
+          0.12765
+        ],
+        "350": [
+          700,
+          350,
+          "pair",
+          0.12765
+        ],
+        "500": [
+          850,
+          500,
+          "pair",
+          0.12765
+        ],
+        "1000": [
+          1350,
+          1000,
+          "unknown",
+          null
+        ]
+      },
+      "request_ages_ms": [
+        134,
+        null
+      ],
+      "depth_at_limit": [
+        78.0,
+        26.0
+      ],
+      "rechecks": [
+        {
+          "due_ms": 750,
+          "received_ms": 716,
+          "depth": 78.0,
+          "cost": 3.94816
+        },
+        {
+          "due_ms": 200,
+          "received_ms": 199,
+          "depth": 170.09,
+          "cost": 5.92419
+        }
+      ],
+      "sequential": {
+        "net": null,
+        "recheck_ms": 750,
+        "hedge_ms": 950,
+        "dex_cost": 3.94816,
+        "request_ms": 618,
+        "receipt_ms": 716
+      }
+    },
+    {
+      "kind": "cross_equal",
+      "q": 10,
+      "t": 1797538866450,
+      "net": 0.10934,
+      "up": "eth-up-or-down-5-min-1797538800",
+      "down": "eth-updown-5m-1797538800",
+      "remaining_s": 232.95,
+      "strikes": [
+        1489.3450605624,
+        1489.345060562397
+      ],
+      "cost": [
+        8.88166,
+        1.009
+      ],
+      "limits": [
+        0.883,
+        0.1
+      ],
+      "ages_ms": [
+        26,
+        9
+      ],
+      "net_at_limits": 0.109345,
+      "max_leg_at_limit": 8.881655,
+      "results": {
+        "100": [
+          250,
+          100,
+          "pair",
+          0.10934
+        ],
+        "150": [
+          250,
+          150,
+          "pair",
+          0.10934
+        ],
+        "200": [
+          300,
+          200,
+          "pair",
+          0.10934
+        ],
+        "350": [
+          450,
+          350,
+          "pair",
+          0.10934
+        ],
+        "500": [
+          600,
+          500,
+          "pair",
+          0.10934
+        ],
+        "1000": [
+          1100,
+          1000,
+          "pair",
+          0.10934
+        ]
+      },
+      "request_ages_ms": [
+        471,
+        null
+      ],
+      "depth_at_limit": [
+        64.1,
+        474.92
+      ],
+      "rechecks": [
+        {
+          "due_ms": 450,
+          "received_ms": 414,
+          "depth": 64.1,
+          "cost": 8.88166
+        },
+        {
+          "due_ms": 200,
+          "received_ms": 195,
+          "depth": 444.92,
+          "cost": 1.009
+        }
+      ],
+      "sequential": {
+        "net": 0.10934,
+        "recheck_ms": 450,
+        "hedge_ms": 650,
+        "dex_cost": 8.88166,
+        "request_ms": 350,
+        "receipt_ms": 414,
+        "pm_cost": 1.009
+      }
+    },
+    {
+      "kind": "cross_equal",
+      "q": 50,
+      "t": 1797538810400,
+      "net": 0.39873,
+      "up": "eth-up-or-down-15-min-1797538500",
+      "down": "eth-updown-15m-1797538500",
+      "remaining_s": 589.0,
+      "strikes": [
+        1490.25868021769,
+        1490.258680217692
+      ],
+      "cost": [
+        19.74078,
+        29.86049
+      ],
+      "limits": [
+        0.383,
+        0.6
+      ],
+      "ages_ms": [
+        85,
+        5
+      ],
+      "net_at_limits": 0.139223,
+      "max_leg_at_limit": 30.12,
+      "results": {
+        "100": [
+          500,
+          100,
+          "pair",
+          0.39873
+        ],
+        "150": [
+          500,
+          150,
+          "pair",
+          0.63827
+        ],
+        "200": [
+          550,
+          200,
+          "pair",
+          0.63827
+        ],
+        "350": [
+          700,
+          350,
+          "pair",
+          0.63827
+        ],
+        "500": [
+          850,
+          500,
+          "pair",
+          0.63827
+        ],
+        "1000": [
+          1350,
+          1000,
+          "unknown",
+          null
+        ]
+      },
+      "request_ages_ms": [
+        134,
+        null
+      ],
+      "depth_at_limit": [
+        78.0,
+        227.0
+      ],
+      "rechecks": [
+        {
+          "due_ms": 750,
+          "received_ms": 716,
+          "depth": 78.0,
+          "cost": 19.74078
+        },
+        {
+          "due_ms": 200,
+          "received_ms": 199,
+          "depth": 416.09,
+          "cost": 29.62095
+        }
+      ],
+      "sequential": {
+        "net": null,
+        "recheck_ms": 750,
+        "hedge_ms": 950,
+        "dex_cost": 19.74078,
+        "request_ms": 618,
+        "receipt_ms": 716
+      }
+    },
+    {
+      "kind": "cross_equal",
+      "q": 50,
+      "t": 1797538866450,
+      "net": 0.54672,
+      "up": "eth-up-or-down-5-min-1797538800",
+      "down": "eth-updown-5m-1797538800",
+      "remaining_s": 232.95,
+      "strikes": [
+        1489.3450605624,
+        1489.345060562397
+      ],
+      "cost": [
+        44.40828,
+        5.045
+      ],
+      "limits": [
+        0.883,
+        0.1
+      ],
+      "ages_ms": [
+        26,
+        9
+      ],
+      "net_at_limits": 0.546723,
+      "max_leg_at_limit": 44.408277,
+      "results": {
+        "100": [
+          250,
+          100,
+          "pair",
+          0.54672
+        ],
+        "150": [
+          250,
+          150,
+          "pair",
+          0.54672
+        ],
+        "200": [
+          300,
+          200,
+          "pair",
+          0.54672
+        ],
+        "350": [
+          450,
+          350,
+          "pair",
+          0.54672
+        ],
+        "500": [
+          600,
+          500,
+          "pair",
+          0.54672
+        ],
+        "1000": [
+          1100,
+          1000,
+          "pair",
+          0.54672
+        ]
+      },
+      "request_ages_ms": [
+        471,
+        null
+      ],
+      "depth_at_limit": [
+        64.1,
+        474.92
+      ],
+      "rechecks": [
+        {
+          "due_ms": 450,
+          "received_ms": 414,
+          "depth": 64.1,
+          "cost": 44.40828
+        },
+        {
+          "due_ms": 200,
+          "received_ms": 195,
+          "depth": 444.92,
+          "cost": 5.045
+        }
+      ],
+      "sequential": {
+        "net": 0.54672,
+        "recheck_ms": 450,
+        "hedge_ms": 650,
+        "dex_cost": 44.40828,
+        "request_ms": 350,
+        "receipt_ms": 414,
+        "pm_cost": 5.045
+      }
+    },
+    {
+      "kind": "cross_equal",
+      "q": 100,
+      "t": 1797538810550,
+      "net": 0.69498,
+      "up": "eth-up-or-down-15-min-1797538500",
+      "down": "eth-updown-15m-1797538500",
+      "remaining_s": 588.85,
+      "strikes": [
+        1490.25868021769,
+        1490.258680217692
+      ],
+      "cost": [
+        40.06312,
+        59.2419
+      ],
+      "limits": [
+        0.418,
+        0.59
+      ],
+      "ages_ms": [
+        57,
+        0
+      ],
+      "net_at_limits": -2.25828,
+      "max_leg_at_limit": 59.2419,
+      "results": {
+        "100": [
+          500,
+          100,
+          "pair",
+          0.69498
+        ],
+        "150": [
+          500,
+          150,
+          "pair",
+          0.69498
+        ],
+        "200": [
+          550,
+          200,
+          "pair",
+          0.69498
+        ],
+        "350": [
+          700,
+          350,
+          "pair",
+          0.69498
+        ],
+        "500": [
+          850,
+          500,
+          "pair",
+          0.69498
+        ],
+        "1000": [
+          1350,
+          1000,
+          "pair",
+          0.69498
+        ]
+      },
+      "request_ages_ms": [
+        158,
+        null
+      ],
+      "depth_at_limit": [
+        103.88,
+        119.13
+      ],
+      "rechecks": [
+        {
+          "due_ms": 700,
+          "received_ms": 686,
+          "depth": 103.88,
+          "cost": 40.06312
+        },
+        {
+          "due_ms": 200,
+          "received_ms": 164,
+          "depth": 200.09,
+          "cost": 59.2419
+        }
+      ],
+      "sequential": {
+        "net": null,
+        "recheck_ms": 700,
+        "hedge_ms": 900,
+        "dex_cost": 40.06312,
+        "request_ms": 593,
+        "receipt_ms": 686
+      }
+    },
+    {
+      "kind": "cross_equal",
+      "q": 100,
+      "t": 1797538866450,
+      "net": 0.88632,
+      "up": "eth-up-or-down-5-min-1797538800",
+      "down": "eth-updown-5m-1797538800",
+      "remaining_s": 232.95,
+      "strikes": [
+        1489.3450605624,
+        1489.345060562397
+      ],
+      "cost": [
+        89.02368,
+        10.09
+      ],
+      "limits": [
+        0.889,
+        0.1
+      ],
+      "ages_ms": [
+        26,
+        9
+      ],
+      "net_at_limits": 0.516605,
+      "max_leg_at_limit": 89.393395,
+      "results": {
+        "100": [
+          250,
+          100,
+          "pair",
+          0.88632
+        ],
+        "150": [
+          250,
+          150,
+          "pair",
+          0.88632
+        ],
+        "200": [
+          300,
+          200,
+          "pair",
+          0.88632
+        ],
+        "350": [
+          450,
+          350,
+          "pair",
+          0.88632
+        ],
+        "500": [
+          600,
+          500,
+          "pair",
+          0.88632
+        ],
+        "1000": [
+          1100,
+          1000,
+          "pair",
+          0.88632
+        ]
+      },
+      "request_ages_ms": [
+        471,
+        null
+      ],
+      "depth_at_limit": [
+        290.1,
+        474.92
+      ],
+      "rechecks": [
+        {
+          "due_ms": 450,
+          "received_ms": 414,
+          "depth": 290.1,
+          "cost": 89.02368
+        },
+        {
+          "due_ms": 200,
+          "received_ms": 195,
+          "depth": 444.92,
+          "cost": 10.09
+        }
+      ],
+      "sequential": {
+        "net": 0.88632,
+        "recheck_ms": 450,
+        "hedge_ms": 650,
+        "dex_cost": 89.02368,
+        "request_ms": 350,
+        "receipt_ms": 414,
+        "pm_cost": 10.09
+      }
+    },
+    {
+      "kind": "cross_equal",
+      "q": 10,
+      "t": 1797539161450,
+      "net": 2.72973,
+      "up": "eth-updown-5m-1797539100",
+      "down": "eth-up-or-down-5-min-1797539100",
+      "remaining_s": 237.95,
+      "strikes": [
+        1492.7564152829852,
+        1492.75641528299
+      ],
+      "cost": [
+        3.32211,
+        3.94816
+      ],
+      "limits": [
+        0.33,
+        0.383
+      ],
+      "ages_ms": [
+        8,
+        26
+      ],
+      "net_at_limits": 2.729734,
+      "max_leg_at_limit": 3.948156,
+      "results": {
+        "100": [
+          100,
+          250,
+          "unknown",
+          null
+        ],
+        "150": [
+          150,
+          250,
+          "unknown",
+          null
+        ],
+        "200": [
+          200,
+          300,
+          "pair",
+          2.72973
+        ],
+        "350": [
+          350,
+          450,
+          "unknown",
+          null
+        ],
+        "500": [
+          500,
+          600,
+          "unknown",
+          null
+        ],
+        "1000": [
+          1000,
+          1100,
+          "unknown",
+          null
+        ]
+      },
+      "request_ages_ms": [
+        null,
+        204
+      ],
+      "depth_at_limit": [
+        511.68,
+        200.0
+      ],
+      "rechecks": [
+        {
+          "due_ms": 200,
+          "received_ms": 198,
+          "depth": 596.68,
+          "cost": 3.32211
+        },
+        {
+          "due_ms": 450,
+          "received_ms": 408,
+          "depth": 200.0,
+          "cost": 3.94816
+        }
+      ],
+      "sequential": {
+        "net": null,
+        "recheck_ms": 450,
+        "hedge_ms": 650,
+        "dex_cost": 3.94816,
+        "request_ms": 351,
+        "receipt_ms": 408
+      }
+    },
+    {
+      "kind": "cross_equal",
+      "q": 50,
+      "t": 1797539161450,
+      "net": 13.64867,
+      "up": "eth-updown-5m-1797539100",
+      "down": "eth-up-or-down-5-min-1797539100",
+      "remaining_s": 237.95,
+      "strikes": [
+        1492.7564152829852,
+        1492.75641528299
+      ],
+      "cost": [
+        16.61055,
+        19.74078
+      ],
+      "limits": [
+        0.33,
+        0.383
+      ],
+      "ages_ms": [
+        8,
+        26
+      ],
+      "net_at_limits": 13.648673,
+      "max_leg_at_limit": 19.740778,
+      "results": {
+        "100": [
+          100,
+          250,
+          "unknown",
+          null
+        ],
+        "150": [
+          150,
+          250,
+          "unknown",
+          null
+        ],
+        "200": [
+          200,
+          300,
+          "pair",
+          13.64867
+        ],
+        "350": [
+          350,
+          450,
+          "unknown",
+          null
+        ],
+        "500": [
+          500,
+          600,
+          "unknown",
+          null
+        ],
+        "1000": [
+          1000,
+          1100,
+          "unknown",
+          null
+        ]
+      },
+      "request_ages_ms": [
+        null,
+        204
+      ],
+      "depth_at_limit": [
+        511.68,
+        200.0
+      ],
+      "rechecks": [
+        {
+          "due_ms": 200,
+          "received_ms": 198,
+          "depth": 596.68,
+          "cost": 16.61055
+        },
+        {
+          "due_ms": 450,
+          "received_ms": 408,
+          "depth": 200.0,
+          "cost": 19.74078
+        }
+      ],
+      "sequential": {
+        "net": null,
+        "recheck_ms": 450,
+        "hedge_ms": 650,
+        "dex_cost": 19.74078,
+        "request_ms": 351,
+        "receipt_ms": 408
+      }
+    },
+    {
+      "kind": "cross_equal",
+      "q": 100,
+      "t": 1797539161450,
+      "net": 27.29735,
+      "up": "eth-updown-5m-1797539100",
+      "down": "eth-up-or-down-5-min-1797539100",
+      "remaining_s": 237.95,
+      "strikes": [
+        1492.7564152829852,
+        1492.75641528299
+      ],
+      "cost": [
+        33.2211,
+        39.48155
+      ],
+      "limits": [
+        0.33,
+        0.383
+      ],
+      "ages_ms": [
+        8,
+        26
+      ],
+      "net_at_limits": 27.297345,
+      "max_leg_at_limit": 39.481555,
+      "results": {
+        "100": [
+          100,
+          250,
+          "unknown",
+          null
+        ],
+        "150": [
+          150,
+          250,
+          "unknown",
+          null
+        ],
+        "200": [
+          200,
+          300,
+          "pair",
+          27.29735
+        ],
+        "350": [
+          350,
+          450,
+          "unknown",
+          null
+        ],
+        "500": [
+          500,
+          600,
+          "unknown",
+          null
+        ],
+        "1000": [
+          1000,
+          1100,
+          "unknown",
+          null
+        ]
+      },
+      "request_ages_ms": [
+        null,
+        204
+      ],
+      "depth_at_limit": [
+        511.68,
+        200.0
+      ],
+      "rechecks": [
+        {
+          "due_ms": 200,
+          "received_ms": 198,
+          "depth": 596.68,
+          "cost": 33.2211
+        },
+        {
+          "due_ms": 450,
+          "received_ms": 408,
+          "depth": 200.0,
+          "cost": 39.48155
+        }
+      ],
+      "sequential": {
+        "net": null,
+        "recheck_ms": 450,
+        "hedge_ms": 650,
+        "dex_cost": 39.48155,
+        "request_ms": 351,
+        "receipt_ms": 408
+      }
+    },
+    {
+      "kind": "cross_ordered",
+      "q": 100,
+      "t": 1797539367700,
+      "net": 1.35999,
+      "up": "eth-updown-15m-1797538500",
+      "down": "eth-up-or-down-5-min-1797539100",
+      "remaining_s": 31.7,
+      "strikes": [
+        1490.258680217692,
+        1492.75641528299
+      ],
+      "cost": [
+        2.35261,
+        96.2874
+      ],
+      "limits": [
+        0.04,
+        0.961
+      ],
+      "ages_ms": [
+        1,
+        21
+      ],
+      "net_at_limits": -0.325795,
+      "max_leg_at_limit": 96.287395,
+      "results": {
+        "100": [
+          100,
+          250,
+          "unknown",
+          null
+        ],
+        "150": [
+          150,
+          250,
+          "unknown",
+          null
+        ],
+        "200": [
+          200,
+          300,
+          "unknown",
+          null
+        ],
+        "350": [
+          350,
+          450,
+          "unknown",
+          null
+        ],
+        "500": [
+          500,
+          600,
+          "unknown",
+          null
+        ],
+        "1000": [
+          1000,
+          1100,
+          "unknown",
+          null
+        ]
+      },
+      "request_ages_ms": [
+        null,
+        118
+      ],
+      "depth_at_limit": [
+        103.0,
+        100.0
+      ],
+      "rechecks": [
+        null,
+        null
+      ],
+      "sequential": {
+        "net": null,
+        "recheck_ms": 300,
+        "hedge_ms": 500
+      }
+    },
+    {
+      "kind": "cross_equal",
+      "q": 10,
+      "t": 1797539474050,
+      "net": 0.01641,
+      "up": "btc-updown-15m-1797539400",
+      "down": "btc-up-or-down-15-min-1797539400",
+      "remaining_s": 825.35,
+      "strikes": [
+        46045.37204811983,
+        46045.3720481198
+      ],
+      "cost": [
+        3.7152,
+        6.26839
+      ],
+      "limits": [
+        0.36,
+        0.63
+      ],
+      "ages_ms": [
+        0,
+        120
+      ],
+      "net_at_limits": -0.13175,
+      "max_leg_at_limit": 6.41655,
+      "results": {
+        "100": [
+          100,
+          500,
+          "unknown",
+          null
+        ],
+        "150": [
+          150,
+          500,
+          "unknown",
+          null
+        ],
+        "200": [
+          200,
+          550,
+          "unknown",
+          null
+        ],
+        "350": [
+          350,
+          700,
+          "unknown",
+          null
+        ],
+        "500": [
+          500,
+          850,
+          "unknown",
+          null
+        ],
+        "1000": [
+          1000,
+          1350,
+          "unknown",
+          null
+        ]
+      },
+      "request_ages_ms": [
+        null,
+        214
+      ],
+      "depth_at_limit": [
+        939.0,
+        10.0
+      ],
+      "rechecks": [
+        null,
+        null
+      ],
+      "sequential": {
+        "net": null,
+        "recheck_ms": 550,
+        "hedge_ms": 750
+      }
+    },
+    {
+      "kind": "cross_equal",
+      "q": 10,
+      "t": 1797539514300,
+      "net": 0.13384,
+      "up": "btc-up-or-down-15-min-1797539400",
+      "down": "btc-updown-15m-1797539400",
+      "remaining_s": 785.1,
+      "strikes": [
+        46045.3720481198,
+        46045.37204811983
+      ],
+      "cost": [
+        4.34196,
+        5.5242
+      ],
+      "limits": [
+        0.422,
+        0.54
+      ],
+      "ages_ms": [
+        9,
+        2
+      ],
+      "net_at_limits": 0.133842,
+      "max_leg_at_limit": 5.5242,
+      "results": {
+        "100": [
+          500,
+          100,
+          "unknown",
+          null
+        ],
+        "150": [
+          500,
+          150,
+          "unknown",
+          null
+        ],
+        "200": [
+          550,
+          200,
+          "unknown",
+          null
+        ],
+        "350": [
+          700,
+          350,
+          "unknown",
+          null
+        ],
+        "500": [
+          850,
+          500,
+          "unknown",
+          null
+        ],
+        "1000": [
+          1350,
+          1000,
+          "unknown",
+          null
+        ]
+      },
+      "request_ages_ms": [
+        107,
+        null
+      ],
+      "depth_at_limit": [
+        47.0,
+        2369.0
+      ],
+      "rechecks": [
+        null,
+        null
+      ],
+      "sequential": {
+        "net": null,
+        "recheck_ms": 550,
+        "hedge_ms": 750
+      }
+    },
+    {
+      "kind": "cross_equal",
+      "q": 50,
+      "t": 1797539514300,
+      "net": 0.60875,
+      "up": "btc-up-or-down-15-min-1797539400",
+      "down": "btc-updown-15m-1797539400",
+      "remaining_s": 785.1,
+      "strikes": [
+        46045.3720481198,
+        46045.37204811983
+      ],
+      "cost": [
+        21.77025,
+        27.621
+      ],
+      "limits": [
+        0.442,
+        0.54
+      ],
+      "ages_ms": [
+        9,
+        2
+      ],
+      "net_at_limits": -0.33759,
+      "max_leg_at_limit": 27.621,
+      "results": {
+        "100": [
+          500,
+          100,
+          "unknown",
+          null
+        ],
+        "150": [
+          500,
+          150,
+          "unknown",
+          null
+        ],
+        "200": [
+          550,
+          200,
+          "unknown",
+          null
+        ],
+        "350": [
+          700,
+          350,
+          "unknown",
+          null
+        ],
+        "500": [
+          850,
+          500,
+          "unknown",
+          null
+        ],
+        "1000": [
+          1350,
+          1000,
+          "unknown",
+          null
+        ]
+      },
+      "request_ages_ms": [
+        107,
+        null
+      ],
+      "depth_at_limit": [
+        114.0,
+        2369.0
+      ],
+      "rechecks": [
+        null,
+        null
+      ],
+      "sequential": {
+        "net": null,
+        "recheck_ms": 550,
+        "hedge_ms": 750
+      }
+    },
+    {
+      "kind": "cross_equal",
+      "q": 100,
+      "t": 1797539514300,
+      "net": 0.27071,
+      "up": "btc-up-or-down-15-min-1797539400",
+      "down": "btc-updown-15m-1797539400",
+      "remaining_s": 785.1,
+      "strikes": [
+        46045.3720481198,
+        46045.37204811983
+      ],
+      "cost": [
+        44.48729,
+        55.242
+      ],
+      "limits": [
+        0.442,
+        0.54
+      ],
+      "ages_ms": [
+        9,
+        2
+      ],
+      "net_at_limits": -0.67518,
+      "max_leg_at_limit": 55.242,
+      "results": {
+        "100": [
+          500,
+          100,
+          "unknown",
+          null
+        ],
+        "150": [
+          500,
+          150,
+          "unknown",
+          null
+        ],
+        "200": [
+          550,
+          200,
+          "unknown",
+          null
+        ],
+        "350": [
+          700,
+          350,
+          "unknown",
+          null
+        ],
+        "500": [
+          850,
+          500,
+          "unknown",
+          null
+        ],
+        "1000": [
+          1350,
+          1000,
+          "unknown",
+          null
+        ]
+      },
+      "request_ages_ms": [
+        107,
+        null
+      ],
+      "depth_at_limit": [
+        114.0,
+        2369.0
+      ],
+      "rechecks": [
+        null,
+        null
+      ],
+      "sequential": {
+        "net": null,
+        "recheck_ms": 550,
+        "hedge_ms": 750
+      }
+    }
+  ]
+}

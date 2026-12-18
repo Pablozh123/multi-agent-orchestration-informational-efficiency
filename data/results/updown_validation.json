@@ -1,0 +1,1808 @@
+{
+  "scope": "BTC ETH 2026-12-17 UTC, separate capture, first eligible same-strike pair per direction and market. Independent 50 share scenarios. Unknown is not proof of a missed fill.",
+  "clock": {
+    "start_ms": 1797539981810,
+    "probes": {
+      "polymarket": {
+        "errors": 0,
+        "first_ms": 538.765,
+        "warm_ms": [
+          55.18,
+          43.371,
+          44.229,
+          44.918,
+          44.168,
+          47.494,
+          45.622,
+          43.873,
+          47.195,
+          52.383,
+          51.665,
+          51.217,
+          55.239,
+          50.531,
+          43.946,
+          53.598,
+          71.265,
+          45.151,
+          50.799,
+          51.819,
+          39.281,
+          45.594,
+          41.759,
+          45.689,
+          56.078,
+          53.468,
+          43.293,
+          51.299,
+          47.124,
+          47.04
+        ],
+        "offsets_ms": [
+          771.928,
+          372.196,
+          977.873,
+          582.827,
+          188.073,
+          791.948,
+          394.864,
+          999.66,
+          603.902,
+          203.589,
+          801.249,
+          399.54,
+          996.134,
+          593.123,
+          195.26,
+          796.203,
+          383.537,
+          975.01,
+          576.487,
+          174.938,
+          779.271,
+          386.397,
+          992.128,
+          597.926,
+          196.539,
+          791.525,
+          392.599,
+          994.84,
+          595.151,
+          197.739
+        ],
+        "median_ms": 47.16,
+        "p95_ms": 55.7,
+        "offset_median_ms": 594.137
+      },
+      "binance": {
+        "errors": 0,
+        "first_ms": 717.198,
+        "warm_ms": [
+          229.256,
+          227.901,
+          228.07,
+          229.553,
+          227.65,
+          228.288,
+          230.133,
+          229.28,
+          242.956,
+          228.842,
+          228.246,
+          231.932,
+          228.254,
+          228.882,
+          229.233,
+          228.963,
+          230.032,
+          229.139,
+          227.637,
+          230.181,
+          227.52,
+          227.896,
+          228.698,
+          230.716,
+          227.883,
+          228.494,
+          228.708,
+          229.427,
+          227.81,
+          227.574
+        ],
+        "offsets_ms": [
+          653.996,
+          653.305,
+          654.119,
+          654.014,
+          652.972,
+          653.78,
+          654.32,
+          654.424,
+          646.005,
+          654.603,
+          653.612,
+          655.007,
+          654.476,
+          654.504,
+          654.123,
+          654.465,
+          654.839,
+          653.926,
+          654.987,
+          653.877,
+          653.77,
+          654.483,
+          653.865,
+          655.584,
+          654.04,
+          654.331,
+          654.449,
+          655.164,
+          654.01,
+          655.083
+        ],
+        "median_ms": 228.775,
+        "p95_ms": 231.385,
+        "offset_median_ms": 654.222
+      },
+      "coinbase": {
+        "errors": 0,
+        "first_ms": 572.134,
+        "warm_ms": [
+          116.584,
+          110.13,
+          112.778,
+          116.317,
+          114.094,
+          116.262,
+          113.402,
+          119.194,
+          121.205,
+          115.829,
+          116.114,
+          120.657,
+          110.421,
+          116.243,
+          145.807,
+          116.926,
+          123.896,
+          109.7,
+          117.634,
+          108.125,
+          117.758,
+          117.351,
+          113.326,
+          114.945,
+          114.012,
+          116.465,
+          126.297,
+          115.218,
+          117.203,
+          113.931
+        ],
+        "offsets_ms": [
+          653.099,
+          654.553,
+          652.021,
+          651.182,
+          651.732,
+          653.122,
+          651.847,
+          653.967,
+          654.201,
+          653.313,
+          652.932,
+          650.046,
+          656.111,
+          653.378,
+          668.819,
+          652.852,
+          651.202,
+          655.942,
+          653.935,
+          655.624,
+          653.574,
+          653.662,
+          656.966,
+          652.375,
+          652.547,
+          653.882,
+          652.927,
+          657.903,
+          652.476,
+          651.778
+        ],
+        "median_ms": 116.252,
+        "p95_ms": 125.217,
+        "offset_median_ms": 653.217
+      },
+      "deribit": {
+        "errors": 0,
+        "first_ms": 525.569,
+        "warm_ms": [
+          32.686,
+          31.678,
+          30.207,
+          30.604,
+          33.219,
+          33.008,
+          28.466,
+          30.829,
+          33.543,
+          32.092,
+          28.041,
+          29.234,
+          29.786,
+          32.292,
+          32.37,
+          30.268,
+          29.346,
+          30.29,
+          29.463,
+          29.481,
+          28.749,
+          30.336,
+          29.558,
+          30.937,
+          29.395,
+          31.543,
+          29.677,
+          31.307,
+          29.972,
+          28.868
+        ],
+        "offsets_ms": [
+          657.156,
+          656.697,
+          656.351,
+          656.504,
+          656.979,
+          657.703,
+          655.734,
+          655.678,
+          657.988,
+          657.055,
+          655.611,
+          655.749,
+          656.001,
+          656.744,
+          656.939,
+          657.14,
+          655.704,
+          656.696,
+          656.347,
+          655.687,
+          656.102,
+          657.132,
+          655.893,
+          657.146,
+          656.747,
+          656.802,
+          655.894,
+          656.278,
+          656.38,
+          655.691
+        ],
+        "median_ms": 30.279,
+        "p95_ms": 33.124,
+        "offset_median_ms": 656.442
+      }
+    }
+  },
+  "inputs": {
+    "data\\live\\updown_validation\\data\\results\\updown_clock.json": "dc921c7e2d3b8bd3495cc6e95b5e87d8fab4a8739bf7fe8d6b6c0bc4140a98ba",
+    "data\\live\\updown_validation\\data\\results\\updown_impulse.json": "ec6b81e442c1b0da1a21b29bf73adc63c947769d7711caaa903b7648de822a26",
+    "data\\live\\updown_validation\\data\\results\\updown_pairs.json": "c9a2efb02603b2ca9daa633787f4b4fd507e55c5932d76544dc60a67667ef41a",
+    "data\\live\\updown_validation\\data\\results\\updown_pairs_655.json": "c709382b4b418cafa79fdb12da70459b43c534901a4c1fabd92136eb01da1a04",
+    "data\\live\\updown_validation\\data\\results\\updown_settlement.json": "de2008b4e09f73b7252a3877b05aca259b2a5b5c105b76641347558def5ffcb8",
+    "data\\live\\updown_validation\\data\\results\\updown_summary.json": "3e233d0e93f05c9b3d9f461340050c7976eee3a925750be0074b5417d84528ac",
+    "data\\live\\updown_validation\\data\\live\\updown_limitless\\btc-up-or-down-15-min-1797539400.audit.json": "5a7bb1b52af07b54304cdfa3af43e9fc1f3be9dddbcf02f7d7821471a4e6ea18",
+    "data\\live\\updown_validation\\data\\live\\updown_limitless\\btc-up-or-down-5-min-1797539700.audit.json": "43d32e72d25d0d75dca53ffce59406de87432d12e646a2398b1ef0ba41a821f6",
+    "data\\live\\updown_validation\\data\\live\\updown_limitless\\btc-up-or-down-5-min-1797540000.audit.json": "4620bd5a19d15c240efed8f5ffb8a701d29254e8aaafe133a7858ccaa48a8b11",
+    "data\\live\\updown_validation\\data\\live\\updown_limitless\\eth-up-or-down-15-min-1797539400.audit.json": "ea922ea5841888304f4bf48a9c218715070a1789435458fb8c6b249bdc02adc3",
+    "data\\live\\updown_validation\\data\\live\\updown_limitless\\eth-up-or-down-5-min-1797539700.audit.json": "c3f04b03742467145181bb96b15ddc94a19f0f33b37ca63029f6d5510ac71636",
+    "data\\live\\updown_validation\\data\\live\\updown_limitless\\eth-up-or-down-5-min-1797540000.audit.json": "2127407d5531527275c523c1a68820092e98e20604cddb248e4745807bfe6f8a",
+    "data\\live\\updown_validation\\data\\live\\updown_limitless\\validation.json": "947924f3f0d9755a6319c48b3a97abbdbb614c13990a25ac3b6444cd4c9db96c"
+  },
+  "feed": {
+    "pm_rows": 1184968,
+    "cex_rows": 10249,
+    "pm_errors": 4,
+    "cex_errors": 0,
+    "markets": 6
+  },
+  "rest": {
+    "rest_rows": 3987,
+    "rest_rejected": 2861,
+    "rest_rejected_pct": 41.779,
+    "rest_rtt_ms_median": 93,
+    "rest_rtt_ms_p95": 110.0
+  },
+  "scenarios": {
+    "600": {
+      "first_signals": [
+        {
+          "kind": "cross_equal",
+          "q": 50,
+          "t": 1797539852050,
+          "net": 3.34165,
+          "up": "btc-updown-5m-1797539700",
+          "down": "btc-up-or-down-5-min-1797539700",
+          "remaining_s": 147.35,
+          "strikes": [
+            46065.69687584325,
+            46065.6968758432
+          ],
+          "cost": [
+            7.81875,
+            38.8396
+          ],
+          "limits": [
+            0.15,
+            0.771
+          ],
+          "ages_ms": [
+            0,
+            52
+          ],
+          "net_at_limits": 3.189852,
+          "max_leg_at_limit": 38.991398,
+          "results": {
+            "100": [
+              100,
+              250,
+              "unknown",
+              null
+            ],
+            "150": [
+              150,
+              250,
+              "unknown",
+              null
+            ],
+            "200": [
+              200,
+              300,
+              "unknown",
+              null
+            ],
+            "350": [
+              350,
+              450,
+              "unknown",
+              null
+            ],
+            "500": [
+              500,
+              600,
+              "unknown",
+              null
+            ],
+            "1000": [
+              1000,
+              1100,
+              "unknown",
+              null
+            ]
+          },
+          "request_ages_ms": [
+            null,
+            154
+          ],
+          "depth_at_limit": [
+            1076.03,
+            130.0
+          ],
+          "rechecks": [
+            {
+              "due_ms": 200,
+              "received_ms": 200,
+              "depth": 2236.95,
+              "cost": 7.81875
+            },
+            null
+          ],
+          "sequential": {
+            "net": null,
+            "recheck_ms": 300,
+            "hedge_ms": 500
+          }
+        },
+        {
+          "kind": "cross_equal",
+          "q": 50,
+          "t": 1797539875000,
+          "net": 1.16684,
+          "up": "btc-updown-15m-1797539400",
+          "down": "btc-up-or-down-15-min-1797539400",
+          "remaining_s": 424.4,
+          "strikes": [
+            46045.37204811983,
+            46045.3720481198
+          ],
+          "cost": [
+            20.6,
+            28.23316
+          ],
+          "limits": [
+            0.4,
+            0.559
+          ],
+          "ages_ms": [
+            3,
+            58
+          ],
+          "net_at_limits": 0.833703,
+          "max_leg_at_limit": 28.566298,
+          "results": {
+            "100": [
+              100,
+              500,
+              "unknown",
+              null
+            ],
+            "150": [
+              150,
+              500,
+              "unknown",
+              null
+            ],
+            "200": [
+              200,
+              550,
+              "unknown",
+              null
+            ],
+            "350": [
+              350,
+              700,
+              "unknown",
+              null
+            ],
+            "500": [
+              500,
+              850,
+              "unknown",
+              null
+            ],
+            "1000": [
+              1000,
+              1350,
+              "unknown",
+              null
+            ]
+          },
+          "request_ages_ms": [
+            null,
+            103
+          ],
+          "depth_at_limit": [
+            1628.98,
+            148.0
+          ],
+          "rechecks": [
+            {
+              "due_ms": 200,
+              "received_ms": 191,
+              "depth": 308.96,
+              "cost": 20.6
+            },
+            null
+          ],
+          "sequential": {
+            "net": null,
+            "recheck_ms": 550,
+            "hedge_ms": 750
+          }
+        },
+        {
+          "kind": "cross_equal",
+          "q": 50,
+          "t": 1797539833350,
+          "net": 5.74432,
+          "up": "eth-up-or-down-5-min-1797539700",
+          "down": "eth-updown-5m-1797539700",
+          "remaining_s": 166.05,
+          "strikes": [
+            1489.26875614922,
+            1489.268756149223
+          ],
+          "cost": [
+            35.18188,
+            9.0738
+          ],
+          "limits": [
+            0.693,
+            0.18
+          ],
+          "ages_ms": [
+            222,
+            0
+          ],
+          "net_at_limits": 5.744323,
+          "max_leg_at_limit": 35.181877,
+          "results": {
+            "100": [
+              250,
+              100,
+              "pair",
+              6.59991
+            ],
+            "150": [
+              250,
+              150,
+              "pair",
+              6.75092
+            ],
+            "200": [
+              300,
+              200,
+              "unknown",
+              null
+            ],
+            "350": [
+              450,
+              350,
+              "unknown",
+              null
+            ],
+            "500": [
+              600,
+              500,
+              "unknown",
+              null
+            ],
+            "1000": [
+              1100,
+              1000,
+              "unknown",
+              null
+            ]
+          },
+          "request_ages_ms": [
+            322,
+            null
+          ],
+          "depth_at_limit": [
+            62.0,
+            301.63
+          ],
+          "rechecks": [
+            {
+              "due_ms": 500,
+              "received_ms": 495,
+              "depth": 62.0,
+              "cost": 35.18188
+            },
+            null
+          ],
+          "sequential": {
+            "net": null,
+            "recheck_ms": 500,
+            "hedge_ms": 700,
+            "dex_cost": 35.18188,
+            "request_ms": 431,
+            "receipt_ms": 495
+          }
+        },
+        {
+          "kind": "cross_equal",
+          "q": 50,
+          "t": 1797540043800,
+          "net": 0.86065,
+          "up": "btc-up-or-down-15-min-1797539400",
+          "down": "btc-updown-15m-1797539400",
+          "remaining_s": 255.6,
+          "strikes": [
+            46045.3720481198,
+            46045.37204811983
+          ],
+          "cost": [
+            41.3206,
+            7.81875
+          ],
+          "limits": [
+            0.819,
+            0.15
+          ],
+          "ages_ms": [
+            45,
+            0
+          ],
+          "net_at_limits": 0.860653,
+          "max_leg_at_limit": 41.320597,
+          "results": {
+            "100": [
+              500,
+              100,
+              "unknown",
+              null
+            ],
+            "150": [
+              500,
+              150,
+              "unknown",
+              null
+            ],
+            "200": [
+              550,
+              200,
+              "unknown",
+              null
+            ],
+            "350": [
+              700,
+              350,
+              "unknown",
+              null
+            ],
+            "500": [
+              850,
+              500,
+              "unknown",
+              null
+            ],
+            "1000": [
+              1350,
+              1000,
+              "unknown",
+              null
+            ]
+          },
+          "request_ages_ms": [
+            92,
+            null
+          ],
+          "depth_at_limit": [
+            100.0,
+            1250.29
+          ],
+          "rechecks": [
+            null,
+            null
+          ],
+          "sequential": {
+            "net": null,
+            "recheck_ms": 550,
+            "hedge_ms": 750
+          }
+        },
+        {
+          "kind": "cross_equal",
+          "q": 50,
+          "t": 1797540173550,
+          "net": 2.00195,
+          "up": "eth-updown-5m-1797540000",
+          "down": "eth-up-or-down-5-min-1797540000",
+          "remaining_s": 125.85,
+          "strikes": [
+            1491.2747068289173,
+            1491.27470682892
+          ],
+          "cost": [
+            10.08,
+            37.91805
+          ],
+          "limits": [
+            0.2,
+            0.782
+          ],
+          "ages_ms": [
+            3,
+            49
+          ],
+          "net_at_limits": 0.39381,
+          "max_leg_at_limit": 39.52619,
+          "results": {
+            "100": [
+              100,
+              250,
+              "unknown",
+              null
+            ],
+            "150": [
+              150,
+              250,
+              "unknown",
+              null
+            ],
+            "200": [
+              200,
+              300,
+              "unknown",
+              null
+            ],
+            "350": [
+              350,
+              450,
+              "unknown",
+              null
+            ],
+            "500": [
+              500,
+              600,
+              "unknown",
+              null
+            ],
+            "1000": [
+              1000,
+              1100,
+              "unknown",
+              null
+            ]
+          },
+          "request_ages_ms": [
+            null,
+            150
+          ],
+          "depth_at_limit": [
+            443.02,
+            86.0
+          ],
+          "rechecks": [
+            null,
+            null
+          ],
+          "sequential": {
+            "net": null,
+            "recheck_ms": 300,
+            "hedge_ms": 500
+          }
+        },
+        {
+          "kind": "cross_equal",
+          "q": 50,
+          "t": 1797540069750,
+          "net": 2.86095,
+          "up": "eth-updown-15m-1797539400",
+          "down": "eth-up-or-down-15-min-1797539400",
+          "remaining_s": 229.65,
+          "strikes": [
+            1489.5901462931154,
+            1489.59014629312
+          ],
+          "cost": [
+            34.1088,
+            13.03025
+          ],
+          "limits": [
+            0.68,
+            0.302
+          ],
+          "ages_ms": [
+            6,
+            110
+          ],
+          "net_at_limits": 0.26421,
+          "max_leg_at_limit": 34.1088,
+          "results": {
+            "100": [
+              100,
+              500,
+              "pair",
+              3.85755
+            ],
+            "150": [
+              150,
+              500,
+              "pair",
+              3.85755
+            ],
+            "200": [
+              200,
+              550,
+              "unknown",
+              null
+            ],
+            "350": [
+              350,
+              700,
+              "unknown",
+              null
+            ],
+            "500": [
+              500,
+              850,
+              "unknown",
+              null
+            ],
+            "1000": [
+              1000,
+              1350,
+              "unknown",
+              null
+            ]
+          },
+          "request_ages_ms": [
+            null,
+            173
+          ],
+          "depth_at_limit": [
+            748.11,
+            136.0
+          ],
+          "rechecks": [
+            null,
+            {
+              "due_ms": 700,
+              "received_ms": 678,
+              "depth": 136.0,
+              "cost": 13.03025
+            }
+          ],
+          "sequential": {
+            "net": null,
+            "recheck_ms": 700,
+            "hedge_ms": 900,
+            "dex_cost": 13.03025,
+            "request_ms": 578,
+            "receipt_ms": 678
+          }
+        },
+        {
+          "kind": "cross_equal",
+          "q": 50,
+          "t": 1797540031800,
+          "net": 1.44567,
+          "up": "eth-up-or-down-15-min-1797539400",
+          "down": "eth-updown-15m-1797539400",
+          "remaining_s": 267.6,
+          "strikes": [
+            1489.59014629312,
+            1489.5901462931154
+          ],
+          "cost": [
+            41.99778,
+            6.55655
+          ],
+          "limits": [
+            0.833,
+            0.13
+          ],
+          "ages_ms": [
+            180,
+            0
+          ],
+          "net_at_limits": 1.445672,
+          "max_leg_at_limit": 41.997778,
+          "results": {
+            "100": [
+              500,
+              100,
+              "unknown",
+              null
+            ],
+            "150": [
+              500,
+              150,
+              "unknown",
+              null
+            ],
+            "200": [
+              550,
+              200,
+              "unknown",
+              null
+            ],
+            "350": [
+              700,
+              350,
+              "unknown",
+              null
+            ],
+            "500": [
+              850,
+              500,
+              "unknown",
+              null
+            ],
+            "1000": [
+              1350,
+              1000,
+              "unknown",
+              null
+            ]
+          },
+          "request_ages_ms": [
+            273,
+            null
+          ],
+          "depth_at_limit": [
+            90.0,
+            111.0
+          ],
+          "rechecks": [
+            {
+              "due_ms": 850,
+              "received_ms": 825,
+              "depth": 90.0,
+              "cost": 41.99778
+            },
+            null
+          ],
+          "sequential": {
+            "net": null,
+            "recheck_ms": 850,
+            "hedge_ms": 1050,
+            "dex_cost": 41.99778,
+            "request_ms": 730,
+            "receipt_ms": 825
+          }
+        }
+      ],
+      "results": {
+        "100": {
+          "signals": 7,
+          "paired": 2,
+          "single": 0,
+          "unknown": 5,
+          "miss": 0,
+          "paired_net": 10.45746,
+          "observed_with_single": 10.45746,
+          "unconfirmed_worst": -179.944801,
+          "stress_half_cent": 9.45746,
+          "max_exposure": 41.997778,
+          "negative_at_limits": 0
+        },
+        "150": {
+          "signals": 7,
+          "paired": 2,
+          "single": 0,
+          "unknown": 5,
+          "miss": 0,
+          "paired_net": 10.60847,
+          "observed_with_single": 10.60847,
+          "unconfirmed_worst": -179.793791,
+          "stress_half_cent": 9.60847,
+          "max_exposure": 41.997778,
+          "negative_at_limits": 0
+        },
+        "200": {
+          "signals": 7,
+          "paired": 0,
+          "single": 0,
+          "unknown": 7,
+          "miss": 0,
+          "paired_net": 0,
+          "observed_with_single": 0,
+          "unconfirmed_worst": -259.692938,
+          "stress_half_cent": 0.0,
+          "max_exposure": 41.997778,
+          "negative_at_limits": 0,
+          "sequential_observed": 0,
+          "sequential_net": 0,
+          "unhedged_count": 3,
+          "unhedged_cost": 90.20991,
+          "sequential_stress": -90.20991
+        },
+        "350": {
+          "signals": 7,
+          "paired": 0,
+          "single": 0,
+          "unknown": 7,
+          "miss": 0,
+          "paired_net": 0,
+          "observed_with_single": 0,
+          "unconfirmed_worst": -259.692938,
+          "stress_half_cent": 0.0,
+          "max_exposure": 41.997778,
+          "negative_at_limits": 0
+        },
+        "500": {
+          "signals": 7,
+          "paired": 0,
+          "single": 0,
+          "unknown": 7,
+          "miss": 0,
+          "paired_net": 0,
+          "observed_with_single": 0,
+          "unconfirmed_worst": -259.692938,
+          "stress_half_cent": 0.0,
+          "max_exposure": 41.997778,
+          "negative_at_limits": 0
+        },
+        "1000": {
+          "signals": 7,
+          "paired": 0,
+          "single": 0,
+          "unknown": 7,
+          "miss": 0,
+          "paired_net": 0,
+          "observed_with_single": 0,
+          "unconfirmed_worst": -259.692938,
+          "stress_half_cent": 0.0,
+          "max_exposure": 41.997778,
+          "negative_at_limits": 0
+        }
+      },
+      "single_venue_200": {
+        "same_outcome": 0,
+        "not_verified": 0,
+        "verified": {},
+        "public_trades": 0,
+        "only_pm": 0.0,
+        "only_limitless": 0.0
+      }
+    },
+    "655": {
+      "first_signals": [
+        {
+          "kind": "cross_equal",
+          "q": 50,
+          "t": 1797539851300,
+          "net": 2.8244,
+          "up": "btc-updown-5m-1797539700",
+          "down": "btc-up-or-down-5-min-1797539700",
+          "remaining_s": 148.045,
+          "strikes": [
+            46065.69687584325,
+            46065.6968758432
+          ],
+          "cost": [
+            8.336,
+            38.8396
+          ],
+          "limits": [
+            0.16,
+            0.771
+          ],
+          "ages_ms": [
+            6,
+            59
+          ],
+          "net_at_limits": 2.672602,
+          "max_leg_at_limit": 38.991398,
+          "results": {
+            "100": [
+              100,
+              250,
+              "unknown",
+              null
+            ],
+            "150": [
+              150,
+              250,
+              "unknown",
+              null
+            ],
+            "200": [
+              200,
+              300,
+              "unknown",
+              null
+            ],
+            "350": [
+              350,
+              450,
+              "unknown",
+              null
+            ],
+            "500": [
+              500,
+              600,
+              "unknown",
+              null
+            ],
+            "1000": [
+              1000,
+              1100,
+              "unknown",
+              null
+            ]
+          },
+          "request_ages_ms": [
+            null,
+            157
+          ],
+          "depth_at_limit": [
+            3140.64,
+            130.0
+          ],
+          "rechecks": [
+            {
+              "due_ms": 200,
+              "received_ms": 199,
+              "depth": 2305.66,
+              "cost": 8.336
+            },
+            null
+          ],
+          "sequential": {
+            "net": null,
+            "recheck_ms": 300,
+            "hedge_ms": 500
+          }
+        },
+        {
+          "kind": "cross_equal",
+          "q": 50,
+          "t": 1797539874700,
+          "net": 1.16684,
+          "up": "btc-updown-15m-1797539400",
+          "down": "btc-up-or-down-15-min-1797539400",
+          "remaining_s": 424.645,
+          "strikes": [
+            46045.37204811983,
+            46045.3720481198
+          ],
+          "cost": [
+            20.6,
+            28.23316
+          ],
+          "limits": [
+            0.4,
+            0.559
+          ],
+          "ages_ms": [
+            0,
+            7
+          ],
+          "net_at_limits": 0.833703,
+          "max_leg_at_limit": 28.566298,
+          "results": {
+            "100": [
+              100,
+              500,
+              "unknown",
+              null
+            ],
+            "150": [
+              150,
+              500,
+              "unknown",
+              null
+            ],
+            "200": [
+              200,
+              550,
+              "unknown",
+              null
+            ],
+            "350": [
+              350,
+              700,
+              "unknown",
+              null
+            ],
+            "500": [
+              500,
+              850,
+              "unknown",
+              null
+            ],
+            "1000": [
+              1000,
+              1350,
+              "unknown",
+              null
+            ]
+          },
+          "request_ages_ms": [
+            null,
+            53
+          ],
+          "depth_at_limit": [
+            140.02,
+            148.0
+          ],
+          "rechecks": [
+            {
+              "due_ms": 200,
+              "received_ms": 200,
+              "depth": 958.98,
+              "cost": 20.6
+            },
+            null
+          ],
+          "sequential": {
+            "net": null,
+            "recheck_ms": 550,
+            "hedge_ms": 750
+          }
+        },
+        {
+          "kind": "cross_equal",
+          "q": 50,
+          "t": 1797539833150,
+          "net": 2.22437,
+          "up": "eth-up-or-down-5-min-1797539700",
+          "down": "eth-updown-5m-1797539700",
+          "remaining_s": 166.195,
+          "strikes": [
+            1489.26875614922,
+            1489.268756149223
+          ],
+          "cost": [
+            35.18188,
+            12.59375
+          ],
+          "limits": [
+            0.693,
+            0.25
+          ],
+          "ages_ms": [
+            22,
+            0
+          ],
+          "net_at_limits": 2.224373,
+          "max_leg_at_limit": 35.181877,
+          "results": {
+            "100": [
+              250,
+              100,
+              "pair",
+              2.22437
+            ],
+            "150": [
+              250,
+              150,
+              "pair",
+              2.72692
+            ],
+            "200": [
+              300,
+              200,
+              "pair",
+              5.74432
+            ],
+            "350": [
+              450,
+              350,
+              "unknown",
+              null
+            ],
+            "500": [
+              600,
+              500,
+              "unknown",
+              null
+            ],
+            "1000": [
+              1100,
+              1000,
+              "unknown",
+              null
+            ]
+          },
+          "request_ages_ms": [
+            122,
+            null
+          ],
+          "depth_at_limit": [
+            62.0,
+            530.0
+          ],
+          "rechecks": [
+            {
+              "due_ms": 500,
+              "received_ms": 482,
+              "depth": 62.0,
+              "cost": 35.18188
+            },
+            {
+              "due_ms": 200,
+              "received_ms": 200,
+              "depth": 1715.55,
+              "cost": 9.0738
+            }
+          ],
+          "sequential": {
+            "net": null,
+            "recheck_ms": 500,
+            "hedge_ms": 700,
+            "dex_cost": 35.18188,
+            "request_ms": 380,
+            "receipt_ms": 482
+          }
+        },
+        {
+          "kind": "cross_equal",
+          "q": 50,
+          "t": 1797540037500,
+          "net": 1.3784,
+          "up": "btc-up-or-down-15-min-1797539400",
+          "down": "btc-updown-15m-1797539400",
+          "remaining_s": 261.845,
+          "strikes": [
+            46045.3720481198,
+            46045.37204811983
+          ],
+          "cost": [
+            41.3206,
+            7.301
+          ],
+          "limits": [
+            0.819,
+            0.14
+          ],
+          "ages_ms": [
+            4,
+            1
+          ],
+          "net_at_limits": 1.378402,
+          "max_leg_at_limit": 41.320597,
+          "results": {
+            "100": [
+              500,
+              100,
+              "unknown",
+              null
+            ],
+            "150": [
+              500,
+              150,
+              "unknown",
+              null
+            ],
+            "200": [
+              550,
+              200,
+              "unknown",
+              null
+            ],
+            "350": [
+              700,
+              350,
+              "unknown",
+              null
+            ],
+            "500": [
+              850,
+              500,
+              "unknown",
+              null
+            ],
+            "1000": [
+              1350,
+              1000,
+              "unknown",
+              null
+            ]
+          },
+          "request_ages_ms": [
+            63,
+            null
+          ],
+          "depth_at_limit": [
+            100.0,
+            168.58
+          ],
+          "rechecks": [
+            null,
+            {
+              "due_ms": 200,
+              "received_ms": 200,
+              "depth": 373.58,
+              "cost": 7.301
+            }
+          ],
+          "sequential": {
+            "net": null,
+            "recheck_ms": 550,
+            "hedge_ms": 750
+          }
+        },
+        {
+          "kind": "cross_equal",
+          "q": 50,
+          "t": 1797540172000,
+          "net": 2.00195,
+          "up": "eth-updown-5m-1797540000",
+          "down": "eth-up-or-down-5-min-1797540000",
+          "remaining_s": 127.345,
+          "strikes": [
+            1491.2747068289173,
+            1491.27470682892
+          ],
+          "cost": [
+            10.08,
+            37.91805
+          ],
+          "limits": [
+            0.2,
+            0.782
+          ],
+          "ages_ms": [
+            2,
+            5
+          ],
+          "net_at_limits": 0.39381,
+          "max_leg_at_limit": 39.52619,
+          "results": {
+            "100": [
+              100,
+              250,
+              "unknown",
+              null
+            ],
+            "150": [
+              150,
+              250,
+              "unknown",
+              null
+            ],
+            "200": [
+              200,
+              300,
+              "unknown",
+              null
+            ],
+            "350": [
+              350,
+              450,
+              "unknown",
+              null
+            ],
+            "500": [
+              500,
+              600,
+              "unknown",
+              null
+            ],
+            "1000": [
+              1000,
+              1100,
+              "unknown",
+              null
+            ]
+          },
+          "request_ages_ms": [
+            null,
+            104
+          ],
+          "depth_at_limit": [
+            336.52,
+            86.0
+          ],
+          "rechecks": [
+            {
+              "due_ms": 200,
+              "received_ms": 200,
+              "depth": 87.5,
+              "cost": 10.08
+            },
+            null
+          ],
+          "sequential": {
+            "net": null,
+            "recheck_ms": 300,
+            "hedge_ms": 500
+          }
+        },
+        {
+          "kind": "cross_equal",
+          "q": 50,
+          "t": 1797540069750,
+          "net": 2.86095,
+          "up": "eth-updown-15m-1797539400",
+          "down": "eth-up-or-down-15-min-1797539400",
+          "remaining_s": 229.595,
+          "strikes": [
+            1489.5901462931154,
+            1489.59014629312
+          ],
+          "cost": [
+            34.1088,
+            13.03025
+          ],
+          "limits": [
+            0.68,
+            0.302
+          ],
+          "ages_ms": [
+            6,
+            110
+          ],
+          "net_at_limits": 0.26421,
+          "max_leg_at_limit": 34.1088,
+          "results": {
+            "100": [
+              100,
+              500,
+              "unknown",
+              null
+            ],
+            "150": [
+              150,
+              500,
+              "unknown",
+              null
+            ],
+            "200": [
+              200,
+              550,
+              "unknown",
+              null
+            ],
+            "350": [
+              350,
+              700,
+              "unknown",
+              null
+            ],
+            "500": [
+              500,
+              850,
+              "pair",
+              3.55854
+            ],
+            "1000": [
+              1000,
+              1350,
+              "pair",
+              2.86095
+            ]
+          },
+          "request_ages_ms": [
+            null,
+            173
+          ],
+          "depth_at_limit": [
+            748.11,
+            136.0
+          ],
+          "rechecks": [
+            null,
+            {
+              "due_ms": 700,
+              "received_ms": 678,
+              "depth": 136.0,
+              "cost": 13.03025
+            }
+          ],
+          "sequential": {
+            "net": 3.21969,
+            "recheck_ms": 700,
+            "hedge_ms": 900,
+            "dex_cost": 13.03025,
+            "request_ms": 578,
+            "receipt_ms": 678,
+            "pm_cost": 33.75006
+          }
+        },
+        {
+          "kind": "cross_equal",
+          "q": 50,
+          "t": 1797540024150,
+          "net": 1.44567,
+          "up": "eth-up-or-down-15-min-1797539400",
+          "down": "eth-updown-15m-1797539400",
+          "remaining_s": 275.195,
+          "strikes": [
+            1489.59014629312,
+            1489.5901462931154
+          ],
+          "cost": [
+            41.99778,
+            6.55655
+          ],
+          "limits": [
+            0.833,
+            0.13
+          ],
+          "ages_ms": [
+            29,
+            4
+          ],
+          "net_at_limits": 1.445672,
+          "max_leg_at_limit": 41.997778,
+          "results": {
+            "100": [
+              500,
+              100,
+              "pair",
+              1.44567
+            ],
+            "150": [
+              500,
+              150,
+              "pair",
+              1.44567
+            ],
+            "200": [
+              550,
+              200,
+              "pair",
+              1.44567
+            ],
+            "350": [
+              700,
+              350,
+              "pair",
+              1.44567
+            ],
+            "500": [
+              850,
+              500,
+              "pair",
+              1.44567
+            ],
+            "1000": [
+              1350,
+              1000,
+              "single",
+              -41.99778
+            ]
+          },
+          "request_ages_ms": [
+            68,
+            null
+          ],
+          "depth_at_limit": [
+            90.0,
+            131.0
+          ],
+          "rechecks": [
+            {
+              "due_ms": 800,
+              "received_ms": 780,
+              "depth": 90.0,
+              "cost": 41.99778
+            },
+            {
+              "due_ms": 200,
+              "received_ms": 197,
+              "depth": 121.0,
+              "cost": 6.55655
+            }
+          ],
+          "sequential": {
+            "net": 1.34494,
+            "recheck_ms": 800,
+            "hedge_ms": 1000,
+            "dex_cost": 41.99778,
+            "request_ms": 684,
+            "receipt_ms": 780,
+            "pm_cost": 6.65728
+          }
+        }
+      ],
+      "results": {
+        "100": {
+          "signals": 7,
+          "paired": 2,
+          "single": 0,
+          "unknown": 5,
+          "miss": 0,
+          "paired_net": 3.67004,
+          "observed_with_single": 3.67004,
+          "unconfirmed_worst": -178.843243,
+          "stress_half_cent": 2.67004,
+          "max_exposure": 41.997778,
+          "negative_at_limits": 0
+        },
+        "150": {
+          "signals": 7,
+          "paired": 2,
+          "single": 0,
+          "unknown": 5,
+          "miss": 0,
+          "paired_net": 4.17259,
+          "observed_with_single": 4.17259,
+          "unconfirmed_worst": -178.340693,
+          "stress_half_cent": 3.17259,
+          "max_exposure": 41.997778,
+          "negative_at_limits": 0
+        },
+        "200": {
+          "signals": 7,
+          "paired": 2,
+          "single": 0,
+          "unknown": 5,
+          "miss": 0,
+          "paired_net": 7.18999,
+          "observed_with_single": 7.18999,
+          "unconfirmed_worst": -175.323293,
+          "stress_half_cent": 6.18999,
+          "max_exposure": 41.997778,
+          "negative_at_limits": 0,
+          "sequential_observed": 2,
+          "sequential_net": 4.56463,
+          "unhedged_count": 1,
+          "unhedged_cost": 35.18188,
+          "sequential_stress": -30.61725
+        },
+        "350": {
+          "signals": 7,
+          "paired": 1,
+          "single": 0,
+          "unknown": 6,
+          "miss": 0,
+          "paired_net": 1.44567,
+          "observed_with_single": 1.44567,
+          "unconfirmed_worst": -216.24949,
+          "stress_half_cent": 0.94567,
+          "max_exposure": 41.997778,
+          "negative_at_limits": 0
+        },
+        "500": {
+          "signals": 7,
+          "paired": 2,
+          "single": 0,
+          "unknown": 5,
+          "miss": 0,
+          "paired_net": 5.00421,
+          "observed_with_single": 5.00421,
+          "unconfirmed_worst": -178.58215,
+          "stress_half_cent": 4.00421,
+          "max_exposure": 41.997778,
+          "negative_at_limits": 0
+        },
+        "1000": {
+          "signals": 7,
+          "paired": 1,
+          "single": 1,
+          "unknown": 5,
+          "miss": 0,
+          "paired_net": 2.86095,
+          "observed_with_single": -39.13683,
+          "unconfirmed_worst": -222.72319,
+          "stress_half_cent": 2.36095,
+          "max_exposure": 41.997778,
+          "negative_at_limits": 0
+        }
+      },
+      "single_venue_200": {
+        "same_outcome": 2,
+        "not_verified": 0,
+        "verified": {
+          "eth-up-or-down-5-min-1797539700": {
+            "outcome": "Up",
+            "trades": 0
+          },
+          "eth-up-or-down-15-min-1797539400": {
+            "outcome": "Down",
+            "trades": 0
+          }
+        },
+        "public_trades": 0,
+        "only_pm": 34.36965,
+        "only_limitless": -27.17966
+      }
+    }
+  },
+  "settled": {
+    "btc-up-or-down-15-min-1797539400": {
+      "pm": "Up",
+      "lm": "Up",
+      "total": 1,
+      "trades_during_capture": 1,
+      "exact_tokens_and_source": true
+    },
+    "btc-up-or-down-5-min-1797539700": {
+      "pm": "Up",
+      "lm": "Up",
+      "total": 0,
+      "trades_during_capture": 0,
+      "exact_tokens_and_source": true
+    },
+    "btc-up-or-down-5-min-1797540000": {
+      "pm": "Down",
+      "lm": "Down",
+      "total": 3,
+      "trades_during_capture": 2,
+      "exact_tokens_and_source": true
+    },
+    "eth-up-or-down-15-min-1797539400": {
+      "pm": "Down",
+      "lm": "Down",
+      "total": 0,
+      "trades_during_capture": 0,
+      "exact_tokens_and_source": true
+    },
+    "eth-up-or-down-5-min-1797539700": {
+      "pm": "Up",
+      "lm": "Up",
+      "total": 0,
+      "trades_during_capture": 0,
+      "exact_tokens_and_source": true
+    },
+    "eth-up-or-down-5-min-1797540000": {
+      "pm": "Down",
+      "lm": "Down",
+      "total": 0,
+      "trades_during_capture": 0,
+      "exact_tokens_and_source": true
+    }
+  }
+}

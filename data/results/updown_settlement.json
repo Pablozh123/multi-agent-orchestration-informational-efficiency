@@ -1,0 +1,2025 @@
+{
+  "source_sha256": "5d407e933c596c528acc6a0229eaf98157a0a08e2ca8d0b0d39c4f308982b283",
+  "shares": 10,
+  "markets": 39,
+  "resolved": 39,
+  "snapshots": {
+    "bnb-updown-15m-1797538500": {
+      "winner": "up",
+      "sha256": "a88d4123fa0d38f6fc6673a5ec37101f92dcea58f90dcf90d5ced3bcd5eeafa6"
+    },
+    "bnb-updown-5m-1797538200": {
+      "winner": "up",
+      "sha256": "e52f5f6cef1ca15963db32827a3a36b6df4ec589132f58ef2ce87e58a68cc6b2"
+    },
+    "bnb-updown-5m-1797538500": {
+      "winner": "up",
+      "sha256": "fce0a738840927ce98b6aaa03cb04e0ae58ffc5718d6b76a1cc0110aac57ae49"
+    },
+    "bnb-updown-5m-1797538800": {
+      "winner": "up",
+      "sha256": "70cf26a35bb9547411e04352153848c1f884bfbea6f251b93c3530c06979f5c1"
+    },
+    "bnb-updown-5m-1797539100": {
+      "winner": "down",
+      "sha256": "2302c28d2b6b659cb8a1c0e39f726e93365aa6fe9b692b12351ee2c590ec85ea"
+    },
+    "bnb-updown-5m-1797539400": {
+      "winner": "up",
+      "sha256": "26d09902635b98b9626232e83283366ee19cbde7fa9f8dc8d0ca0d78a2aa2951"
+    },
+    "btc-updown-15m-1797538500": {
+      "winner": "up",
+      "sha256": "7b841505237a257b2605c41c1f03253fb59a1e8efcfd09c36dba5195a3debfc2"
+    },
+    "btc-updown-15m-1797539400": {
+      "winner": "up",
+      "sha256": "394d71efb646e2270abeb8df28a42de9413dae6326122a1ebd3699aea9373993"
+    },
+    "btc-updown-5m-1797538500": {
+      "winner": "up",
+      "sha256": "572c2efd587106fe41dac3599937b8e2063e6d7e215af80163b21cb7151d0595"
+    },
+    "btc-updown-5m-1797539400": {
+      "winner": "up",
+      "sha256": "4b3049125ad063f2def34e14b0926f7aa050199669ab5e3f2f8260fbf0206f1a"
+    },
+    "doge-updown-15m-1797538500": {
+      "winner": "down",
+      "sha256": "419f38cdf10bc091945e26e7fe5d6c74de10b4d77536f880ae8e771337a97a58"
+    },
+    "doge-updown-15m-1797539400": {
+      "winner": "down",
+      "sha256": "cd328616f8651ae3762c340362c76b0960e297ecb6906b683898e26c48843f41"
+    },
+    "doge-updown-5m-1797538200": {
+      "winner": "up",
+      "sha256": "5e9f4d4f51f42885e271d8f7e153e2b29794e5f4e6f9c58132053cd0379ffd31"
+    },
+    "doge-updown-5m-1797538500": {
+      "winner": "up",
+      "sha256": "1a84a632f7cd270df8bfcbfc3f61fcdea1a5836494492198156b5dd1fbd2f8db"
+    },
+    "doge-updown-5m-1797538800": {
+      "winner": "down",
+      "sha256": "0021d9a4358b8182b3e3f582585f046166661b2eb69ecebea34f547c616ea95e"
+    },
+    "doge-updown-5m-1797539100": {
+      "winner": "down",
+      "sha256": "b9b18d4af9869e94536010e6dc01e0a373276e4c79cf2aa09fe78a7d72d18326"
+    },
+    "doge-updown-5m-1797539400": {
+      "winner": "down",
+      "sha256": "d7692feb589def6d112b663ab9ad4dba7647cf134101323ff81a4336735163e7"
+    },
+    "eth-updown-15m-1797538500": {
+      "winner": "down",
+      "sha256": "7e559ddae881ead1adab06ad8a46b82416c3d607fd6e47720a181d29185bf630"
+    },
+    "eth-updown-15m-1797539400": {
+      "winner": "down",
+      "sha256": "4f5ee5b449acd13377ad0e82a09617cafe7c34f1b4426e072e99bc377751ee2d"
+    },
+    "eth-updown-5m-1797538500": {
+      "winner": "down",
+      "sha256": "21096e005141ef0c929b806a04d2331aecf6d1747277dceec76abdc12678860b"
+    },
+    "eth-updown-5m-1797538800": {
+      "winner": "up",
+      "sha256": "b761a1218b235f06835fcaaa26e95937ce8d70ddaa9eabe92204e359a729c2f8"
+    },
+    "eth-updown-5m-1797539100": {
+      "winner": "down",
+      "sha256": "6f1a5961910bafcafa32b8e35d40511720201fd081570d3d7dc8b95f584ceca1"
+    },
+    "hype-updown-15m-1797537600": {
+      "winner": "up",
+      "sha256": "7ae517efe57cf2c2999c42be29cbb93b7bac2efc4b338205a13ced4598422060"
+    },
+    "hype-updown-15m-1797538500": {
+      "winner": "up",
+      "sha256": "ff371d4bcf61bf39034a3bb85272c0cea17d969c9695502ebcce27e1554ea3f2"
+    },
+    "hype-updown-15m-1797539400": {
+      "winner": "down",
+      "sha256": "f137359649e68c90e512d8b068bb81c5c6d15bb37bf94798c276eeba5d31b7d6"
+    },
+    "hype-updown-5m-1797538500": {
+      "winner": "down",
+      "sha256": "f4b80148f843b15264bb42c108718bb49a68de4af424173176766a06433496f5"
+    },
+    "hype-updown-5m-1797538800": {
+      "winner": "up",
+      "sha256": "8832443aa9bedbdc0c4d2d3da17de14db2715adc7189463c6f8011690104a1bf"
+    },
+    "hype-updown-5m-1797539100": {
+      "winner": "down",
+      "sha256": "4aefbf8943ecf7c7741ff748dc201003b5564752d808e4041c7985f6fc8dda0a"
+    },
+    "hype-updown-5m-1797539400": {
+      "winner": "up",
+      "sha256": "f6f331f2a72a115acc992bf5df8e47141fd90231bb0dc4016c2a711d12202e9e"
+    },
+    "sol-updown-15m-1797538500": {
+      "winner": "up",
+      "sha256": "e82e086a9e57aef74fab544cd3dc2ee8212df85e7ddfbc7e78f67ccd60041030"
+    },
+    "sol-updown-5m-1797538800": {
+      "winner": "up",
+      "sha256": "c8bbf1c0a5058b64031033346368c9269ac51834fec2328af2b492c135c93bdf"
+    },
+    "sol-updown-5m-1797539100": {
+      "winner": "down",
+      "sha256": "2f51e1c59e00490994e430434d16bcf78f77e45e64ae345f7c5df4889d96a604"
+    },
+    "xrp-updown-15m-1797538500": {
+      "winner": "up",
+      "sha256": "d115ec844887de697cea31b317bde6d72fa019f1c4cd1f851cbc9aeec8e1df32"
+    },
+    "xrp-updown-15m-1797539400": {
+      "winner": "up",
+      "sha256": "7a2d042186e6e2f5e88f1886d70c781fc4dacbceaea1f01a175ee1d28e801742"
+    },
+    "xrp-updown-5m-1797538200": {
+      "winner": "up",
+      "sha256": "e8bdeccf6a9859b5963a4ea2f7dd0111dd283abb0986af4cc5bc57824229fa54"
+    },
+    "xrp-updown-5m-1797538500": {
+      "winner": "up",
+      "sha256": "5ca7fad16befa9cd751250dcdeaaa2c5e95cb63dec0ae3d6d6a47bea13fa7807"
+    },
+    "xrp-updown-5m-1797538800": {
+      "winner": "up",
+      "sha256": "b78bfd7e75acaa098b6ae49c49fe64501d4cbfee0e11b7d39f22956c71d057b4"
+    },
+    "xrp-updown-5m-1797539100": {
+      "winner": "down",
+      "sha256": "3dd3efc1e2455326b72dbda0ff98872f89066f8c10700f21ffb381f368c0318c"
+    },
+    "xrp-updown-5m-1797539400": {
+      "winner": "up",
+      "sha256": "f86d24f57d8dff198cdfb5fda97bdcb8915cbc2034f162fb26e1acc874de1af4"
+    }
+  },
+  "by_delay_ms": {
+    "100": {
+      "combined": {
+        "baseline": {
+          "entries": 71,
+          "known_payouts": 19,
+          "wins": 10,
+          "unknown": 0,
+          "unknown_cost": 0.0,
+          "floor_usd": -10.85953,
+          "net_usd": -10.85953
+        },
+        "first_baseline": {
+          "entries": 23,
+          "known_payouts": 9,
+          "wins": 6,
+          "unknown": 0,
+          "unknown_cost": 0.0,
+          "floor_usd": 7.63609,
+          "net_usd": 7.63609
+        },
+        "first_hold": {
+          "entries": 23,
+          "known_payouts": 23,
+          "wins": 12,
+          "unknown": 0,
+          "unknown_cost": 0.0,
+          "floor_usd": -15.63631,
+          "net_usd": -15.63631
+        }
+      },
+      "5m": {
+        "baseline": {
+          "entries": 40,
+          "known_payouts": 12,
+          "wins": 8,
+          "unknown": 0,
+          "unknown_cost": 0.0,
+          "floor_usd": 5.98485,
+          "net_usd": 5.98485
+        },
+        "first_baseline": {
+          "entries": 15,
+          "known_payouts": 6,
+          "wins": 5,
+          "unknown": 0,
+          "unknown_cost": 0.0,
+          "floor_usd": 14.95945,
+          "net_usd": 14.95945
+        },
+        "first_hold": {
+          "entries": 15,
+          "known_payouts": 15,
+          "wins": 9,
+          "unknown": 0,
+          "unknown_cost": 0.0,
+          "floor_usd": -1.62572,
+          "net_usd": -1.62572
+        }
+      },
+      "15m": {
+        "baseline": {
+          "entries": 31,
+          "known_payouts": 7,
+          "wins": 2,
+          "unknown": 0,
+          "unknown_cost": 0.0,
+          "floor_usd": -16.84438,
+          "net_usd": -16.84438
+        },
+        "first_baseline": {
+          "entries": 8,
+          "known_payouts": 3,
+          "wins": 1,
+          "unknown": 0,
+          "unknown_cost": 0.0,
+          "floor_usd": -7.32336,
+          "net_usd": -7.32336
+        },
+        "first_hold": {
+          "entries": 8,
+          "known_payouts": 8,
+          "wins": 3,
+          "unknown": 0,
+          "unknown_cost": 0.0,
+          "floor_usd": -14.01059,
+          "net_usd": -14.01059
+        }
+      }
+    },
+    "150": {
+      "combined": {
+        "baseline": {
+          "entries": 56,
+          "known_payouts": 14,
+          "wins": 7,
+          "unknown": 0,
+          "unknown_cost": 0.0,
+          "floor_usd": -8.43281,
+          "net_usd": -8.43281
+        },
+        "first_baseline": {
+          "entries": 19,
+          "known_payouts": 9,
+          "wins": 5,
+          "unknown": 0,
+          "unknown_cost": 0.0,
+          "floor_usd": -0.68473,
+          "net_usd": -0.68473
+        },
+        "first_hold": {
+          "entries": 19,
+          "known_payouts": 19,
+          "wins": 9,
+          "unknown": 0,
+          "unknown_cost": 0.0,
+          "floor_usd": -15.69304,
+          "net_usd": -15.69304
+        }
+      },
+      "5m": {
+        "baseline": {
+          "entries": 31,
+          "known_payouts": 8,
+          "wins": 3,
+          "unknown": 0,
+          "unknown_cost": 0.0,
+          "floor_usd": -5.69174,
+          "net_usd": -5.69174
+        },
+        "first_baseline": {
+          "entries": 12,
+          "known_payouts": 5,
+          "wins": 3,
+          "unknown": 0,
+          "unknown_cost": 0.0,
+          "floor_usd": 6.04783,
+          "net_usd": 6.04783
+        },
+        "first_hold": {
+          "entries": 12,
+          "known_payouts": 12,
+          "wins": 5,
+          "unknown": 0,
+          "unknown_cost": 0.0,
+          "floor_usd": -12.52873,
+          "net_usd": -12.52873
+        }
+      },
+      "15m": {
+        "baseline": {
+          "entries": 25,
+          "known_payouts": 6,
+          "wins": 4,
+          "unknown": 0,
+          "unknown_cost": 0.0,
+          "floor_usd": -2.74107,
+          "net_usd": -2.74107
+        },
+        "first_baseline": {
+          "entries": 7,
+          "known_payouts": 4,
+          "wins": 2,
+          "unknown": 0,
+          "unknown_cost": 0.0,
+          "floor_usd": -6.73256,
+          "net_usd": -6.73256
+        },
+        "first_hold": {
+          "entries": 7,
+          "known_payouts": 7,
+          "wins": 4,
+          "unknown": 0,
+          "unknown_cost": 0.0,
+          "floor_usd": -3.16431,
+          "net_usd": -3.16431
+        }
+      }
+    },
+    "200": {
+      "combined": {
+        "baseline": {
+          "entries": 69,
+          "known_payouts": 17,
+          "wins": 7,
+          "unknown": 0,
+          "unknown_cost": 0.0,
+          "floor_usd": -13.20676518,
+          "net_usd": -13.20676518
+        },
+        "first_baseline": {
+          "entries": 23,
+          "known_payouts": 7,
+          "wins": 5,
+          "unknown": 0,
+          "unknown_cost": 0.0,
+          "floor_usd": 10.52693,
+          "net_usd": 10.52693
+        },
+        "first_hold": {
+          "entries": 23,
+          "known_payouts": 23,
+          "wins": 14,
+          "unknown": 0,
+          "unknown_cost": 0.0,
+          "floor_usd": 15.98539,
+          "net_usd": 15.98539
+        }
+      },
+      "5m": {
+        "baseline": {
+          "entries": 41,
+          "known_payouts": 11,
+          "wins": 3,
+          "unknown": 0,
+          "unknown_cost": 0.0,
+          "floor_usd": -12.19315,
+          "net_usd": -12.19315
+        },
+        "first_baseline": {
+          "entries": 16,
+          "known_payouts": 5,
+          "wins": 3,
+          "unknown": 0,
+          "unknown_cost": 0.0,
+          "floor_usd": 6.10855,
+          "net_usd": 6.10855
+        },
+        "first_hold": {
+          "entries": 16,
+          "known_payouts": 16,
+          "wins": 9,
+          "unknown": 0,
+          "unknown_cost": 0.0,
+          "floor_usd": 11.40122,
+          "net_usd": 11.40122
+        }
+      },
+      "15m": {
+        "baseline": {
+          "entries": 28,
+          "known_payouts": 6,
+          "wins": 4,
+          "unknown": 0,
+          "unknown_cost": 0.0,
+          "floor_usd": -1.01361518,
+          "net_usd": -1.01361518
+        },
+        "first_baseline": {
+          "entries": 7,
+          "known_payouts": 2,
+          "wins": 2,
+          "unknown": 0,
+          "unknown_cost": 0.0,
+          "floor_usd": 4.41838,
+          "net_usd": 4.41838
+        },
+        "first_hold": {
+          "entries": 7,
+          "known_payouts": 7,
+          "wins": 5,
+          "unknown": 0,
+          "unknown_cost": 0.0,
+          "floor_usd": 4.58417,
+          "net_usd": 4.58417
+        }
+      }
+    },
+    "250": {
+      "combined": {
+        "baseline": {
+          "entries": 68,
+          "known_payouts": 16,
+          "wins": 7,
+          "unknown": 0,
+          "unknown_cost": 0.0,
+          "floor_usd": -15.43802232,
+          "net_usd": -15.43802232
+        },
+        "first_baseline": {
+          "entries": 21,
+          "known_payouts": 7,
+          "wins": 5,
+          "unknown": 0,
+          "unknown_cost": 0.0,
+          "floor_usd": 2.69519,
+          "net_usd": 2.69519
+        },
+        "first_hold": {
+          "entries": 21,
+          "known_payouts": 21,
+          "wins": 12,
+          "unknown": 0,
+          "unknown_cost": 0.0,
+          "floor_usd": 0.45657,
+          "net_usd": 0.45657
+        }
+      },
+      "5m": {
+        "baseline": {
+          "entries": 32,
+          "known_payouts": 9,
+          "wins": 4,
+          "unknown": 0,
+          "unknown_cost": 0.0,
+          "floor_usd": -2.68506,
+          "net_usd": -2.68506
+        },
+        "first_baseline": {
+          "entries": 13,
+          "known_payouts": 5,
+          "wins": 4,
+          "unknown": 0,
+          "unknown_cost": 0.0,
+          "floor_usd": 8.74206,
+          "net_usd": 8.74206
+        },
+        "first_hold": {
+          "entries": 13,
+          "known_payouts": 13,
+          "wins": 9,
+          "unknown": 0,
+          "unknown_cost": 0.0,
+          "floor_usd": 16.21696,
+          "net_usd": 16.21696
+        }
+      },
+      "15m": {
+        "baseline": {
+          "entries": 36,
+          "known_payouts": 7,
+          "wins": 3,
+          "unknown": 0,
+          "unknown_cost": 0.0,
+          "floor_usd": -12.75296232,
+          "net_usd": -12.75296232
+        },
+        "first_baseline": {
+          "entries": 8,
+          "known_payouts": 2,
+          "wins": 1,
+          "unknown": 0,
+          "unknown_cost": 0.0,
+          "floor_usd": -6.04687,
+          "net_usd": -6.04687
+        },
+        "first_hold": {
+          "entries": 8,
+          "known_payouts": 8,
+          "wins": 3,
+          "unknown": 0,
+          "unknown_cost": 0.0,
+          "floor_usd": -15.76039,
+          "net_usd": -15.76039
+        }
+      }
+    },
+    "350": {
+      "combined": {
+        "baseline": {
+          "entries": 55,
+          "known_payouts": 15,
+          "wins": 8,
+          "unknown": 0,
+          "unknown_cost": 0.0,
+          "floor_usd": -11.94946,
+          "net_usd": -11.94946
+        },
+        "first_baseline": {
+          "entries": 20,
+          "known_payouts": 7,
+          "wins": 5,
+          "unknown": 0,
+          "unknown_cost": 0.0,
+          "floor_usd": 1.10715,
+          "net_usd": 1.10715
+        },
+        "first_hold": {
+          "entries": 20,
+          "known_payouts": 20,
+          "wins": 10,
+          "unknown": 0,
+          "unknown_cost": 0.0,
+          "floor_usd": -3.59589,
+          "net_usd": -3.59589
+        }
+      },
+      "5m": {
+        "baseline": {
+          "entries": 32,
+          "known_payouts": 9,
+          "wins": 4,
+          "unknown": 0,
+          "unknown_cost": 0.0,
+          "floor_usd": -6.85562,
+          "net_usd": -6.85562
+        },
+        "first_baseline": {
+          "entries": 13,
+          "known_payouts": 5,
+          "wins": 4,
+          "unknown": 0,
+          "unknown_cost": 0.0,
+          "floor_usd": 6.7293,
+          "net_usd": 6.7293
+        },
+        "first_hold": {
+          "entries": 13,
+          "known_payouts": 13,
+          "wins": 7,
+          "unknown": 0,
+          "unknown_cost": 0.0,
+          "floor_usd": 4.36726,
+          "net_usd": 4.36726
+        }
+      },
+      "15m": {
+        "baseline": {
+          "entries": 23,
+          "known_payouts": 6,
+          "wins": 4,
+          "unknown": 0,
+          "unknown_cost": 0.0,
+          "floor_usd": -5.09384,
+          "net_usd": -5.09384
+        },
+        "first_baseline": {
+          "entries": 7,
+          "known_payouts": 2,
+          "wins": 1,
+          "unknown": 0,
+          "unknown_cost": 0.0,
+          "floor_usd": -5.62215,
+          "net_usd": -5.62215
+        },
+        "first_hold": {
+          "entries": 7,
+          "known_payouts": 7,
+          "wins": 3,
+          "unknown": 0,
+          "unknown_cost": 0.0,
+          "floor_usd": -7.96315,
+          "net_usd": -7.96315
+        }
+      }
+    },
+    "500": {
+      "combined": {
+        "baseline": {
+          "entries": 58,
+          "known_payouts": 14,
+          "wins": 9,
+          "unknown": 0,
+          "unknown_cost": 0.0,
+          "floor_usd": 9.66835352,
+          "net_usd": 9.66835352
+        },
+        "first_baseline": {
+          "entries": 20,
+          "known_payouts": 7,
+          "wins": 6,
+          "unknown": 0,
+          "unknown_cost": 0.0,
+          "floor_usd": 21.5582,
+          "net_usd": 21.5582
+        },
+        "first_hold": {
+          "entries": 20,
+          "known_payouts": 20,
+          "wins": 12,
+          "unknown": 0,
+          "unknown_cost": 0.0,
+          "floor_usd": 7.40171,
+          "net_usd": 7.40171
+        }
+      },
+      "5m": {
+        "baseline": {
+          "entries": 35,
+          "known_payouts": 9,
+          "wins": 5,
+          "unknown": 0,
+          "unknown_cost": 0.0,
+          "floor_usd": 5.84529352,
+          "net_usd": 5.84529352
+        },
+        "first_baseline": {
+          "entries": 13,
+          "known_payouts": 5,
+          "wins": 4,
+          "unknown": 0,
+          "unknown_cost": 0.0,
+          "floor_usd": 16.53964,
+          "net_usd": 16.53964
+        },
+        "first_hold": {
+          "entries": 13,
+          "known_payouts": 13,
+          "wins": 8,
+          "unknown": 0,
+          "unknown_cost": 0.0,
+          "floor_usd": 10.16886,
+          "net_usd": 10.16886
+        }
+      },
+      "15m": {
+        "baseline": {
+          "entries": 23,
+          "known_payouts": 5,
+          "wins": 4,
+          "unknown": 0,
+          "unknown_cost": 0.0,
+          "floor_usd": 3.82306,
+          "net_usd": 3.82306
+        },
+        "first_baseline": {
+          "entries": 7,
+          "known_payouts": 2,
+          "wins": 2,
+          "unknown": 0,
+          "unknown_cost": 0.0,
+          "floor_usd": 5.01856,
+          "net_usd": 5.01856
+        },
+        "first_hold": {
+          "entries": 7,
+          "known_payouts": 7,
+          "wins": 4,
+          "unknown": 0,
+          "unknown_cost": 0.0,
+          "floor_usd": -2.76715,
+          "net_usd": -2.76715
+        }
+      }
+    },
+    "1000": {
+      "combined": {
+        "baseline": {
+          "entries": 53,
+          "known_payouts": 18,
+          "wins": 11,
+          "unknown": 0,
+          "unknown_cost": 0.0,
+          "floor_usd": 8.6955018,
+          "net_usd": 8.6955018
+        },
+        "first_baseline": {
+          "entries": 21,
+          "known_payouts": 11,
+          "wins": 7,
+          "unknown": 0,
+          "unknown_cost": 0.0,
+          "floor_usd": 9.78308,
+          "net_usd": 9.78308
+        },
+        "first_hold": {
+          "entries": 21,
+          "known_payouts": 21,
+          "wins": 12,
+          "unknown": 0,
+          "unknown_cost": 0.0,
+          "floor_usd": 21.53486,
+          "net_usd": 21.53486
+        }
+      },
+      "5m": {
+        "baseline": {
+          "entries": 29,
+          "known_payouts": 10,
+          "wins": 5,
+          "unknown": 0,
+          "unknown_cost": 0.0,
+          "floor_usd": 4.7501418,
+          "net_usd": 4.7501418
+        },
+        "first_baseline": {
+          "entries": 13,
+          "known_payouts": 7,
+          "wins": 4,
+          "unknown": 0,
+          "unknown_cost": 0.0,
+          "floor_usd": 7.53494,
+          "net_usd": 7.53494
+        },
+        "first_hold": {
+          "entries": 13,
+          "known_payouts": 13,
+          "wins": 7,
+          "unknown": 0,
+          "unknown_cost": 0.0,
+          "floor_usd": 14.24781,
+          "net_usd": 14.24781
+        }
+      },
+      "15m": {
+        "baseline": {
+          "entries": 24,
+          "known_payouts": 8,
+          "wins": 6,
+          "unknown": 0,
+          "unknown_cost": 0.0,
+          "floor_usd": 3.94536,
+          "net_usd": 3.94536
+        },
+        "first_baseline": {
+          "entries": 8,
+          "known_payouts": 4,
+          "wins": 3,
+          "unknown": 0,
+          "unknown_cost": 0.0,
+          "floor_usd": 2.24814,
+          "net_usd": 2.24814
+        },
+        "first_hold": {
+          "entries": 8,
+          "known_payouts": 8,
+          "wins": 5,
+          "unknown": 0,
+          "unknown_cost": 0.0,
+          "floor_usd": 7.28705,
+          "net_usd": 7.28705
+        }
+      }
+    }
+  },
+  "split": {
+    "training": {
+      "base": {
+        "100": {
+          "baseline": {
+            "entries": 64,
+            "known_payouts": 13,
+            "wins": 6,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": -18.23379,
+            "net_usd": -18.23379
+          },
+          "first_baseline": {
+            "entries": 18,
+            "known_payouts": 5,
+            "wins": 3,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": 0.72708,
+            "net_usd": 0.72708
+          },
+          "first_hold": {
+            "entries": 18,
+            "known_payouts": 18,
+            "wins": 9,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": -16.86983,
+            "net_usd": -16.86983
+          }
+        },
+        "150": {
+          "baseline": {
+            "entries": 54,
+            "known_payouts": 12,
+            "wins": 6,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": -11.84579,
+            "net_usd": -11.84579
+          },
+          "first_baseline": {
+            "entries": 17,
+            "known_payouts": 7,
+            "wins": 4,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": -4.09771,
+            "net_usd": -4.09771
+          },
+          "first_hold": {
+            "entries": 17,
+            "known_payouts": 17,
+            "wins": 8,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": -19.10602,
+            "net_usd": -19.10602
+          }
+        },
+        "200": {
+          "baseline": {
+            "entries": 64,
+            "known_payouts": 14,
+            "wins": 5,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": -20.60921518,
+            "net_usd": -20.60921518
+          },
+          "first_baseline": {
+            "entries": 19,
+            "known_payouts": 4,
+            "wins": 3,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": 4.23077,
+            "net_usd": 4.23077
+          },
+          "first_hold": {
+            "entries": 19,
+            "known_payouts": 19,
+            "wins": 11,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": 5.06439,
+            "net_usd": 5.06439
+          }
+        },
+        "250": {
+          "baseline": {
+            "entries": 65,
+            "known_payouts": 13,
+            "wins": 5,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": -15.72357232,
+            "net_usd": -15.72357232
+          },
+          "first_baseline": {
+            "entries": 18,
+            "known_payouts": 4,
+            "wins": 3,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": 2.40964,
+            "net_usd": 2.40964
+          },
+          "first_hold": {
+            "entries": 18,
+            "known_payouts": 18,
+            "wins": 10,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": 0.17102,
+            "net_usd": 0.17102
+          }
+        },
+        "350": {
+          "baseline": {
+            "entries": 54,
+            "known_payouts": 14,
+            "wins": 7,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": -17.22455,
+            "net_usd": -17.22455
+          },
+          "first_baseline": {
+            "entries": 19,
+            "known_payouts": 6,
+            "wins": 4,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": -4.16794,
+            "net_usd": -4.16794
+          },
+          "first_hold": {
+            "entries": 19,
+            "known_payouts": 19,
+            "wins": 9,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": -8.87098,
+            "net_usd": -8.87098
+          }
+        },
+        "500": {
+          "baseline": {
+            "entries": 57,
+            "known_payouts": 13,
+            "wins": 8,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": 4.84333352,
+            "net_usd": 4.84333352
+          },
+          "first_baseline": {
+            "entries": 19,
+            "known_payouts": 6,
+            "wins": 5,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": 16.73318,
+            "net_usd": 16.73318
+          },
+          "first_hold": {
+            "entries": 19,
+            "known_payouts": 19,
+            "wins": 11,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": 2.57669,
+            "net_usd": 2.57669
+          }
+        },
+        "1000": {
+          "baseline": {
+            "entries": 50,
+            "known_payouts": 15,
+            "wins": 8,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": -7.1297882,
+            "net_usd": -7.1297882
+          },
+          "first_baseline": {
+            "entries": 18,
+            "known_payouts": 8,
+            "wins": 4,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": -6.04221,
+            "net_usd": -6.04221
+          },
+          "first_hold": {
+            "entries": 18,
+            "known_payouts": 18,
+            "wins": 9,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": 5.70957,
+            "net_usd": 5.70957
+          }
+        }
+      },
+      "fade": {
+        "100": {
+          "baseline": {
+            "entries": 67,
+            "known_payouts": 17,
+            "wins": 6,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": -18.18302,
+            "net_usd": -18.18302
+          },
+          "first_baseline": {
+            "entries": 20,
+            "known_payouts": 8,
+            "wins": 3,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": -14.16482,
+            "net_usd": -14.16482
+          },
+          "first_hold": {
+            "entries": 20,
+            "known_payouts": 20,
+            "wins": 8,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": -1.43749,
+            "net_usd": -1.43749
+          }
+        },
+        "150": {
+          "baseline": {
+            "entries": 64,
+            "known_payouts": 16,
+            "wins": 4,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": -25.31616,
+            "net_usd": -25.31616
+          },
+          "first_baseline": {
+            "entries": 21,
+            "known_payouts": 8,
+            "wins": 1,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": -22.64248,
+            "net_usd": -22.64248
+          },
+          "first_hold": {
+            "entries": 21,
+            "known_payouts": 21,
+            "wins": 7,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": -8.46467,
+            "net_usd": -8.46467
+          }
+        },
+        "200": {
+          "baseline": {
+            "entries": 83,
+            "known_payouts": 17,
+            "wins": 4,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": -24.5547,
+            "net_usd": -24.5547
+          },
+          "first_baseline": {
+            "entries": 21,
+            "known_payouts": 5,
+            "wins": 0,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": -20.44849,
+            "net_usd": -20.44849
+          },
+          "first_hold": {
+            "entries": 21,
+            "known_payouts": 21,
+            "wins": 6,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": -14.41168,
+            "net_usd": -14.41168
+          }
+        },
+        "250": {
+          "baseline": {
+            "entries": 68,
+            "known_payouts": 15,
+            "wins": 5,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": -12.21983,
+            "net_usd": -12.21983
+          },
+          "first_baseline": {
+            "entries": 19,
+            "known_payouts": 5,
+            "wins": 1,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": -13.19282,
+            "net_usd": -13.19282
+          },
+          "first_hold": {
+            "entries": 19,
+            "known_payouts": 19,
+            "wins": 6,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": -6.22548,
+            "net_usd": -6.22548
+          }
+        },
+        "350": {
+          "baseline": {
+            "entries": 59,
+            "known_payouts": 15,
+            "wins": 4,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": -27.30817,
+            "net_usd": -27.30817
+          },
+          "first_baseline": {
+            "entries": 19,
+            "known_payouts": 5,
+            "wins": 0,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": -17.61902,
+            "net_usd": -17.61902
+          },
+          "first_hold": {
+            "entries": 19,
+            "known_payouts": 19,
+            "wins": 8,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": 5.2351,
+            "net_usd": 5.2351
+          }
+        },
+        "500": {
+          "baseline": {
+            "entries": 52,
+            "known_payouts": 15,
+            "wins": 2,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": -41.50913466,
+            "net_usd": -41.50913466
+          },
+          "first_baseline": {
+            "entries": 18,
+            "known_payouts": 7,
+            "wins": 1,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": -20.15541466,
+            "net_usd": -20.15541466
+          },
+          "first_hold": {
+            "entries": 18,
+            "known_payouts": 18,
+            "wins": 7,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": 0.99071,
+            "net_usd": 0.99071
+          }
+        },
+        "1000": {
+          "baseline": {
+            "entries": 60,
+            "known_payouts": 17,
+            "wins": 3,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": -38.66648,
+            "net_usd": -38.66648
+          },
+          "first_baseline": {
+            "entries": 20,
+            "known_payouts": 6,
+            "wins": 0,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": -20.95957,
+            "net_usd": -20.95957
+          },
+          "first_hold": {
+            "entries": 20,
+            "known_payouts": 20,
+            "wins": 7,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": -3.44125,
+            "net_usd": -3.44125
+          }
+        }
+      },
+      "earlier": {
+        "100": {
+          "baseline": {
+            "entries": 63,
+            "known_payouts": 18,
+            "wins": 11,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": 22.83389606,
+            "net_usd": 22.83389606
+          },
+          "first_baseline": {
+            "entries": 22,
+            "known_payouts": 7,
+            "wins": 4,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": 9.63823,
+            "net_usd": 9.63823
+          },
+          "first_hold": {
+            "entries": 22,
+            "known_payouts": 22,
+            "wins": 13,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": 0.43075,
+            "net_usd": 0.43075
+          }
+        },
+        "150": {
+          "baseline": {
+            "entries": 62,
+            "known_payouts": 15,
+            "wins": 7,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": 0.52968,
+            "net_usd": 0.52968
+          },
+          "first_baseline": {
+            "entries": 20,
+            "known_payouts": 8,
+            "wins": 4,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": 0.25297,
+            "net_usd": 0.25297
+          },
+          "first_hold": {
+            "entries": 20,
+            "known_payouts": 20,
+            "wins": 11,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": -6.65999,
+            "net_usd": -6.65999
+          }
+        },
+        "200": {
+          "baseline": {
+            "entries": 49,
+            "known_payouts": 14,
+            "wins": 9,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": 13.52934,
+            "net_usd": 13.52934
+          },
+          "first_baseline": {
+            "entries": 18,
+            "known_payouts": 7,
+            "wins": 5,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": 7.57545,
+            "net_usd": 7.57545
+          },
+          "first_hold": {
+            "entries": 18,
+            "known_payouts": 18,
+            "wins": 11,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": 13.8316,
+            "net_usd": 13.8316
+          }
+        },
+        "250": {
+          "baseline": {
+            "entries": 46,
+            "known_payouts": 13,
+            "wins": 5,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": -3.95276,
+            "net_usd": -3.95276
+          },
+          "first_baseline": {
+            "entries": 18,
+            "known_payouts": 5,
+            "wins": 3,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": 3.22143,
+            "net_usd": 3.22143
+          },
+          "first_hold": {
+            "entries": 18,
+            "known_payouts": 18,
+            "wins": 10,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": -2.06992,
+            "net_usd": -2.06992
+          }
+        },
+        "350": {
+          "baseline": {
+            "entries": 51,
+            "known_payouts": 12,
+            "wins": 6,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": -3.97949,
+            "net_usd": -3.97949
+          },
+          "first_baseline": {
+            "entries": 17,
+            "known_payouts": 6,
+            "wins": 4,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": -1.48021,
+            "net_usd": -1.48021
+          },
+          "first_hold": {
+            "entries": 17,
+            "known_payouts": 17,
+            "wins": 10,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": -0.31473,
+            "net_usd": -0.31473
+          }
+        },
+        "500": {
+          "baseline": {
+            "entries": 44,
+            "known_payouts": 12,
+            "wins": 5,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": -16.16073468,
+            "net_usd": -16.16073468
+          },
+          "first_baseline": {
+            "entries": 18,
+            "known_payouts": 5,
+            "wins": 3,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": 5.9372818,
+            "net_usd": 5.9372818
+          },
+          "first_hold": {
+            "entries": 18,
+            "known_payouts": 18,
+            "wins": 9,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": -6.01604,
+            "net_usd": -6.01604
+          }
+        },
+        "1000": {
+          "baseline": {
+            "entries": 59,
+            "known_payouts": 9,
+            "wins": 5,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": -13.63532,
+            "net_usd": -13.63532
+          },
+          "first_baseline": {
+            "entries": 17,
+            "known_payouts": 5,
+            "wins": 3,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": -3.17294,
+            "net_usd": -3.17294
+          },
+          "first_hold": {
+            "entries": 17,
+            "known_payouts": 17,
+            "wins": 10,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": 1.39225,
+            "net_usd": 1.39225
+          }
+        }
+      }
+    },
+    "forward": {
+      "base": {
+        "100": {
+          "baseline": {
+            "entries": 7,
+            "known_payouts": 6,
+            "wins": 4,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": 7.37426,
+            "net_usd": 7.37426
+          },
+          "first_baseline": {
+            "entries": 5,
+            "known_payouts": 4,
+            "wins": 3,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": 6.90901,
+            "net_usd": 6.90901
+          },
+          "first_hold": {
+            "entries": 5,
+            "known_payouts": 5,
+            "wins": 3,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": 1.23352,
+            "net_usd": 1.23352
+          }
+        },
+        "150": {
+          "baseline": {
+            "entries": 2,
+            "known_payouts": 2,
+            "wins": 1,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": 3.41298,
+            "net_usd": 3.41298
+          },
+          "first_baseline": {
+            "entries": 2,
+            "known_payouts": 2,
+            "wins": 1,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": 3.41298,
+            "net_usd": 3.41298
+          },
+          "first_hold": {
+            "entries": 2,
+            "known_payouts": 2,
+            "wins": 1,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": 3.41298,
+            "net_usd": 3.41298
+          }
+        },
+        "200": {
+          "baseline": {
+            "entries": 5,
+            "known_payouts": 3,
+            "wins": 2,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": 7.40245,
+            "net_usd": 7.40245
+          },
+          "first_baseline": {
+            "entries": 4,
+            "known_payouts": 3,
+            "wins": 2,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": 6.29616,
+            "net_usd": 6.29616
+          },
+          "first_hold": {
+            "entries": 4,
+            "known_payouts": 4,
+            "wins": 3,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": 10.921,
+            "net_usd": 10.921
+          }
+        },
+        "250": {
+          "baseline": {
+            "entries": 3,
+            "known_payouts": 3,
+            "wins": 2,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": 0.28555,
+            "net_usd": 0.28555
+          },
+          "first_baseline": {
+            "entries": 3,
+            "known_payouts": 3,
+            "wins": 2,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": 0.28555,
+            "net_usd": 0.28555
+          },
+          "first_hold": {
+            "entries": 3,
+            "known_payouts": 3,
+            "wins": 2,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": 0.28555,
+            "net_usd": 0.28555
+          }
+        },
+        "350": {
+          "baseline": {
+            "entries": 1,
+            "known_payouts": 1,
+            "wins": 1,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": 5.27509,
+            "net_usd": 5.27509
+          },
+          "first_baseline": {
+            "entries": 1,
+            "known_payouts": 1,
+            "wins": 1,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": 5.27509,
+            "net_usd": 5.27509
+          },
+          "first_hold": {
+            "entries": 1,
+            "known_payouts": 1,
+            "wins": 1,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": 5.27509,
+            "net_usd": 5.27509
+          }
+        },
+        "500": {
+          "baseline": {
+            "entries": 1,
+            "known_payouts": 1,
+            "wins": 1,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": 4.82502,
+            "net_usd": 4.82502
+          },
+          "first_baseline": {
+            "entries": 1,
+            "known_payouts": 1,
+            "wins": 1,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": 4.82502,
+            "net_usd": 4.82502
+          },
+          "first_hold": {
+            "entries": 1,
+            "known_payouts": 1,
+            "wins": 1,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": 4.82502,
+            "net_usd": 4.82502
+          }
+        },
+        "1000": {
+          "baseline": {
+            "entries": 3,
+            "known_payouts": 3,
+            "wins": 3,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": 15.82529,
+            "net_usd": 15.82529
+          },
+          "first_baseline": {
+            "entries": 3,
+            "known_payouts": 3,
+            "wins": 3,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": 15.82529,
+            "net_usd": 15.82529
+          },
+          "first_hold": {
+            "entries": 3,
+            "known_payouts": 3,
+            "wins": 3,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": 15.82529,
+            "net_usd": 15.82529
+          }
+        }
+      },
+      "fade": {
+        "100": {
+          "baseline": {
+            "entries": 9,
+            "known_payouts": 7,
+            "wins": 3,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": -10.8952,
+            "net_usd": -10.8952
+          },
+          "first_baseline": {
+            "entries": 8,
+            "known_payouts": 6,
+            "wins": 3,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": -5.4204,
+            "net_usd": -5.4204
+          },
+          "first_hold": {
+            "entries": 8,
+            "known_payouts": 8,
+            "wins": 4,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": -1.48065,
+            "net_usd": -1.48065
+          }
+        },
+        "150": {
+          "baseline": {
+            "entries": 6,
+            "known_payouts": 6,
+            "wins": 4,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": 10.21661,
+            "net_usd": 10.21661
+          },
+          "first_baseline": {
+            "entries": 6,
+            "known_payouts": 6,
+            "wins": 4,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": 10.21661,
+            "net_usd": 10.21661
+          },
+          "first_hold": {
+            "entries": 6,
+            "known_payouts": 6,
+            "wins": 4,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": 10.21661,
+            "net_usd": 10.21661
+          }
+        },
+        "200": {
+          "baseline": {
+            "entries": 6,
+            "known_payouts": 5,
+            "wins": 3,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": 4.94135,
+            "net_usd": 4.94135
+          },
+          "first_baseline": {
+            "entries": 5,
+            "known_payouts": 4,
+            "wins": 3,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": 10.4661,
+            "net_usd": 10.4661
+          },
+          "first_hold": {
+            "entries": 5,
+            "known_payouts": 5,
+            "wins": 4,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": 16.29046,
+            "net_usd": 16.29046
+          }
+        },
+        "250": {
+          "baseline": {
+            "entries": 8,
+            "known_payouts": 7,
+            "wins": 4,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": 12.45297,
+            "net_usd": 12.45297
+          },
+          "first_baseline": {
+            "entries": 7,
+            "known_payouts": 6,
+            "wins": 4,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": 15.07221,
+            "net_usd": 15.07221
+          },
+          "first_hold": {
+            "entries": 7,
+            "known_payouts": 7,
+            "wins": 5,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": 19.89717,
+            "net_usd": 19.89717
+          }
+        },
+        "350": {
+          "baseline": {
+            "entries": 2,
+            "known_payouts": 2,
+            "wins": 1,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": -0.84966,
+            "net_usd": -0.84966
+          },
+          "first_baseline": {
+            "entries": 2,
+            "known_payouts": 2,
+            "wins": 1,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": -0.84966,
+            "net_usd": -0.84966
+          },
+          "first_hold": {
+            "entries": 2,
+            "known_payouts": 2,
+            "wins": 1,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": -0.84966,
+            "net_usd": -0.84966
+          }
+        },
+        "500": {
+          "baseline": {
+            "entries": 2,
+            "known_payouts": 2,
+            "wins": 0,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": -5.13715,
+            "net_usd": -5.13715
+          },
+          "first_baseline": {
+            "entries": 2,
+            "known_payouts": 2,
+            "wins": 0,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": -5.13715,
+            "net_usd": -5.13715
+          },
+          "first_hold": {
+            "entries": 2,
+            "known_payouts": 2,
+            "wins": 0,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": -5.13715,
+            "net_usd": -5.13715
+          }
+        },
+        "1000": {
+          "baseline": {
+            "entries": 5,
+            "known_payouts": 4,
+            "wins": 0,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": -22.77279,
+            "net_usd": -22.77279
+          },
+          "first_baseline": {
+            "entries": 5,
+            "known_payouts": 4,
+            "wins": 0,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": -22.77279,
+            "net_usd": -22.77279
+          },
+          "first_hold": {
+            "entries": 5,
+            "known_payouts": 5,
+            "wins": 0,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": -24.16075,
+            "net_usd": -24.16075
+          }
+        }
+      },
+      "earlier": {
+        "100": {
+          "baseline": {
+            "entries": 8,
+            "known_payouts": 7,
+            "wins": 3,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": -0.93534,
+            "net_usd": -0.93534
+          },
+          "first_baseline": {
+            "entries": 7,
+            "known_payouts": 6,
+            "wins": 2,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": -3.61563,
+            "net_usd": -3.61563
+          },
+          "first_hold": {
+            "entries": 7,
+            "known_payouts": 7,
+            "wins": 3,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": -0.39387,
+            "net_usd": -0.39387
+          }
+        },
+        "150": {
+          "baseline": {
+            "entries": 6,
+            "known_payouts": 5,
+            "wins": 2,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": -1.23958,
+            "net_usd": -1.23958
+          },
+          "first_baseline": {
+            "entries": 6,
+            "known_payouts": 5,
+            "wins": 2,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": -1.23958,
+            "net_usd": -1.23958
+          },
+          "first_hold": {
+            "entries": 6,
+            "known_payouts": 6,
+            "wins": 2,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": -6.0646,
+            "net_usd": -6.0646
+          }
+        },
+        "200": {
+          "baseline": {
+            "entries": 0,
+            "known_payouts": 0,
+            "wins": 0,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": 0.0,
+            "net_usd": 0.0
+          },
+          "first_baseline": {
+            "entries": 0,
+            "known_payouts": 0,
+            "wins": 0,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": 0.0,
+            "net_usd": 0.0
+          },
+          "first_hold": {
+            "entries": 0,
+            "known_payouts": 0,
+            "wins": 0,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": 0.0,
+            "net_usd": 0.0
+          }
+        },
+        "250": {
+          "baseline": {
+            "entries": 1,
+            "known_payouts": 1,
+            "wins": 0,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": -1.41204,
+            "net_usd": -1.41204
+          },
+          "first_baseline": {
+            "entries": 1,
+            "known_payouts": 1,
+            "wins": 0,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": -1.41204,
+            "net_usd": -1.41204
+          },
+          "first_hold": {
+            "entries": 1,
+            "known_payouts": 1,
+            "wins": 0,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": -1.41204,
+            "net_usd": -1.41204
+          }
+        },
+        "350": {
+          "baseline": {
+            "entries": 0,
+            "known_payouts": 0,
+            "wins": 0,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": 0.0,
+            "net_usd": 0.0
+          },
+          "first_baseline": {
+            "entries": 0,
+            "known_payouts": 0,
+            "wins": 0,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": 0.0,
+            "net_usd": 0.0
+          },
+          "first_hold": {
+            "entries": 0,
+            "known_payouts": 0,
+            "wins": 0,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": 0.0,
+            "net_usd": 0.0
+          }
+        },
+        "500": {
+          "baseline": {
+            "entries": 0,
+            "known_payouts": 0,
+            "wins": 0,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": 0.0,
+            "net_usd": 0.0
+          },
+          "first_baseline": {
+            "entries": 0,
+            "known_payouts": 0,
+            "wins": 0,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": 0.0,
+            "net_usd": 0.0
+          },
+          "first_hold": {
+            "entries": 0,
+            "known_payouts": 0,
+            "wins": 0,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": 0.0,
+            "net_usd": 0.0
+          }
+        },
+        "1000": {
+          "baseline": {
+            "entries": 1,
+            "known_payouts": 1,
+            "wins": 1,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": 4.67509,
+            "net_usd": 4.67509
+          },
+          "first_baseline": {
+            "entries": 1,
+            "known_payouts": 1,
+            "wins": 1,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": 4.67509,
+            "net_usd": 4.67509
+          },
+          "first_hold": {
+            "entries": 1,
+            "known_payouts": 1,
+            "wins": 1,
+            "unknown": 0,
+            "unknown_cost": 0.0,
+            "floor_usd": 4.67509,
+            "net_usd": 4.67509
+          }
+        }
+      }
+    }
+  }
+}

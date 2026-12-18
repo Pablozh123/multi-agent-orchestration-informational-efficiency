@@ -1,0 +1,1179 @@
+{
+  "pm_rows": 2828886,
+  "cex_rows": 33142,
+  "pm_errors": 2,
+  "cex_errors": 0,
+  "capped": 0,
+  "markets": 56,
+  "one_leg": {
+    "same_outcome": 4,
+    "not_verified": 0,
+    "verified": {
+      "btc-up-or-down-5-min-1797538800": {
+        "outcome": "Up",
+        "trades": 1
+      },
+      "eth-up-or-down-15-min-1797538500": {
+        "outcome": "Down",
+        "trades": 0
+      },
+      "eth-up-or-down-5-min-1797538800": {
+        "outcome": "Up",
+        "trades": 0
+      },
+      "eth-up-or-down-5-min-1797539100": {
+        "outcome": "Down",
+        "trades": 0
+      }
+    },
+    "public_trades": 1,
+    "only_pm": -3.3725,
+    "only_limitless": 21.12522
+  },
+  "first_hold_floor": {
+    "100": {
+      "entries": 23,
+      "unknown": 0,
+      "by_expiry": {
+        "1797538500": 2.73006,
+        "1797538800": -10.37171,
+        "1797539400": -8.35243,
+        "1797539100": 0.15758,
+        "1797540300": -4.62483,
+        "1797539700": 4.82502
+      },
+      "by_remaining_upper_s": {
+        "120": 2.73006,
+        "300": -4.35578,
+        "900": -14.01059
+      },
+      "without_best_expiry": -20.46133
+    },
+    "150": {
+      "entries": 19,
+      "unknown": 0,
+      "by_expiry": {
+        "1797538500": -3.67317,
+        "1797538800": -12.37634,
+        "1797539400": -4.57635,
+        "1797539100": 0.1078,
+        "1797539700": 4.82502
+      },
+      "by_remaining_upper_s": {
+        "60": -3.67317,
+        "300": -8.85556,
+        "900": -3.16431
+      },
+      "without_best_expiry": -20.51806
+    },
+    "200": {
+      "entries": 23,
+      "unknown": 0,
+      "by_expiry": {
+        "1797538500": -3.67317,
+        "1797538800": -11.95479,
+        "1797539400": 15.50517,
+        "1797539100": 16.10818
+      },
+      "by_remaining_upper_s": {
+        "60": -3.67317,
+        "300": 15.07439,
+        "900": 4.58417
+      },
+      "without_best_expiry": -0.12279
+    },
+    "250": {
+      "entries": 21,
+      "unknown": 0,
+      "by_expiry": {
+        "1797538800": -7.10054,
+        "1797539400": -1.83132,
+        "1797539100": 16.21019,
+        "1797540300": -6.82176
+      },
+      "by_remaining_upper_s": {
+        "300": 16.21696,
+        "900": -15.76039
+      },
+      "without_best_expiry": -15.75362
+    },
+    "350": {
+      "entries": 20,
+      "unknown": 0,
+      "by_expiry": {
+        "1797538500": -3.67317,
+        "1797538800": -11.75258,
+        "1797539400": -2.68806,
+        "1797539100": 14.51792
+      },
+      "by_remaining_upper_s": {
+        "60": -3.67317,
+        "300": 8.04043,
+        "900": -7.96315
+      },
+      "without_best_expiry": -18.11381
+    },
+    "500": {
+      "entries": 20,
+      "unknown": 0,
+      "by_expiry": {
+        "1797538500": 2.68029,
+        "1797538800": -11.55272,
+        "1797539400": 2.05787,
+        "1797539100": 14.21627
+      },
+      "by_remaining_upper_s": {
+        "120": 2.68029,
+        "300": 7.48857,
+        "900": -2.76715
+      },
+      "without_best_expiry": -6.81456
+    },
+    "1000": {
+      "entries": 21,
+      "unknown": 0,
+      "by_expiry": {
+        "1797538500": -3.57289,
+        "1797538800": -0.89584,
+        "1797539400": 7.38712,
+        "1797539100": 8.16634,
+        "1797539700": 5.17504,
+        "1797540300": 5.27509
+      },
+      "by_remaining_upper_s": {
+        "60": -3.57289,
+        "300": 17.8207,
+        "900": 7.28705
+      },
+      "without_best_expiry": 13.36852
+    }
+  },
+  "all": {
+    "10": {
+      "100": {
+        "signals": 5,
+        "paired": 2,
+        "single": 0,
+        "unknown": 3,
+        "miss": 0,
+        "paired_net": 0.23699,
+        "observed_with_single": 0.23699,
+        "unconfirmed_worst": -15.651916,
+        "stress_half_cent": 0.03699,
+        "max_exposure": 8.881655,
+        "negative_at_limits": 1
+      },
+      "150": {
+        "signals": 5,
+        "paired": 2,
+        "single": 0,
+        "unknown": 3,
+        "miss": 0,
+        "paired_net": 0.23699,
+        "observed_with_single": 0.23699,
+        "unconfirmed_worst": -15.651916,
+        "stress_half_cent": 0.03699,
+        "max_exposure": 8.881655,
+        "negative_at_limits": 1
+      },
+      "200": {
+        "signals": 5,
+        "paired": 3,
+        "single": 0,
+        "unknown": 2,
+        "miss": 0,
+        "paired_net": 2.96672,
+        "observed_with_single": 2.96672,
+        "unconfirmed_worst": -8.97403,
+        "stress_half_cent": 2.66672,
+        "max_exposure": 8.881655,
+        "negative_at_limits": 1,
+        "sequential_observed": 1,
+        "sequential_net": 0.10934,
+        "unhedged_count": 2,
+        "unhedged_cost": 7.89632,
+        "sequential_stress": -7.78698
+      },
+      "350": {
+        "signals": 5,
+        "paired": 2,
+        "single": 0,
+        "unknown": 3,
+        "miss": 0,
+        "paired_net": 0.23699,
+        "observed_with_single": 0.23699,
+        "unconfirmed_worst": -15.651916,
+        "stress_half_cent": 0.03699,
+        "max_exposure": 8.881655,
+        "negative_at_limits": 1
+      },
+      "500": {
+        "signals": 5,
+        "paired": 2,
+        "single": 0,
+        "unknown": 3,
+        "miss": 0,
+        "paired_net": 0.23699,
+        "observed_with_single": 0.23699,
+        "unconfirmed_worst": -15.651916,
+        "stress_half_cent": 0.03699,
+        "max_exposure": 8.881655,
+        "negative_at_limits": 1
+      },
+      "1000": {
+        "signals": 5,
+        "paired": 1,
+        "single": 0,
+        "unknown": 4,
+        "miss": 0,
+        "paired_net": 0.10934,
+        "observed_with_single": 0.10934,
+        "unconfirmed_worst": -21.703756,
+        "stress_half_cent": 0.00934,
+        "max_exposure": 8.881655,
+        "negative_at_limits": 1
+      }
+    },
+    "50": {
+      "100": {
+        "signals": 5,
+        "paired": 3,
+        "single": 0,
+        "unknown": 2,
+        "miss": 0,
+        "paired_net": 3.86451,
+        "observed_with_single": 3.86451,
+        "unconfirmed_worst": -43.497268,
+        "stress_half_cent": 2.36451,
+        "max_exposure": 44.984938,
+        "negative_at_limits": 1
+      },
+      "150": {
+        "signals": 5,
+        "paired": 3,
+        "single": 0,
+        "unknown": 2,
+        "miss": 0,
+        "paired_net": 4.10405,
+        "observed_with_single": 4.10405,
+        "unconfirmed_worst": -43.257728,
+        "stress_half_cent": 2.60405,
+        "max_exposure": 44.984938,
+        "negative_at_limits": 1
+      },
+      "200": {
+        "signals": 5,
+        "paired": 4,
+        "single": 0,
+        "unknown": 1,
+        "miss": 0,
+        "paired_net": 17.75272,
+        "observed_with_single": 17.75272,
+        "unconfirmed_worst": -9.86828,
+        "stress_half_cent": 15.75272,
+        "max_exposure": 44.984938,
+        "negative_at_limits": 1,
+        "sequential_observed": 2,
+        "sequential_net": 3.46578,
+        "unhedged_count": 2,
+        "unhedged_cost": 39.48156,
+        "sequential_stress": -36.01578
+      },
+      "350": {
+        "signals": 5,
+        "paired": 3,
+        "single": 0,
+        "unknown": 2,
+        "miss": 0,
+        "paired_net": 4.10405,
+        "observed_with_single": 4.10405,
+        "unconfirmed_worst": -43.257728,
+        "stress_half_cent": 2.60405,
+        "max_exposure": 44.984938,
+        "negative_at_limits": 1
+      },
+      "500": {
+        "signals": 5,
+        "paired": 3,
+        "single": 0,
+        "unknown": 2,
+        "miss": 0,
+        "paired_net": 4.10405,
+        "observed_with_single": 4.10405,
+        "unconfirmed_worst": -43.257728,
+        "stress_half_cent": 2.60405,
+        "max_exposure": 44.984938,
+        "negative_at_limits": 1
+      },
+      "1000": {
+        "signals": 5,
+        "paired": 2,
+        "single": 0,
+        "unknown": 3,
+        "miss": 0,
+        "paired_net": 3.46578,
+        "observed_with_single": 3.46578,
+        "unconfirmed_worst": -74.015998,
+        "stress_half_cent": 2.46578,
+        "max_exposure": 44.984938,
+        "negative_at_limits": 1
+      }
+    },
+    "100": {
+      "100": {
+        "signals": 5,
+        "paired": 3,
+        "single": 0,
+        "unknown": 2,
+        "miss": 0,
+        "paired_net": 6.32127,
+        "observed_with_single": 6.32127,
+        "unconfirmed_worst": -88.402285,
+        "stress_half_cent": 3.32127,
+        "max_exposure": 92.75112,
+        "negative_at_limits": 2
+      },
+      "150": {
+        "signals": 5,
+        "paired": 3,
+        "single": 0,
+        "unknown": 2,
+        "miss": 0,
+        "paired_net": 6.32127,
+        "observed_with_single": 6.32127,
+        "unconfirmed_worst": -88.402285,
+        "stress_half_cent": 3.32127,
+        "max_exposure": 92.75112,
+        "negative_at_limits": 2
+      },
+      "200": {
+        "signals": 5,
+        "paired": 4,
+        "single": 0,
+        "unknown": 1,
+        "miss": 0,
+        "paired_net": 33.61862,
+        "observed_with_single": 33.61862,
+        "unconfirmed_worst": -21.62338,
+        "stress_half_cent": 29.61862,
+        "max_exposure": 92.75112,
+        "negative_at_limits": 2,
+        "sequential_observed": 2,
+        "sequential_net": 5.62629,
+        "unhedged_count": 2,
+        "unhedged_cost": 79.54467,
+        "sequential_stress": -73.91838
+      },
+      "350": {
+        "signals": 5,
+        "paired": 3,
+        "single": 0,
+        "unknown": 2,
+        "miss": 0,
+        "paired_net": 6.32127,
+        "observed_with_single": 6.32127,
+        "unconfirmed_worst": -88.402285,
+        "stress_half_cent": 3.32127,
+        "max_exposure": 92.75112,
+        "negative_at_limits": 2
+      },
+      "500": {
+        "signals": 5,
+        "paired": 3,
+        "single": 0,
+        "unknown": 2,
+        "miss": 0,
+        "paired_net": 6.32127,
+        "observed_with_single": 6.32127,
+        "unconfirmed_worst": -88.402285,
+        "stress_half_cent": 3.32127,
+        "max_exposure": 92.75112,
+        "negative_at_limits": 2
+      },
+      "1000": {
+        "signals": 5,
+        "paired": 3,
+        "single": 0,
+        "unknown": 2,
+        "miss": 0,
+        "paired_net": 6.32127,
+        "observed_with_single": 6.32127,
+        "unconfirmed_worst": -88.402285,
+        "stress_half_cent": 3.32127,
+        "max_exposure": 92.75112,
+        "negative_at_limits": 2
+      }
+    }
+  },
+  "early": {
+    "10": {
+      "100": {
+        "signals": 2,
+        "paired": 2,
+        "single": 0,
+        "unknown": 0,
+        "miss": 0,
+        "paired_net": 0.23699,
+        "observed_with_single": 0.23699,
+        "unconfirmed_worst": 0.23699,
+        "stress_half_cent": 0.03699,
+        "max_exposure": 8.881655,
+        "negative_at_limits": 0
+      },
+      "150": {
+        "signals": 2,
+        "paired": 2,
+        "single": 0,
+        "unknown": 0,
+        "miss": 0,
+        "paired_net": 0.23699,
+        "observed_with_single": 0.23699,
+        "unconfirmed_worst": 0.23699,
+        "stress_half_cent": 0.03699,
+        "max_exposure": 8.881655,
+        "negative_at_limits": 0
+      },
+      "200": {
+        "signals": 2,
+        "paired": 2,
+        "single": 0,
+        "unknown": 0,
+        "miss": 0,
+        "paired_net": 0.23699,
+        "observed_with_single": 0.23699,
+        "unconfirmed_worst": 0.23699,
+        "stress_half_cent": 0.03699,
+        "max_exposure": 8.881655,
+        "negative_at_limits": 0,
+        "sequential_observed": 1,
+        "sequential_net": 0.10934,
+        "unhedged_count": 1,
+        "unhedged_cost": 3.94816,
+        "sequential_stress": -3.83882
+      },
+      "350": {
+        "signals": 2,
+        "paired": 2,
+        "single": 0,
+        "unknown": 0,
+        "miss": 0,
+        "paired_net": 0.23699,
+        "observed_with_single": 0.23699,
+        "unconfirmed_worst": 0.23699,
+        "stress_half_cent": 0.03699,
+        "max_exposure": 8.881655,
+        "negative_at_limits": 0
+      },
+      "500": {
+        "signals": 2,
+        "paired": 2,
+        "single": 0,
+        "unknown": 0,
+        "miss": 0,
+        "paired_net": 0.23699,
+        "observed_with_single": 0.23699,
+        "unconfirmed_worst": 0.23699,
+        "stress_half_cent": 0.03699,
+        "max_exposure": 8.881655,
+        "negative_at_limits": 0
+      },
+      "1000": {
+        "signals": 2,
+        "paired": 1,
+        "single": 0,
+        "unknown": 1,
+        "miss": 0,
+        "paired_net": 0.10934,
+        "observed_with_single": 0.10934,
+        "unconfirmed_worst": -5.81485,
+        "stress_half_cent": 0.00934,
+        "max_exposure": 8.881655,
+        "negative_at_limits": 0
+      }
+    },
+    "50": {
+      "100": {
+        "signals": 3,
+        "paired": 3,
+        "single": 0,
+        "unknown": 0,
+        "miss": 0,
+        "paired_net": 3.86451,
+        "observed_with_single": 3.86451,
+        "unconfirmed_worst": 3.86451,
+        "stress_half_cent": 2.36451,
+        "max_exposure": 44.984938,
+        "negative_at_limits": 0
+      },
+      "150": {
+        "signals": 3,
+        "paired": 3,
+        "single": 0,
+        "unknown": 0,
+        "miss": 0,
+        "paired_net": 4.10405,
+        "observed_with_single": 4.10405,
+        "unconfirmed_worst": 4.10405,
+        "stress_half_cent": 2.60405,
+        "max_exposure": 44.984938,
+        "negative_at_limits": 0
+      },
+      "200": {
+        "signals": 3,
+        "paired": 3,
+        "single": 0,
+        "unknown": 0,
+        "miss": 0,
+        "paired_net": 4.10405,
+        "observed_with_single": 4.10405,
+        "unconfirmed_worst": 4.10405,
+        "stress_half_cent": 2.60405,
+        "max_exposure": 44.984938,
+        "negative_at_limits": 0,
+        "sequential_observed": 2,
+        "sequential_net": 3.46578,
+        "unhedged_count": 1,
+        "unhedged_cost": 19.74078,
+        "sequential_stress": -16.275
+      },
+      "350": {
+        "signals": 3,
+        "paired": 3,
+        "single": 0,
+        "unknown": 0,
+        "miss": 0,
+        "paired_net": 4.10405,
+        "observed_with_single": 4.10405,
+        "unconfirmed_worst": 4.10405,
+        "stress_half_cent": 2.60405,
+        "max_exposure": 44.984938,
+        "negative_at_limits": 0
+      },
+      "500": {
+        "signals": 3,
+        "paired": 3,
+        "single": 0,
+        "unknown": 0,
+        "miss": 0,
+        "paired_net": 4.10405,
+        "observed_with_single": 4.10405,
+        "unconfirmed_worst": 4.10405,
+        "stress_half_cent": 2.60405,
+        "max_exposure": 44.984938,
+        "negative_at_limits": 0
+      },
+      "1000": {
+        "signals": 3,
+        "paired": 2,
+        "single": 0,
+        "unknown": 1,
+        "miss": 0,
+        "paired_net": 3.46578,
+        "observed_with_single": 3.46578,
+        "unconfirmed_worst": -26.65422,
+        "stress_half_cent": 2.46578,
+        "max_exposure": 44.984938,
+        "negative_at_limits": 0
+      }
+    },
+    "100": {
+      "100": {
+        "signals": 3,
+        "paired": 3,
+        "single": 0,
+        "unknown": 0,
+        "miss": 0,
+        "paired_net": 6.32127,
+        "observed_with_single": 6.32127,
+        "unconfirmed_worst": 6.32127,
+        "stress_half_cent": 3.32127,
+        "max_exposure": 92.75112,
+        "negative_at_limits": 1
+      },
+      "150": {
+        "signals": 3,
+        "paired": 3,
+        "single": 0,
+        "unknown": 0,
+        "miss": 0,
+        "paired_net": 6.32127,
+        "observed_with_single": 6.32127,
+        "unconfirmed_worst": 6.32127,
+        "stress_half_cent": 3.32127,
+        "max_exposure": 92.75112,
+        "negative_at_limits": 1
+      },
+      "200": {
+        "signals": 3,
+        "paired": 3,
+        "single": 0,
+        "unknown": 0,
+        "miss": 0,
+        "paired_net": 6.32127,
+        "observed_with_single": 6.32127,
+        "unconfirmed_worst": 6.32127,
+        "stress_half_cent": 3.32127,
+        "max_exposure": 92.75112,
+        "negative_at_limits": 1,
+        "sequential_observed": 2,
+        "sequential_net": 5.62629,
+        "unhedged_count": 1,
+        "unhedged_cost": 40.06312,
+        "sequential_stress": -34.43683
+      },
+      "350": {
+        "signals": 3,
+        "paired": 3,
+        "single": 0,
+        "unknown": 0,
+        "miss": 0,
+        "paired_net": 6.32127,
+        "observed_with_single": 6.32127,
+        "unconfirmed_worst": 6.32127,
+        "stress_half_cent": 3.32127,
+        "max_exposure": 92.75112,
+        "negative_at_limits": 1
+      },
+      "500": {
+        "signals": 3,
+        "paired": 3,
+        "single": 0,
+        "unknown": 0,
+        "miss": 0,
+        "paired_net": 6.32127,
+        "observed_with_single": 6.32127,
+        "unconfirmed_worst": 6.32127,
+        "stress_half_cent": 3.32127,
+        "max_exposure": 92.75112,
+        "negative_at_limits": 1
+      },
+      "1000": {
+        "signals": 3,
+        "paired": 3,
+        "single": 0,
+        "unknown": 0,
+        "miss": 0,
+        "paired_net": 6.32127,
+        "observed_with_single": 6.32127,
+        "unconfirmed_worst": 6.32127,
+        "stress_half_cent": 3.32127,
+        "max_exposure": 92.75112,
+        "negative_at_limits": 1
+      }
+    }
+  },
+  "late": {
+    "10": {
+      "100": {
+        "signals": 3,
+        "paired": 0,
+        "single": 0,
+        "unknown": 3,
+        "miss": 0,
+        "paired_net": 0,
+        "observed_with_single": 0,
+        "unconfirmed_worst": -15.888906,
+        "stress_half_cent": 0.0,
+        "max_exposure": 6.41655,
+        "negative_at_limits": 1
+      },
+      "150": {
+        "signals": 3,
+        "paired": 0,
+        "single": 0,
+        "unknown": 3,
+        "miss": 0,
+        "paired_net": 0,
+        "observed_with_single": 0,
+        "unconfirmed_worst": -15.888906,
+        "stress_half_cent": 0.0,
+        "max_exposure": 6.41655,
+        "negative_at_limits": 1
+      },
+      "200": {
+        "signals": 3,
+        "paired": 1,
+        "single": 0,
+        "unknown": 2,
+        "miss": 0,
+        "paired_net": 2.72973,
+        "observed_with_single": 2.72973,
+        "unconfirmed_worst": -9.21102,
+        "stress_half_cent": 2.62973,
+        "max_exposure": 6.41655,
+        "negative_at_limits": 1,
+        "sequential_observed": 0,
+        "sequential_net": 0,
+        "unhedged_count": 1,
+        "unhedged_cost": 3.94816,
+        "sequential_stress": -3.94816
+      },
+      "350": {
+        "signals": 3,
+        "paired": 0,
+        "single": 0,
+        "unknown": 3,
+        "miss": 0,
+        "paired_net": 0,
+        "observed_with_single": 0,
+        "unconfirmed_worst": -15.888906,
+        "stress_half_cent": 0.0,
+        "max_exposure": 6.41655,
+        "negative_at_limits": 1
+      },
+      "500": {
+        "signals": 3,
+        "paired": 0,
+        "single": 0,
+        "unknown": 3,
+        "miss": 0,
+        "paired_net": 0,
+        "observed_with_single": 0,
+        "unconfirmed_worst": -15.888906,
+        "stress_half_cent": 0.0,
+        "max_exposure": 6.41655,
+        "negative_at_limits": 1
+      },
+      "1000": {
+        "signals": 3,
+        "paired": 0,
+        "single": 0,
+        "unknown": 3,
+        "miss": 0,
+        "paired_net": 0,
+        "observed_with_single": 0,
+        "unconfirmed_worst": -15.888906,
+        "stress_half_cent": 0.0,
+        "max_exposure": 6.41655,
+        "negative_at_limits": 1
+      }
+    },
+    "50": {
+      "100": {
+        "signals": 2,
+        "paired": 0,
+        "single": 0,
+        "unknown": 2,
+        "miss": 0,
+        "paired_net": 0,
+        "observed_with_single": 0,
+        "unconfirmed_worst": -47.361778,
+        "stress_half_cent": 0.0,
+        "max_exposure": 27.621,
+        "negative_at_limits": 1
+      },
+      "150": {
+        "signals": 2,
+        "paired": 0,
+        "single": 0,
+        "unknown": 2,
+        "miss": 0,
+        "paired_net": 0,
+        "observed_with_single": 0,
+        "unconfirmed_worst": -47.361778,
+        "stress_half_cent": 0.0,
+        "max_exposure": 27.621,
+        "negative_at_limits": 1
+      },
+      "200": {
+        "signals": 2,
+        "paired": 1,
+        "single": 0,
+        "unknown": 1,
+        "miss": 0,
+        "paired_net": 13.64867,
+        "observed_with_single": 13.64867,
+        "unconfirmed_worst": -13.97233,
+        "stress_half_cent": 13.14867,
+        "max_exposure": 27.621,
+        "negative_at_limits": 1,
+        "sequential_observed": 0,
+        "sequential_net": 0,
+        "unhedged_count": 1,
+        "unhedged_cost": 19.74078,
+        "sequential_stress": -19.74078
+      },
+      "350": {
+        "signals": 2,
+        "paired": 0,
+        "single": 0,
+        "unknown": 2,
+        "miss": 0,
+        "paired_net": 0,
+        "observed_with_single": 0,
+        "unconfirmed_worst": -47.361778,
+        "stress_half_cent": 0.0,
+        "max_exposure": 27.621,
+        "negative_at_limits": 1
+      },
+      "500": {
+        "signals": 2,
+        "paired": 0,
+        "single": 0,
+        "unknown": 2,
+        "miss": 0,
+        "paired_net": 0,
+        "observed_with_single": 0,
+        "unconfirmed_worst": -47.361778,
+        "stress_half_cent": 0.0,
+        "max_exposure": 27.621,
+        "negative_at_limits": 1
+      },
+      "1000": {
+        "signals": 2,
+        "paired": 0,
+        "single": 0,
+        "unknown": 2,
+        "miss": 0,
+        "paired_net": 0,
+        "observed_with_single": 0,
+        "unconfirmed_worst": -47.361778,
+        "stress_half_cent": 0.0,
+        "max_exposure": 27.621,
+        "negative_at_limits": 1
+      }
+    },
+    "100": {
+      "100": {
+        "signals": 2,
+        "paired": 0,
+        "single": 0,
+        "unknown": 2,
+        "miss": 0,
+        "paired_net": 0,
+        "observed_with_single": 0,
+        "unconfirmed_worst": -94.723555,
+        "stress_half_cent": 0.0,
+        "max_exposure": 55.242,
+        "negative_at_limits": 1
+      },
+      "150": {
+        "signals": 2,
+        "paired": 0,
+        "single": 0,
+        "unknown": 2,
+        "miss": 0,
+        "paired_net": 0,
+        "observed_with_single": 0,
+        "unconfirmed_worst": -94.723555,
+        "stress_half_cent": 0.0,
+        "max_exposure": 55.242,
+        "negative_at_limits": 1
+      },
+      "200": {
+        "signals": 2,
+        "paired": 1,
+        "single": 0,
+        "unknown": 1,
+        "miss": 0,
+        "paired_net": 27.29735,
+        "observed_with_single": 27.29735,
+        "unconfirmed_worst": -27.94465,
+        "stress_half_cent": 26.29735,
+        "max_exposure": 55.242,
+        "negative_at_limits": 1,
+        "sequential_observed": 0,
+        "sequential_net": 0,
+        "unhedged_count": 1,
+        "unhedged_cost": 39.48155,
+        "sequential_stress": -39.48155
+      },
+      "350": {
+        "signals": 2,
+        "paired": 0,
+        "single": 0,
+        "unknown": 2,
+        "miss": 0,
+        "paired_net": 0,
+        "observed_with_single": 0,
+        "unconfirmed_worst": -94.723555,
+        "stress_half_cent": 0.0,
+        "max_exposure": 55.242,
+        "negative_at_limits": 1
+      },
+      "500": {
+        "signals": 2,
+        "paired": 0,
+        "single": 0,
+        "unknown": 2,
+        "miss": 0,
+        "paired_net": 0,
+        "observed_with_single": 0,
+        "unconfirmed_worst": -94.723555,
+        "stress_half_cent": 0.0,
+        "max_exposure": 55.242,
+        "negative_at_limits": 1
+      },
+      "1000": {
+        "signals": 2,
+        "paired": 0,
+        "single": 0,
+        "unknown": 2,
+        "miss": 0,
+        "paired_net": 0,
+        "observed_with_single": 0,
+        "unconfirmed_worst": -94.723555,
+        "stress_half_cent": 0.0,
+        "max_exposure": 55.242,
+        "negative_at_limits": 1
+      }
+    }
+  },
+  "strict": {
+    "10": {
+      "100": {
+        "signals": 4,
+        "paired": 2,
+        "single": 0,
+        "unknown": 2,
+        "miss": 0,
+        "paired_net": 0.23699,
+        "observed_with_single": 0.23699,
+        "unconfirmed_worst": -9.235366,
+        "stress_half_cent": 0.03699,
+        "max_exposure": 8.881655,
+        "negative_at_limits": 0
+      },
+      "150": {
+        "signals": 4,
+        "paired": 2,
+        "single": 0,
+        "unknown": 2,
+        "miss": 0,
+        "paired_net": 0.23699,
+        "observed_with_single": 0.23699,
+        "unconfirmed_worst": -9.235366,
+        "stress_half_cent": 0.03699,
+        "max_exposure": 8.881655,
+        "negative_at_limits": 0
+      },
+      "200": {
+        "signals": 4,
+        "paired": 3,
+        "single": 0,
+        "unknown": 1,
+        "miss": 0,
+        "paired_net": 2.96672,
+        "observed_with_single": 2.96672,
+        "unconfirmed_worst": -2.55748,
+        "stress_half_cent": 2.66672,
+        "max_exposure": 8.881655,
+        "negative_at_limits": 0,
+        "sequential_observed": 1,
+        "sequential_net": 0.10934,
+        "unhedged_count": 2,
+        "unhedged_cost": 7.89632,
+        "sequential_stress": -7.78698
+      },
+      "350": {
+        "signals": 4,
+        "paired": 2,
+        "single": 0,
+        "unknown": 2,
+        "miss": 0,
+        "paired_net": 0.23699,
+        "observed_with_single": 0.23699,
+        "unconfirmed_worst": -9.235366,
+        "stress_half_cent": 0.03699,
+        "max_exposure": 8.881655,
+        "negative_at_limits": 0
+      },
+      "500": {
+        "signals": 4,
+        "paired": 2,
+        "single": 0,
+        "unknown": 2,
+        "miss": 0,
+        "paired_net": 0.23699,
+        "observed_with_single": 0.23699,
+        "unconfirmed_worst": -9.235366,
+        "stress_half_cent": 0.03699,
+        "max_exposure": 8.881655,
+        "negative_at_limits": 0
+      },
+      "1000": {
+        "signals": 4,
+        "paired": 1,
+        "single": 0,
+        "unknown": 3,
+        "miss": 0,
+        "paired_net": 0.10934,
+        "observed_with_single": 0.10934,
+        "unconfirmed_worst": -15.287206,
+        "stress_half_cent": 0.00934,
+        "max_exposure": 8.881655,
+        "negative_at_limits": 0
+      }
+    },
+    "50": {
+      "100": {
+        "signals": 4,
+        "paired": 3,
+        "single": 0,
+        "unknown": 1,
+        "miss": 0,
+        "paired_net": 3.86451,
+        "observed_with_single": 3.86451,
+        "unconfirmed_worst": -15.876268,
+        "stress_half_cent": 2.36451,
+        "max_exposure": 44.984938,
+        "negative_at_limits": 0
+      },
+      "150": {
+        "signals": 4,
+        "paired": 3,
+        "single": 0,
+        "unknown": 1,
+        "miss": 0,
+        "paired_net": 4.10405,
+        "observed_with_single": 4.10405,
+        "unconfirmed_worst": -15.636728,
+        "stress_half_cent": 2.60405,
+        "max_exposure": 44.984938,
+        "negative_at_limits": 0
+      },
+      "200": {
+        "signals": 4,
+        "paired": 4,
+        "single": 0,
+        "unknown": 0,
+        "miss": 0,
+        "paired_net": 17.75272,
+        "observed_with_single": 17.75272,
+        "unconfirmed_worst": 17.75272,
+        "stress_half_cent": 15.75272,
+        "max_exposure": 44.984938,
+        "negative_at_limits": 0,
+        "sequential_observed": 2,
+        "sequential_net": 3.46578,
+        "unhedged_count": 2,
+        "unhedged_cost": 39.48156,
+        "sequential_stress": -36.01578
+      },
+      "350": {
+        "signals": 4,
+        "paired": 3,
+        "single": 0,
+        "unknown": 1,
+        "miss": 0,
+        "paired_net": 4.10405,
+        "observed_with_single": 4.10405,
+        "unconfirmed_worst": -15.636728,
+        "stress_half_cent": 2.60405,
+        "max_exposure": 44.984938,
+        "negative_at_limits": 0
+      },
+      "500": {
+        "signals": 4,
+        "paired": 3,
+        "single": 0,
+        "unknown": 1,
+        "miss": 0,
+        "paired_net": 4.10405,
+        "observed_with_single": 4.10405,
+        "unconfirmed_worst": -15.636728,
+        "stress_half_cent": 2.60405,
+        "max_exposure": 44.984938,
+        "negative_at_limits": 0
+      },
+      "1000": {
+        "signals": 4,
+        "paired": 2,
+        "single": 0,
+        "unknown": 2,
+        "miss": 0,
+        "paired_net": 3.46578,
+        "observed_with_single": 3.46578,
+        "unconfirmed_worst": -46.394998,
+        "stress_half_cent": 2.46578,
+        "max_exposure": 44.984938,
+        "negative_at_limits": 0
+      }
+    },
+    "100": {
+      "100": {
+        "signals": 4,
+        "paired": 3,
+        "single": 0,
+        "unknown": 1,
+        "miss": 0,
+        "paired_net": 11.08729,
+        "observed_with_single": 11.08729,
+        "unconfirmed_worst": -28.394265,
+        "stress_half_cent": 8.08729,
+        "max_exposure": 92.75112,
+        "negative_at_limits": 0
+      },
+      "150": {
+        "signals": 4,
+        "paired": 3,
+        "single": 0,
+        "unknown": 1,
+        "miss": 0,
+        "paired_net": 11.08729,
+        "observed_with_single": 11.08729,
+        "unconfirmed_worst": -28.394265,
+        "stress_half_cent": 8.08729,
+        "max_exposure": 92.75112,
+        "negative_at_limits": 0
+      },
+      "200": {
+        "signals": 4,
+        "paired": 4,
+        "single": 0,
+        "unknown": 0,
+        "miss": 0,
+        "paired_net": 38.38464,
+        "observed_with_single": 38.38464,
+        "unconfirmed_worst": 38.38464,
+        "stress_half_cent": 34.38464,
+        "max_exposure": 92.75112,
+        "negative_at_limits": 0,
+        "sequential_observed": 3,
+        "sequential_net": 11.08729,
+        "unhedged_count": 1,
+        "unhedged_cost": 39.48155,
+        "sequential_stress": -28.39426
+      },
+      "350": {
+        "signals": 4,
+        "paired": 3,
+        "single": 0,
+        "unknown": 1,
+        "miss": 0,
+        "paired_net": 11.08729,
+        "observed_with_single": 11.08729,
+        "unconfirmed_worst": -28.394265,
+        "stress_half_cent": 8.08729,
+        "max_exposure": 92.75112,
+        "negative_at_limits": 0
+      },
+      "500": {
+        "signals": 4,
+        "paired": 3,
+        "single": 0,
+        "unknown": 1,
+        "miss": 0,
+        "paired_net": 11.08729,
+        "observed_with_single": 11.08729,
+        "unconfirmed_worst": -28.394265,
+        "stress_half_cent": 8.08729,
+        "max_exposure": 92.75112,
+        "negative_at_limits": 0
+      },
+      "1000": {
+        "signals": 4,
+        "paired": 3,
+        "single": 0,
+        "unknown": 1,
+        "miss": 0,
+        "paired_net": 10.23849,
+        "observed_with_single": 10.23849,
+        "unconfirmed_worst": -29.243065,
+        "stress_half_cent": 7.23849,
+        "max_exposure": 92.75112,
+        "negative_at_limits": 0
+      }
+    }
+  }
+}

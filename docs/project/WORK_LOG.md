@@ -14070,3 +14070,24 @@ review_check Exit 1 wie zuvor wegen vier Prüfungen in gegenüber HEAD
 unveränderten Dateien. Claim-Wortlaut, Whale-Schwelle, ML-Scope und
 Live-Trading-Guard. Bestehende Agenda-Aufgabe zum Belastungstest ergänzt.
 Nächster Commitvorschlag: feat(analysis): teste Krypto-Up/Down mit Tiefe und Latenz
+
+## 18.12.2026 | Krypto Up/Down, Haltbarkeit, Teilkäufe und Gegenprobe
+
+Der Ausgangsstand wurde separat als d76bd49 gesichert. Erste strenge
+Signale über neue REST-Anfragen nach einer Sekunde und danach mit
+beiden Verzögerungen geprüft. BTC und ETH von 10:30 bis 10:45 UTC
+öffentlich beobachtet. Keine Orders, keine Anmeldung, kein Deployment.
+Methodik und Eingaben unter docs/project/UPDOWN_2026-12-18.md sowie
+data/results/updown_followup_20261218.json und updown_hold_20261218.json.
+Bei 50 Stück je nach Uhrkorrektur null oder zwei bestätigte Paare.
+Bei 100 Stück im BTC-15m-Fall nur 95.71 Gegenstücke sichtbar. Beim
+schlechteren Ausgang zu beiden Preislimits verbleiben rechnerisch
+0.09841 USD. Ausführbarkeit wegen unbestätigter Tiefe offen.
+
+python -m operations.project.update_status ausgeführt. Letzter
+python -m operations.project.review_check mit 1'670 bestandenen Tests
+und Exit 1 wegen Claim-Wortlaut, fester Whale-Schwelle, ML-Scope und
+Live-Trading-Guard in unveränderten Dateien. 68 Up/Down-Tests und Ruff
+grün. python -m operations.project.commit_plan und git diff --stat
+geprüft. Vorhandene Agenda-Aufgabe zum Belastungstest ergänzt.
+Nächster Commitvorschlag: feat(collectors): erfasse monotone Empfangszeiten für Up/Down-Bücher

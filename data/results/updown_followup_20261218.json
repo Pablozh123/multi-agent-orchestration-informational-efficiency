@@ -1,0 +1,2228 @@
+{
+  "method": "docs/project/UPDOWN_2026-12-18.md",
+  "original": [
+    {
+      "offset_ms": 600,
+      "shares": 50,
+      "replay_sha256": "16f49ce0db5f79ef7fdbeef77075f524972d248d3c8a5c8fb7113b0436b230b7",
+      "sizes": {
+        "cross_equal_10": {
+          "visible": 32379,
+          "full": 16909,
+          "positive": 1275,
+          "first_signals": 5
+        },
+        "cross_equal_50": {
+          "visible": 32379,
+          "full": 17441,
+          "positive": 2096,
+          "first_signals": 5
+        },
+        "cross_equal_100": {
+          "visible": 32379,
+          "full": 17328,
+          "positive": 1758,
+          "first_signals": 5
+        }
+      },
+      "signals": 4,
+      "launched": 2,
+      "status": {
+        "pair": 2,
+        "lost": 2
+      },
+      "known_usd": 3.55733,
+      "unknown_full_loss_usd": 3.55733,
+      "cases": [
+        {
+          "t": 1797538866350,
+          "market": "btc-updown-5m-1797538800",
+          "pm": "down",
+          "immediate": [
+            "pair",
+            2.91906
+          ],
+          "pm_limit": 0.04,
+          "dex_limit": 0.895,
+          "max_leg_at_limit": 44.984938,
+          "stress": {
+            "150": [
+              "pair",
+              2.91906
+            ],
+            "200": [
+              "pair",
+              2.91906
+            ],
+            "350": [
+              "pair",
+              2.91906
+            ],
+            "500": [
+              "pair",
+              2.91906
+            ],
+            "1000": [
+              "pair",
+              2.91906
+            ]
+          },
+          "first_break_ms": 4249,
+          "new_requests": 16,
+          "independent_positive": 16,
+          "last_positive_ms": 4045,
+          "status": "pair",
+          "net": 2.91906,
+          "decision_ms": 1221,
+          "pm_arrival_ms": 1421,
+          "pm_cost": 2.096,
+          "dex_confirmed_ms": 1671,
+          "dex_cost": 44.98494,
+          "pm_first": {
+            "50": [
+              "pair",
+              2.91906,
+              1979
+            ],
+            "250": [
+              "pair",
+              2.91906,
+              2241
+            ],
+            "750": [
+              "pair",
+              2.91906,
+              2719
+            ]
+          },
+          "pm_limit_cost": 2.096,
+          "net_at_limits": 2.919062,
+          "break_even_hedge_pct": 41.794
+        },
+        {
+          "t": 1797538810400,
+          "market": "eth-updown-15m-1797538500",
+          "pm": "down",
+          "immediate": [
+            "pair",
+            0.63827
+          ],
+          "pm_limit": 0.6,
+          "dex_limit": 0.383,
+          "max_leg_at_limit": 30.12,
+          "stress": {
+            "150": [
+              "pair",
+              0.63827
+            ],
+            "200": [
+              "pair",
+              0.63827
+            ],
+            "350": [
+              "unknown",
+              null
+            ],
+            "500": [
+              "unknown",
+              null
+            ],
+            "1000": [
+              "unknown",
+              null
+            ]
+          },
+          "first_break_ms": null,
+          "new_requests": 39,
+          "independent_positive": 16,
+          "last_positive_ms": 4969,
+          "status": "pair",
+          "net": 0.63827,
+          "decision_ms": 1166,
+          "pm_arrival_ms": 1366,
+          "pm_cost": 29.62095,
+          "dex_confirmed_ms": 1844,
+          "dex_cost": 19.74078
+        },
+        {
+          "t": 1797538866450,
+          "market": "eth-updown-5m-1797538800",
+          "pm": "down",
+          "immediate": [
+            "pair",
+            0.54672
+          ],
+          "pm_limit": 0.1,
+          "dex_limit": 0.883,
+          "max_leg_at_limit": 44.408277,
+          "stress": {},
+          "first_break_ms": 1033,
+          "new_requests": 4,
+          "independent_positive": 4,
+          "last_positive_ms": 900,
+          "status": "lost",
+          "net": null
+        },
+        {
+          "t": 1797539161450,
+          "market": "eth-updown-5m-1797539100",
+          "pm": "up",
+          "immediate": [
+            "pair",
+            13.64867
+          ],
+          "pm_limit": 0.33,
+          "dex_limit": 0.383,
+          "max_leg_at_limit": 19.740778,
+          "stress": {},
+          "first_break_ms": 725,
+          "new_requests": 3,
+          "independent_positive": 0,
+          "last_positive_ms": null,
+          "status": "lost",
+          "net": null
+        }
+      ]
+    },
+    {
+      "offset_ms": 620,
+      "shares": 50,
+      "replay_sha256": "de52e9c2ec687eb625648ea96124df408236e9565b6ea3ecc73ea32990673971",
+      "sizes": {
+        "cross_equal_10": {
+          "visible": 47646,
+          "full": 25078,
+          "positive": 2611,
+          "first_signals": 5
+        },
+        "cross_equal_50": {
+          "visible": 47646,
+          "full": 27559,
+          "positive": 5359,
+          "first_signals": 5
+        },
+        "cross_equal_100": {
+          "visible": 47646,
+          "full": 27583,
+          "positive": 4989,
+          "first_signals": 5
+        }
+      },
+      "signals": 4,
+      "launched": 2,
+      "status": {
+        "pair": 2,
+        "lost": 2
+      },
+      "known_usd": 3.55733,
+      "unknown_full_loss_usd": 3.55733,
+      "cases": [
+        {
+          "t": 1797538866350,
+          "market": "btc-updown-5m-1797538800",
+          "pm": "down",
+          "immediate": [
+            "pair",
+            2.91906
+          ],
+          "pm_limit": 0.04,
+          "dex_limit": 0.895,
+          "max_leg_at_limit": 44.984938,
+          "stress": {
+            "150": [
+              "pair",
+              2.91906
+            ],
+            "200": [
+              "pair",
+              2.91906
+            ],
+            "350": [
+              "pair",
+              2.91906
+            ],
+            "500": [
+              "pair",
+              2.91906
+            ],
+            "1000": [
+              "pair",
+              2.91906
+            ]
+          },
+          "first_break_ms": 4249,
+          "new_requests": 16,
+          "independent_positive": 16,
+          "last_positive_ms": 4045,
+          "status": "pair",
+          "net": 2.91906,
+          "decision_ms": 1221,
+          "pm_arrival_ms": 1421,
+          "pm_cost": 2.096,
+          "dex_confirmed_ms": 1671,
+          "dex_cost": 44.98494,
+          "pm_first": {
+            "50": [
+              "pair",
+              2.91906,
+              1979
+            ],
+            "250": [
+              "pair",
+              2.91906,
+              2241
+            ],
+            "750": [
+              "pair",
+              2.91906,
+              2719
+            ]
+          },
+          "pm_limit_cost": 2.096,
+          "net_at_limits": 2.919062,
+          "break_even_hedge_pct": 41.794
+        },
+        {
+          "t": 1797538810400,
+          "market": "eth-updown-15m-1797538500",
+          "pm": "down",
+          "immediate": [
+            "pair",
+            0.63827
+          ],
+          "pm_limit": 0.6,
+          "dex_limit": 0.383,
+          "max_leg_at_limit": 30.12,
+          "stress": {
+            "150": [
+              "pair",
+              0.63827
+            ],
+            "200": [
+              "pair",
+              0.63827
+            ],
+            "350": [
+              "unknown",
+              null
+            ],
+            "500": [
+              "unknown",
+              null
+            ],
+            "1000": [
+              "unknown",
+              null
+            ]
+          },
+          "first_break_ms": null,
+          "new_requests": 39,
+          "independent_positive": 14,
+          "last_positive_ms": 4969,
+          "status": "pair",
+          "net": 0.63827,
+          "decision_ms": 1166,
+          "pm_arrival_ms": 1366,
+          "pm_cost": 29.62095,
+          "dex_confirmed_ms": 1844,
+          "dex_cost": 19.74078
+        },
+        {
+          "t": 1797538866450,
+          "market": "eth-updown-5m-1797538800",
+          "pm": "down",
+          "immediate": [
+            "pair",
+            0.54672
+          ],
+          "pm_limit": 0.1,
+          "dex_limit": 0.883,
+          "max_leg_at_limit": 44.408277,
+          "stress": {},
+          "first_break_ms": 1033,
+          "new_requests": 4,
+          "independent_positive": 4,
+          "last_positive_ms": 900,
+          "status": "lost",
+          "net": null
+        },
+        {
+          "t": 1797539161200,
+          "market": "eth-updown-5m-1797539100",
+          "pm": "up",
+          "immediate": [
+            "pair",
+            13.64867
+          ],
+          "pm_limit": 0.33,
+          "dex_limit": 0.383,
+          "max_leg_at_limit": 19.740778,
+          "stress": {},
+          "first_break_ms": 975,
+          "new_requests": 4,
+          "independent_positive": 4,
+          "last_positive_ms": 944,
+          "status": "lost",
+          "net": null
+        }
+      ]
+    }
+  ],
+  "repeat": [
+    {
+      "offset_ms": 600,
+      "shares": 50,
+      "replay_sha256": "c9a2efb02603b2ca9daa633787f4b4fd507e55c5932d76544dc60a67667ef41a",
+      "sizes": {
+        "cross_equal_10": {
+          "visible": 1996,
+          "full": 1634,
+          "positive": 318,
+          "first_signals": 7
+        },
+        "cross_equal_50": {
+          "visible": 1996,
+          "full": 1708,
+          "positive": 320,
+          "first_signals": 7
+        },
+        "cross_equal_100": {
+          "visible": 1996,
+          "full": 1703,
+          "positive": 294,
+          "first_signals": 7
+        }
+      },
+      "signals": 7,
+      "launched": 0,
+      "status": {
+        "unconfirmed": 7
+      },
+      "known_usd": null,
+      "unknown_full_loss_usd": null,
+      "cases": [
+        {
+          "t": 1797539852050,
+          "market": "btc-updown-5m-1797539700",
+          "pm": "up",
+          "immediate": [
+            "unknown",
+            null
+          ],
+          "pm_limit": 0.15,
+          "dex_limit": 0.771,
+          "max_leg_at_limit": 38.991398,
+          "stress": {},
+          "first_break_ms": null,
+          "new_requests": 0,
+          "independent_positive": 0,
+          "last_positive_ms": null,
+          "status": "unconfirmed",
+          "net": null
+        },
+        {
+          "t": 1797539875000,
+          "market": "btc-updown-15m-1797539400",
+          "pm": "up",
+          "immediate": [
+            "unknown",
+            null
+          ],
+          "pm_limit": 0.4,
+          "dex_limit": 0.559,
+          "max_leg_at_limit": 28.566298,
+          "stress": {},
+          "first_break_ms": 4997,
+          "new_requests": 0,
+          "independent_positive": 0,
+          "last_positive_ms": null,
+          "status": "unconfirmed",
+          "net": null
+        },
+        {
+          "t": 1797539833350,
+          "market": "eth-updown-5m-1797539700",
+          "pm": "down",
+          "immediate": [
+            "unknown",
+            null
+          ],
+          "pm_limit": 0.18,
+          "dex_limit": 0.693,
+          "max_leg_at_limit": 35.181877,
+          "stress": {},
+          "first_break_ms": null,
+          "new_requests": 19,
+          "independent_positive": 3,
+          "last_positive_ms": 4272,
+          "status": "unconfirmed",
+          "net": null
+        },
+        {
+          "t": 1797540043800,
+          "market": "btc-updown-15m-1797539400",
+          "pm": "down",
+          "immediate": [
+            "unknown",
+            null
+          ],
+          "pm_limit": 0.15,
+          "dex_limit": 0.819,
+          "max_leg_at_limit": 41.320597,
+          "stress": {},
+          "first_break_ms": 2620,
+          "new_requests": 0,
+          "independent_positive": 0,
+          "last_positive_ms": null,
+          "status": "unconfirmed",
+          "net": null
+        },
+        {
+          "t": 1797540173550,
+          "market": "eth-updown-5m-1797540000",
+          "pm": "up",
+          "immediate": [
+            "unknown",
+            null
+          ],
+          "pm_limit": 0.2,
+          "dex_limit": 0.782,
+          "max_leg_at_limit": 39.52619,
+          "stress": {},
+          "first_break_ms": null,
+          "new_requests": 0,
+          "independent_positive": 0,
+          "last_positive_ms": null,
+          "status": "unconfirmed",
+          "net": null
+        },
+        {
+          "t": 1797540069750,
+          "market": "eth-updown-15m-1797539400",
+          "pm": "up",
+          "immediate": [
+            "unknown",
+            null
+          ],
+          "pm_limit": 0.68,
+          "dex_limit": 0.302,
+          "max_leg_at_limit": 34.1088,
+          "stress": {},
+          "first_break_ms": null,
+          "new_requests": 20,
+          "independent_positive": 2,
+          "last_positive_ms": 678,
+          "status": "unconfirmed",
+          "net": null
+        },
+        {
+          "t": 1797540031800,
+          "market": "eth-updown-15m-1797539400",
+          "pm": "down",
+          "immediate": [
+            "unknown",
+            null
+          ],
+          "pm_limit": 0.13,
+          "dex_limit": 0.833,
+          "max_leg_at_limit": 41.997778,
+          "stress": {},
+          "first_break_ms": 2618,
+          "new_requests": 9,
+          "independent_positive": 2,
+          "last_positive_ms": 2164,
+          "status": "unconfirmed",
+          "net": null
+        }
+      ]
+    },
+    {
+      "offset_ms": 655,
+      "shares": 50,
+      "replay_sha256": "c709382b4b418cafa79fdb12da70459b43c534901a4c1fabd92136eb01da1a04",
+      "sizes": {
+        "cross_equal_10": {
+          "visible": 18838,
+          "full": 12789,
+          "positive": 2290,
+          "first_signals": 7
+        },
+        "cross_equal_50": {
+          "visible": 18838,
+          "full": 13445,
+          "positive": 2455,
+          "first_signals": 7
+        },
+        "cross_equal_100": {
+          "visible": 18838,
+          "full": 13435,
+          "positive": 2340,
+          "first_signals": 7
+        }
+      },
+      "signals": 7,
+      "launched": 2,
+      "status": {
+        "unconfirmed": 3,
+        "pair": 2,
+        "lost": 2
+      },
+      "known_usd": 10.11532,
+      "unknown_full_loss_usd": 10.11532,
+      "cases": [
+        {
+          "t": 1797539851300,
+          "market": "btc-updown-5m-1797539700",
+          "pm": "up",
+          "immediate": [
+            "unknown",
+            null
+          ],
+          "pm_limit": 0.16,
+          "dex_limit": 0.771,
+          "max_leg_at_limit": 38.991398,
+          "stress": {},
+          "first_break_ms": null,
+          "new_requests": 0,
+          "independent_positive": 0,
+          "last_positive_ms": null,
+          "status": "unconfirmed",
+          "net": null
+        },
+        {
+          "t": 1797539874700,
+          "market": "btc-updown-15m-1797539400",
+          "pm": "up",
+          "immediate": [
+            "unknown",
+            null
+          ],
+          "pm_limit": 0.4,
+          "dex_limit": 0.559,
+          "max_leg_at_limit": 28.566298,
+          "stress": {},
+          "first_break_ms": null,
+          "new_requests": 0,
+          "independent_positive": 0,
+          "last_positive_ms": null,
+          "status": "unconfirmed",
+          "net": null
+        },
+        {
+          "t": 1797539833150,
+          "market": "eth-updown-5m-1797539700",
+          "pm": "down",
+          "immediate": [
+            "pair",
+            5.74432
+          ],
+          "pm_limit": 0.25,
+          "dex_limit": 0.693,
+          "max_leg_at_limit": 35.181877,
+          "stress": {
+            "150": [
+              "pair",
+              7.25437
+            ],
+            "200": [
+              "pair",
+              7.25437
+            ],
+            "350": [
+              "pair",
+              7.25437
+            ],
+            "500": [
+              "pair",
+              7.25437
+            ],
+            "1000": [
+              "unknown",
+              null
+            ]
+          },
+          "first_break_ms": null,
+          "new_requests": 19,
+          "independent_positive": 9,
+          "last_positive_ms": 4753,
+          "status": "pair",
+          "net": 7.25437,
+          "decision_ms": 1190,
+          "pm_arrival_ms": 1390,
+          "pm_cost": 7.56375,
+          "dex_confirmed_ms": 1684,
+          "dex_cost": 35.18188,
+          "pm_first": {
+            "50": [
+              "pair",
+              7.25437,
+              1946
+            ],
+            "250": [
+              "pair",
+              7.25437,
+              2243
+            ],
+            "750": [
+              "pair",
+              7.25437,
+              2765
+            ]
+          },
+          "pm_limit_cost": 12.59375,
+          "net_at_limits": 2.224373,
+          "break_even_hedge_pct": 84.989
+        },
+        {
+          "t": 1797540037500,
+          "market": "btc-updown-15m-1797539400",
+          "pm": "down",
+          "immediate": [
+            "unknown",
+            null
+          ],
+          "pm_limit": 0.14,
+          "dex_limit": 0.819,
+          "max_leg_at_limit": 41.320597,
+          "stress": {},
+          "first_break_ms": 2691,
+          "new_requests": 0,
+          "independent_positive": 0,
+          "last_positive_ms": null,
+          "status": "unconfirmed",
+          "net": null
+        },
+        {
+          "t": 1797540172000,
+          "market": "eth-updown-5m-1797540000",
+          "pm": "up",
+          "immediate": [
+            "unknown",
+            null
+          ],
+          "pm_limit": 0.2,
+          "dex_limit": 0.782,
+          "max_leg_at_limit": 39.52619,
+          "stress": {},
+          "first_break_ms": 246,
+          "new_requests": 0,
+          "independent_positive": 0,
+          "last_positive_ms": null,
+          "status": "lost",
+          "net": null
+        },
+        {
+          "t": 1797540069750,
+          "market": "eth-updown-15m-1797539400",
+          "pm": "up",
+          "immediate": [
+            "unknown",
+            null
+          ],
+          "pm_limit": 0.68,
+          "dex_limit": 0.302,
+          "max_leg_at_limit": 34.1088,
+          "stress": {
+            "150": [
+              "pair",
+              2.86095
+            ],
+            "200": [
+              "pair",
+              2.86095
+            ],
+            "350": [
+              "pair",
+              2.86095
+            ],
+            "500": [
+              "pair",
+              2.86095
+            ],
+            "1000": [
+              "pair",
+              2.86095
+            ]
+          },
+          "first_break_ms": null,
+          "new_requests": 20,
+          "independent_positive": 17,
+          "last_positive_ms": 4635,
+          "status": "pair",
+          "net": 2.86095,
+          "decision_ms": 1131,
+          "pm_arrival_ms": 1331,
+          "pm_cost": 34.1088,
+          "dex_confirmed_ms": 1939,
+          "dex_cost": 13.03025
+        },
+        {
+          "t": 1797540024150,
+          "market": "eth-updown-15m-1797539400",
+          "pm": "down",
+          "immediate": [
+            "pair",
+            1.44567
+          ],
+          "pm_limit": 0.13,
+          "dex_limit": 0.833,
+          "max_leg_at_limit": 41.997778,
+          "stress": {},
+          "first_break_ms": 991,
+          "new_requests": 3,
+          "independent_positive": 3,
+          "last_positive_ms": 780,
+          "status": "lost",
+          "net": null
+        }
+      ]
+    }
+  ],
+  "fresh": [
+    {
+      "offset_ms": 1404,
+      "shares": 50,
+      "replay_sha256": "fdfb87858775b94df33d1011045b05b59159304cafe140a9fee0414b92b0003e",
+      "sizes": {
+        "cross_equal_10": {
+          "visible": 1264,
+          "full": 1051,
+          "positive": 133,
+          "first_signals": 3
+        },
+        "cross_equal_50": {
+          "visible": 1264,
+          "full": 1075,
+          "positive": 105,
+          "first_signals": 4
+        },
+        "cross_equal_100": {
+          "visible": 1264,
+          "full": 784,
+          "positive": 65,
+          "first_signals": 4
+        }
+      },
+      "signals": 3,
+      "launched": 0,
+      "status": {
+        "unconfirmed": 3
+      },
+      "known_usd": null,
+      "unknown_full_loss_usd": null,
+      "cases": [
+        {
+          "t": 1797590397150,
+          "market": "btc-updown-15m-1797589800",
+          "pm": "down",
+          "immediate": [
+            "unknown",
+            null
+          ],
+          "pm_limit": 0.08,
+          "dex_limit": 0.896,
+          "max_leg_at_limit": 45.03296,
+          "stress": {},
+          "first_break_ms": null,
+          "new_requests": 9,
+          "independent_positive": 0,
+          "last_positive_ms": null,
+          "status": "unconfirmed",
+          "net": null
+        },
+        {
+          "t": 1797590208050,
+          "market": "eth-updown-5m-1797590100",
+          "pm": "down",
+          "immediate": [
+            "unknown",
+            null
+          ],
+          "pm_limit": 0.06,
+          "dex_limit": 0.889,
+          "max_leg_at_limit": 44.696697,
+          "stress": {},
+          "first_break_ms": null,
+          "new_requests": 0,
+          "independent_positive": 0,
+          "last_positive_ms": null,
+          "status": "unconfirmed",
+          "net": null
+        },
+        {
+          "t": 1797590145350,
+          "market": "eth-updown-15m-1797589800",
+          "pm": "down",
+          "immediate": [
+            "unknown",
+            null
+          ],
+          "pm_limit": 0.4,
+          "dex_limit": 0.583,
+          "max_leg_at_limit": 29.757777,
+          "stress": {},
+          "first_break_ms": 3011,
+          "new_requests": 0,
+          "independent_positive": 0,
+          "last_positive_ms": null,
+          "status": "unconfirmed",
+          "net": null
+        }
+      ]
+    },
+    {
+      "offset_ms": 1431,
+      "shares": 50,
+      "replay_sha256": "b545e946ed16d050cdcd8ba84eca3b7b7c34bd5eac886fe4ccf51155721fa204",
+      "sizes": {
+        "cross_equal_10": {
+          "visible": 36320,
+          "full": 14745,
+          "positive": 1119,
+          "first_signals": 3
+        },
+        "cross_equal_50": {
+          "visible": 36320,
+          "full": 15552,
+          "positive": 1885,
+          "first_signals": 5
+        },
+        "cross_equal_100": {
+          "visible": 36320,
+          "full": 14830,
+          "positive": 2743,
+          "first_signals": 5
+        }
+      },
+      "signals": 4,
+      "launched": 2,
+      "status": {
+        "pair": 2,
+        "unconfirmed": 2
+      },
+      "known_usd": 1.52458,
+      "unknown_full_loss_usd": 1.52458,
+      "cases": [
+        {
+          "t": 1797590385900,
+          "market": "btc-updown-15m-1797589800",
+          "pm": "down",
+          "immediate": [
+            "pair",
+            0.98815
+          ],
+          "pm_limit": 0.09,
+          "dex_limit": 0.896,
+          "max_leg_at_limit": 45.03296,
+          "stress": {
+            "150": [
+              "pair",
+              1.33641
+            ],
+            "200": [
+              "pair",
+              1.33641
+            ],
+            "350": [
+              "pair",
+              1.33641
+            ],
+            "500": [
+              "pair",
+              1.33641
+            ],
+            "1000": [
+              "pair",
+              1.33641
+            ]
+          },
+          "first_break_ms": null,
+          "new_requests": 19,
+          "independent_positive": 19,
+          "last_positive_ms": 4839,
+          "status": "pair",
+          "net": 1.33641,
+          "decision_ms": 1254,
+          "pm_arrival_ms": 1454,
+          "pm_cost": 4.184,
+          "dex_confirmed_ms": 2144,
+          "dex_cost": 44.47959,
+          "pm_first": {
+            "50": [
+              "pair",
+              1.33641,
+              2370
+            ],
+            "250": [
+              "pair",
+              1.33641,
+              2370
+            ],
+            "750": [
+              "pair",
+              1.33641,
+              2820
+            ]
+          },
+          "pm_limit_cost": 4.70475,
+          "net_at_limits": 0.26229,
+          "break_even_hedge_pct": 94.719
+        },
+        {
+          "t": 1797590204950,
+          "market": "eth-updown-5m-1797590100",
+          "pm": "down",
+          "immediate": [
+            "unknown",
+            null
+          ],
+          "pm_limit": 0.08,
+          "dex_limit": 0.889,
+          "max_leg_at_limit": 44.696697,
+          "stress": {},
+          "first_break_ms": null,
+          "new_requests": 0,
+          "independent_positive": 0,
+          "last_positive_ms": null,
+          "status": "unconfirmed",
+          "net": null
+        },
+        {
+          "t": 1797590145350,
+          "market": "eth-updown-15m-1797589800",
+          "pm": "down",
+          "immediate": [
+            "unknown",
+            null
+          ],
+          "pm_limit": 0.4,
+          "dex_limit": 0.583,
+          "max_leg_at_limit": 29.757777,
+          "stress": {},
+          "first_break_ms": 3011,
+          "new_requests": 0,
+          "independent_positive": 0,
+          "last_positive_ms": null,
+          "status": "unconfirmed",
+          "net": null
+        },
+        {
+          "t": 1797590485600,
+          "market": "btc-updown-5m-1797590400",
+          "pm": "down",
+          "immediate": [
+            "pair",
+            0.26066
+          ],
+          "pm_limit": 0.03,
+          "dex_limit": 0.963,
+          "max_leg_at_limit": 48.239077,
+          "stress": {
+            "150": [
+              "pair",
+              0.18817
+            ],
+            "200": [
+              "pair",
+              0.18817
+            ],
+            "350": [
+              "pair",
+              0.18817
+            ],
+            "500": [
+              "pair",
+              0.18817
+            ],
+            "1000": [
+              "pair",
+              0.71192
+            ]
+          },
+          "first_break_ms": 4728,
+          "new_requests": 19,
+          "independent_positive": 19,
+          "last_positive_ms": 4674,
+          "status": "pair",
+          "net": 0.18817,
+          "decision_ms": 1237,
+          "pm_arrival_ms": 1437,
+          "pm_cost": 1.57275,
+          "dex_confirmed_ms": 1692,
+          "dex_cost": 48.23908,
+          "pm_first": {
+            "50": [
+              "pair",
+              0.18817,
+              1982
+            ],
+            "250": [
+              "pair",
+              0.18817,
+              2223
+            ],
+            "750": [
+              "pair",
+              0.18817,
+              2749
+            ]
+          },
+          "pm_limit_cost": 1.57275,
+          "net_at_limits": 0.188173,
+          "break_even_hedge_pct": 89.314
+        }
+      ]
+    },
+    {
+      "offset_ms": 6,
+      "shares": 50,
+      "replay_sha256": "f098b9c6901e35b10c4742615c1172ba9e5fbdbd41cd0a64aacb77c58659c797",
+      "sizes": {
+        "cross_equal_10": {
+          "visible": 15540,
+          "full": 365,
+          "positive": 0,
+          "first_signals": 0
+        },
+        "cross_equal_50": {
+          "visible": 15540,
+          "full": 365,
+          "positive": 0,
+          "first_signals": 0
+        },
+        "cross_equal_100": {
+          "visible": 15540,
+          "full": 365,
+          "positive": 0,
+          "first_signals": 0
+        }
+      },
+      "signals": 0,
+      "launched": 0,
+      "status": {},
+      "known_usd": null,
+      "unknown_full_loss_usd": null,
+      "cases": []
+    }
+  ],
+  "size_sensitivity": [
+    {
+      "offset_ms": 1431,
+      "shares": 10,
+      "replay_sha256": "b545e946ed16d050cdcd8ba84eca3b7b7c34bd5eac886fe4ccf51155721fa204",
+      "sizes": {
+        "cross_equal_10": {
+          "visible": 36320,
+          "full": 14745,
+          "positive": 1119,
+          "first_signals": 3
+        },
+        "cross_equal_50": {
+          "visible": 36320,
+          "full": 15552,
+          "positive": 1885,
+          "first_signals": 5
+        },
+        "cross_equal_100": {
+          "visible": 36320,
+          "full": 14830,
+          "positive": 2743,
+          "first_signals": 5
+        }
+      },
+      "signals": 3,
+      "launched": 0,
+      "status": {
+        "lost": 1,
+        "unconfirmed": 2
+      },
+      "known_usd": null,
+      "unknown_full_loss_usd": null,
+      "cases": [
+        {
+          "t": 1797590114050,
+          "market": "btc-updown-15m-1797589800",
+          "pm": "up",
+          "immediate": [
+            "unknown",
+            null
+          ],
+          "pm_limit": 0.49,
+          "dex_limit": 0.48,
+          "max_leg_at_limit": 5.02495,
+          "stress": {},
+          "first_break_ms": 786,
+          "new_requests": 0,
+          "independent_positive": 0,
+          "last_positive_ms": null,
+          "status": "lost",
+          "net": null
+        },
+        {
+          "t": 1797590146500,
+          "market": "btc-updown-15m-1797589800",
+          "pm": "down",
+          "immediate": [
+            "unknown",
+            null
+          ],
+          "pm_limit": 0.39,
+          "dex_limit": 0.55,
+          "max_leg_at_limit": 5.62375,
+          "stress": {},
+          "first_break_ms": 1951,
+          "new_requests": 0,
+          "independent_positive": 0,
+          "last_positive_ms": null,
+          "status": "unconfirmed",
+          "net": null
+        },
+        {
+          "t": 1797590145350,
+          "market": "eth-updown-15m-1797589800",
+          "pm": "down",
+          "immediate": [
+            "unknown",
+            null
+          ],
+          "pm_limit": 0.4,
+          "dex_limit": 0.583,
+          "max_leg_at_limit": 5.951556,
+          "stress": {},
+          "first_break_ms": 3011,
+          "new_requests": 0,
+          "independent_positive": 0,
+          "last_positive_ms": null,
+          "status": "unconfirmed",
+          "net": null
+        }
+      ]
+    },
+    {
+      "offset_ms": 1431,
+      "shares": 100,
+      "replay_sha256": "b545e946ed16d050cdcd8ba84eca3b7b7c34bd5eac886fe4ccf51155721fa204",
+      "sizes": {
+        "cross_equal_10": {
+          "visible": 36320,
+          "full": 14745,
+          "positive": 1119,
+          "first_signals": 3
+        },
+        "cross_equal_50": {
+          "visible": 36320,
+          "full": 15552,
+          "positive": 1885,
+          "first_signals": 5
+        },
+        "cross_equal_100": {
+          "visible": 36320,
+          "full": 14830,
+          "positive": 2743,
+          "first_signals": 5
+        }
+      },
+      "signals": 5,
+      "launched": 2,
+      "status": {
+        "unconfirmed": 3,
+        "pm_only": 1,
+        "pair": 1
+      },
+      "known_usd": -7.23241,
+      "unknown_full_loss_usd": -7.23241,
+      "cases": [
+        {
+          "t": 1797590268250,
+          "market": "btc-updown-5m-1797590100",
+          "pm": "down",
+          "immediate": [
+            "unknown",
+            null
+          ],
+          "pm_limit": 0.01,
+          "dex_limit": 0.966,
+          "max_leg_at_limit": 96.76422,
+          "stress": {},
+          "first_break_ms": 2200,
+          "new_requests": 0,
+          "independent_positive": 0,
+          "last_positive_ms": null,
+          "status": "unconfirmed",
+          "net": null
+        },
+        {
+          "t": 1797590385900,
+          "market": "btc-updown-15m-1797589800",
+          "pm": "down",
+          "immediate": [
+            "pair",
+            1.25016
+          ],
+          "pm_limit": 0.09,
+          "dex_limit": 0.896,
+          "max_leg_at_limit": 90.06592,
+          "stress": {
+            "150": [
+              "pm_only",
+              -8.368
+            ],
+            "200": [
+              "pm_only",
+              -8.368
+            ],
+            "350": [
+              "pm_only",
+              -8.368
+            ],
+            "500": [
+              "pm_only",
+              -8.368
+            ],
+            "1000": [
+              "pm_only",
+              -8.368
+            ]
+          },
+          "first_break_ms": 1808,
+          "new_requests": 6,
+          "independent_positive": 6,
+          "last_positive_ms": 1512,
+          "status": "pm_only",
+          "net": -8.368,
+          "decision_ms": 1254,
+          "pm_arrival_ms": 1454,
+          "pm_cost": 8.368,
+          "dex_confirmed_ms": 2144,
+          "dex_cost": null,
+          "partial": {
+            "shares": 95.71,
+            "dex_cost": 85.64888,
+            "uncovered": 4.29,
+            "if_pm_wins": 5.98312,
+            "if_dex_wins": 1.69312,
+            "break_even_shares_at_both_limits": 94.71939,
+            "net_at_both_limits": 0.098408
+          },
+          "pm_first": {
+            "50": [
+              "pm_only",
+              -8.368,
+              2370
+            ],
+            "250": [
+              "pm_only",
+              -8.368,
+              2370
+            ],
+            "750": [
+              "pm_only",
+              -8.368,
+              2820
+            ]
+          },
+          "pm_first_partial": {
+            "50": {
+              "shares": 95.71,
+              "dex_cost": 85.64888,
+              "uncovered": 4.29,
+              "if_pm_wins": 5.98312,
+              "if_dex_wins": 1.69312
+            },
+            "250": {
+              "shares": 95.71,
+              "dex_cost": 85.64888,
+              "uncovered": 4.29,
+              "if_pm_wins": 5.98312,
+              "if_dex_wins": 1.69312
+            },
+            "750": {
+              "shares": 95.71,
+              "dex_cost": 85.64888,
+              "uncovered": 4.29,
+              "if_pm_wins": 5.98312,
+              "if_dex_wins": 1.69312
+            }
+          },
+          "pm_limit_cost": 9.4095,
+          "net_at_limits": 0.52458,
+          "break_even_hedge_pct": 94.719
+        },
+        {
+          "t": 1797590204950,
+          "market": "eth-updown-5m-1797590100",
+          "pm": "down",
+          "immediate": [
+            "unknown",
+            null
+          ],
+          "pm_limit": 0.08,
+          "dex_limit": 0.889,
+          "max_leg_at_limit": 89.393395,
+          "stress": {},
+          "first_break_ms": null,
+          "new_requests": 0,
+          "independent_positive": 0,
+          "last_positive_ms": null,
+          "status": "unconfirmed",
+          "net": null
+        },
+        {
+          "t": 1797590145400,
+          "market": "eth-updown-15m-1797589800",
+          "pm": "down",
+          "immediate": [
+            "unknown",
+            null
+          ],
+          "pm_limit": 0.4,
+          "dex_limit": 0.583,
+          "max_leg_at_limit": 59.515555,
+          "stress": {},
+          "first_break_ms": 2912,
+          "new_requests": 0,
+          "independent_positive": 0,
+          "last_positive_ms": null,
+          "status": "unconfirmed",
+          "net": null
+        },
+        {
+          "t": 1797590487450,
+          "market": "btc-updown-5m-1797590400",
+          "pm": "down",
+          "immediate": [
+            "pair",
+            1.13559
+          ],
+          "pm_limit": 0.02,
+          "dex_limit": 0.973,
+          "max_leg_at_limit": 97.431355,
+          "stress": {
+            "150": [
+              "pair",
+              1.13559
+            ],
+            "200": [
+              "pair",
+              1.13559
+            ],
+            "350": [
+              "pair",
+              1.13559
+            ],
+            "500": [
+              "pair",
+              1.13559
+            ],
+            "1000": [
+              "pair",
+              1.13559
+            ]
+          },
+          "first_break_ms": null,
+          "new_requests": 20,
+          "independent_positive": 20,
+          "last_positive_ms": 4897,
+          "status": "pair",
+          "net": 1.13559,
+          "decision_ms": 1134,
+          "pm_arrival_ms": 1334,
+          "pm_cost": 2.098,
+          "dex_confirmed_ms": 1597,
+          "dex_cost": 96.76641,
+          "pm_first": {
+            "50": [
+              "pair",
+              1.13559,
+              1879
+            ],
+            "250": [
+              "pair",
+              1.13559,
+              2139
+            ],
+            "750": [
+              "pair",
+              1.12224,
+              2584
+            ]
+          },
+          "pm_limit_cost": 2.098,
+          "net_at_limits": 0.470645,
+          "break_even_hedge_pct": 81.677
+        }
+      ]
+    }
+  ],
+  "fresh_1431_pm_total_loss_usd": -5.75675,
+  "fresh_1431_limits_usd": 0.450463,
+  "clock": [
+    {
+      "polymarket": [
+        1447.546,
+        30.879
+      ],
+      "binance": [
+        1404.37,
+        224.348
+      ],
+      "coinbase": [
+        1401.894,
+        115.541
+      ],
+      "deribit": [
+        1404.645,
+        30.232
+      ]
+    },
+    {
+      "polymarket": [
+        1426.909,
+        41.407
+      ],
+      "binance": [
+        1430.994,
+        225.403
+      ],
+      "coinbase": [
+        1428.987,
+        116.571
+      ],
+      "deribit": [
+        1431.146,
+        31.18
+      ]
+    },
+    {
+      "polymarket": [
+        -3.985,
+        29.822
+      ],
+      "binance": [
+        5.604,
+        224.245
+      ],
+      "coinbase": [
+        2.553,
+        114.559
+      ],
+      "deribit": [
+        6.444,
+        32.068
+      ]
+    }
+  ],
+  "capture": {
+    "rest_rows": 8245,
+    "rest_rejected": 4774,
+    "rest_rejected_pct": 36.669,
+    "rest_rtt_ms_median": 98,
+    "rest_rtt_ms_p95": 122.0
+  },
+  "sources": {
+    "data/live/updown/1797589822/btc.json": {
+      "sha256": "42ad711fecd6418bbddb91c8b48653a88dd30d876fc9e2010903b7b0bcfd19f8",
+      "tape_sha256": "636aa7735c72aaab0f883381909fef3e236a9d03214f1207d9f03b9f7d2de7f2",
+      "errors": 0,
+      "capped": true,
+      "audit": {
+        "frames": 580842,
+        "lagged_token_updates": 638734
+      },
+      "strike_proofs": {
+        "btc-updown-15m-1797589800": "8f679663a038ec4f6eb6c56d1ad1beadcb296088eb830bdccd10b61c810bc73a"
+      }
+    },
+    "data/live/updown_limitless/rest/1797589822/btc.json": {
+      "sha256": "92e13b051c6b9bc1d1e454479785862cdee35110038245e480bdccff0cbc740d",
+      "tape_sha256": "addcf43d589ed34f4136c0e6d970cff091c67f9af5d7e31b85f6e4312bd3d5ae",
+      "errors": 1144,
+      "capped": false,
+      "audit": {
+        "frames": 948
+      }
+    },
+    "data/live/updown/1797589822/eth.json": {
+      "sha256": "ed5c3112923803c618bee7ce62cdb7e10f5bfc2dc408555efe85dced60a5b951",
+      "tape_sha256": "1e78b9b6d074d27aac06d17fbeb73eb9dbc1951ba59f5a9cec3929ef49faa640",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 201971,
+        "lagged_token_updates": 95766
+      },
+      "strike_proofs": {
+        "eth-updown-15m-1797589800": "f5f6d215adab51d69e738f130f9112de0d1930c0788620ac4a6befdb352379a1"
+      }
+    },
+    "data/live/updown_limitless/rest/1797589822/eth.json": {
+      "sha256": "54df874594ce91d90653e06475e02a34a5370ebe20cb1608a54d1be9766aa454",
+      "tape_sha256": "415dd002622038df55e63a2860589519b874784e1466e96ca340b732c0ebe3be",
+      "errors": 1165,
+      "capped": false,
+      "audit": {
+        "frames": 925
+      }
+    },
+    "data/live/updown/1797590108/btc.json": {
+      "sha256": "a399136e5cd7d6b6a23a80bfacdc6b579a58007c7edbd22eca5c45831107713c",
+      "tape_sha256": "ee18fbcd9bd2c62f8da93b2454cbce0d87e71c43afaa9e9d18f78fbd6b6be16f",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 463976,
+        "lagged_token_updates": 655645
+      },
+      "strike_proofs": {
+        "btc-updown-5m-1797590100": "a6f6ddf1c135f7b304c70e9bf59c5139768d9969876fe80046838ec21479203f"
+      }
+    },
+    "data/live/updown_limitless/rest/1797590100/btc.json": {
+      "sha256": "7516cefb64ae435b1eb93cd2820386a4e16e82234d3755cc2f1a968dce5e859c",
+      "tape_sha256": "a07de4b262b15f894701fd24be31210c6de17b41f561733025ce013c639fabc5",
+      "errors": 1116,
+      "capped": false,
+      "audit": {
+        "frames": 1147
+      }
+    },
+    "data/live/updown/1797590108/eth.json": {
+      "sha256": "e7f3a600ee58a0d372b29caca56a7749d104aabb063c97543f239b372cb825f6",
+      "tape_sha256": "44ebc330239b632ad9a715c42e7becb9c77791995e684d9be9b62bcacd5dc2ca",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 154047,
+        "lagged_token_updates": 226072
+      },
+      "strike_proofs": {
+        "eth-updown-5m-1797590100": "60ffbaa57e1a14c0a6280c9a0a6cdaeaa62021d8db32bc47c6ac6fed0fe165d9"
+      }
+    },
+    "data/live/updown_limitless/rest/1797590100/eth.json": {
+      "sha256": "861d0f192ffc97c2dd2a17d7d389fc47ba62e39fb7f655994f5a50f47e401a78",
+      "tape_sha256": "75d68eaac63376c132b4699574e8de0bc9b2d73e9ae1fb02cf47d008b7bb51aa",
+      "errors": 765,
+      "capped": false,
+      "audit": {
+        "frames": 1450
+      }
+    },
+    "data/live/updown/1797590408/btc.json": {
+      "sha256": "45cba802c71efbde6c15960141a79388193908bddef93f33cb731590a99b879e",
+      "tape_sha256": "527627fcb94b7f6fadf675d2915e652bfbce745bde480849ed2444518839a82f",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 194106,
+        "lagged_token_updates": 346626
+      },
+      "strike_proofs": {
+        "btc-updown-5m-1797590400": "510de301f561e459ad35501b3aad28ac9e52710b3f62320e38d842852515b920"
+      }
+    },
+    "data/live/updown_limitless/rest/1797590408/btc.json": {
+      "sha256": "0f545d9cd7e5cfee5f48bd22870cd1933cea0713be827384b3731835738a0b15",
+      "tape_sha256": "a96d7d65fe92bba855548924d3bfd4e3f4808398e4b67a3d9c96ab41131e2579",
+      "errors": 390,
+      "capped": false,
+      "audit": {
+        "frames": 1781
+      }
+    },
+    "data/live/updown/1797590408/eth.json": {
+      "sha256": "95da28bf1307efbe74b2022f7d20909136fe6eeafc52e5a894cda91f160c7afb",
+      "tape_sha256": "4da9af0da10178f24880058ad0cc0890f20fc9d8ad8d86f15f55395c42b28987",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 55049,
+        "lagged_token_updates": 106086
+      },
+      "strike_proofs": {
+        "eth-updown-5m-1797590400": "77be0978dbee02072eadb1bde33981eaa0fc0de2f92d382a054194de6d84fe62"
+      }
+    },
+    "data/live/updown_limitless/rest/1797590408/eth.json": {
+      "sha256": "21d5a6c4abd89d64403f5c6296664c679ebb508b8767f70d525e60f0cb8fd10d",
+      "tape_sha256": "ae6e162d48d36451a0a07418d796b7b902b2ccd8493691315a25e69fc58100b6",
+      "errors": 194,
+      "capped": false,
+      "audit": {
+        "frames": 1994
+      }
+    }
+  },
+  "public": [
+    {
+      "slug": "btc-up-or-down-15-min-1797589800",
+      "pm": "Up",
+      "lm": "Up",
+      "match": true,
+      "count": 3,
+      "largest": 44.473,
+      "at_least_50": 0
+    },
+    {
+      "slug": "btc-up-or-down-5-min-1797589800",
+      "pm": "Down",
+      "lm": "Down",
+      "match": true,
+      "count": 1,
+      "largest": 0.802,
+      "at_least_50": 0
+    },
+    {
+      "slug": "btc-up-or-down-5-min-1797590100",
+      "pm": "Up",
+      "lm": "Up",
+      "match": true,
+      "count": 0,
+      "largest": null,
+      "at_least_50": 0
+    },
+    {
+      "slug": "btc-up-or-down-5-min-1797590400",
+      "pm": "Up",
+      "lm": "Up",
+      "match": true,
+      "count": 0,
+      "largest": null,
+      "at_least_50": 0
+    },
+    {
+      "slug": "eth-up-or-down-15-min-1797589800",
+      "pm": "Up",
+      "lm": "Up",
+      "match": true,
+      "count": 3,
+      "largest": 16.579596,
+      "at_least_50": 0
+    },
+    {
+      "slug": "eth-up-or-down-5-min-1797589800",
+      "pm": "Down",
+      "lm": "Down",
+      "match": true,
+      "count": 0,
+      "largest": null,
+      "at_least_50": 0
+    },
+    {
+      "slug": "eth-up-or-down-5-min-1797590100",
+      "pm": "Up",
+      "lm": "Up",
+      "match": true,
+      "count": 0,
+      "largest": null,
+      "at_least_50": 0
+    },
+    {
+      "slug": "eth-up-or-down-5-min-1797590400",
+      "pm": "Up",
+      "lm": "Up",
+      "match": true,
+      "count": 0,
+      "largest": null,
+      "at_least_50": 0
+    }
+  ],
+  "public_totals": {
+    "events": 7,
+    "at_least_50": 0,
+    "equal_payouts": 8
+  },
+  "ws_check": {
+    "rest_states": {
+      "locked": 7,
+      "normal": 34,
+      "crossed": 39
+    },
+    "ws_states": {
+      "normal": 60
+    },
+    "rest_cache": {
+      "BYPASS": 80
+    },
+    "stamps_per_slug": {
+      "btc-up-or-down-15-min-1797589800": {
+        "distinct_stamps": 15,
+        "distinct_versions": 1,
+        "distinct_states": 1
+      },
+      "btc-up-or-down-5-min-1797589800": {
+        "distinct_stamps": 15,
+        "distinct_versions": 1,
+        "distinct_states": 1
+      },
+      "eth-up-or-down-15-min-1797589800": {
+        "distinct_stamps": 15,
+        "distinct_versions": 1,
+        "distinct_states": 1
+      },
+      "eth-up-or-down-5-min-1797589800": {
+        "distinct_stamps": 15,
+        "distinct_versions": 1,
+        "distinct_states": 1
+      }
+    },
+    "normal_books": {
+      "250": {
+        "valid": 3,
+        "matching_bid_ask": 0,
+        "qty": {
+          "10": {
+            "rest_possible": 6,
+            "ws_not_worse": 2,
+            "equal_worst_price": 0
+          },
+          "50": {
+            "rest_possible": 5,
+            "ws_not_worse": 0,
+            "equal_worst_price": 0
+          },
+          "100": {
+            "rest_possible": 5,
+            "ws_not_worse": 0,
+            "equal_worst_price": 0
+          }
+        }
+      },
+      "500": {
+        "valid": 3,
+        "matching_bid_ask": 0,
+        "qty": {
+          "10": {
+            "rest_possible": 6,
+            "ws_not_worse": 2,
+            "equal_worst_price": 0
+          },
+          "50": {
+            "rest_possible": 5,
+            "ws_not_worse": 0,
+            "equal_worst_price": 0
+          },
+          "100": {
+            "rest_possible": 5,
+            "ws_not_worse": 0,
+            "equal_worst_price": 0
+          }
+        }
+      },
+      "1500": {
+        "valid": 13,
+        "matching_bid_ask": 0,
+        "qty": {
+          "10": {
+            "rest_possible": 26,
+            "ws_not_worse": 4,
+            "equal_worst_price": 0
+          },
+          "50": {
+            "rest_possible": 23,
+            "ws_not_worse": 0,
+            "equal_worst_price": 0
+          },
+          "100": {
+            "rest_possible": 23,
+            "ws_not_worse": 0,
+            "equal_worst_price": 0
+          }
+        }
+      },
+      "2500": {
+        "valid": 27,
+        "matching_bid_ask": 0,
+        "qty": {
+          "10": {
+            "rest_possible": 54,
+            "ws_not_worse": 7,
+            "equal_worst_price": 0
+          },
+          "50": {
+            "rest_possible": 50,
+            "ws_not_worse": 0,
+            "equal_worst_price": 0
+          },
+          "100": {
+            "rest_possible": 49,
+            "ws_not_worse": 0,
+            "equal_worst_price": 0
+          }
+        }
+      }
+    },
+    "server_minus_receipt_ms_range": [
+      1397,
+      1405
+    ],
+    "prints": [
+      {
+        "trade": [
+          1797590002198,
+          "Up",
+          "Buy",
+          0.868,
+          0.802
+        ],
+        "slug": "btc-up-or-down-5-min-1797589800",
+        "recv_ms": [
+          {
+            "delta_ms": -3897,
+            "bid": [
+              [
+                0.879,
+                1.0
+              ]
+            ],
+            "ask": [
+              [
+                0.868,
+                66.0
+              ]
+            ],
+            "state": "crossed"
+          },
+          {
+            "delta_ms": 586,
+            "bid": [
+              [
+                0.879,
+                1.0
+              ]
+            ],
+            "ask": [
+              [
+                0.868,
+                65.198
+              ]
+            ],
+            "state": "crossed"
+          }
+        ],
+        "server_ms": [
+          {
+            "delta_ms": -1361,
+            "bid": [
+              [
+                0.867,
+                1.0
+              ]
+            ],
+            "ask": [
+              [
+                0.926,
+                2.0
+              ]
+            ],
+            "state": "normal"
+          },
+          {
+            "delta_ms": 4303,
+            "bid": [
+              [
+                0.867,
+                1.0
+              ]
+            ],
+            "ask": [
+              [
+                0.926,
+                2.0
+              ]
+            ],
+            "state": "normal"
+          }
+        ]
+      }
+    ],
+    "prints_sha256": "f23ba2a0779aaa7a26806af02b18a602ceca82ddfbcc32facd4883e2187d331b"
+  },
+  "trade_check": {
+    "counts": {
+      "metadata_rejected": 0,
+      "discarded_books": 4774,
+      "two_sided": 4566,
+      "accepted_books": 8245,
+      "reported_not_fetched": 0,
+      "prints_before_reference_window": 1,
+      "missing_market_audits": 0,
+      "nonfinal_market_audits": 0,
+      "adjacent_exploratory": 0
+    },
+    "summary": {
+      "0": {
+        "codes": {
+          "no_before": 2,
+          "rejected_between": 2,
+          "other_delta": 2,
+          "other_price": 1
+        },
+        "timely_clean": 3,
+        "rejected_near": 3,
+        "strict": 0,
+        "side_supported": 0,
+        "clean_price_compatible": 2
+      },
+      "1397": {
+        "codes": {
+          "no_before": 2,
+          "rejected_between": 1,
+          "other_price": 2,
+          "other_delta": 2
+        },
+        "timely_clean": 4,
+        "rejected_near": 2,
+        "strict": 0,
+        "side_supported": 0,
+        "clean_price_compatible": 2
+      },
+      "1400": {
+        "codes": {
+          "no_before": 2,
+          "rejected_between": 1,
+          "other_price": 2,
+          "other_delta": 2
+        },
+        "timely_clean": 4,
+        "rejected_near": 2,
+        "strict": 0,
+        "side_supported": 0,
+        "clean_price_compatible": 2
+      },
+      "1405": {
+        "codes": {
+          "no_before": 2,
+          "rejected_between": 1,
+          "other_price": 2,
+          "other_delta": 2
+        },
+        "timely_clean": 4,
+        "rejected_near": 2,
+        "strict": 0,
+        "side_supported": 0,
+        "clean_price_compatible": 2
+      },
+      "6": {
+        "codes": {
+          "no_before": 2,
+          "rejected_between": 2,
+          "other_delta": 2,
+          "other_price": 1
+        },
+        "timely_clean": 3,
+        "rejected_near": 3,
+        "strict": 0,
+        "side_supported": 0,
+        "clean_price_compatible": 2
+      },
+      "1431": {
+        "codes": {
+          "no_before": 2,
+          "rejected_between": 1,
+          "other_price": 2,
+          "other_delta": 2
+        },
+        "timely_clean": 4,
+        "rejected_near": 2,
+        "strict": 0,
+        "side_supported": 0,
+        "clean_price_compatible": 2
+      },
+      "adaptive": {
+        "codes": {
+          "no_before": 2,
+          "rejected_between": 1,
+          "other_price": 2,
+          "other_delta": 2
+        },
+        "timely_clean": 4,
+        "rejected_near": 2,
+        "strict": 0,
+        "side_supported": 0,
+        "clean_price_compatible": 2
+      }
+    },
+    "trade_count": 7
+  },
+  "timely_examples": [
+    {
+      "slug": "btc-up-or-down-15-min-1797589800",
+      "event": [
+        1797590148274,
+        "Up",
+        "Buy",
+        0.59,
+        5.0
+      ],
+      "comparison": {
+        "strict": false,
+        "code": "other_price",
+        "rejections_near": 0,
+        "earlier_ms": [
+          1797590146604,
+          1797590146805
+        ],
+        "later_ms": [
+          1797590146931,
+          1797590147038
+        ],
+        "before_recv_minus_event_ms": -38,
+        "after_request_minus_event_ms": 88,
+        "top_before": [
+          [
+            0.549,
+            4.75
+          ]
+        ],
+        "top_after": [
+          [
+            0.549,
+            4.75
+          ]
+        ],
+        "prior_vwap": 0.54905,
+        "after_vwap": 0.54905,
+        "rejections_between": 0,
+        "events_between": 1,
+        "within_1s": true,
+        "two_sided": true,
+        "print_minus_vwap_gross_taker_cost": 0.20475
+      }
+    },
+    {
+      "slug": "eth-up-or-down-15-min-1797589800",
+      "event": [
+        1797590155348,
+        "Up",
+        "Buy",
+        0.581,
+        0.001
+      ],
+      "comparison": {
+        "strict": false,
+        "code": "other_delta",
+        "rejections_near": 0,
+        "earlier_ms": [
+          1797590153625,
+          1797590153677
+        ],
+        "later_ms": [
+          1797590154127,
+          1797590154231
+        ],
+        "before_recv_minus_event_ms": -240,
+        "after_request_minus_event_ms": 210,
+        "top_before": [
+          [
+            0.581,
+            0.001
+          ]
+        ],
+        "top_after": [
+          [
+            0.581,
+            0.001
+          ]
+        ],
+        "prior_vwap": 0.581,
+        "after_vwap": 0.581,
+        "rejections_between": 0,
+        "events_between": 1,
+        "within_1s": true,
+        "two_sided": true,
+        "print_minus_vwap_gross_taker_cost": 0.0,
+        "delta": 0.0
+      }
+    },
+    {
+      "slug": "eth-up-or-down-15-min-1797589800",
+      "event": [
+        1797590243865,
+        "Up",
+        "Buy",
+        0.892,
+        16.579596
+      ],
+      "comparison": {
+        "strict": false,
+        "code": "other_price",
+        "rejections_near": 0,
+        "earlier_ms": [
+          1797590242306,
+          1797590242417
+        ],
+        "later_ms": [
+          1797590242556,
+          1797590242603
+        ],
+        "before_recv_minus_event_ms": -17,
+        "after_request_minus_event_ms": 122,
+        "top_before": [
+          [
+            0.643,
+            93.0
+          ]
+        ],
+        "top_after": [
+          [
+            0.643,
+            93.0
+          ]
+        ],
+        "prior_vwap": 0.643,
+        "after_vwap": 0.643,
+        "rejections_between": 0,
+        "events_between": 1,
+        "within_1s": true,
+        "two_sided": true,
+        "print_minus_vwap_gross_taker_cost": 4.128319404
+      }
+    },
+    {
+      "slug": "eth-up-or-down-15-min-1797589800",
+      "event": [
+        1797590250307,
+        "Up",
+        "Sell",
+        0.628,
+        1.671
+      ],
+      "comparison": {
+        "strict": false,
+        "code": "other_delta",
+        "rejections_near": 0,
+        "earlier_ms": [
+          1797590248699,
+          1797590248772
+        ],
+        "later_ms": [
+          1797590248950,
+          1797590249053
+        ],
+        "before_recv_minus_event_ms": -104,
+        "after_request_minus_event_ms": 74,
+        "top_before": [
+          [
+            0.628,
+            1.671
+          ]
+        ],
+        "top_after": [
+          [
+            0.628,
+            1.671
+          ]
+        ],
+        "prior_vwap": 0.628,
+        "after_vwap": 0.628,
+        "rejections_between": 0,
+        "events_between": 1,
+        "within_1s": true,
+        "two_sided": true,
+        "print_minus_vwap_gross_taker_cost": -0.0,
+        "delta": 0.0
+      }
+    }
+  ]
+}

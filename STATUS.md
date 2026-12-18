@@ -1,5 +1,21 @@
 # STATUS.md
 
+## Krypto Up/Down, 18. Dezember 2026
+
+[Weiterprüfung der Kandidaten](docs/project/UPDOWN_2026-12-18.md).
+Nach einer Sekunde und neuer Buchabfrage bleiben im ersten Datensatz
+zwei von vier Paaren mit +3.55733 USD im Modell. Neue Messung mit
+8'245 akzeptierten Limitless-Büchern und acht bestätigten Auflösungen.
+Bei 1'431 ms Korrektur zwei BTC-Paare mit +1.52458 USD für 50 Stück,
+bei 1'404 ms kein bestätigter Einstieg. Kein öffentlicher Abschluss
+über mindestens 50 Stück. Die Gegenprobe mit 104 Oktober-Märkten
+ergab −15.396314 USD bei Gebührenparameter 0.05.
+
+68 Up/Down-Tests und Ruff bestanden. Gesamtprüfung 1'670 Tests bestanden.
+Vier bestehende Prüfungen im review_check scheitern weiterhin in
+unveränderten Dateien. Nächster Schritt ist eine monotone Zeitbasis
+mit unabhängiger Prüfung der ausführbaren Teilmengen.
+
 ## Krypto Up/Down, 17. Dezember 2026
 
 Zielwechsel gemäss Auftrag. BTC, ETH und fünf weitere Coins auf

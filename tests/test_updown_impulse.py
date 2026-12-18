@@ -4,7 +4,7 @@ import json
 
 import pytest
 
-from operations.analysis.updown_impulse import analyse, impulses
+from operations.analysis.updown_impulse import analyse, impulses, rows
 
 
 START = 1797538500
@@ -27,14 +27,14 @@ def tape(root, frames, *, start=START, market=MARKET, ticks=None, errors=None):
     folder = root / str(start)
     folder.mkdir()
     data = dict(markets=[market], rejected=[])
-    for feed, rows in (("cex", ticks or [(0, 100), (1000, 101), (1100, 102)]), ("pm", frames)):
+    for feed, records in (("cex", ticks or [(0, 100), (1000, 101), (1100, 102)]), ("pm", frames)):
         out = folder / f"btc.{feed}.gz"
         with gzip.open(out, "wt") as f:
-            for t, body in rows:
+            for t, body in records:
                 ts = start * 1000 + t
                 msg = [[token, ts + 580, asks, bids] for token, asks, bids in body] if feed == "pm" else [ts + 450, body]
                 f.write(json.dumps([start * 1000 + t, 0, msg]) + "\n")
-        data[feed] = dict(sha256=hashlib.sha256(out.read_bytes()).hexdigest(), rows=len(rows),
+        data[feed] = dict(sha256=hashlib.sha256(out.read_bytes()).hexdigest(), rows=len(records),
                           capped=False, errors=(errors or []) if feed == "pm" else [])
     (folder / "btc.json").write_text(json.dumps(data))
     return out
@@ -42,6 +42,24 @@ def tape(root, frames, *, start=START, market=MARKET, ticks=None, errors=None):
 
 def book(t, ask=.4, bid=.39, depth=10, token="1"):
     return (t, [(token, [(ask, depth)], [(bid, depth)])])
+
+
+def test_bounded_reread_includes_endpoints_and_validates_full_tape(tmp_path):
+    path = tape(tmp_path, [book(10), book(11), book(12), book(13)])
+    meta = json.loads((path.parent / "btc.json").read_bytes())["pm"]
+    bounds = (START * 1000 + 11, START * 1000 + 12)
+    assert list(rows(path, meta, bounds)) == list(rows(path, meta))[1:3]
+    with pytest.raises(ValueError, match="Row count"):
+        list(rows(path, dict(meta, rows=3), bounds))
+    with pytest.raises(ValueError, match="SHA-256"):
+        list(rows(path, dict(meta, sha256=""), bounds))
+
+
+def test_bounded_reread_rejects_reversal_outside_requested_window(tmp_path):
+    path = tape(tmp_path, [book(1), book(50), book(20)])
+    meta = json.loads((path.parent / "btc.json").read_bytes())["pm"]
+    with pytest.raises(ValueError, match="timestamp"):
+        list(rows(path, meta, (0, 10)))
 
 
 def test_walk_fee_deadline_and_ask_limit(tmp_path):

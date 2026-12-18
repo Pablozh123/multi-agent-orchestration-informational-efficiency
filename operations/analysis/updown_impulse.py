@@ -27,17 +27,28 @@ STRATEGIES = ("base", "fade", "earlier")
 ADVANCE_MS = 100
 
 
-def rows(path: Path, meta: dict) -> Iterator[list]:
+def rows(path: Path, meta: dict, bounds: tuple[int, int] | None = None) -> Iterator[list]:
+    """Bounded rereads skip decoding out-of-window payloads on a hash-verified tape."""
     with path.open("rb") as source:
         if hashlib.file_digest(source, "sha256").hexdigest() != meta["sha256"]:
             raise ValueError(f"SHA-256 mismatch: {path}")
     previous = count = 0
     with gzip.open(path) as source:
         for count, line in enumerate(source, 1):
-            stamp, epoch, data = json.loads(line)
+            if bounds is None:
+                stamp, epoch, data = json.loads(line)
+            else:
+                prefix, connection, _ = line.split(b",", 2)
+                if not prefix.startswith(b"[") or not prefix[1:].isdigit() or not connection.strip().isdigit():
+                    raise ValueError(f"Invalid frame header: {path}")
+                stamp, epoch = int(prefix[1:]), int(connection)
             if not isinstance(stamp, int) or stamp < previous or not 0 <= epoch <= len(meta["errors"]):
                 raise ValueError(f"Invalid receive timestamp or connection: {path}")
             previous = stamp
+            if bounds is not None:
+                if not bounds[0] <= stamp <= bounds[1]:
+                    continue
+                data = json.loads(line)[2]
             yield stamp, epoch, data
     if count != meta["rows"]:
         raise ValueError(f"Row count mismatch: {path}")

@@ -145,12 +145,9 @@ def window(root: Path, replay: dict, signal: dict, side: str) -> list[Quote]:
         errors = [x[0] for x in meta["errors"]]
         session = bisect_right(errors, t)
         result = []
-        for now, epoch, updates in rows(path.with_suffix(f".{venue}.gz"), meta):
-            if (
-                epoch != session
-                or now < wanted
-                or now > min(t + WINDOW, market["end"] * 1000 - replay["clock_ms"] - 1)
-            ):
+        end = min(t + WINDOW, market["end"] * 1000 - replay["clock_ms"] - 1)
+        for now, epoch, updates in rows(path.with_suffix(f".{venue}.gz"), meta, (wanted, end)):
+            if epoch != session:
                 continue
             for token, stamp, levels, bids, *request in updates:
                 if token != market[side]:

@@ -82,6 +82,14 @@ def test_payout_uses_the_replayed_quantity():
     assert assess(pm, dex, 300, size=10)["status"] == "unconfirmed"
 
 
+def test_repriced_below_minimum_keeps_uncertainty_for_both_sequences():
+    pm, dex = books()
+    pm[5] = Quote(1450, 1420, None, below_minimum=True)
+    for ack in (None, 250):
+        r = assess(pm, dex, 300, ack_ms=ack)
+        assert r["status"] == "unknown" and r["net"] is None
+
+
 def test_partial_cover_keeps_the_full_fill_stress_separate():
     pm, dex = books()
     dex[5] = Quote(1750, 1650, None, (41.5, 19.0))
@@ -90,3 +98,6 @@ def test_partial_cover_keeps_the_full_fill_stress_separate():
     assert check["partial"]["if_pm_wins"] == 9
     assert check["partial"]["if_dex_wins"] == 0.5
     assert check["partial"]["uncovered"] == 8.5
+    pm[5] = Quote(1450, 1420, None)
+    orphan = assess(pm, dex, 300)
+    assert orphan["status"] == "partial_dex_only" and orphan["net"] == -19

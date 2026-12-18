@@ -51,6 +51,11 @@ def depth(levels: list, limit: float | None) -> float:
     return round(sum(n for p, n in levels if limit is not None and p <= limit), 6)
 
 
+def below_minimum(quote: tuple, limit: float, size: int) -> bool:
+    """A better price can push the displayed cost below a pre-trade notional floor."""
+    return quote[0] is None and len(quote) > 5 and depth(quote[5], limit) >= size
+
+
 def snapshots(frames: Iterable, audit: Counter, offset: int = 600) -> Iterator:
     """No carry beyond EOF. Invalidate lagged updates, locked books and reconnects."""
     state = {}
@@ -74,7 +79,8 @@ def snapshots(frames: Iterable, audit: Counter, offset: int = 600) -> Iterator:
                 state.pop(token, None)
             else:
                 valid_until = stamp - offset + 100 if stamp is not None else request[0] + 500
-                state[token] = (now, asks, session, request[0] if request else None, valid_until)
+                state[token] = (now, asks, session, request[0] if request else None,
+                                valid_until, bids[0] if bids else None)
     if tick is not None and tick == now:
         yield tick, {k: v for k, v in state.items() if tick <= v[4]}
 
@@ -90,7 +96,9 @@ def delayed(tape: dict, t: int, token: str, delay: int) -> tuple:
     # REST: require an independent request begun after the putative arrival.
     for extra in range(STEP, 1001, STEP):
         quote = tape.get(due + extra, {}).get(token)
-        if quote and quote[2] == original[2] and quote[3] is not None and quote[3] >= due:
+        if not quote or quote[2] != original[2] or quote[3] is None:
+            return due, None
+        if quote[3] >= due:
             return due + extra, quote
     return due, None
 
@@ -111,15 +119,20 @@ def sequential(tape: dict, t: int, dex: str, pm: str, delay: int, q: int) -> dic
 def execution(tape: dict, t: int, a: str, b: str, da: int, db: int, q: int) -> tuple:
     """Individual limits fixed at signal. Missing observations never certify a fill."""
     costs = []
+    partial_dex = False
     for token, delay in ((a, da), (b, db)):
         original = tape[t][token]
         _, quote = delayed(tape, t, token, delay)
-        if quote is None:
+        if quote is None or below_minimum(quote, original[1], q):
             return "unknown", None
         if quote[0] is not None and quote[1] <= original[1]:
             costs.append(quote[0])
+        elif len(quote) > 5 and quote[3] is not None and depth(quote[5], original[1]) > 0:
+            partial_dex = True
     if len(costs) == 2:
         return "pair", round(q - sum(costs), 6)
+    if not costs and partial_dex:
+        return "unknown", None
     return ("single", -costs[0]) if costs else ("miss", 0.)
 
 
@@ -163,14 +176,14 @@ def read_block(path: Path, venue: str, market_map: dict, tape: dict, sources: di
         raise ValueError("Only REST books support isolated failures")
     for errors, segment in streams(frames, report["errors"], markets, isolate):
         for t, quotes in snapshots(segment, audit, offset):
-            for token, (now, levels, session, request, _) in quotes.items():
+            for token, (now, levels, session, request, _, bid) in quotes.items():
                 m = market_map[token]
                 if (t < m["received_ms"] or t + offset >= m["end"] * 1000
                         or bisect_right(errors, t) != session):
                     continue
                 for q in tape:
                     cost, limit = ask(m, levels, q) or (None, None)
-                    tape[q][t][token] = (cost, limit, (path.name, path.parent.name, session), request, now, levels)
+                    tape[q][t][token] = (cost, limit, (path.name, path.parent.name, session), request, now, levels, bid)
 
 
 def scan(tape: dict, markets: list, q: int, summary: dict, details: list, seen: set, offset: int = 600) -> None:

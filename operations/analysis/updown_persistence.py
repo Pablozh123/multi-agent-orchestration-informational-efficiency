@@ -21,6 +21,7 @@ class Quote(NamedTuple):
     source: int  # PM exchange time corrected to local, or Limitless request start
     cost: float | None  # None means insufficient size within the initial limit
     partial: tuple[float, float] | None = None  # visible DEX shares and total cost
+    below_minimum: bool = False
 
 
 def assess(
@@ -84,6 +85,8 @@ def assess(
     p = latest(start + pm_delay)
     if p:
         result.update(pm_cost=p.cost)
+        if p.below_minimum:
+            return result
     if ack_ms is not None:
         if not p:
             return result
@@ -97,6 +100,9 @@ def assess(
     result.update(dex_confirmed_ms=fill.received, dex_cost=fill.cost)
     if not p:
         return result
+    if p.cost is None and fill.partial:
+        return dict(result, status="partial_dex_only", net=-fill.partial[1],
+                    partial=dict(shares=fill.partial[0], dex_cost=fill.partial[1]))
     if p.cost is not None and fill.cost is None and fill.partial:
         quantity, paid = fill.partial
         result["partial"] = dict(
@@ -170,7 +176,11 @@ def window(root: Path, replay: dict, signal: dict, side: str) -> list[Quote]:
                         part := ask(market, levels, quantity)
                     ):
                         partial = quantity, part[0]
-                row = Quote(now - t, source - t, cost, partial)
+                below_minimum = (
+                    venue == "pm" and not quote
+                    and depth(levels, signal["limits"][index]) >= signal["q"]
+                )
+                row = Quote(now - t, source - t, cost, partial, below_minimum)
                 if now <= t:
                     result = [row]
                 else:

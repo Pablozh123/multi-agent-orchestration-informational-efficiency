@@ -92,6 +92,8 @@ def test_rest_confirmation_requires_new_request_and_both_limits():
     tape = {0: first, 200: first, 550: first, 600: first}
     assert execution(tape, 0, "a", "b", 200, 550, 10)[0] == "unknown"
     tape[700] = {"b": (6.5, .64, 0, 551)}
+    assert execution(tape, 0, "a", "b", 200, 550, 10) == ("unknown", None)
+    tape[650] = first
     assert execution(tape, 0, "a", "b", 200, 550, 10) == ("pair", .5)
 
 
@@ -104,6 +106,13 @@ def test_no_reuse_or_backfill_of_a_late_strike():
         scan(tape, [m, n], 10, summary, details, seen)
     assert [s["t"] for s in details] == [50]
     assert details[0]["results"][200] == [200, 200, "pair", .5]
+
+
+def test_missed_pm_leg_does_not_cancel_partial_limitless_fill_risk():
+    first = {"a": (10, .2, 0), "b": (35, .7, 0, 0)}
+    tape = {0: first, 200: {"a": (None, None, 0)}, 550: first,
+            600: {"b": (None, None, 0, 550, 590, [[.7, 25]])}}
+    assert execution(tape, 0, "a", "b", 200, 550, 50) == ("unknown", None)
 
 
 def test_diagnostic_survival_after_first_signal_expires():
@@ -122,6 +131,7 @@ def test_hedge_after_rest_recheck_cannot_use_earlier_pm_price():
     dex = (6., .59, 0, -30, 0)
     pm = (3.5, .34, 0, None, 0)
     tape = {0: {"l": dex, "p": pm}, 300: {"l": dex, "p": pm},
+            350: {"l": dex}, 400: {"l": dex},
             450: {"l": (6., .59, 0, 330, 410), "p": pm},
             650: {"p": (4.1, .40, 0, None, 641)}}
     r = sequential(tape, 0, "l", "p", 300, 10)

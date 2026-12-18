@@ -1,5 +1,26 @@
 # STATUS.md
 
+## Krypto Up/Down, 17. Dezember 2026
+
+Zielwechsel gemäss Auftrag. BTC, ETH und fünf weitere Coins auf
+Polymarket, Binance-Impulse und Vergleich mit Limitless. Nur öffentliche
+Daten und Simulationen. Keine Echtgeldorders, keine Schlüssel, kein Deployment.
+
+Vier streng limitierte Paarungen zu je 50 Stück zeigten im ersten Replay
++17.75272 USD nach Gebühren bei sichtbarer Tiefe. Bei zeitversetztem
+Einstieg blieben zwei Absicherungen mit 39.48156 USD Einsatz ungeklärt.
+Nachtest BTC/ETH mit 600 ms Uhrkorrektur null von sieben überprüfbar,
+bei 655 ms zwei von sieben. Ein ausführbarer Vorteil ist offen.
+
+Bericht und Befehle in docs/project/UPDOWN_2026-12-17.md. Auswertungen
+unter data/results/updown*, Rohdaten lokal unter data/live/updown*.
+53 fokussierte Tests und Ruff bestanden. python -m operations.project.update_status
+und die gesamte Suite mit temporären Testabhängigkeiten, 1'655 bestanden.
+python -m operations.project.review_check meldet vier bestehende Befunde in
+unveränderten Dateien zu Formulierungen, Whale-Schwelle, ML und Handel.
+Keine Freigabe für den Produktivbetrieb. Nächste offene Prüfung ist die
+Aktualität des Limitless-Buchs und die tatsächliche Teilfüllungsgefahr.
+
 <!-- PROJECT_STATUS:START -->
 ## Automation Snapshot
 

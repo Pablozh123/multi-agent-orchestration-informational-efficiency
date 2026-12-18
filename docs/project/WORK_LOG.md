@@ -14043,3 +14043,30 @@ followup_verification.json. Frische fokussierte Entwicklungssuite: 134 PASS
 in 12,81 s. Vorhandene Config-/Basisratenänderungen und fremde
 Status-/Logabschnitte bleiben ausserhalb des Commits.
 Commit: perf(mentions): decode growing audio once and parallelize wallet sweeps.
+
+## 17.12.2026, Up/Down mit Orderbuchtiefe, Latenz und Abrechnung
+
+Der direkte Folgeauftrag ersetzt den früheren ISW-Schwerpunkt. Genau ein
+aktives Ziel. Öffentliche, begrenzte lokale Aufzeichnungen, anonyme GETs
+und Markt-WebSockets. Keine Orders, Änderungen an Bots oder bezahlte Server.
+
+Erster Lauf ca. 20.13 bis 20.32 UTC, separater BTC/ETH-Nachtest ca. 20.37
+bis 20.44 UTC. Unter 50er-Preislimiten vier bedingt positive Fälle,
++17.75272 USD nach Taker-Gebühren, sequenzieller Verluststress −36.01578.
+Im Nachtest bei 600 ms Uhrkorrektur 0/7 verifizierbar, bei 655 ms 2/7
+bedingt +7.18999 USD. Keine bestätigten Fills. Abgleich öffentlicher
+Abrechnungen und aktueller Gebühren, 71 historische Berichte mit Prüfsummen.
+Bericht, Grenzen und Reproduktion in docs/project/UPDOWN_2026-12-17.md.
+
+Ausgeführt wurden python -m operations.collectors.updown_feed,
+updown_limitless --rest und updown_clock sowie python -m operations.analysis
+mit den Modulen updown_archive, updown_impulse, updown_settlement --fetch,
+updown_pairs und updown_report wie im Bericht. Primärsignale nach erneuter
+Auswertung identisch. Graphify aktualisiert, pyproject.toml ohne Strukturknoten.
+Ruff und python -m pytest -q (Get-ChildItem tests/test_updown*.py).FullName
+bestanden, 53 Tests. Vollsuite nach isolierter Bereitstellung der fehlenden
+Audio- und SDK-Testabhängigkeiten 1'655 PASS. update_status erfolgreich.
+review_check Exit 1 wie zuvor wegen vier Prüfungen in gegenüber HEAD
+unveränderten Dateien. Claim-Wortlaut, Whale-Schwelle, ML-Scope und
+Live-Trading-Guard. Bestehende Agenda-Aufgabe zum Belastungstest ergänzt.
+Nächster Commitvorschlag: feat(analysis): teste Krypto-Up/Down mit Tiefe und Latenz

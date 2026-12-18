@@ -6,9 +6,38 @@ mehr.
 
 ## Active Goal
 
+goal_id: goal-crypto-updown-edge-001
+title: Ausführbarkeit von Krypto-Up/Down-Arbitrage und Zeitvorteilen prüfen
+status: active
+phase: Monitor-v2, begrenzte öffentliche Daten und deterministische Paper-Replays
+why:
+- Folgeauftrag 17.12.2026. Frühere Untersuchungen mit Tiefe, Gebühren,
+  Timing, künstlicher Verzögerung und Standort-Sensitivität fortsetzen.
+scope:
+- Vorhandene Archive und Monitor-v2, öffentliche Read-only-Marktdaten von
+  Polymarket, Referenzfeeds, CEX, DEX und Optionsmärkten.
+- Begrenzte validierte Aufzeichnungen, Mocks vor neuen Live-Konnektoren,
+  deterministische Python-Auswertung und Methodik.
+out_of_scope:
+- Orders, Wallets, Credentials, autonome Ausführung, Cloud-Deployment,
+  Runtime-Agenten, Renditegarantien und Änderungen an bestehenden Bots.
+acceptance_criteria:
+- Genau ein aktives Ziel. Marktregeln, Auszahlung und Zeitanker getrennt.
+- Ausführbare Buchseite, Tiefe, Gebühren, zeitversetzte Beine, fehlende Fills
+  und offene Risiken prüfen. Papierbefunde und echte Ausführung unterscheiden.
+- Modellierte Latenzen getrennt von gemessenen Zeiten berichten.
+- Neue Kandidaten ausserhalb der Suche prüfen, Evidenzlücken ausweisen.
+next_commit: feat(analysis): teste Krypto-Up/Down mit Tiefe und Latenz
+
+## Archiv: frühere ISW-Umsetzungspriorität
+
+Am 07.10.2026 durch den ausdrücklichen Auftrag zur Quellenlatenzanalyse
+als aktive Priorität abgelöst. Historischer Zieltext und Parameter bleiben
+zur Nachvollziehbarkeit erhalten; sie steuern die aktuelle Untersuchung nicht.
+
 goal_id: goal-isw-ueberraschung-feuerkette-001
 title: Feuerkette für ISW-Überraschungen (Signal bis Order-Spezifikation)
-status: active
+status: abgelöst (Quellenlatenzanalyse priorisiert am 07.10.2026)
 phase: Live-Strecke: vom Messapparat zur Reaktionsfähigkeit
 why:
 - Der Rekorder misst seit 22.07. den Vorlauf ISW-Karte -> Polymarket. Die

@@ -135,6 +135,9 @@ def test_unequal_legs_use_only_the_smaller_guaranteed_payout():
     assert r["dex_bid"] == [0.96, 30]
     assert r["ack_scenarios"][250]["bid"] == [0.96, 30]
     assert r["pm_first"] == ["pair", 0.4254]
+    assert r["network_ms"][50] == r["pm_first"]
+    assert r["network_ms"][0] == ["unknown_first", -1.0495]
+    assert r["network_ms"][200] == ["unknown_first", -1.0495]
     assert r["dex_first"] == ["pair", 0.4254]
     assert r["ack_scenarios"][250]["displayed"] == 50
     assert r["ack_scenarios"][250]["at_limits_usd"][50] == 0.4254

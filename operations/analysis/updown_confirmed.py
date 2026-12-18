@@ -192,11 +192,13 @@ def asymmetric(tape: dict, pm: dict, dex: dict, side: str, t: int) -> dict | Non
             },
         )
 
-    def order(first_pm: bool) -> list:
+    def order(first_pm: bool, network_ms: int = 50) -> list:
+        pm_ms = 150 + network_ms
+        lm_ms = dex["delay_ms"] + network_ms
         first, second = (
             ((100, a, p), (50, b, d)) if first_pm else ((50, b, d), (100, a, p))
         )
-        when, x = delayed(tape[first[0]], t, first[1], 200 if first_pm else lag)
+        when, x = delayed(tape[first[0]], t, first[1], pm_ms if first_pm else lm_ms)
         if not x or below_minimum(x, first[2][1], first[0]):
             return ["unknown_first", -caps[0 if first_pm else 1]]
         if x[0] is None or x[1] > first[2][1]:
@@ -206,7 +208,7 @@ def asymmetric(tape: dict, pm: dict, dex: dict, side: str, t: int) -> dict | Non
                 if hit:
                     return ["partial_first", -hit[0]]
             return ["miss", 0]
-        wait = 200 + 250 + lag if first_pm else when - t + 200
+        wait = pm_ms + 250 + lm_ms if first_pm else when - t + pm_ms
         _, y = delayed(tape[second[0]], t, second[1], wait)
         if not y or below_minimum(y, second[2][1], second[0]):
             return ["unknown_hedge", -x[0]]
@@ -230,6 +232,7 @@ def asymmetric(tape: dict, pm: dict, dex: dict, side: str, t: int) -> dict | Non
         pm_loss_usd=-caps[0],
         ack_scenarios=scenarios,
         net_at_limits=round(50 - sum(caps), 6),
+        network_ms={n: order(True, n) for n in (0, 50, 200, 350, 850)},
         pm_first=order(True),
         dex_first=order(False),
     )

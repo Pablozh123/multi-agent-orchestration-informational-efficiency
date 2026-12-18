@@ -1,0 +1,157 @@
+{
+  "slug": "btc-up-or-down-15-min-1795014000",
+  "sample_url": "https://kalshieye.com/api/v1/samples/limitless_l2.parquet",
+  "events_url": "https://api.limitless.exchange/markets/btc-up-or-down-15-min-1795014000/events",
+  "sample_sha256": "c1d4d9d9cf7c8d606f20b0656e8618f99ff1469a2b04717450598ffbd595fe4b",
+  "print_audit_sha256": "aa99e8c79245f9d76d9fe45f8e7e794bd474935c78ff37208f17c1bedbc4ffe8",
+  "credit": "Kalshi Eye free sample. Personal non-commercial research only.",
+  "scope": "One November BTC 15m market outside the December run, no cross-venue execution test.",
+  "method": "Primary uses Kalshi Eye receipt before createdAt and Limitless timestamp after it, within 1s. Venue-only ignores recorder latency. No sequence numbers in this sample.",
+  "retention_method": "UTC seconds, both directions. Max starting age 500 ms, first venue update at or after delay, received no later than 1 s after due. Same limit, top eight only.",
+  "limitation": "Displayed and replenished depth cannot establish personal fills or queue priority.",
+  "coverage": {
+    "level_rows": 44970,
+    "snapshots": 3401,
+    "one_sided": 18,
+    "empty_books": 1,
+    "eligible_books": 3400,
+    "first_recorder_ms": 1795014061662,
+    "last_recorder_ms": 1795014899302,
+    "median_venue_to_recorder_ms": 86.528,
+    "max_venue_to_recorder_ms": 488.133,
+    "max_receipt_gap_ms": 7403
+  },
+  "delay_ms": 550,
+  "retention": {
+    "10": {
+      "starts": 1495,
+      "known": 1467,
+      "full": 851,
+      "partial": 39,
+      "unknown": 28,
+      "full_pct_known": 58.01,
+      "pct_quantity_known": 58.54,
+      "pct_quantity_all": 57.44
+    },
+    "50": {
+      "starts": 1494,
+      "known": 1466,
+      "full": 851,
+      "partial": 39,
+      "unknown": 28,
+      "full_pct_known": 58.05,
+      "pct_quantity_known": 58.16,
+      "pct_quantity_all": 57.07
+    },
+    "100": {
+      "starts": 1494,
+      "known": 1466,
+      "full": 849,
+      "partial": 41,
+      "unknown": 28,
+      "full_pct_known": 57.91,
+      "pct_quantity_known": 58.1,
+      "pct_quantity_all": 57.01
+    }
+  },
+  "primary": {
+    "groups": 4,
+    "prints": 4,
+    "statuses": {
+      "quantity_mismatch": 1,
+      "exact": 3
+    },
+    "print_statuses": {
+      "quantity_mismatch": 1,
+      "exact": 3
+    },
+    "clean_groups": 4,
+    "exact_groups": 3,
+    "clean_single_groups": 4,
+    "exact_single_groups": 3,
+    "price_matched_groups": 4,
+    "displayed_best_shares": 950.0,
+    "supported_best_shares": 23.057,
+    "best_supported_fraction": 0.02427052631578947,
+    "displayed_at_price_shares": 950.0,
+    "supported_at_price_shares": 23.057,
+    "at_price_supported_fraction": 0.02427052631578947,
+    "max_group_supported_shares": 12.0,
+    "max_single_supported_shares": 12.0,
+    "sizes": {
+      "10": {
+        "displayed_best": 4,
+        "displayed_top8": 4,
+        "group_supported": 1,
+        "single_supported": 1
+      },
+      "50": {
+        "displayed_best": 4,
+        "displayed_top8": 4,
+        "group_supported": 0,
+        "single_supported": 0
+      },
+      "100": {
+        "displayed_best": 4,
+        "displayed_top8": 4,
+        "group_supported": 0,
+        "single_supported": 0
+      }
+    }
+  },
+  "venue_only": {
+    "groups": 4,
+    "prints": 4,
+    "statuses": {
+      "quantity_mismatch": 1,
+      "exact": 2,
+      "price_mismatch": 1
+    },
+    "print_statuses": {
+      "quantity_mismatch": 1,
+      "exact": 2,
+      "price_mismatch": 1
+    },
+    "clean_groups": 4,
+    "exact_groups": 2,
+    "clean_single_groups": 4,
+    "exact_single_groups": 2,
+    "price_matched_groups": 3,
+    "displayed_best_shares": 1000.0,
+    "supported_best_shares": 20.0,
+    "best_supported_fraction": 0.02,
+    "displayed_at_price_shares": 750.0,
+    "supported_at_price_shares": 20.0,
+    "at_price_supported_fraction": 0.02666666666666667,
+    "max_group_supported_shares": 12.0,
+    "max_single_supported_shares": 12.0,
+    "sizes": {
+      "10": {
+        "displayed_best": 4,
+        "displayed_top8": 4,
+        "group_supported": 1,
+        "single_supported": 1
+      },
+      "50": {
+        "displayed_best": 4,
+        "displayed_top8": 4,
+        "group_supported": 0,
+        "single_supported": 0
+      },
+      "100": {
+        "displayed_best": 4,
+        "displayed_top8": 4,
+        "group_supported": 0,
+        "single_supported": 0
+      }
+    }
+  },
+  "robust_method": "Same isolated single-level prints under both clocks. Check visible quantity at createdAt minus delay, using Kalshi Eye receipt and at most 500 ms venue age.",
+  "robust": {
+    "same_trade_both_clocks": 2,
+    "shares_both_clocks": 20.0,
+    "known_before_delay": 2,
+    "same_price_before_delay": 2,
+    "at_limit_or_better_before_delay": 2
+  }
+}

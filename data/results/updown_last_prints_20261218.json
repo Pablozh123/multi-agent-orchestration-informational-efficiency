@@ -1,0 +1,247 @@
+{
+  "offset_ms": 0,
+  "window_ms": 1000,
+  "counts": {
+    "rejected_markets": 0,
+    "discarded_books": 4031,
+    "capped_tapes": 0,
+    "accepted_books": 2560,
+    "eligible_books": 2560,
+    "two_sided_books": 2560
+  },
+  "clock_blocks": {
+    "eligible": 3
+  },
+  "scope": "Resolved audited BTC markets only. Compare createdAt minus offset to REST request/receipt.",
+  "interpretation": "Best uses the best level of every clean group. At-price uses all prior levels touched by price-matched groups. Only exact depth changes support those shares. Group-weighted observations can repeat inventory and do not estimate fill probability.",
+  "audit_states": {
+    "complete": 4
+  },
+  "hashes": {
+    "../updown_timing/1797596108.json": "78d15d893356920151168d7befe40849b461e21273e548c79e98c2067810d095",
+    "rest/1797596108/btc.json": "10091c27c2fcf9d00ac874638d17ed99a0a0bef383a016ee5b7cd59a50faeed8",
+    "rest/1797596108/btc.limitless.gz": "d7419e820aba6c3f93ebad8d8ba1b6eb64cc9dca319e884bc18d8f5bdc86e1e1",
+    "../updown_timing/1797596408.json": "96979d30364525fe68897764bb42314d17454cf0c0d7e98063425553daa788ab",
+    "rest/1797596408/btc.json": "ecc2276271a7d420400602d5e43e71f19e6bdd0e49a37081bd78e64242613beb",
+    "rest/1797596408/btc.limitless.gz": "e38d42148e8de5c52fbd33017db065cea1e276ab227225db4108517567644a52",
+    "../updown_timing/1797596708.json": "c8025294c2961e9e4663596f04030c62eaf67b4117d17455fe25e32cdbaa7436",
+    "rest/1797596708/btc.json": "72f5cf0ab18e3d687d353bf6f09673385982a1aaa580d659f62228f85b6501eb",
+    "rest/1797596708/btc.limitless.gz": "2d0f4d1d45c41baa285afec7aa14811b5b6b2dc94bc451b5a2ba4f513d388b01",
+    "btc-up-or-down-15-min-1797596100.audit.json": "6def069585f6047571f41e79df279c4a4a8026cf043404385ad9fe499837ddc5",
+    "btc-up-or-down-5-min-1797596100.audit.json": "57f21c098d202318329e54490e708f58a6740471a7f37cfbca5de69a2d9df625",
+    "btc-up-or-down-5-min-1797596400.audit.json": "d88c9f73c8a55d69da0aff08aaf199758aed11f0459f04acd8a8b0eea556672d",
+    "btc-up-or-down-5-min-1797596700.audit.json": "45efc6274ebc9beeed73b01d1311a0d8e2a6296b394cd065b4c9f3c6d21a28de"
+  },
+  "markets": {
+    "btc-up-or-down-15-min-1797596100": {
+      "audit": "complete",
+      "prints": 0,
+      "accepted": 1781,
+      "eligible": 1781,
+      "rejected": 1513,
+      "during_capture": 0,
+      "during_capture_all": 0,
+      "two_sided": 1781
+    },
+    "btc-up-or-down-5-min-1797596100": {
+      "audit": "complete",
+      "prints": 0,
+      "accepted": 322,
+      "eligible": 322,
+      "rejected": 777,
+      "during_capture": 0,
+      "during_capture_all": 0,
+      "two_sided": 322
+    },
+    "btc-up-or-down-5-min-1797596400": {
+      "audit": "complete",
+      "prints": 1,
+      "accepted": 457,
+      "eligible": 457,
+      "rejected": 643,
+      "during_capture": 1,
+      "during_capture_all": 1,
+      "two_sided": 457
+    },
+    "btc-up-or-down-5-min-1797596700": {
+      "audit": "complete",
+      "prints": 0,
+      "accepted": 0,
+      "eligible": 0,
+      "rejected": 1098,
+      "during_capture": 0,
+      "during_capture_all": 0,
+      "two_sided": 0
+    }
+  },
+  "summary": {
+    "groups": 1,
+    "prints": 1,
+    "statuses": {
+      "quantity_mismatch": 1
+    },
+    "print_statuses": {
+      "quantity_mismatch": 1
+    },
+    "clean_groups": 1,
+    "exact_groups": 0,
+    "clean_single_groups": 1,
+    "exact_single_groups": 0,
+    "price_matched_groups": 1,
+    "displayed_best_shares": 25.0,
+    "supported_best_shares": 0,
+    "best_supported_fraction": 0.0,
+    "displayed_at_price_shares": 25.0,
+    "supported_at_price_shares": 0,
+    "at_price_supported_fraction": 0.0,
+    "max_group_supported_shares": 0,
+    "max_single_supported_shares": 0,
+    "sizes": {
+      "10": {
+        "displayed_best": 1,
+        "displayed_top8": 1,
+        "group_supported": 0,
+        "single_supported": 0
+      },
+      "50": {
+        "displayed_best": 0,
+        "displayed_top8": 1,
+        "group_supported": 0,
+        "single_supported": 0
+      },
+      "100": {
+        "displayed_best": 0,
+        "displayed_top8": 1,
+        "group_supported": 0,
+        "single_supported": 0
+      }
+    }
+  },
+  "by_duration": {
+    "5m": {
+      "groups": 1,
+      "prints": 1,
+      "statuses": {
+        "quantity_mismatch": 1
+      },
+      "print_statuses": {
+        "quantity_mismatch": 1
+      },
+      "clean_groups": 1,
+      "exact_groups": 0,
+      "clean_single_groups": 1,
+      "exact_single_groups": 0,
+      "price_matched_groups": 1,
+      "displayed_best_shares": 25.0,
+      "supported_best_shares": 0,
+      "best_supported_fraction": 0.0,
+      "displayed_at_price_shares": 25.0,
+      "supported_at_price_shares": 0,
+      "at_price_supported_fraction": 0.0,
+      "max_group_supported_shares": 0,
+      "max_single_supported_shares": 0,
+      "sizes": {
+        "10": {
+          "displayed_best": 1,
+          "displayed_top8": 1,
+          "group_supported": 0,
+          "single_supported": 0
+        },
+        "50": {
+          "displayed_best": 0,
+          "displayed_top8": 1,
+          "group_supported": 0,
+          "single_supported": 0
+        },
+        "100": {
+          "displayed_best": 0,
+          "displayed_top8": 1,
+          "group_supported": 0,
+          "single_supported": 0
+        }
+      }
+    },
+    "15m": {
+      "groups": 0,
+      "prints": 0,
+      "statuses": {},
+      "print_statuses": {},
+      "clean_groups": 0,
+      "exact_groups": 0,
+      "clean_single_groups": 0,
+      "exact_single_groups": 0,
+      "price_matched_groups": 0,
+      "displayed_best_shares": 0,
+      "supported_best_shares": 0,
+      "best_supported_fraction": null,
+      "displayed_at_price_shares": 0,
+      "supported_at_price_shares": 0,
+      "at_price_supported_fraction": null,
+      "max_group_supported_shares": 0,
+      "max_single_supported_shares": 0,
+      "sizes": {
+        "10": {
+          "displayed_best": 0,
+          "displayed_top8": 0,
+          "group_supported": 0,
+          "single_supported": 0
+        },
+        "50": {
+          "displayed_best": 0,
+          "displayed_top8": 0,
+          "group_supported": 0,
+          "single_supported": 0
+        },
+        "100": {
+          "displayed_best": 0,
+          "displayed_top8": 0,
+          "group_supported": 0,
+          "single_supported": 0
+        }
+      }
+    }
+  },
+  "groups": [
+    {
+      "slug": "btc-up-or-down-5-min-1797596400",
+      "yes_side": "bids",
+      "prints": [
+        {
+          "created_ms": 1797596505388,
+          "outcome": "Down",
+          "direction": "Buy",
+          "price": 0.889,
+          "shares": 0.78,
+          "before_receipt_ms": 1797596505354,
+          "after_request_ms": 1797596505539,
+          "prior_vwap": 0.889,
+          "price_match": true
+        }
+      ],
+      "supported_shares": 0.0,
+      "before_ms": [
+        1797596505289,
+        1797596505354
+      ],
+      "after_ms": [
+        1797596505539,
+        1797596505642
+      ],
+      "rejections": 0,
+      "before_yes_price": 0.111,
+      "after_yes_price": 0.111,
+      "displayed_best": 25.0,
+      "displayed_top8": 347.29,
+      "levels": [
+        {
+          "yes_price": 0.111,
+          "displayed": 25.0,
+          "expected": 0.78,
+          "decrease": 0.0,
+          "supported_fraction": 0.0
+        }
+      ],
+      "status": "quantity_mismatch"
+    }
+  ]
+}

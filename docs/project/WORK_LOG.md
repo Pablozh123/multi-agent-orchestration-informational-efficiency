@@ -14091,3 +14091,28 @@ Live-Trading-Guard in unveränderten Dateien. 68 Up/Down-Tests und Ruff
 grün. python -m operations.project.commit_plan und git diff --stat
 geprüft. Vorhandene Agenda-Aufgabe zum Belastungstest ergänzt.
 Nächster Commitvorschlag: feat(collectors): erfasse monotone Empfangszeiten für Up/Down-Bücher
+
+## 2026-12-18 BTC 5m und 15m, Tiefenprüfung mit gemeinsamer Empfangsuhr
+
+[Ergebnisse, Annahmen und Reproduktion](BTC_DEPTH_2026-12-18.md).
+Die lokale Erfassung nutzt monotone Empfangszeiten, unabhängige
+UTC-Referenzen und getrennte Fehlerbehandlung für die REST-Bücher.
+13 Aufnahmeblöcke und drei zeitlich getrennte Kontrollblöcke. Nach einem
+Verbindungsabbruch blieb vom zehnten Block nur der neu erfasste Schlussteil.
+3’456 historische plus 22 aktuelle Marktpaare. In der zusätzlichen
+Sieben-Tage-Kontrolle 78 Signale bei 5m und null bei 15m. Beim 5m-Test
+−215.71 USD inklusive ungesicherter Beine. In der letzten Live-Kontrolle
+erfüllt einer von sechs 50er-Fällen auch die gerichtete Schwellenprüfung
+und die Buchbestätigung. +0.56744 USD im Modell gegenüber −34.544 USD
+bei isolierter erster Ausführung. Kein öffentlicher Limitless-Kauf in
+diesem Markt. Keine eigenen Orders oder Zugangsdaten.
+
+Geprüft mit `python -m pytest -q (Get-ChildItem tests/test_updown*.py).FullName`
+(232 bestanden), Ruff für die Up/Down-Module, `graphify update .`,
+`python -m operations.project.update_status` (1’834 bestanden) und
+`python -m operations.project.review_check` (1’834 Tests bestanden,
+Gesamtergebnis fehlgeschlagen). Die vier bestehenden Befunde betreffen
+Aussageprüfung im Monitor, feste Whale-Schwelle, ML-Umfang und
+Live-Trading-Schutz in anderen Modulen. Commit-Plan und Diff separat
+geprüft. Nächster Commit nach einer weiteren unabhängigen Stichprobe
+`feat(analysis): prüfe BTC-Gegentiefe für zehn Stück mit öffentlichen Abschlüssen`.

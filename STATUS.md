@@ -1,5 +1,19 @@
 # STATUS.md
 
+## BTC mit synchroner Empfangsuhr, 18. Dezember 2026
+
+[Messung zu BTC 5m und 15m](docs/project/BTC_DEPTH_2026-12-18.md).
+3’456 historische und 22 separat aufgenommene Marktpaare. Laufende
+Kalibrierung im ersten Lauf mit 1 ms absoluter Endabweichung im Median.
+Bei 78 historischen BTC-5m-Signalen −215.71 USD einschliesslich offener
+Beine. Im späten 50er-Buchtest bleibt nach gerichteter Schwellenprüfung
+ein Fall mit +0.56744 USD bei zwei Ausführungen und −34.544 USD bei
+Ausfall des Gegenkaufs im beobachteten Ausgang. Kein bestätigter Edge.
+Keine Orders. 232 fokussierte Tests und 1’834 Projekttests bestanden.
+Der Repository-Review meldet weiterhin vier Befunde ausserhalb der Änderung.
+Nächster Schritt ist eine unabhängige Messung der Gegentiefe bei zehn
+Stück mit Preis- und Mengenabgleich gegen öffentliche Abschlüsse.
+
 ## Krypto Up/Down, 18. Dezember 2026
 
 [Weiterprüfung der Kandidaten](docs/project/UPDOWN_2026-12-18.md).

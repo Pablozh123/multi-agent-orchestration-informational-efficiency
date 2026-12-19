@@ -43,18 +43,23 @@ def limit_cost(market: dict, price: float, n: int) -> float:
 
 def candidate(tape: dict, t: int, pm: dict, dex: dict, side: str, n: int) -> bool:
     """The decision uses only already visible books. Never select on subsequent fills."""
+    if (
+        not compatible(pm, dex)
+        or not isclose(pm["strike"], dex["strike"], rel_tol=1e-12)
+        or pm["start"] != dex["start"]
+    ):
+        return False
+    return confirmed_books(tape, t, pm, dex, side, n)
+
+
+def confirmed_books(tape: dict, t: int, pm: dict, dex: dict, side: str, n: int) -> bool:
+    """Shared quote test after the caller checks contract compatibility."""
     a, b = pm[side], dex["down" if side == "up" else "up"]
     p, d = tape[t].get(a), tape[t].get(b)
     if not p or not d or not t - STEP < d[4] <= t or t + 2000 >= pm["end"] * 1000:
         return False
     ref = (d[3] - 1000) // STEP * STEP
     if ref < max(pm.get("strike_at", 0), dex.get("strike_at", 0)):
-        return False
-    if (
-        not compatible(pm, dex)
-        or not isclose(pm["strike"], dex["strike"], rel_tol=1e-12)
-        or pm["start"] != dex["start"]
-    ):
         return False
     before = tape.get(ref, {})
     x, y = before.get(a), before.get(b)

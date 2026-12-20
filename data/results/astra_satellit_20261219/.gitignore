@@ -1,0 +1,17 @@
+*
+!.gitignore
+!*.py
+!plan.md
+!seattle.png
+!kosten.png
+!audit.json
+!scores.csv
+!differences.csv
+!sensitivity.csv
+!limits.csv
+!direct.csv
+!paper.csv
+!legacy.csv
+!book_results.csv
+!reaction.csv
+!earlier_summary.csv

@@ -1,0 +1,12 @@
+*
+!.gitignore
+!*.py
+!*.ps1
+!plan.md
+!comparison.csv
+!paper.csv
+!depth.csv
+!labels.csv
+!evidence.json
+!checksums.txt
+!comparison.png

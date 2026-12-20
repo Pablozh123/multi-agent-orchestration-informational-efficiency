@@ -1,5 +1,13 @@
 # STATUS.md
 
+## BTC 5m ohne gleichzeitigen 15m-Start, 20. Dezember 2026
+
+[Prüfplan, Ergebnisse, Reproduktion und laufender Empfangstest](docs/project/BTC500_2026-12-20.md). Im separaten August-Archiv 748 gültige Märkte an vier Tagen. 592 sichtbare Käufe zu zehn Stück bringen bei 200 ms und Gebührenfaktor 0.05 modelliert +45.16 USD, ohne besten Tag −15.81 USD. Bei voller Belastung aller 116 unklaren Ausführungen −355.23 USD. Kein belastbarer Vorteil.
+
+Die 576 neuen Live-Termine laufen separat bis 23. Dezember. Nach Abschluss mit `python -m operations.analysis.updown_offset_live` mindestens 500 gültige und abgerechnete Märkte, Abdeckung, Verzögerungen und Kosten prüfen. Eine frühe Lücke ist bekannt. Keine Orders. Ruff erfolgreich, 401 Up/Down-Tests und alle 2’020 Projekttests bestanden. `review_check` meldet vier fachfremde Sperren zu Formulierungen, Whale-Schwelle, ML und Live-Handel. Keine Freigabe für die nächste empirische Phase.
+
+Nach den Messungen folgt der Commit `docs(analysis): report prospective BTC 5m offset results and coverage`.
+
 ## BTC 10 Stück, 20. Dezember 2026
 
 [Gesamtergebnis, Eingaben und Wiederholung](docs/project/BTC10_WIEDERHOLUNG_2026-12-20.md).

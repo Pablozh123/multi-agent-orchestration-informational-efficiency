@@ -14142,3 +14142,12 @@ Formulierung im Monitor, die feste Schwelle im Maduro-Fall, den ML-Umfang in
 speaker.py und die Handelsprüfung in auto_arm2.py und execution.py.
 Keine Freigabe für die nächste empirische Phase. Der Walk Test führte über
 STATUS zum Gesamtbericht und bestätigte 29 lokale Links in sieben Dokumenten.
+
+## 20.12.2026, BTC 5m mit zehn Anteilen ohne gleichzeitigen 15m-Start
+
+* Der [Prüfplan und Bericht](BTC500_2026-12-20.md) trennt neue August-Märkte vom 72-stündigen Empfangstest. Fixiert in `c59a02d`, Archivversion und Verträge in `bb2bd34`, begrenzte Wiederholungen vor der Messung in `8d9615f`, Auswertung in `ab247a5` und Befunde in `d737e8b`.
+* 768 Termine vom 18. bis 21. August UTC, 748 gültig, 736 Entscheidungen. Bei 200 ms und Faktor 0.05 waren 592 Käufe für zehn Stück zu sehen. Netto +45.16 USD nach 61.08 USD Gebühren, ohne besten Tag −15.81 USD. Die vollständige Belastung der 116 unklaren Fälle ergibt −355.23 USD im Stresstest. Bei 476 Fällen meldete das Archiv einen vergleichbaren Kauf. Kein Nachweis eigener Ausführungen oder eines stabilen Vorteils.
+* Für den Zeitvergleich blieben nachträglich 326 durchgehend beurteilbare Signale. Bei 200 ms +49.73 USD, bei 500 ms +9.16 USD. Marktauswahl im Haupttest unverändert. Eine Datenlücke nach dem Entscheid zählt als unklar. Sie entfernt das Signal nicht aus dem Test.
+* Die separaten 576 Live-Termine laufen vom 20. bis 23. Dezember. Daten und Protokoll unter `data/live/btc500_20261220`. Mindestens 500 unterschiedliche gültige und abgerechnete Live-Märkte sind nötig. Empfangslücken dokumentieren, keine historischen Märkte zum Ziel addieren. Keine Orders.
+* `python -m ruff check` für die Offset-Module und Tests erfolgreich. `python -m pytest -q tests/test_updown*.py` mit in PowerShell expandierten Pfaden ergab 401 bestandene Tests. `python -m operations.project.update_status` meldete 2’020 bestandene Tests. `graphify update .` erfolgreich. Lokale Links zu Bericht und Artefakten geprüft.
+* `python -m operations.project.review_check` meldete 2’020 bestandene Tests und vier Sperren ausserhalb der Änderung. Betroffen sind Formulierungen in beiden Monitor-Dateien, die Whale-Schwelle in `h3_oos_maduro_case.py`, der ML-Umfang in `tennis_audio.py` und `speaker.py` sowie der Live-Handelsfilter in `auto_arm2.py` und `execution.py`. Keine Freigabe für die nächste empirische Phase. `python -m operations.project.commit_plan` und `git diff --stat` geprüft. Fremde Änderungen getrennt belassen.

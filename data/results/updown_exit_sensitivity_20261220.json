@@ -1,0 +1,797 @@
+{
+  "scope": "Hold, 14-21 August. Secondary diagnostics. Public purchases from original 500 selection only.",
+  "records": {
+    "10/450": {
+      "200": {
+        "signals": 267,
+        "filled": 232,
+        "missed": 1,
+        "unknown": 34,
+        "net": 68.9735,
+        "adverse": 2.8781,
+        "charged": -38.09255,
+        "without_best_day": 34.3905
+      },
+      "350": {
+        "signals": 267,
+        "filled": 210,
+        "missed": 3,
+        "unknown": 54,
+        "net": 58.49812,
+        "adverse": -45.31093,
+        "charged": -114.49988,
+        "without_best_day": 37.79587
+      },
+      "500": {
+        "signals": 267,
+        "filled": 190,
+        "missed": 4,
+        "unknown": 73,
+        "net": 28.70687,
+        "adverse": -103.73253,
+        "charged": -210.67203,
+        "without_best_day": 14.80052
+      },
+      "half": {
+        "signals": 267,
+        "filled": 232,
+        "missed": 1,
+        "unknown": 34,
+        "net": 68.94282,
+        "adverse": 2.84742,
+        "charged": -38.12323,
+        "without_best_day": 34.35982
+      }
+    },
+    "25/450": {
+      "200": {
+        "signals": 267,
+        "filled": 234,
+        "missed": 1,
+        "unknown": 32,
+        "net": 167.63688,
+        "adverse": 7.62336,
+        "charged": -94.80328,
+        "without_best_day": 81.17941
+      },
+      "350": {
+        "signals": 267,
+        "filled": 212,
+        "missed": 3,
+        "unknown": 52,
+        "net": 141.37174,
+        "adverse": -112.92592,
+        "charged": -285.89832,
+        "without_best_day": 89.61613
+      },
+      "500": {
+        "signals": 267,
+        "filled": 190,
+        "missed": 5,
+        "unknown": 72,
+        "net": 80.05051,
+        "adverse": -248.43554,
+        "charged": -515.78433,
+        "without_best_day": 45.28464
+      },
+      "half": {
+        "signals": 267,
+        "filled": 234,
+        "missed": 1,
+        "unknown": 32,
+        "net": 167.46452,
+        "adverse": 7.451,
+        "charged": -94.97564,
+        "without_best_day": 81.00705
+      }
+    },
+    "50/450": {
+      "200": {
+        "signals": 267,
+        "filled": 234,
+        "missed": 1,
+        "unknown": 32,
+        "net": 334.92925,
+        "adverse": 14.90225,
+        "charged": -189.951,
+        "without_best_day": 162.01425
+      },
+      "350": {
+        "signals": 267,
+        "filled": 212,
+        "missed": 3,
+        "unknown": 52,
+        "net": 282.63103,
+        "adverse": -225.96422,
+        "charged": -571.90897,
+        "without_best_day": 179.11978
+      },
+      "500": {
+        "signals": 267,
+        "filled": 189,
+        "missed": 6,
+        "unknown": 72,
+        "net": 172.44453,
+        "adverse": -484.52747,
+        "charged": -1019.22497,
+        "without_best_day": 102.91278
+      },
+      "half": {
+        "signals": 267,
+        "filled": 234,
+        "missed": 1,
+        "unknown": 32,
+        "net": 334.52424,
+        "adverse": 14.49724,
+        "charged": -190.35601,
+        "without_best_day": 161.60924
+      }
+    },
+    "100/450": {
+      "200": {
+        "signals": 267,
+        "filled": 234,
+        "missed": 1,
+        "unknown": 32,
+        "net": 669.0485,
+        "adverse": 28.9945,
+        "charged": -380.712,
+        "without_best_day": 323.2185
+      },
+      "350": {
+        "signals": 267,
+        "filled": 209,
+        "missed": 6,
+        "unknown": 52,
+        "net": 506.86252,
+        "adverse": -510.32798,
+        "charged": -1202.21748,
+        "without_best_day": 255.36952
+      },
+      "500": {
+        "signals": 267,
+        "filled": 188,
+        "missed": 7,
+        "unknown": 72,
+        "net": 287.99452,
+        "adverse": -1025.94948,
+        "charged": -2095.34448,
+        "without_best_day": 152.14452
+      },
+      "half": {
+        "signals": 267,
+        "filled": 230,
+        "missed": 5,
+        "unknown": 32,
+        "net": 558.41007,
+        "adverse": -81.64393,
+        "charged": -491.35043,
+        "without_best_day": 229.26107
+      }
+    },
+    "10/500": {
+      "200": {
+        "signals": 215,
+        "filled": 186,
+        "missed": 1,
+        "unknown": 28,
+        "net": 52.1009,
+        "adverse": -9.73875,
+        "charged": -35.14375,
+        "without_best_day": 24.58855
+      },
+      "350": {
+        "signals": 215,
+        "filled": 171,
+        "missed": 3,
+        "unknown": 41,
+        "net": 47.9593,
+        "adverse": -40.844,
+        "charged": -81.704,
+        "without_best_day": 29.30365
+      },
+      "500": {
+        "signals": 215,
+        "filled": 156,
+        "missed": 4,
+        "unknown": 55,
+        "net": 11.767,
+        "adverse": -94.3919,
+        "charged": -167.9775,
+        "without_best_day": -0.4459
+      },
+      "half": {
+        "signals": 215,
+        "filled": 186,
+        "missed": 1,
+        "unknown": 28,
+        "net": 52.1009,
+        "adverse": -9.73875,
+        "charged": -35.14375,
+        "without_best_day": 24.58855
+      },
+      "250ms": {
+        "single": 44,
+        "fresh_single": 39,
+        "cumulative": 48
+      },
+      "2000ms": {
+        "single": 168,
+        "fresh_single": 168,
+        "cumulative": 177
+      }
+    },
+    "25/500": {
+      "200": {
+        "signals": 215,
+        "filled": 188,
+        "missed": 1,
+        "unknown": 26,
+        "net": 125.54742,
+        "adverse": -23.82673,
+        "charged": -87.33924,
+        "without_best_day": 56.76657
+      },
+      "350": {
+        "signals": 215,
+        "filled": 173,
+        "missed": 3,
+        "unknown": 39,
+        "net": 115.19347,
+        "adverse": -101.58982,
+        "charged": -203.73983,
+        "without_best_day": 70.90672
+      },
+      "500": {
+        "signals": 215,
+        "filled": 156,
+        "missed": 5,
+        "unknown": 54,
+        "net": 37.8696,
+        "adverse": -224.9152,
+        "charged": -408.87922,
+        "without_best_day": 7.33736
+      },
+      "half": {
+        "signals": 215,
+        "filled": 188,
+        "missed": 1,
+        "unknown": 26,
+        "net": 125.43639,
+        "adverse": -23.93776,
+        "charged": -87.45027,
+        "without_best_day": 56.65554
+      },
+      "250ms": {
+        "single": 26,
+        "fresh_single": 22,
+        "cumulative": 28
+      },
+      "2000ms": {
+        "single": 125,
+        "fresh_single": 124,
+        "cumulative": 146
+      }
+    },
+    "50/500": {
+      "200": {
+        "signals": 215,
+        "filled": 188,
+        "missed": 1,
+        "unknown": 26,
+        "net": 250.87296,
+        "adverse": -47.87529,
+        "charged": -174.90029,
+        "without_best_day": 113.31121
+      },
+      "350": {
+        "signals": 215,
+        "filled": 173,
+        "missed": 3,
+        "unknown": 39,
+        "net": 230.387,
+        "adverse": -203.1795,
+        "charged": -407.4795,
+        "without_best_day": 141.8135
+      },
+      "500": {
+        "signals": 215,
+        "filled": 155,
+        "missed": 6,
+        "unknown": 54,
+        "net": 88.19525,
+        "adverse": -437.37425,
+        "charged": -805.30225,
+        "without_best_day": 27.13075
+      },
+      "half": {
+        "signals": 215,
+        "filled": 188,
+        "missed": 1,
+        "unknown": 26,
+        "net": 250.72385,
+        "adverse": -48.0244,
+        "charged": -175.0494,
+        "without_best_day": 113.1621
+      },
+      "250ms": {
+        "single": 18,
+        "fresh_single": 14,
+        "cumulative": 19
+      },
+      "2000ms": {
+        "single": 91,
+        "fresh_single": 90,
+        "cumulative": 118
+      }
+    },
+    "100/500": {
+      "200": {
+        "signals": 215,
+        "filled": 188,
+        "missed": 1,
+        "unknown": 26,
+        "net": 501.44771,
+        "adverse": -96.04879,
+        "charged": -350.09879,
+        "without_best_day": 226.32421
+      },
+      "350": {
+        "signals": 215,
+        "filled": 172,
+        "missed": 4,
+        "unknown": 39,
+        "net": 403.992,
+        "adverse": -463.141,
+        "charged": -871.741,
+        "without_best_day": 226.845
+      },
+      "500": {
+        "signals": 215,
+        "filled": 154,
+        "missed": 7,
+        "unknown": 54,
+        "net": 119.6085,
+        "adverse": -931.5305,
+        "charged": -1667.3865,
+        "without_best_day": 15.4995
+      },
+      "half": {
+        "signals": 215,
+        "filled": 187,
+        "missed": 2,
+        "unknown": 26,
+        "net": 518.67418,
+        "adverse": -78.82232,
+        "charged": -332.87232,
+        "without_best_day": 243.8806
+      },
+      "250ms": {
+        "single": 5,
+        "fresh_single": 3,
+        "cumulative": 6
+      },
+      "2000ms": {
+        "single": 39,
+        "fresh_single": 37,
+        "cumulative": 80
+      }
+    },
+    "10/550": {
+      "200": {
+        "signals": 166,
+        "filled": 144,
+        "missed": 0,
+        "unknown": 22,
+        "net": 58.4958,
+        "adverse": 18.213,
+        "charged": -7.192,
+        "without_best_day": 31.35715
+      },
+      "350": {
+        "signals": 166,
+        "filled": 133,
+        "missed": 2,
+        "unknown": 31,
+        "net": 62.6128,
+        "adverse": 1.2429,
+        "charged": -31.3871,
+        "without_best_day": 36.4284
+      },
+      "500": {
+        "signals": 166,
+        "filled": 124,
+        "missed": 4,
+        "unknown": 38,
+        "net": 40.80825,
+        "adverse": -27.9268,
+        "charged": -76.4123,
+        "without_best_day": 14.8726
+      },
+      "half": {
+        "signals": 166,
+        "filled": 144,
+        "missed": 0,
+        "unknown": 22,
+        "net": 58.4958,
+        "adverse": 18.213,
+        "charged": -7.192,
+        "without_best_day": 31.35715
+      },
+      "250ms": {
+        "single": 35,
+        "fresh_single": 31,
+        "cumulative": 38
+      },
+      "2000ms": {
+        "single": 130,
+        "fresh_single": 130,
+        "cumulative": 138
+      }
+    },
+    "25/550": {
+      "200": {
+        "signals": 166,
+        "filled": 146,
+        "missed": 0,
+        "unknown": 20,
+        "net": 141.53471,
+        "adverse": 46.05269,
+        "charged": -17.45982,
+        "without_best_day": 73.68809
+      },
+      "350": {
+        "signals": 166,
+        "filled": 135,
+        "missed": 2,
+        "unknown": 29,
+        "net": 151.82723,
+        "adverse": 3.62745,
+        "charged": -77.94756,
+        "without_best_day": 88.71861
+      },
+      "500": {
+        "signals": 166,
+        "filled": 124,
+        "missed": 5,
+        "unknown": 37,
+        "net": 110.47274,
+        "adverse": -58.75242,
+        "charged": -179.96618,
+        "without_best_day": 45.63361
+      },
+      "half": {
+        "signals": 166,
+        "filled": 146,
+        "missed": 0,
+        "unknown": 20,
+        "net": 141.42368,
+        "adverse": 45.94166,
+        "charged": -17.57085,
+        "without_best_day": 73.57706
+      },
+      "250ms": {
+        "single": 23,
+        "fresh_single": 20,
+        "cumulative": 25
+      },
+      "2000ms": {
+        "single": 98,
+        "fresh_single": 97,
+        "cumulative": 116
+      }
+    },
+    "50/550": {
+      "200": {
+        "signals": 166,
+        "filled": 146,
+        "missed": 0,
+        "unknown": 20,
+        "net": 282.84746,
+        "adverse": 91.88346,
+        "charged": -35.14154,
+        "without_best_day": 147.15421
+      },
+      "350": {
+        "signals": 166,
+        "filled": 135,
+        "missed": 2,
+        "unknown": 29,
+        "net": 303.6545,
+        "adverse": 7.255,
+        "charged": -155.895,
+        "without_best_day": 177.43725
+      },
+      "500": {
+        "signals": 166,
+        "filled": 123,
+        "missed": 6,
+        "unknown": 37,
+        "net": 233.4015,
+        "adverse": -105.04875,
+        "charged": -347.47625,
+        "without_best_day": 103.72325
+      },
+      "half": {
+        "signals": 166,
+        "filled": 146,
+        "missed": 0,
+        "unknown": 20,
+        "net": 282.69835,
+        "adverse": 91.73435,
+        "charged": -35.29065,
+        "without_best_day": 147.0051
+      },
+      "250ms": {
+        "single": 16,
+        "fresh_single": 13,
+        "cumulative": 16
+      },
+      "2000ms": {
+        "single": 72,
+        "fresh_single": 71,
+        "cumulative": 92
+      }
+    },
+    "100/550": {
+      "200": {
+        "signals": 166,
+        "filled": 146,
+        "missed": 0,
+        "unknown": 20,
+        "net": 565.39671,
+        "adverse": 183.46871,
+        "charged": -70.58129,
+        "without_best_day": 294.01021
+      },
+      "350": {
+        "signals": 166,
+        "filled": 135,
+        "missed": 2,
+        "unknown": 29,
+        "net": 607.309,
+        "adverse": 14.51,
+        "charged": -311.79,
+        "without_best_day": 354.8745
+      },
+      "500": {
+        "signals": 166,
+        "filled": 123,
+        "missed": 6,
+        "unknown": 37,
+        "net": 466.803,
+        "adverse": -210.0975,
+        "charged": -694.9525,
+        "without_best_day": 207.4465
+      },
+      "half": {
+        "signals": 166,
+        "filled": 145,
+        "missed": 1,
+        "unknown": 20,
+        "net": 582.62318,
+        "adverse": 200.69518,
+        "charged": -53.35482,
+        "without_best_day": 311.5666
+      },
+      "250ms": {
+        "single": 4,
+        "fresh_single": 3,
+        "cumulative": 4
+      },
+      "2000ms": {
+        "single": 33,
+        "fresh_single": 31,
+        "cumulative": 58
+      }
+    },
+    "10/600": {
+      "200": {
+        "signals": 135,
+        "filled": 115,
+        "missed": 0,
+        "unknown": 20,
+        "net": 40.7991,
+        "adverse": 6.5158,
+        "charged": -18.8892,
+        "without_best_day": 18.47835
+      },
+      "350": {
+        "signals": 135,
+        "filled": 105,
+        "missed": 1,
+        "unknown": 29,
+        "net": 51.8127,
+        "adverse": -3.5577,
+        "charged": -36.1877,
+        "without_best_day": 29.3892
+      },
+      "500": {
+        "signals": 135,
+        "filled": 97,
+        "missed": 3,
+        "unknown": 35,
+        "net": 36.49365,
+        "adverse": -26.2419,
+        "charged": -71.31685,
+        "without_best_day": 15.95055
+      },
+      "half": {
+        "signals": 135,
+        "filled": 115,
+        "missed": 0,
+        "unknown": 20,
+        "net": 40.7991,
+        "adverse": 6.5158,
+        "charged": -18.8892,
+        "without_best_day": 18.47835
+      },
+      "250ms": {
+        "single": 27,
+        "fresh_single": 24,
+        "cumulative": 29
+      },
+      "2000ms": {
+        "single": 104,
+        "fresh_single": 104,
+        "cumulative": 112
+      }
+    },
+    "25/600": {
+      "200": {
+        "signals": 135,
+        "filled": 117,
+        "missed": 0,
+        "unknown": 18,
+        "net": 97.29297,
+        "adverse": 16.8097,
+        "charged": -46.70281,
+        "without_best_day": 42.66786
+      },
+      "350": {
+        "signals": 135,
+        "filled": 107,
+        "missed": 1,
+        "unknown": 27,
+        "net": 124.827,
+        "adverse": -8.37403,
+        "charged": -89.94904,
+        "without_best_day": 71.12062
+      },
+      "500": {
+        "signals": 135,
+        "filled": 97,
+        "missed": 4,
+        "unknown": 34,
+        "net": 99.68626,
+        "adverse": -54.54015,
+        "charged": -167.22754,
+        "without_best_day": 48.32852
+      },
+      "half": {
+        "signals": 135,
+        "filled": 117,
+        "missed": 0,
+        "unknown": 18,
+        "net": 97.18194,
+        "adverse": 16.69867,
+        "charged": -46.81384,
+        "without_best_day": 42.55683
+      },
+      "250ms": {
+        "single": 19,
+        "fresh_single": 17,
+        "cumulative": 21
+      },
+      "2000ms": {
+        "single": 80,
+        "fresh_single": 80,
+        "cumulative": 93
+      }
+    },
+    "50/600": {
+      "200": {
+        "signals": 135,
+        "filled": 117,
+        "missed": 0,
+        "unknown": 18,
+        "net": 194.36396,
+        "adverse": 33.39746,
+        "charged": -93.62754,
+        "without_best_day": 85.11371
+      },
+      "350": {
+        "signals": 135,
+        "filled": 107,
+        "missed": 1,
+        "unknown": 27,
+        "net": 249.654,
+        "adverse": -16.748,
+        "charged": -179.898,
+        "without_best_day": 142.24125
+      },
+      "500": {
+        "signals": 135,
+        "filled": 96,
+        "missed": 5,
+        "unknown": 34,
+        "net": 211.8285,
+        "adverse": -96.62425,
+        "charged": -321.999,
+        "without_best_day": 109.113
+      },
+      "half": {
+        "signals": 135,
+        "filled": 117,
+        "missed": 0,
+        "unknown": 18,
+        "net": 194.21485,
+        "adverse": 33.24835,
+        "charged": -93.77665,
+        "without_best_day": 84.9646
+      },
+      "250ms": {
+        "single": 13,
+        "fresh_single": 11,
+        "cumulative": 13
+      },
+      "2000ms": {
+        "single": 58,
+        "fresh_single": 57,
+        "cumulative": 74
+      }
+    },
+    "100/600": {
+      "200": {
+        "signals": 135,
+        "filled": 117,
+        "missed": 0,
+        "unknown": 18,
+        "net": 388.42971,
+        "adverse": 66.49671,
+        "charged": -187.55329,
+        "without_best_day": 169.92921
+      },
+      "350": {
+        "signals": 135,
+        "filled": 107,
+        "missed": 1,
+        "unknown": 27,
+        "net": 499.308,
+        "adverse": -33.496,
+        "charged": -359.796,
+        "without_best_day": 284.4825
+      },
+      "500": {
+        "signals": 135,
+        "filled": 96,
+        "missed": 5,
+        "unknown": 34,
+        "net": 423.657,
+        "adverse": -193.2485,
+        "charged": -643.998,
+        "without_best_day": 218.226
+      },
+      "half": {
+        "signals": 135,
+        "filled": 116,
+        "missed": 1,
+        "unknown": 18,
+        "net": 405.65618,
+        "adverse": 83.72318,
+        "charged": -170.32682,
+        "without_best_day": 187.4856
+      },
+      "250ms": {
+        "single": 2,
+        "fresh_single": 2,
+        "cumulative": 2
+      },
+      "2000ms": {
+        "single": 26,
+        "fresh_single": 24,
+        "cumulative": 45
+      }
+    }
+  }
+}

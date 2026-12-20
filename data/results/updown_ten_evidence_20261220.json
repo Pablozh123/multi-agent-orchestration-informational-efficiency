@@ -1,0 +1,149 @@
+{
+  "contracts": {
+    "15m": 20,
+    "5m": 60
+  },
+  "matching_outcomes": 80,
+  "depth": {
+    "pm_15m_10": {
+      "full": 24674,
+      "starts": 26201,
+      "full_pct_all": 94.17
+    },
+    "pm_5m_10": {
+      "full": 21701,
+      "starts": 23585,
+      "full_pct_all": 92.01
+    },
+    "limitless_15m_10": {
+      "full": 19970,
+      "starts": 22698,
+      "full_pct_all": 87.98
+    },
+    "limitless_5m_10": {
+      "full": 8548,
+      "starts": 9539,
+      "full_pct_all": 89.61
+    }
+  },
+  "public_buys": 18,
+  "public_ge10": 3,
+  "all": {
+    "signals": 41,
+    "median_lm_recheck_ms": 1104.5,
+    "post_settlement": {
+      "full_book_pairs": 28,
+      "pair_if_filled_usd": 22.48359,
+      "first_leg_only_usd": -29.6008,
+      "both_lose": 0
+    },
+    "statuses": {
+      "pair": 28,
+      "unknown_hedge": 9,
+      "miss": 2,
+      "unknown_pm": 2
+    },
+    "stress_usd": -15.19906,
+    "unhedged_stress_usd": -127.28345,
+    "if_all_full_hedges_fail_with_rescue": -45.7354,
+    "recovery_statuses": {
+      "paired": 28
+    },
+    "depth_ge10": 31,
+    "depth_unknown": 9,
+    "nearby_buys": 0,
+    "nearby_ge10": 0,
+    "nearby_exact_ge10": 0,
+    "break_even_pct": 114.4583,
+    "one_failure_at_limits_usd": -23.20825,
+    "full_at_limits_stress_usd": -16.07839
+  },
+  "ordered": {
+    "signals": 19,
+    "median_lm_recheck_ms": 1063.0,
+    "post_settlement": {
+      "full_book_pairs": 13,
+      "pair_if_filled_usd": 11.20582,
+      "first_leg_only_usd": -24.9543,
+      "both_lose": 0
+    },
+    "statuses": {
+      "miss": 1,
+      "pair": 13,
+      "unknown_hedge": 5
+    },
+    "stress_usd": -4.29818,
+    "unhedged_stress_usd": -60.4583,
+    "if_all_full_hedges_fail_with_rescue": -19.0027,
+    "recovery_statuses": {
+      "paired": 13
+    },
+    "depth_ge10": 13,
+    "depth_unknown": 5,
+    "nearby_buys": 0,
+    "nearby_ge10": 0,
+    "nearby_exact_ge10": 0,
+    "break_even_pct": 108.8633,
+    "one_failure_at_limits_usd": -12.05217,
+    "full_at_limits_stress_usd": -4.92231
+  },
+  "offset_5m": {
+    "scheduled": 24,
+    "decisions": 22,
+    "statuses": {
+      "observed": 19,
+      "miss": 2,
+      "unknown_pm": 1,
+      "no_pair": 2
+    },
+    "unsettled": 0,
+    "wins": 11,
+    "losses": 8,
+    "cost_usd": 73.107,
+    "fee_usd": 2.107,
+    "payout_usd": 110,
+    "net_usd": 36.893,
+    "per_market_usd": 1.53720833,
+    "at_limit_net_usd": 36.6898,
+    "unknown_charged_net_usd": 32.06845,
+    "drop_best_win_net_usd": 28.04195,
+    "drop_best_quarter_net_usd": 21.14695,
+    "quarters_usd": {
+      "1797723900": -8.13595,
+      "1797724800": 0.755,
+      "1797725700": 1.36,
+      "1797726600": -2.59375,
+      "1797727500": 15.74605,
+      "1797728400": 12.07425,
+      "1797729300": 5.4768,
+      "1797730200": 4.92405,
+      "1797732000": 0.0,
+      "1797732900": 0.351,
+      "1797733800": 1.1565,
+      "1797734700": 5.77905
+    },
+    "matching_public_buy": 8,
+    "charged_quarters_usd": {
+      "1797723900": -8.13595,
+      "1797724800": 0.755,
+      "1797725700": 1.36,
+      "1797726600": -2.59375,
+      "1797727500": 15.74605,
+      "1797728400": 12.07425,
+      "1797729300": 0.65225,
+      "1797730200": 4.92405,
+      "1797732000": 0.0,
+      "1797732900": 0.351,
+      "1797733800": 1.1565,
+      "1797734700": 5.77905
+    },
+    "positive_quarters": 9,
+    "without_best_quarter_usd": 16.3224,
+    "without_best_two_quarters_usd": 4.24815,
+    "resampled_totals_usd": [
+      -7.463266,
+      75.238806
+    ]
+  },
+  "scope": "Two time windows only. Resample charged quarter totals with replacement. Selection and serial dependence are not corrected."
+}

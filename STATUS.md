@@ -1,5 +1,11 @@
 # STATUS.md
 
+## BTC-Grössen und Latenz, 20. Dezember 2026
+
+[Grössen, Buchliquidität und Latenz](docs/project/BTC_GROESSEN_2026-12-20.md) sowie [Gegenprobe des Tiefenfilters](docs/project/BTC_TIEFENFILTER_2026-12-20.md). Auf 1’478 Signalen mit 60-Sekunden-Abrechnung waren bei 200 ms 84.9 % der Zehnerkäufe und 11.0 % der 500er zum Limit sichtbar. Netto −281.53 bzw. +4’066.79 USD. Bei halber Tiefe fiel das 500er-Modell auf −527.04 USD. Die getrennte 30-Sekunden-Kontrolle bestätigte den Befund nicht. Kein belastbarer Vorteil, keine echten Orders.
+
+Der 576-Termine-Test bleibt unverändert. Zwischenbericht am 21. Dezember um 07:15 Uhr Zürich. Mit `python -m operations.analysis.updown_sizes --live` und `python -m operations.analysis.updown_depth_filter --live` die abgeschlossenen Live-Termine separat prüfen. Der Haupttest verlangt weiterhin mindestens 500 neue gültige Märkte. Ruff, 449 Up/Down-Tests und separat 2’068 Projekttests bestanden. Vier bestehende Review-Sperren ausserhalb dieser Änderung bleiben offen. Nächster Commit nach dem Live-Test ist `docs(analysis): report prospective BTC 5m offset results and coverage`.
+
 ## BTC 5m ohne gleichzeitigen 15m-Start, 20. Dezember 2026
 
 [Prüfplan, Ergebnisse, Reproduktion und laufender Empfangstest](docs/project/BTC500_2026-12-20.md). Im separaten August-Archiv 748 gültige Märkte an vier Tagen. 592 sichtbare Käufe zu zehn Stück bringen bei 200 ms und Gebührenfaktor 0.05 modelliert +45.16 USD, ohne besten Tag −15.81 USD. Bei voller Belastung aller 116 unklaren Ausführungen −355.23 USD. Kein belastbarer Vorteil.

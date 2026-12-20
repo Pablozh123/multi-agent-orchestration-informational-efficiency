@@ -1,0 +1,10 @@
+# BTC 5m, verfügbare Stückzahlen und Wartezeit
+
+## Prüfplan vor dem Grössenvergleich
+
+Der [Zehnertest](BTC500_2026-12-20.md) war vom besten Tag abhängig. Für den Grössenvergleich bleiben Entscheidung, Richtung und ursprünglicher Zeitpunkt der Zehnerregel unverändert. Jeweils ein hypothetischer Kauf von 5, 10, 20, 25, 50, 100, 200, 250, 500 oder 1’000 Anteilen. Alternativen werden niemals addiert. Mehrere Aufträge auf dieselbe Liquidität dürfen diese nur einmal verbrauchen. Keine echte Ausführung.
+
+1. Primär zum unveränderten Zehnerlimit prüfen, bei welchen Signalen die Menge sowohl beim Entscheid als auch 200 ms später zum Limit sichtbar war. 0.05 Gebührenfaktor, mindestens fünf Stück und 1 USD, je höchstens acht Preisstufen. Keine Teilfüllungen. Unklare Fälle gesondert ausweisen. Vergleich mit halber Menge im Buch und mit je Grösse selbst gewähltem gerade ausreichendem Limit aus dem ursprünglichen Buch. Beim tieferen Einstieg die Zusatzkosten durch den Preiswechsel ausweisen.
+2. Das bekannte Fenster vom 18. bis 21. August 2026 separat auswerten. Unberührte Gegenprobe vom 14. bis 17. August 2026 UTC mit identischem Ausschnitt und strikt denselben Regeln. Die Zehnerregel bei 200 ms bleibt der Massstab. Zusätzliche Grössen und Geschwindigkeiten sind explorativ. Keine nachträgliche Auswahl des besten Tages. Kein Ergebnis aus diesen Fenstern zählt für den laufenden Live-Test.
+3. Gesamtdauern von 100, 110, 125, 150, 155, 160, 175, 200, 250, 350, 500 und 1’000 ms als Szenarien. Zusätzlich dieselben Entscheidungen vergleichen, wenn für alle verglichenen Zeitpunkte frische Mengen vorliegen. Gewinne nach Gebühren, ohne besten Tag sowie unter ungünstiger Ausführung unklarer Käufe prüfen. Die Empfangszeit des Archivs und die lokal gemessene Latenz bleiben getrennt. Mit dem ursprünglichen 50-ms-Raster vergleichen wir eine Entscheidung auf einem 5-ms-Raster.
+4. Grössere beobachtete Einzelkäufe bei späteren Handelsmeldungen dienen als Plausibilitätsprüfung. Fremde Trades, eigene Modellkäufe und echte Ausführungen auseinanderhalten.

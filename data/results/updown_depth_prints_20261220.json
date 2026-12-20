@@ -1,0 +1,5767 @@
+{
+  "revision": "f846bf0a142e3697b463b28f327542d315ea0d7f",
+  "depth_filter": 500,
+  "delay_ms": 200,
+  "freshness_ms": 100,
+  "deduplication": "market, token, BUY, exchange timestamp (us), price, shares",
+  "fresh": "both timestamps in window and nonnegative receive lag <= freshness_ms",
+  "one_per_timestamp": "largest qualifying BUY per reported exchange timestamp",
+  "inputs": {
+    "14": {
+      "cache_sha256": "e574076f5a99f51731b30793aa2f66f51bd83447416d052c10c106a9978138cc",
+      "book_sha256": "cb957b7c171f85ffbedcb07a5dd450be50796a43ace4bd3256bb9a17c7ebb57f",
+      "trades_sha256": "e0dd72fa8b147a1643fec2a68ebfb2e4df9e52fb4238f53715f00081f77e5511",
+      "selected": 31
+    },
+    "15": {
+      "cache_sha256": "f7108a20325ed29277319f53e6a6939a28e6785ce956e90a2dc7a8996abf074d",
+      "book_sha256": "8d2b4caf38edead148c7c3c2e2ba2834bbfed962ea37215ae6e6d48062a23861",
+      "trades_sha256": "9799e312aaa203abc000cbebe0020eafeefe09595241dc313b9511a279bf6af9",
+      "selected": 3
+    },
+    "16": {
+      "cache_sha256": "edbbfcdc714c47002d891e17880805f16ec05621cd7667e3d88246990a387ca5",
+      "book_sha256": "cb5027f401cdb08867386c7aa6a54f943ed916a77b910123dbb1db8fc92cfdfc",
+      "trades_sha256": "59650b9622f7762a7aac0d4b8ccece30d7d4636ed63da5d58217f3927e649093",
+      "selected": 13
+    },
+    "17": {
+      "cache_sha256": "be7dbfa97cb0101d81afd8ede136363b6df9453a91d3043760059a8cacc8a0b2",
+      "book_sha256": "2b51f5d3d4ac6cbf0f626c5c266ed9c605a0dd20961ba952e037dadbec87229e",
+      "trades_sha256": "c49534cb036e3ec249b4bafc2a0ae90ec6e2b9e6bbc71468c48f3bfe87d1d8a0",
+      "selected": 41
+    },
+    "18": {
+      "cache_sha256": "3b0f2ff8bf9f6aac6f2af2bcd4b33a0521e9cbef42a83b6831692a8731a6cac5",
+      "book_sha256": "39f60c8c0c2df9197d9064605e900debc8d656ea0f8d2ee3086be3c43be66987",
+      "trades_sha256": "fda4423f06cdca8c600c1f8ebea4a3a8e8aa9c6dc1ab09d1976bdc55d36d7119",
+      "selected": 22
+    },
+    "19": {
+      "cache_sha256": "81f3ceb15c0c97cbe20d8568bc6689694af489965506112bc5adbdd2492f8a89",
+      "book_sha256": "a3da9b9594117c996181c5e3703b02b4fcb3db2cde154c3e355bb5f14aeec79e",
+      "trades_sha256": "66efcbe9378301cfed374c2fa2a21ee4cb3836b6cc3e67970bec76f3f0687243",
+      "selected": 14
+    },
+    "20": {
+      "cache_sha256": "29684a63e309935546761b36e611966454511da93fe5b1fd8dbe884ea46b2bb6",
+      "book_sha256": "0733f0b2d5e3cae2df74e64dda06b4c709c5be061a16dbc617c40e4b9b0196c5",
+      "trades_sha256": "7776fe884d984d9e259fe0e805c5d4ba96f0a79941b2230d6e099238d7adc19f",
+      "selected": 37
+    },
+    "21": {
+      "cache_sha256": "20815bf25a733f34c090c717f6ad72c18a02a8d35f75f915bcb454dcbfcef39c",
+      "book_sha256": "4b8100508cb3ce07543170c0945e9679b725684c07b45108159791407006b359",
+      "trades_sha256": "a684d2846a42f12286a45466e5bf7770b4651c456d89e5630871cf7cc171ce9c",
+      "selected": 54
+    }
+  },
+  "periods": {
+    "earlier": {
+      "original": 742,
+      "signals": 88,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 25,
+        "without_match": 66,
+        "10": {
+          "single": 13,
+          "single_pct": 14.773,
+          "cumulative": 13,
+          "cumulative_pct": 14.773,
+          "one_per_timestamp": 13,
+          "one_per_timestamp_pct": 14.773,
+          "fresh_single": 12,
+          "fresh_single_pct": 13.636,
+          "fresh_cumulative": 12,
+          "fresh_cumulative_pct": 13.636
+        },
+        "50": {
+          "single": 7,
+          "single_pct": 7.955,
+          "cumulative": 7,
+          "cumulative_pct": 7.955,
+          "one_per_timestamp": 7,
+          "one_per_timestamp_pct": 7.955,
+          "fresh_single": 6,
+          "fresh_single_pct": 6.818,
+          "fresh_cumulative": 6,
+          "fresh_cumulative_pct": 6.818
+        },
+        "100": {
+          "single": 2,
+          "single_pct": 2.273,
+          "cumulative": 2,
+          "cumulative_pct": 2.273,
+          "one_per_timestamp": 2,
+          "one_per_timestamp_pct": 2.273,
+          "fresh_single": 1,
+          "fresh_single_pct": 1.136,
+          "fresh_cumulative": 1,
+          "fresh_cumulative_pct": 1.136
+        },
+        "500": {
+          "single": 0,
+          "single_pct": 0.0,
+          "cumulative": 0,
+          "cumulative_pct": 0.0,
+          "one_per_timestamp": 0,
+          "one_per_timestamp_pct": 0.0,
+          "fresh_single": 0,
+          "fresh_single_pct": 0.0,
+          "fresh_cumulative": 0,
+          "fresh_cumulative_pct": 0.0
+        }
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 286,
+        "without_match": 12,
+        "10": {
+          "single": 62,
+          "single_pct": 70.455,
+          "cumulative": 66,
+          "cumulative_pct": 75.0,
+          "one_per_timestamp": 66,
+          "one_per_timestamp_pct": 75.0,
+          "fresh_single": 62,
+          "fresh_single_pct": 70.455,
+          "fresh_cumulative": 66,
+          "fresh_cumulative_pct": 75.0
+        },
+        "50": {
+          "single": 32,
+          "single_pct": 36.364,
+          "cumulative": 42,
+          "cumulative_pct": 47.727,
+          "one_per_timestamp": 42,
+          "one_per_timestamp_pct": 47.727,
+          "fresh_single": 31,
+          "fresh_single_pct": 35.227,
+          "fresh_cumulative": 39,
+          "fresh_cumulative_pct": 44.318
+        },
+        "100": {
+          "single": 13,
+          "single_pct": 14.773,
+          "cumulative": 24,
+          "cumulative_pct": 27.273,
+          "one_per_timestamp": 24,
+          "one_per_timestamp_pct": 27.273,
+          "fresh_single": 11,
+          "fresh_single_pct": 12.5,
+          "fresh_cumulative": 23,
+          "fresh_cumulative_pct": 26.136
+        },
+        "500": {
+          "single": 2,
+          "single_pct": 2.273,
+          "cumulative": 2,
+          "cumulative_pct": 2.273,
+          "one_per_timestamp": 2,
+          "one_per_timestamp_pct": 2.273,
+          "fresh_single": 2,
+          "fresh_single_pct": 2.273,
+          "fresh_cumulative": 2,
+          "fresh_cumulative_pct": 2.273
+        }
+      }
+    },
+    "original": {
+      "original": 736,
+      "signals": 127,
+      "250ms": {
+        "duplicates": 1,
+        "unique": 71,
+        "without_match": 74,
+        "10": {
+          "single": 31,
+          "single_pct": 24.409,
+          "cumulative": 35,
+          "cumulative_pct": 27.559,
+          "one_per_timestamp": 35,
+          "one_per_timestamp_pct": 27.559,
+          "fresh_single": 27,
+          "fresh_single_pct": 21.26,
+          "fresh_cumulative": 31,
+          "fresh_cumulative_pct": 24.409
+        },
+        "50": {
+          "single": 11,
+          "single_pct": 8.661,
+          "cumulative": 12,
+          "cumulative_pct": 9.449,
+          "one_per_timestamp": 12,
+          "one_per_timestamp_pct": 9.449,
+          "fresh_single": 8,
+          "fresh_single_pct": 6.299,
+          "fresh_cumulative": 8,
+          "fresh_cumulative_pct": 6.299
+        },
+        "100": {
+          "single": 3,
+          "single_pct": 2.362,
+          "cumulative": 4,
+          "cumulative_pct": 3.15,
+          "one_per_timestamp": 4,
+          "one_per_timestamp_pct": 3.15,
+          "fresh_single": 2,
+          "fresh_single_pct": 1.575,
+          "fresh_cumulative": 3,
+          "fresh_cumulative_pct": 2.362
+        },
+        "500": {
+          "single": 0,
+          "single_pct": 0.0,
+          "cumulative": 0,
+          "cumulative_pct": 0.0,
+          "one_per_timestamp": 0,
+          "one_per_timestamp_pct": 0.0,
+          "fresh_single": 0,
+          "fresh_single_pct": 0.0,
+          "fresh_cumulative": 0,
+          "fresh_cumulative_pct": 0.0
+        }
+      },
+      "2000ms": {
+        "duplicates": 1,
+        "unique": 567,
+        "without_match": 6,
+        "10": {
+          "single": 106,
+          "single_pct": 83.465,
+          "cumulative": 111,
+          "cumulative_pct": 87.402,
+          "one_per_timestamp": 111,
+          "one_per_timestamp_pct": 87.402,
+          "fresh_single": 106,
+          "fresh_single_pct": 83.465,
+          "fresh_cumulative": 111,
+          "fresh_cumulative_pct": 87.402
+        },
+        "50": {
+          "single": 59,
+          "single_pct": 46.457,
+          "cumulative": 76,
+          "cumulative_pct": 59.843,
+          "one_per_timestamp": 76,
+          "one_per_timestamp_pct": 59.843,
+          "fresh_single": 59,
+          "fresh_single_pct": 46.457,
+          "fresh_cumulative": 76,
+          "fresh_cumulative_pct": 59.843
+        },
+        "100": {
+          "single": 26,
+          "single_pct": 20.472,
+          "cumulative": 56,
+          "cumulative_pct": 44.094,
+          "one_per_timestamp": 56,
+          "one_per_timestamp_pct": 44.094,
+          "fresh_single": 26,
+          "fresh_single_pct": 20.472,
+          "fresh_cumulative": 56,
+          "fresh_cumulative_pct": 44.094
+        },
+        "500": {
+          "single": 2,
+          "single_pct": 1.575,
+          "cumulative": 5,
+          "cumulative_pct": 3.937,
+          "one_per_timestamp": 5,
+          "one_per_timestamp_pct": 3.937,
+          "fresh_single": 2,
+          "fresh_single_pct": 1.575,
+          "fresh_cumulative": 5,
+          "fresh_cumulative_pct": 3.937
+        }
+      }
+    }
+  },
+  "overall": {
+    "signals": 215,
+    "250ms": {
+      "duplicates": 1,
+      "unique": 96,
+      "without_match": 140,
+      "10": {
+        "single": 44,
+        "single_pct": 20.465,
+        "cumulative": 48,
+        "cumulative_pct": 22.326,
+        "one_per_timestamp": 48,
+        "one_per_timestamp_pct": 22.326,
+        "fresh_single": 39,
+        "fresh_single_pct": 18.14,
+        "fresh_cumulative": 43,
+        "fresh_cumulative_pct": 20.0
+      },
+      "50": {
+        "single": 18,
+        "single_pct": 8.372,
+        "cumulative": 19,
+        "cumulative_pct": 8.837,
+        "one_per_timestamp": 19,
+        "one_per_timestamp_pct": 8.837,
+        "fresh_single": 14,
+        "fresh_single_pct": 6.512,
+        "fresh_cumulative": 14,
+        "fresh_cumulative_pct": 6.512
+      },
+      "100": {
+        "single": 5,
+        "single_pct": 2.326,
+        "cumulative": 6,
+        "cumulative_pct": 2.791,
+        "one_per_timestamp": 6,
+        "one_per_timestamp_pct": 2.791,
+        "fresh_single": 3,
+        "fresh_single_pct": 1.395,
+        "fresh_cumulative": 4,
+        "fresh_cumulative_pct": 1.86
+      },
+      "500": {
+        "single": 0,
+        "single_pct": 0.0,
+        "cumulative": 0,
+        "cumulative_pct": 0.0,
+        "one_per_timestamp": 0,
+        "one_per_timestamp_pct": 0.0,
+        "fresh_single": 0,
+        "fresh_single_pct": 0.0,
+        "fresh_cumulative": 0,
+        "fresh_cumulative_pct": 0.0
+      }
+    },
+    "2000ms": {
+      "duplicates": 1,
+      "unique": 853,
+      "without_match": 18,
+      "10": {
+        "single": 168,
+        "single_pct": 78.14,
+        "cumulative": 177,
+        "cumulative_pct": 82.326,
+        "one_per_timestamp": 177,
+        "one_per_timestamp_pct": 82.326,
+        "fresh_single": 168,
+        "fresh_single_pct": 78.14,
+        "fresh_cumulative": 177,
+        "fresh_cumulative_pct": 82.326
+      },
+      "50": {
+        "single": 91,
+        "single_pct": 42.326,
+        "cumulative": 118,
+        "cumulative_pct": 54.884,
+        "one_per_timestamp": 118,
+        "one_per_timestamp_pct": 54.884,
+        "fresh_single": 90,
+        "fresh_single_pct": 41.86,
+        "fresh_cumulative": 115,
+        "fresh_cumulative_pct": 53.488
+      },
+      "100": {
+        "single": 39,
+        "single_pct": 18.14,
+        "cumulative": 80,
+        "cumulative_pct": 37.209,
+        "one_per_timestamp": 80,
+        "one_per_timestamp_pct": 37.209,
+        "fresh_single": 37,
+        "fresh_single_pct": 17.209,
+        "fresh_cumulative": 79,
+        "fresh_cumulative_pct": 36.744
+      },
+      "500": {
+        "single": 4,
+        "single_pct": 1.86,
+        "cumulative": 7,
+        "cumulative_pct": 3.256,
+        "one_per_timestamp": 7,
+        "one_per_timestamp_pct": 3.256,
+        "fresh_single": 4,
+        "fresh_single_pct": 1.86,
+        "fresh_cumulative": 7,
+        "fresh_cumulative_pct": 3.256
+      }
+    }
+  },
+  "rows": [
+    {
+      "start": 1786665900,
+      "arrival_us": 1786665960200000,
+      "token": "no",
+      "limit": 0.26,
+      "depth": 574.73,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 3,
+        "single": 128.06,
+        "cumulative": 138.06,
+        "one_per_timestamp": 138.06,
+        "fresh_single": 128.06,
+        "fresh_cumulative": 138.06
+      }
+    },
+    {
+      "start": 1786669800,
+      "arrival_us": 1786669860200000,
+      "token": "yes",
+      "limit": 0.45,
+      "depth": 504.77,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 4,
+        "single": 75.0,
+        "cumulative": 105.555554,
+        "one_per_timestamp": 105.555554,
+        "fresh_single": 75.0,
+        "fresh_cumulative": 105.555554
+      }
+    },
+    {
+      "start": 1786670400,
+      "arrival_us": 1786670460200000,
+      "token": "no",
+      "limit": 0.16,
+      "depth": 568.67,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 2,
+        "single": 18.75,
+        "cumulative": 36.7,
+        "one_per_timestamp": 36.7,
+        "fresh_single": 18.75,
+        "fresh_cumulative": 36.7
+      }
+    },
+    {
+      "start": 1786674900,
+      "arrival_us": 1786674960200000,
+      "token": "no",
+      "limit": 0.31,
+      "depth": 512.12,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 2,
+        "single": 5.0,
+        "cumulative": 8.571427,
+        "one_per_timestamp": 8.571427,
+        "fresh_single": 5.0,
+        "fresh_cumulative": 8.571427
+      }
+    },
+    {
+      "start": 1786683000,
+      "arrival_us": 1786683060200000,
+      "token": "yes",
+      "limit": 0.31,
+      "depth": 761.99,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 3.225805,
+        "cumulative": 3.225805,
+        "one_per_timestamp": 3.225805,
+        "fresh_single": 3.225805,
+        "fresh_cumulative": 3.225805
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 3,
+        "single": 5.96774,
+        "cumulative": 12.41935,
+        "one_per_timestamp": 12.41935,
+        "fresh_single": 5.96774,
+        "fresh_cumulative": 12.41935
+      }
+    },
+    {
+      "start": 1786683300,
+      "arrival_us": 1786683360200000,
+      "token": "no",
+      "limit": 0.5,
+      "depth": 761.57,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 6.0,
+        "cumulative": 6.0,
+        "one_per_timestamp": 6.0,
+        "fresh_single": 6.0,
+        "fresh_cumulative": 6.0
+      }
+    },
+    {
+      "start": 1786685100,
+      "arrival_us": 1786685160200000,
+      "token": "no",
+      "limit": 0.13,
+      "depth": 570.78,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 4,
+        "single": 40.0,
+        "cumulative": 68.289997,
+        "one_per_timestamp": 68.289997,
+        "fresh_single": 11.916665,
+        "fresh_cumulative": 28.289997
+      }
+    },
+    {
+      "start": 1786690200,
+      "arrival_us": 1786690260200000,
+      "token": "no",
+      "limit": 0.11,
+      "depth": 652.44,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      }
+    },
+    {
+      "start": 1786692300,
+      "arrival_us": 1786692360200000,
+      "token": "yes",
+      "limit": 0.36,
+      "depth": 601.59,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 4,
+        "single": 41.666665,
+        "cumulative": 97.222215,
+        "one_per_timestamp": 97.222215,
+        "fresh_single": 41.666665,
+        "fresh_cumulative": 97.222215
+      }
+    },
+    {
+      "start": 1786694100,
+      "arrival_us": 1786694160200000,
+      "token": "no",
+      "limit": 0.43,
+      "depth": 699.5,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 23.255812,
+        "cumulative": 23.255812,
+        "one_per_timestamp": 23.255812,
+        "fresh_single": 23.255812,
+        "fresh_cumulative": 23.255812
+      }
+    },
+    {
+      "start": 1786696500,
+      "arrival_us": 1786696560200000,
+      "token": "no",
+      "limit": 0.11,
+      "depth": 504.21,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 2,
+        "single": 11.0,
+        "cumulative": 21.0,
+        "one_per_timestamp": 21.0,
+        "fresh_single": 11.0,
+        "fresh_cumulative": 21.0
+      }
+    },
+    {
+      "start": 1786696800,
+      "arrival_us": 1786696860200000,
+      "token": "no",
+      "limit": 0.43,
+      "depth": 507.39,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 11.90476,
+        "cumulative": 11.90476,
+        "one_per_timestamp": 11.90476,
+        "fresh_single": 11.90476,
+        "fresh_cumulative": 11.90476
+      }
+    },
+    {
+      "start": 1786699200,
+      "arrival_us": 1786699260200000,
+      "token": "no",
+      "limit": 0.4,
+      "depth": 872.5,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 2,
+        "single": 12.4,
+        "cumulative": 14.9,
+        "one_per_timestamp": 14.9,
+        "fresh_single": 12.4,
+        "fresh_cumulative": 14.9
+      }
+    },
+    {
+      "start": 1786700400,
+      "arrival_us": 1786700460200000,
+      "token": "yes",
+      "limit": 0.5,
+      "depth": 555.3,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 3,
+        "single": 10.0,
+        "cumulative": 15.0,
+        "one_per_timestamp": 15.0,
+        "fresh_single": 10.0,
+        "fresh_cumulative": 15.0
+      }
+    },
+    {
+      "start": 1786717200,
+      "arrival_us": 1786717260200000,
+      "token": "yes",
+      "limit": 0.45,
+      "depth": 738.47,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      }
+    },
+    {
+      "start": 1786717500,
+      "arrival_us": 1786717560200000,
+      "token": "no",
+      "limit": 0.29,
+      "depth": 1227.48,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 47.36,
+        "cumulative": 47.36,
+        "one_per_timestamp": 47.36,
+        "fresh_single": 47.36,
+        "fresh_cumulative": 47.36
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 10,
+        "single": 100.0,
+        "cumulative": 333.019886,
+        "one_per_timestamp": 333.019886,
+        "fresh_single": 100.0,
+        "fresh_cumulative": 333.019886
+      }
+    },
+    {
+      "start": 1786719900,
+      "arrival_us": 1786719960200000,
+      "token": "no",
+      "limit": 0.24,
+      "depth": 623.65,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      }
+    },
+    {
+      "start": 1786723800,
+      "arrival_us": 1786723860200000,
+      "token": "no",
+      "limit": 0.17,
+      "depth": 1104.19,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 6.25,
+        "cumulative": 6.25,
+        "one_per_timestamp": 6.25,
+        "fresh_single": 6.25,
+        "fresh_cumulative": 6.25
+      }
+    },
+    {
+      "start": 1786725600,
+      "arrival_us": 1786725660200000,
+      "token": "no",
+      "limit": 0.3,
+      "depth": 544.49,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 5,
+        "single": 83.535713,
+        "cumulative": 128.363293,
+        "one_per_timestamp": 128.363293,
+        "fresh_single": 83.535713,
+        "fresh_cumulative": 128.363293
+      }
+    },
+    {
+      "start": 1786728000,
+      "arrival_us": 1786728060200000,
+      "token": "no",
+      "limit": 0.21,
+      "depth": 553.17,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 9,
+        "single": 79.1,
+        "cumulative": 192.946727,
+        "one_per_timestamp": 192.946727,
+        "fresh_single": 79.1,
+        "fresh_cumulative": 181.182023
+      }
+    },
+    {
+      "start": 1786731000,
+      "arrival_us": 1786731060200000,
+      "token": "no",
+      "limit": 0.18,
+      "depth": 714.53,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 2,
+        "single": 11.76,
+        "cumulative": 16.76,
+        "one_per_timestamp": 16.76,
+        "fresh_single": 11.76,
+        "fresh_cumulative": 16.76
+      }
+    },
+    {
+      "start": 1786731900,
+      "arrival_us": 1786731960200000,
+      "token": "no",
+      "limit": 0.33,
+      "depth": 682.2,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 3.258063,
+        "cumulative": 3.258063,
+        "one_per_timestamp": 3.258063,
+        "fresh_single": 3.258063,
+        "fresh_cumulative": 3.258063
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 5,
+        "single": 8.333332,
+        "cumulative": 30.180679,
+        "one_per_timestamp": 30.180679,
+        "fresh_single": 8.333332,
+        "fresh_cumulative": 30.180679
+      }
+    },
+    {
+      "start": 1786732500,
+      "arrival_us": 1786732560200000,
+      "token": "no",
+      "limit": 0.47,
+      "depth": 724.12,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 3,
+        "single": 5.0,
+        "cumulative": 10.26099,
+        "one_per_timestamp": 10.26099,
+        "fresh_single": 5.0,
+        "fresh_cumulative": 10.26099
+      }
+    },
+    {
+      "start": 1786733400,
+      "arrival_us": 1786733460200000,
+      "token": "no",
+      "limit": 0.35,
+      "depth": 1134.99,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 2.885713,
+        "cumulative": 2.885713,
+        "one_per_timestamp": 2.885713,
+        "fresh_single": 2.885713,
+        "fresh_cumulative": 2.885713
+      }
+    },
+    {
+      "start": 1786734600,
+      "arrival_us": 1786734660200000,
+      "token": "yes",
+      "limit": 0.27,
+      "depth": 712.62,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      }
+    },
+    {
+      "start": 1786735500,
+      "arrival_us": 1786735560200000,
+      "token": "yes",
+      "limit": 0.5,
+      "depth": 687.25,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 2.0,
+        "cumulative": 2.0,
+        "one_per_timestamp": 2.0,
+        "fresh_single": 2.0,
+        "fresh_cumulative": 2.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 10,
+        "single": 80.36,
+        "cumulative": 180.775853,
+        "one_per_timestamp": 180.775853,
+        "fresh_single": 80.36,
+        "fresh_cumulative": 180.775853
+      }
+    },
+    {
+      "start": 1786739100,
+      "arrival_us": 1786739160200000,
+      "token": "yes",
+      "limit": 0.12,
+      "depth": 532.77,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      }
+    },
+    {
+      "start": 1786739700,
+      "arrival_us": 1786739760200000,
+      "token": "yes",
+      "limit": 0.23,
+      "depth": 579.98,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 2,
+        "single": 10.526314,
+        "cumulative": 15.78947,
+        "one_per_timestamp": 15.78947,
+        "fresh_single": 10.526314,
+        "fresh_cumulative": 15.78947
+      }
+    },
+    {
+      "start": 1786742400,
+      "arrival_us": 1786742460200000,
+      "token": "yes",
+      "limit": 0.31,
+      "depth": 527.13,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 13.333332,
+        "cumulative": 13.333332,
+        "one_per_timestamp": 13.333332,
+        "fresh_single": 13.333332,
+        "fresh_cumulative": 13.333332
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 2,
+        "single": 13.333332,
+        "cumulative": 23.195399,
+        "one_per_timestamp": 23.195399,
+        "fresh_single": 13.333332,
+        "fresh_cumulative": 23.195399
+      }
+    },
+    {
+      "start": 1786743300,
+      "arrival_us": 1786743360200000,
+      "token": "yes",
+      "limit": 0.37,
+      "depth": 665.08,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 2.702701,
+        "cumulative": 2.702701,
+        "one_per_timestamp": 2.702701,
+        "fresh_single": 2.702701,
+        "fresh_cumulative": 2.702701
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 3,
+        "single": 40.540539,
+        "cumulative": 51.351347,
+        "one_per_timestamp": 51.351347,
+        "fresh_single": 40.540539,
+        "fresh_cumulative": 51.351347
+      }
+    },
+    {
+      "start": 1786743600,
+      "arrival_us": 1786743660200000,
+      "token": "no",
+      "limit": 0.16,
+      "depth": 721.88,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 2,
+        "single": 39.75,
+        "cumulative": 64.5,
+        "one_per_timestamp": 64.5,
+        "fresh_single": 39.75,
+        "fresh_cumulative": 64.5
+      }
+    },
+    {
+      "start": 1786764000,
+      "arrival_us": 1786764060200000,
+      "token": "yes",
+      "limit": 0.13,
+      "depth": 569.21,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 2,
+        "single": 314.333332,
+        "cumulative": 329.717946,
+        "one_per_timestamp": 329.717946,
+        "fresh_single": 314.333332,
+        "fresh_cumulative": 329.717946
+      }
+    },
+    {
+      "start": 1786790400,
+      "arrival_us": 1786790460200000,
+      "token": "no",
+      "limit": 0.43,
+      "depth": 501.66,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 2.380951,
+        "cumulative": 2.380951,
+        "one_per_timestamp": 2.380951,
+        "fresh_single": 2.380951,
+        "fresh_cumulative": 2.380951
+      }
+    },
+    {
+      "start": 1786799400,
+      "arrival_us": 1786799460200000,
+      "token": "yes",
+      "limit": 0.23,
+      "depth": 566.06,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 2,
+        "single": 21.739129,
+        "cumulative": 34.086954,
+        "one_per_timestamp": 34.086954,
+        "fresh_single": 21.739129,
+        "fresh_cumulative": 34.086954
+      }
+    },
+    {
+      "start": 1786849800,
+      "arrival_us": 1786849860200000,
+      "token": "yes",
+      "limit": 0.42,
+      "depth": 502.1,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 15,
+        "single": 83.3,
+        "cumulative": 193.940787,
+        "one_per_timestamp": 193.940787,
+        "fresh_single": 83.3,
+        "fresh_cumulative": 193.940787
+      }
+    },
+    {
+      "start": 1786853100,
+      "arrival_us": 1786853160200000,
+      "token": "no",
+      "limit": 0.4,
+      "depth": 972.91,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 2.5,
+        "cumulative": 2.5,
+        "one_per_timestamp": 2.5,
+        "fresh_single": 2.5,
+        "fresh_cumulative": 2.5
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 2,
+        "single": 5.128204,
+        "cumulative": 7.628204,
+        "one_per_timestamp": 7.628204,
+        "fresh_single": 5.128204,
+        "fresh_cumulative": 7.628204
+      }
+    },
+    {
+      "start": 1786869600,
+      "arrival_us": 1786869660200000,
+      "token": "no",
+      "limit": 0.39,
+      "depth": 990.65,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 20.0,
+        "cumulative": 20.0,
+        "one_per_timestamp": 20.0,
+        "fresh_single": 20.0,
+        "fresh_cumulative": 20.0
+      }
+    },
+    {
+      "start": 1786897200,
+      "arrival_us": 1786897260200000,
+      "token": "yes",
+      "limit": 0.43,
+      "depth": 528.04,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 19,
+        "single": 173.684209,
+        "cumulative": 398.580945,
+        "one_per_timestamp": 398.580945,
+        "fresh_single": 173.684209,
+        "fresh_cumulative": 372.580945
+      }
+    },
+    {
+      "start": 1786898100,
+      "arrival_us": 1786898160200000,
+      "token": "no",
+      "limit": 0.33,
+      "depth": 1029.54,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 3,
+        "single": 75.0,
+        "cumulative": 93.181816,
+        "one_per_timestamp": 93.181816,
+        "fresh_single": 75.0,
+        "fresh_cumulative": 93.181816
+      }
+    },
+    {
+      "start": 1786904700,
+      "arrival_us": 1786904760200000,
+      "token": "yes",
+      "limit": 0.31,
+      "depth": 539.38,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      }
+    },
+    {
+      "start": 1786908000,
+      "arrival_us": 1786908060200000,
+      "token": "no",
+      "limit": 0.1,
+      "depth": 734.93,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 50.0,
+        "cumulative": 50.0,
+        "one_per_timestamp": 50.0,
+        "fresh_single": 50.0,
+        "fresh_cumulative": 50.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 2,
+        "single": 50.0,
+        "cumulative": 60.0,
+        "one_per_timestamp": 60.0,
+        "fresh_single": 50.0,
+        "fresh_cumulative": 60.0
+      }
+    },
+    {
+      "start": 1786911000,
+      "arrival_us": 1786911060200000,
+      "token": "no",
+      "limit": 0.2,
+      "depth": 591.75,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      }
+    },
+    {
+      "start": 1786912500,
+      "arrival_us": 1786912560200000,
+      "token": "no",
+      "limit": 0.23,
+      "depth": 555.27,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 2,
+        "single": 4.391303,
+        "cumulative": 8.739128,
+        "one_per_timestamp": 8.739128,
+        "fresh_single": 4.391303,
+        "fresh_cumulative": 8.739128
+      }
+    },
+    {
+      "start": 1786914300,
+      "arrival_us": 1786914360200000,
+      "token": "yes",
+      "limit": 0.17,
+      "depth": 550.34,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 2,
+        "single": 11.117646,
+        "cumulative": 21.117646,
+        "one_per_timestamp": 21.117646,
+        "fresh_single": 11.117646,
+        "fresh_cumulative": 21.117646
+      }
+    },
+    {
+      "start": 1786916400,
+      "arrival_us": 1786916460200000,
+      "token": "yes",
+      "limit": 0.1,
+      "depth": 613.51,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 5,
+        "single": 50.0,
+        "cumulative": 94.11111,
+        "one_per_timestamp": 94.11111,
+        "fresh_single": 50.0,
+        "fresh_cumulative": 76.11111
+      }
+    },
+    {
+      "start": 1786917000,
+      "arrival_us": 1786917060200000,
+      "token": "no",
+      "limit": 0.23,
+      "depth": 603.7,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 2,
+        "single": 11.36,
+        "cumulative": 19.996362,
+        "one_per_timestamp": 19.996362,
+        "fresh_single": 11.36,
+        "fresh_cumulative": 19.996362
+      }
+    },
+    {
+      "start": 1786917300,
+      "arrival_us": 1786917360200000,
+      "token": "no",
+      "limit": 0.26,
+      "depth": 657.49,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 7.692306,
+        "cumulative": 7.692306,
+        "one_per_timestamp": 7.692306,
+        "fresh_single": 7.692306,
+        "fresh_cumulative": 7.692306
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 3,
+        "single": 10.0,
+        "cumulative": 22.692306,
+        "one_per_timestamp": 22.692306,
+        "fresh_single": 10.0,
+        "fresh_cumulative": 22.692306
+      }
+    },
+    {
+      "start": 1786925400,
+      "arrival_us": 1786925460200000,
+      "token": "yes",
+      "limit": 0.48,
+      "depth": 520.62,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      }
+    },
+    {
+      "start": 1786928700,
+      "arrival_us": 1786928760200000,
+      "token": "yes",
+      "limit": 0.33,
+      "depth": 648.2,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 4,
+        "single": 30.0,
+        "cumulative": 42.692304,
+        "one_per_timestamp": 42.692304,
+        "fresh_single": 30.0,
+        "fresh_cumulative": 38.846152
+      }
+    },
+    {
+      "start": 1786930500,
+      "arrival_us": 1786930560200000,
+      "token": "no",
+      "limit": 0.29,
+      "depth": 559.18,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 7,
+        "single": 106.857141,
+        "cumulative": 239.547942,
+        "one_per_timestamp": 239.547942,
+        "fresh_single": 106.857141,
+        "fresh_cumulative": 239.547942
+      }
+    },
+    {
+      "start": 1786938600,
+      "arrival_us": 1786938660200000,
+      "token": "no",
+      "limit": 0.23,
+      "depth": 539.15,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 5.0,
+        "cumulative": 5.0,
+        "one_per_timestamp": 5.0,
+        "fresh_single": 5.0,
+        "fresh_cumulative": 5.0
+      }
+    },
+    {
+      "start": 1786941600,
+      "arrival_us": 1786941660200000,
+      "token": "no",
+      "limit": 0.34,
+      "depth": 708.28,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      }
+    },
+    {
+      "start": 1786945200,
+      "arrival_us": 1786945260200000,
+      "token": "yes",
+      "limit": 0.32,
+      "depth": 740.65,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 5,
+        "single": 31.666665,
+        "cumulative": 60.990367,
+        "one_per_timestamp": 60.990367,
+        "fresh_single": 31.666665,
+        "fresh_cumulative": 60.990367
+      }
+    },
+    {
+      "start": 1786948800,
+      "arrival_us": 1786948860200000,
+      "token": "no",
+      "limit": 0.43,
+      "depth": 774.23,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 19.0,
+        "cumulative": 19.0,
+        "one_per_timestamp": 19.0,
+        "fresh_single": 19.0,
+        "fresh_cumulative": 19.0
+      }
+    },
+    {
+      "start": 1786949400,
+      "arrival_us": 1786949460200000,
+      "token": "yes",
+      "limit": 0.2,
+      "depth": 505.94,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 9,
+        "single": 50.0,
+        "cumulative": 119.361108,
+        "one_per_timestamp": 119.361108,
+        "fresh_single": 50.0,
+        "fresh_cumulative": 119.361108
+      }
+    },
+    {
+      "start": 1786950300,
+      "arrival_us": 1786950360200000,
+      "token": "no",
+      "limit": 0.21,
+      "depth": 874.28,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      }
+    },
+    {
+      "start": 1786950600,
+      "arrival_us": 1786950660200000,
+      "token": "no",
+      "limit": 0.27,
+      "depth": 705.32,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 7.407406,
+        "cumulative": 7.407406,
+        "one_per_timestamp": 7.407406,
+        "fresh_single": 7.407406,
+        "fresh_cumulative": 7.407406
+      }
+    },
+    {
+      "start": 1786951200,
+      "arrival_us": 1786951260200000,
+      "token": "no",
+      "limit": 0.37,
+      "depth": 991.6,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 6.53,
+        "cumulative": 6.53,
+        "one_per_timestamp": 6.53,
+        "fresh_single": 6.53,
+        "fresh_cumulative": 6.53
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 2,
+        "single": 63.135134,
+        "cumulative": 69.665134,
+        "one_per_timestamp": 69.665134,
+        "fresh_single": 63.135134,
+        "fresh_cumulative": 69.665134
+      }
+    },
+    {
+      "start": 1786953300,
+      "arrival_us": 1786953360200000,
+      "token": "no",
+      "limit": 0.23,
+      "depth": 718.31,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 2,
+        "single": 30.0,
+        "cumulative": 39.42857,
+        "one_per_timestamp": 39.42857,
+        "fresh_single": 30.0,
+        "fresh_cumulative": 39.42857
+      }
+    },
+    {
+      "start": 1786954800,
+      "arrival_us": 1786954860200000,
+      "token": "yes",
+      "limit": 0.11,
+      "depth": 1159.23,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 2,
+        "single": 6.25,
+        "cumulative": 10.0,
+        "one_per_timestamp": 10.0,
+        "fresh_single": 6.25,
+        "fresh_cumulative": 10.0
+      }
+    },
+    {
+      "start": 1786957500,
+      "arrival_us": 1786957560200000,
+      "token": "no",
+      "limit": 0.42,
+      "depth": 526.22,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      }
+    },
+    {
+      "start": 1786961100,
+      "arrival_us": 1786961160200000,
+      "token": "yes",
+      "limit": 0.31,
+      "depth": 777.23,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 5.0,
+        "cumulative": 5.0,
+        "one_per_timestamp": 5.0,
+        "fresh_single": 5.0,
+        "fresh_cumulative": 5.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 5.0,
+        "cumulative": 5.0,
+        "one_per_timestamp": 5.0,
+        "fresh_single": 5.0,
+        "fresh_cumulative": 5.0
+      }
+    },
+    {
+      "start": 1786963200,
+      "arrival_us": 1786963260200000,
+      "token": "yes",
+      "limit": 0.31,
+      "depth": 844.94,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 3,
+        "single": 100.0,
+        "cumulative": 115.0,
+        "one_per_timestamp": 115.0,
+        "fresh_single": 100.0,
+        "fresh_cumulative": 115.0
+      }
+    },
+    {
+      "start": 1786969200,
+      "arrival_us": 1786969260200000,
+      "token": "no",
+      "limit": 0.28,
+      "depth": 530.63,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 6,
+        "single": 15.384614,
+        "cumulative": 54.653838,
+        "one_per_timestamp": 54.653838,
+        "fresh_single": 15.384614,
+        "fresh_cumulative": 54.653838
+      }
+    },
+    {
+      "start": 1786971300,
+      "arrival_us": 1786971360200000,
+      "token": "no",
+      "limit": 0.18,
+      "depth": 885.5,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 2,
+        "single": 16.666665,
+        "cumulative": 27.777775,
+        "one_per_timestamp": 27.777775,
+        "fresh_single": 16.666665,
+        "fresh_cumulative": 27.777775
+      }
+    },
+    {
+      "start": 1786973100,
+      "arrival_us": 1786973160200000,
+      "token": "no",
+      "limit": 0.42,
+      "depth": 931.4,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 3,
+        "single": 11.90476,
+        "cumulative": 26.190471,
+        "one_per_timestamp": 26.190471,
+        "fresh_single": 11.90476,
+        "fresh_cumulative": 26.190471
+      }
+    },
+    {
+      "start": 1786974900,
+      "arrival_us": 1786974960200000,
+      "token": "yes",
+      "limit": 0.4,
+      "depth": 504.31,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 2,
+        "single": 15.0,
+        "cumulative": 22.5,
+        "one_per_timestamp": 22.5,
+        "fresh_single": 15.0,
+        "fresh_cumulative": 22.5
+      }
+    },
+    {
+      "start": 1786975500,
+      "arrival_us": 1786975560200000,
+      "token": "yes",
+      "limit": 0.43,
+      "depth": 1035.07,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 7,
+        "single": 46.77,
+        "cumulative": 72.178487,
+        "one_per_timestamp": 72.178487,
+        "fresh_single": 46.77,
+        "fresh_cumulative": 72.178487
+      }
+    },
+    {
+      "start": 1786976400,
+      "arrival_us": 1786976460200000,
+      "token": "no",
+      "limit": 0.5,
+      "depth": 584.33,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 7,
+        "single": 113.636362,
+        "cumulative": 152.892166,
+        "one_per_timestamp": 152.892166,
+        "fresh_single": 113.636362,
+        "fresh_cumulative": 152.892166
+      }
+    },
+    {
+      "start": 1786977300,
+      "arrival_us": 1786977360200000,
+      "token": "yes",
+      "limit": 0.15,
+      "depth": 800.28,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 2,
+        "single": 76.923075,
+        "cumulative": 118.58974,
+        "one_per_timestamp": 118.58974,
+        "fresh_single": 76.923075,
+        "fresh_cumulative": 118.58974
+      }
+    },
+    {
+      "start": 1786978200,
+      "arrival_us": 1786978260200000,
+      "token": "no",
+      "limit": 0.19,
+      "depth": 520.03,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 263.157893,
+        "cumulative": 263.157893,
+        "one_per_timestamp": 263.157893,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 6,
+        "single": 588.235293,
+        "cumulative": 953.591322,
+        "one_per_timestamp": 953.591322,
+        "fresh_single": 588.235293,
+        "fresh_cumulative": 953.591322
+      }
+    },
+    {
+      "start": 1786978500,
+      "arrival_us": 1786978560200000,
+      "token": "no",
+      "limit": 0.13,
+      "depth": 749.0,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 5,
+        "single": 100.0,
+        "cumulative": 205.101816,
+        "one_per_timestamp": 205.101816,
+        "fresh_single": 76.92,
+        "fresh_cumulative": 105.101816
+      }
+    },
+    {
+      "start": 1786980300,
+      "arrival_us": 1786980360200000,
+      "token": "no",
+      "limit": 0.19,
+      "depth": 786.15,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 4,
+        "single": 52.63,
+        "cumulative": 78.945784,
+        "one_per_timestamp": 78.945784,
+        "fresh_single": 52.63,
+        "fresh_cumulative": 78.945784
+      }
+    },
+    {
+      "start": 1786980900,
+      "arrival_us": 1786980960200000,
+      "token": "no",
+      "limit": 0.19,
+      "depth": 680.23,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 51.789472,
+        "cumulative": 51.789472,
+        "one_per_timestamp": 51.789472,
+        "fresh_single": 51.789472,
+        "fresh_cumulative": 51.789472
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 2,
+        "single": 51.789472,
+        "cumulative": 67.578944,
+        "one_per_timestamp": 67.578944,
+        "fresh_single": 51.789472,
+        "fresh_cumulative": 67.578944
+      }
+    },
+    {
+      "start": 1786981200,
+      "arrival_us": 1786981260200000,
+      "token": "yes",
+      "limit": 0.32,
+      "depth": 737.71,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 2,
+        "single": 60.0,
+        "cumulative": 69.34375,
+        "one_per_timestamp": 69.34375,
+        "fresh_single": 60.0,
+        "fresh_cumulative": 69.34375
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 2,
+        "single": 60.0,
+        "cumulative": 69.34375,
+        "one_per_timestamp": 69.34375,
+        "fresh_single": 60.0,
+        "fresh_cumulative": 69.34375
+      }
+    },
+    {
+      "start": 1786983900,
+      "arrival_us": 1786983960200000,
+      "token": "no",
+      "limit": 0.39,
+      "depth": 594.17,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 3,
+        "single": 38.44,
+        "cumulative": 76.900511,
+        "one_per_timestamp": 76.900511,
+        "fresh_single": 25.64,
+        "fresh_cumulative": 38.460511
+      }
+    },
+    {
+      "start": 1786985400,
+      "arrival_us": 1786985460200000,
+      "token": "yes",
+      "limit": 0.17,
+      "depth": 664.57,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 2,
+        "single": 290.22111,
+        "cumulative": 296.103461,
+        "one_per_timestamp": 296.103461,
+        "fresh_single": 290.22111,
+        "fresh_cumulative": 296.103461
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 6,
+        "single": 290.22111,
+        "cumulative": 382.221103,
+        "one_per_timestamp": 382.221103,
+        "fresh_single": 290.22111,
+        "fresh_cumulative": 382.221103
+      }
+    },
+    {
+      "start": 1786990800,
+      "arrival_us": 1786990860200000,
+      "token": "no",
+      "limit": 0.32,
+      "depth": 685.56,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 68.0,
+        "cumulative": 68.0,
+        "one_per_timestamp": 68.0,
+        "fresh_single": 68.0,
+        "fresh_cumulative": 68.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 8,
+        "single": 68.0,
+        "cumulative": 189.3225,
+        "one_per_timestamp": 189.3225,
+        "fresh_single": 68.0,
+        "fresh_cumulative": 189.3225
+      }
+    },
+    {
+      "start": 1786991700,
+      "arrival_us": 1786991760200000,
+      "token": "no",
+      "limit": 0.28,
+      "depth": 904.78,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 2,
+        "single": 35.357141,
+        "cumulative": 39.571425,
+        "one_per_timestamp": 39.571425,
+        "fresh_single": 35.357141,
+        "fresh_cumulative": 39.571425
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 4,
+        "single": 357.142856,
+        "cumulative": 400.285708,
+        "one_per_timestamp": 400.285708,
+        "fresh_single": 35.357141,
+        "fresh_cumulative": 43.142852
+      }
+    },
+    {
+      "start": 1786993800,
+      "arrival_us": 1786993860200000,
+      "token": "yes",
+      "limit": 0.18,
+      "depth": 644.62,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 3,
+        "single": 1165.030554,
+        "cumulative": 1181.85408,
+        "one_per_timestamp": 1181.85408,
+        "fresh_single": 1165.030554,
+        "fresh_cumulative": 1181.85408
+      }
+    },
+    {
+      "start": 1786994400,
+      "arrival_us": 1786994460200000,
+      "token": "no",
+      "limit": 0.29,
+      "depth": 831.6,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 34.0,
+        "cumulative": 34.0,
+        "one_per_timestamp": 34.0,
+        "fresh_single": 34.0,
+        "fresh_cumulative": 34.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 3,
+        "single": 60.0,
+        "cumulative": 127.46,
+        "one_per_timestamp": 127.46,
+        "fresh_single": 60.0,
+        "fresh_cumulative": 127.46
+      }
+    },
+    {
+      "start": 1786995300,
+      "arrival_us": 1786995360200000,
+      "token": "yes",
+      "limit": 0.4,
+      "depth": 517.03,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 5,
+        "single": 60.0,
+        "cumulative": 216.27205,
+        "one_per_timestamp": 216.27205,
+        "fresh_single": 60.0,
+        "fresh_cumulative": 216.27205
+      }
+    },
+    {
+      "start": 1786995600,
+      "arrival_us": 1786995660200000,
+      "token": "no",
+      "limit": 0.29,
+      "depth": 740.76,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 4,
+        "single": 50.0,
+        "cumulative": 94.482756,
+        "one_per_timestamp": 94.482756,
+        "fresh_single": 50.0,
+        "fresh_cumulative": 94.482756
+      }
+    },
+    {
+      "start": 1786997400,
+      "arrival_us": 1786997460200000,
+      "token": "no",
+      "limit": 0.25,
+      "depth": 573.95,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      }
+    },
+    {
+      "start": 1786998000,
+      "arrival_us": 1786998060200000,
+      "token": "no",
+      "limit": 0.16,
+      "depth": 658.22,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 33.333332,
+        "cumulative": 33.333332,
+        "one_per_timestamp": 33.333332,
+        "fresh_single": 33.333332,
+        "fresh_cumulative": 33.333332
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 4,
+        "single": 313.333332,
+        "cumulative": 394.279996,
+        "one_per_timestamp": 394.279996,
+        "fresh_single": 313.333332,
+        "fresh_cumulative": 394.279996
+      }
+    },
+    {
+      "start": 1787000100,
+      "arrival_us": 1787000160200000,
+      "token": "no",
+      "limit": 0.26,
+      "depth": 516.5,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 7.692306,
+        "cumulative": 7.692306,
+        "one_per_timestamp": 7.692306,
+        "fresh_single": 7.692306,
+        "fresh_cumulative": 7.692306
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 8,
+        "single": 38.46,
+        "cumulative": 110.767681,
+        "one_per_timestamp": 110.767681,
+        "fresh_single": 38.46,
+        "fresh_cumulative": 110.767681
+      }
+    },
+    {
+      "start": 1787004300,
+      "arrival_us": 1787004360200000,
+      "token": "yes",
+      "limit": 0.24,
+      "depth": 556.55,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 41.666665,
+        "cumulative": 41.666665,
+        "one_per_timestamp": 41.666665,
+        "fresh_single": 41.666665,
+        "fresh_cumulative": 41.666665
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 3,
+        "single": 41.666665,
+        "cumulative": 70.833329,
+        "one_per_timestamp": 70.833329,
+        "fresh_single": 41.666665,
+        "fresh_cumulative": 70.833329
+      }
+    },
+    {
+      "start": 1787009100,
+      "arrival_us": 1787009160200000,
+      "token": "no",
+      "limit": 0.16,
+      "depth": 600.32,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 61.6875,
+        "cumulative": 61.6875,
+        "one_per_timestamp": 61.6875,
+        "fresh_single": 61.6875,
+        "fresh_cumulative": 61.6875
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 61.6875,
+        "cumulative": 61.6875,
+        "one_per_timestamp": 61.6875,
+        "fresh_single": 61.6875,
+        "fresh_cumulative": 61.6875
+      }
+    },
+    {
+      "start": 1787017200,
+      "arrival_us": 1787017260200000,
+      "token": "yes",
+      "limit": 0.4,
+      "depth": 584.95,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 12.5,
+        "cumulative": 12.5,
+        "one_per_timestamp": 12.5,
+        "fresh_single": 12.5,
+        "fresh_cumulative": 12.5
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 12,
+        "single": 131.933332,
+        "cumulative": 423.537141,
+        "one_per_timestamp": 423.537141,
+        "fresh_single": 131.933332,
+        "fresh_cumulative": 408.537141
+      }
+    },
+    {
+      "start": 1787021700,
+      "arrival_us": 1787021760200000,
+      "token": "yes",
+      "limit": 0.17,
+      "depth": 738.09,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 5,
+        "single": 50.0,
+        "cumulative": 168.638887,
+        "one_per_timestamp": 168.638887,
+        "fresh_single": 50.0,
+        "fresh_cumulative": 139.25
+      }
+    },
+    {
+      "start": 1787023200,
+      "arrival_us": 1787023260200000,
+      "token": "yes",
+      "limit": 0.31,
+      "depth": 647.15,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 3,
+        "single": 8.68,
+        "cumulative": 20.949589,
+        "one_per_timestamp": 20.949589,
+        "fresh_single": 8.68,
+        "fresh_cumulative": 20.949589
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 16,
+        "single": 116.8125,
+        "cumulative": 475.886665,
+        "one_per_timestamp": 475.886665,
+        "fresh_single": 116.8125,
+        "fresh_cumulative": 475.886665
+      }
+    },
+    {
+      "start": 1787023500,
+      "arrival_us": 1787023560200000,
+      "token": "yes",
+      "limit": 0.33,
+      "depth": 672.7,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 3,
+        "single": 49.0,
+        "cumulative": 70.0,
+        "one_per_timestamp": 70.0,
+        "fresh_single": 49.0,
+        "fresh_cumulative": 70.0
+      }
+    },
+    {
+      "start": 1787029800,
+      "arrival_us": 1787029860200000,
+      "token": "yes",
+      "limit": 0.3,
+      "depth": 612.4,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 11,
+        "single": 20.0,
+        "cumulative": 84.825117,
+        "one_per_timestamp": 84.825117,
+        "fresh_single": 20.0,
+        "fresh_cumulative": 84.825117
+      }
+    },
+    {
+      "start": 1787049300,
+      "arrival_us": 1787049360200000,
+      "token": "no",
+      "limit": 0.41,
+      "depth": 875.0,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 2,
+        "single": 24.390242,
+        "cumulative": 29.634143,
+        "one_per_timestamp": 29.634143,
+        "fresh_single": 24.390242,
+        "fresh_cumulative": 29.634143
+      }
+    },
+    {
+      "start": 1787051400,
+      "arrival_us": 1787051460200000,
+      "token": "no",
+      "limit": 0.19,
+      "depth": 545.6,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 2,
+        "single": 51.789472,
+        "cumulative": 101.789472,
+        "one_per_timestamp": 101.789472,
+        "fresh_single": 51.789472,
+        "fresh_cumulative": 101.789472
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 4,
+        "single": 60.0,
+        "cumulative": 167.052628,
+        "one_per_timestamp": 167.052628,
+        "fresh_single": 60.0,
+        "fresh_cumulative": 167.052628
+      }
+    },
+    {
+      "start": 1787054100,
+      "arrival_us": 1787054160200000,
+      "token": "no",
+      "limit": 0.43,
+      "depth": 608.81,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 5.0,
+        "cumulative": 5.0,
+        "one_per_timestamp": 5.0,
+        "fresh_single": 5.0,
+        "fresh_cumulative": 5.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 4,
+        "single": 55.0,
+        "cumulative": 89.053423,
+        "one_per_timestamp": 89.053423,
+        "fresh_single": 55.0,
+        "fresh_cumulative": 89.053423
+      }
+    },
+    {
+      "start": 1787054700,
+      "arrival_us": 1787054760200000,
+      "token": "no",
+      "limit": 0.16,
+      "depth": 501.35,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      }
+    },
+    {
+      "start": 1787061300,
+      "arrival_us": 1787061360200000,
+      "token": "no",
+      "limit": 0.47,
+      "depth": 508.99,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 9.936169,
+        "cumulative": 9.936169,
+        "one_per_timestamp": 9.936169,
+        "fresh_single": 9.936169,
+        "fresh_cumulative": 9.936169
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 7,
+        "single": 68.0,
+        "cumulative": 202.447031,
+        "one_per_timestamp": 202.447031,
+        "fresh_single": 68.0,
+        "fresh_cumulative": 202.447031
+      }
+    },
+    {
+      "start": 1787064600,
+      "arrival_us": 1787064660200000,
+      "token": "no",
+      "limit": 0.34,
+      "depth": 709.7,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 15.625,
+        "cumulative": 15.625,
+        "one_per_timestamp": 15.625,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 2,
+        "single": 77.42,
+        "cumulative": 93.045,
+        "one_per_timestamp": 93.045,
+        "fresh_single": 77.42,
+        "fresh_cumulative": 93.045
+      }
+    },
+    {
+      "start": 1787067300,
+      "arrival_us": 1787067360200000,
+      "token": "yes",
+      "limit": 0.35,
+      "depth": 687.75,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 2,
+        "single": 5.294116,
+        "cumulative": 10.414116,
+        "one_per_timestamp": 10.414116,
+        "fresh_single": 5.294116,
+        "fresh_cumulative": 10.414116
+      }
+    },
+    {
+      "start": 1787067600,
+      "arrival_us": 1787067660200000,
+      "token": "no",
+      "limit": 0.46,
+      "depth": 641.87,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 6.521738,
+        "cumulative": 6.521738,
+        "one_per_timestamp": 6.521738,
+        "fresh_single": 6.521738,
+        "fresh_cumulative": 6.521738
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 5,
+        "single": 11.363635,
+        "cumulative": 33.221954,
+        "one_per_timestamp": 33.221954,
+        "fresh_single": 11.363635,
+        "fresh_cumulative": 33.221954
+      }
+    },
+    {
+      "start": 1787071200,
+      "arrival_us": 1787071260200000,
+      "token": "no",
+      "limit": 0.35,
+      "depth": 680.46,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 3,
+        "single": 68.57,
+        "cumulative": 88.569997,
+        "one_per_timestamp": 88.569997,
+        "fresh_single": 68.57,
+        "fresh_cumulative": 88.569997
+      }
+    },
+    {
+      "start": 1787071800,
+      "arrival_us": 1787071860200000,
+      "token": "yes",
+      "limit": 0.46,
+      "depth": 599.26,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 6,
+        "single": 19.826085,
+        "cumulative": 52.369558,
+        "one_per_timestamp": 52.369558,
+        "fresh_single": 19.826085,
+        "fresh_cumulative": 52.369558
+      }
+    },
+    {
+      "start": 1787080800,
+      "arrival_us": 1787080860200000,
+      "token": "no",
+      "limit": 0.26,
+      "depth": 923.94,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 96.153845,
+        "cumulative": 96.153845,
+        "one_per_timestamp": 96.153845,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 9,
+        "single": 180.0,
+        "cumulative": 686.927686,
+        "one_per_timestamp": 686.927686,
+        "fresh_single": 180.0,
+        "fresh_cumulative": 686.927686
+      }
+    },
+    {
+      "start": 1787081700,
+      "arrival_us": 1787081760200000,
+      "token": "yes",
+      "limit": 0.22,
+      "depth": 793.2,
+      "250ms": {
+        "duplicates": 1,
+        "unique": 1,
+        "single": 5.0,
+        "cumulative": 5.0,
+        "one_per_timestamp": 5.0,
+        "fresh_single": 5.0,
+        "fresh_cumulative": 5.0
+      },
+      "2000ms": {
+        "duplicates": 1,
+        "unique": 1,
+        "single": 5.0,
+        "cumulative": 5.0,
+        "one_per_timestamp": 5.0,
+        "fresh_single": 5.0,
+        "fresh_cumulative": 5.0
+      }
+    },
+    {
+      "start": 1787082900,
+      "arrival_us": 1787082960200000,
+      "token": "yes",
+      "limit": 0.29,
+      "depth": 842.99,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 2,
+        "single": 150.0,
+        "cumulative": 232.76,
+        "one_per_timestamp": 232.76,
+        "fresh_single": 150.0,
+        "fresh_cumulative": 232.76
+      }
+    },
+    {
+      "start": 1787085300,
+      "arrival_us": 1787085360200000,
+      "token": "yes",
+      "limit": 0.24,
+      "depth": 521.59,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 2,
+        "single": 27.083332,
+        "cumulative": 47.916664,
+        "one_per_timestamp": 47.916664,
+        "fresh_single": 27.083332,
+        "fresh_cumulative": 47.916664
+      }
+    },
+    {
+      "start": 1787087100,
+      "arrival_us": 1787087160200000,
+      "token": "no",
+      "limit": 0.31,
+      "depth": 698.0,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 3,
+        "single": 77.42,
+        "cumulative": 140.645805,
+        "one_per_timestamp": 140.645805,
+        "fresh_single": 77.42,
+        "fresh_cumulative": 140.645805
+      }
+    },
+    {
+      "start": 1787092500,
+      "arrival_us": 1787092560200000,
+      "token": "no",
+      "limit": 0.16,
+      "depth": 599.34,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 61.6875,
+        "cumulative": 61.6875,
+        "one_per_timestamp": 61.6875,
+        "fresh_single": 61.6875,
+        "fresh_cumulative": 61.6875
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 2,
+        "single": 61.6875,
+        "cumulative": 98.6875,
+        "one_per_timestamp": 98.6875,
+        "fresh_single": 61.6875,
+        "fresh_cumulative": 98.6875
+      }
+    },
+    {
+      "start": 1787093400,
+      "arrival_us": 1787093460200000,
+      "token": "yes",
+      "limit": 0.46,
+      "depth": 542.09,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 2.173912,
+        "cumulative": 2.173912,
+        "one_per_timestamp": 2.173912,
+        "fresh_single": 2.173912,
+        "fresh_cumulative": 2.173912
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 2,
+        "single": 10.0,
+        "cumulative": 12.173912,
+        "one_per_timestamp": 12.173912,
+        "fresh_single": 10.0,
+        "fresh_cumulative": 12.173912
+      }
+    },
+    {
+      "start": 1787099100,
+      "arrival_us": 1787099160200000,
+      "token": "yes",
+      "limit": 0.15,
+      "depth": 1016.88,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 27.2,
+        "cumulative": 27.2,
+        "one_per_timestamp": 27.2,
+        "fresh_single": 27.2,
+        "fresh_cumulative": 27.2
+      }
+    },
+    {
+      "start": 1787102400,
+      "arrival_us": 1787102460200000,
+      "token": "no",
+      "limit": 0.13,
+      "depth": 828.42,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 3,
+        "single": 60.0,
+        "cumulative": 145.0,
+        "one_per_timestamp": 145.0,
+        "fresh_single": 60.0,
+        "fresh_cumulative": 145.0
+      }
+    },
+    {
+      "start": 1787102700,
+      "arrival_us": 1787102760200000,
+      "token": "yes",
+      "limit": 0.1,
+      "depth": 645.42,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 11.11111,
+        "cumulative": 11.11111,
+        "one_per_timestamp": 11.11111,
+        "fresh_single": 11.11111,
+        "fresh_cumulative": 11.11111
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 3,
+        "single": 266.67,
+        "cumulative": 288.89222,
+        "one_per_timestamp": 288.89222,
+        "fresh_single": 266.67,
+        "fresh_cumulative": 288.89222
+      }
+    },
+    {
+      "start": 1787106900,
+      "arrival_us": 1787106960200000,
+      "token": "no",
+      "limit": 0.19,
+      "depth": 687.72,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 4,
+        "single": 9.181817,
+        "cumulative": 29.896099,
+        "one_per_timestamp": 29.896099,
+        "fresh_single": 9.181817,
+        "fresh_cumulative": 29.896099
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 12,
+        "single": 122.551427,
+        "cumulative": 250.82113,
+        "one_per_timestamp": 250.82113,
+        "fresh_single": 122.551427,
+        "fresh_cumulative": 250.82113
+      }
+    },
+    {
+      "start": 1787114400,
+      "arrival_us": 1787114460200000,
+      "token": "yes",
+      "limit": 0.44,
+      "depth": 812.27,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 7,
+        "single": 98.540255,
+        "cumulative": 134.280416,
+        "one_per_timestamp": 134.280416,
+        "fresh_single": 98.540255,
+        "fresh_cumulative": 129.280416
+      }
+    },
+    {
+      "start": 1787126700,
+      "arrival_us": 1787126760200000,
+      "token": "no",
+      "limit": 0.29,
+      "depth": 590.41,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 172.413792,
+        "cumulative": 172.413792,
+        "one_per_timestamp": 172.413792,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 3,
+        "single": 172.413792,
+        "cumulative": 180.862066,
+        "one_per_timestamp": 180.862066,
+        "fresh_single": 172.413792,
+        "fresh_cumulative": 180.862066
+      }
+    },
+    {
+      "start": 1787160000,
+      "arrival_us": 1787160060200000,
+      "token": "yes",
+      "limit": 0.43,
+      "depth": 719.24,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 2,
+        "single": 10.0,
+        "cumulative": 11.21,
+        "one_per_timestamp": 11.21,
+        "fresh_single": 10.0,
+        "fresh_cumulative": 11.21
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 12,
+        "single": 56.0,
+        "cumulative": 191.505024,
+        "one_per_timestamp": 191.505024,
+        "fresh_single": 56.0,
+        "fresh_cumulative": 191.505024
+      }
+    },
+    {
+      "start": 1787164800,
+      "arrival_us": 1787164860200000,
+      "token": "no",
+      "limit": 0.18,
+      "depth": 546.5,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 4,
+        "single": 86.0,
+        "cumulative": 129.33333,
+        "one_per_timestamp": 129.33333,
+        "fresh_single": 86.0,
+        "fresh_cumulative": 129.33333
+      }
+    },
+    {
+      "start": 1787165700,
+      "arrival_us": 1787165760200000,
+      "token": "yes",
+      "limit": 0.26,
+      "depth": 576.13,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 6,
+        "single": 62.5,
+        "cumulative": 155.300131,
+        "one_per_timestamp": 155.300131,
+        "fresh_single": 62.5,
+        "fresh_cumulative": 155.300131
+      }
+    },
+    {
+      "start": 1787169000,
+      "arrival_us": 1787169060200000,
+      "token": "no",
+      "limit": 0.21,
+      "depth": 502.03,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 360.29,
+        "cumulative": 360.29,
+        "one_per_timestamp": 360.29,
+        "fresh_single": 360.29,
+        "fresh_cumulative": 360.29
+      }
+    },
+    {
+      "start": 1787172900,
+      "arrival_us": 1787172960200000,
+      "token": "yes",
+      "limit": 0.46,
+      "depth": 858.82,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 22,
+        "single": 80.0,
+        "cumulative": 335.223245,
+        "one_per_timestamp": 335.223245,
+        "fresh_single": 80.0,
+        "fresh_cumulative": 285.223245
+      }
+    },
+    {
+      "start": 1787174700,
+      "arrival_us": 1787174760200000,
+      "token": "yes",
+      "limit": 0.46,
+      "depth": 525.95,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 2.173912,
+        "cumulative": 2.173912,
+        "one_per_timestamp": 2.173912,
+        "fresh_single": 2.173912,
+        "fresh_cumulative": 2.173912
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 3,
+        "single": 20.0,
+        "cumulative": 27.282606,
+        "one_per_timestamp": 27.282606,
+        "fresh_single": 20.0,
+        "fresh_cumulative": 27.282606
+      }
+    },
+    {
+      "start": 1787178900,
+      "arrival_us": 1787178960200000,
+      "token": "no",
+      "limit": 0.4,
+      "depth": 653.1,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 11,
+        "single": 100.0,
+        "cumulative": 241.863489,
+        "one_per_timestamp": 241.863489,
+        "fresh_single": 100.0,
+        "fresh_cumulative": 241.863489
+      }
+    },
+    {
+      "start": 1787180100,
+      "arrival_us": 1787180160200000,
+      "token": "no",
+      "limit": 0.16,
+      "depth": 888.49,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      }
+    },
+    {
+      "start": 1787188800,
+      "arrival_us": 1787188860200000,
+      "token": "no",
+      "limit": 0.34,
+      "depth": 700.99,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 3,
+        "single": 34.52941,
+        "cumulative": 67.294113,
+        "one_per_timestamp": 67.294113,
+        "fresh_single": 34.52941,
+        "fresh_cumulative": 67.294113
+      }
+    },
+    {
+      "start": 1787190000,
+      "arrival_us": 1787190060200000,
+      "token": "no",
+      "limit": 0.24,
+      "depth": 544.33,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 2,
+        "single": 8.0,
+        "cumulative": 13.0,
+        "one_per_timestamp": 13.0,
+        "fresh_single": 8.0,
+        "fresh_cumulative": 13.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 3,
+        "single": 8.0,
+        "cumulative": 18.0,
+        "one_per_timestamp": 18.0,
+        "fresh_single": 8.0,
+        "fresh_cumulative": 18.0
+      }
+    },
+    {
+      "start": 1787193300,
+      "arrival_us": 1787193360200000,
+      "token": "yes",
+      "limit": 0.11,
+      "depth": 530.16,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 6.9,
+        "cumulative": 6.9,
+        "one_per_timestamp": 6.9,
+        "fresh_single": 6.9,
+        "fresh_cumulative": 6.9
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 6.9,
+        "cumulative": 6.9,
+        "one_per_timestamp": 6.9,
+        "fresh_single": 6.9,
+        "fresh_cumulative": 6.9
+      }
+    },
+    {
+      "start": 1787195400,
+      "arrival_us": 1787195460200000,
+      "token": "yes",
+      "limit": 0.1,
+      "depth": 1207.94,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 27.63,
+        "cumulative": 27.63,
+        "one_per_timestamp": 27.63,
+        "fresh_single": 27.63,
+        "fresh_cumulative": 27.63
+      }
+    },
+    {
+      "start": 1787197800,
+      "arrival_us": 1787197860200000,
+      "token": "yes",
+      "limit": 0.13,
+      "depth": 1217.07,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 7.692306,
+        "cumulative": 7.692306,
+        "one_per_timestamp": 7.692306,
+        "fresh_single": 7.692306,
+        "fresh_cumulative": 7.692306
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 2,
+        "single": 7.7,
+        "cumulative": 15.392306,
+        "one_per_timestamp": 15.392306,
+        "fresh_single": 7.7,
+        "fresh_cumulative": 15.392306
+      }
+    },
+    {
+      "start": 1787203200,
+      "arrival_us": 1787203260200000,
+      "token": "yes",
+      "limit": 0.21,
+      "depth": 775.57,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 16.0,
+        "cumulative": 16.0,
+        "one_per_timestamp": 16.0,
+        "fresh_single": 16.0,
+        "fresh_cumulative": 16.0
+      }
+    },
+    {
+      "start": 1787204100,
+      "arrival_us": 1787204160200000,
+      "token": "no",
+      "limit": 0.16,
+      "depth": 943.08,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      }
+    },
+    {
+      "start": 1787206800,
+      "arrival_us": 1787206860200000,
+      "token": "no",
+      "limit": 0.11,
+      "depth": 1128.65,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 96.0,
+        "cumulative": 96.0,
+        "one_per_timestamp": 96.0,
+        "fresh_single": 96.0,
+        "fresh_cumulative": 96.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 2,
+        "single": 96.0,
+        "cumulative": 106.0,
+        "one_per_timestamp": 106.0,
+        "fresh_single": 96.0,
+        "fresh_cumulative": 106.0
+      }
+    },
+    {
+      "start": 1787208000,
+      "arrival_us": 1787208060200000,
+      "token": "no",
+      "limit": 0.32,
+      "depth": 622.0,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 3.125,
+        "cumulative": 3.125,
+        "one_per_timestamp": 3.125,
+        "fresh_single": 3.125,
+        "fresh_cumulative": 3.125
+      }
+    },
+    {
+      "start": 1787212500,
+      "arrival_us": 1787212560200000,
+      "token": "yes",
+      "limit": 0.48,
+      "depth": 536.0,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 10.416665,
+        "cumulative": 10.416665,
+        "one_per_timestamp": 10.416665,
+        "fresh_single": 10.416665,
+        "fresh_cumulative": 10.416665
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 7,
+        "single": 47.37,
+        "cumulative": 154.420809,
+        "one_per_timestamp": 154.420809,
+        "fresh_single": 47.37,
+        "fresh_cumulative": 114.420809
+      }
+    },
+    {
+      "start": 1787215200,
+      "arrival_us": 1787215260200000,
+      "token": "yes",
+      "limit": 0.49,
+      "depth": 529.83,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 10.0,
+        "cumulative": 10.0,
+        "one_per_timestamp": 10.0,
+        "fresh_single": 10.0,
+        "fresh_cumulative": 10.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 12,
+        "single": 50.0,
+        "cumulative": 195.918386,
+        "one_per_timestamp": 195.918386,
+        "fresh_single": 50.0,
+        "fresh_cumulative": 195.918386
+      }
+    },
+    {
+      "start": 1787217600,
+      "arrival_us": 1787217660200000,
+      "token": "yes",
+      "limit": 0.23,
+      "depth": 650.15,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 2,
+        "single": 4.347825,
+        "cumulative": 8.69565,
+        "one_per_timestamp": 8.69565,
+        "fresh_single": 4.347825,
+        "fresh_cumulative": 8.69565
+      }
+    },
+    {
+      "start": 1787226600,
+      "arrival_us": 1787226660300000,
+      "token": "yes",
+      "limit": 0.47,
+      "depth": 653.06,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 6,
+        "single": 663.690908,
+        "cumulative": 732.712083,
+        "one_per_timestamp": 732.712083,
+        "fresh_single": 663.690908,
+        "fresh_cumulative": 732.712083
+      }
+    },
+    {
+      "start": 1787230500,
+      "arrival_us": 1787230560200000,
+      "token": "no",
+      "limit": 0.3,
+      "depth": 665.1,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 2,
+        "single": 30.0,
+        "cumulative": 47.857141,
+        "one_per_timestamp": 47.857141,
+        "fresh_single": 30.0,
+        "fresh_cumulative": 47.857141
+      }
+    },
+    {
+      "start": 1787235000,
+      "arrival_us": 1787235060200000,
+      "token": "no",
+      "limit": 0.36,
+      "depth": 633.98,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 2,
+        "single": 82.333332,
+        "cumulative": 87.333332,
+        "one_per_timestamp": 87.333332,
+        "fresh_single": 82.333332,
+        "fresh_cumulative": 87.333332
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 6,
+        "single": 82.333332,
+        "cumulative": 127.494621,
+        "one_per_timestamp": 127.494621,
+        "fresh_single": 82.333332,
+        "fresh_cumulative": 127.494621
+      }
+    },
+    {
+      "start": 1787237700,
+      "arrival_us": 1787237760200000,
+      "token": "yes",
+      "limit": 0.44,
+      "depth": 974.57,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 3,
+        "single": 138.888887,
+        "cumulative": 154.084007,
+        "one_per_timestamp": 154.084007,
+        "fresh_single": 138.888887,
+        "fresh_cumulative": 154.084007
+      }
+    },
+    {
+      "start": 1787239500,
+      "arrival_us": 1787239560200000,
+      "token": "no",
+      "limit": 0.17,
+      "depth": 733.23,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 29.411763,
+        "cumulative": 29.411763,
+        "one_per_timestamp": 29.411763,
+        "fresh_single": 29.411763,
+        "fresh_cumulative": 29.411763
+      }
+    },
+    {
+      "start": 1787241000,
+      "arrival_us": 1787241060200000,
+      "token": "no",
+      "limit": 0.46,
+      "depth": 565.91,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 11.11111,
+        "cumulative": 11.11111,
+        "one_per_timestamp": 11.11111,
+        "fresh_single": 11.11111,
+        "fresh_cumulative": 11.11111
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 3,
+        "single": 15.4,
+        "cumulative": 36.51111,
+        "one_per_timestamp": 36.51111,
+        "fresh_single": 15.4,
+        "fresh_cumulative": 36.51111
+      }
+    },
+    {
+      "start": 1787241900,
+      "arrival_us": 1787241960200000,
+      "token": "no",
+      "limit": 0.34,
+      "depth": 788.0,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 2,
+        "single": 379.85294,
+        "cumulative": 385.735291,
+        "one_per_timestamp": 385.735291,
+        "fresh_single": 379.85294,
+        "fresh_cumulative": 385.735291
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 5,
+        "single": 379.85294,
+        "cumulative": 581.661213,
+        "one_per_timestamp": 581.661213,
+        "fresh_single": 379.85294,
+        "fresh_cumulative": 581.661213
+      }
+    },
+    {
+      "start": 1787242200,
+      "arrival_us": 1787242260200000,
+      "token": "yes",
+      "limit": 0.44,
+      "depth": 806.33,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 15.340908,
+        "cumulative": 15.340908,
+        "one_per_timestamp": 15.340908,
+        "fresh_single": 15.340908,
+        "fresh_cumulative": 15.340908
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 15.340908,
+        "cumulative": 15.340908,
+        "one_per_timestamp": 15.340908,
+        "fresh_single": 15.340908,
+        "fresh_cumulative": 15.340908
+      }
+    },
+    {
+      "start": 1787244000,
+      "arrival_us": 1787244060200000,
+      "token": "no",
+      "limit": 0.17,
+      "depth": 971.26,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 4,
+        "single": 588.235293,
+        "cumulative": 1206.458721,
+        "one_per_timestamp": 1206.458721,
+        "fresh_single": 588.235293,
+        "fresh_cumulative": 1206.458721
+      }
+    },
+    {
+      "start": 1787244900,
+      "arrival_us": 1787244960200000,
+      "token": "no",
+      "limit": 0.37,
+      "depth": 613.28,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 3,
+        "single": 94.594593,
+        "cumulative": 129.594593,
+        "one_per_timestamp": 129.594593,
+        "fresh_single": 94.594593,
+        "fresh_cumulative": 129.594593
+      }
+    },
+    {
+      "start": 1787246400,
+      "arrival_us": 1787246460200000,
+      "token": "yes",
+      "limit": 0.24,
+      "depth": 1026.06,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 4,
+        "single": 104.166665,
+        "cumulative": 128.33333,
+        "one_per_timestamp": 128.33333,
+        "fresh_single": 104.166665,
+        "fresh_cumulative": 128.33333
+      }
+    },
+    {
+      "start": 1787247300,
+      "arrival_us": 1787247360200000,
+      "token": "yes",
+      "limit": 0.25,
+      "depth": 610.34,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 4.0,
+        "cumulative": 4.0,
+        "one_per_timestamp": 4.0,
+        "fresh_single": 4.0,
+        "fresh_cumulative": 4.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 6,
+        "single": 30.0,
+        "cumulative": 78.1,
+        "one_per_timestamp": 78.1,
+        "fresh_single": 30.0,
+        "fresh_cumulative": 78.1
+      }
+    },
+    {
+      "start": 1787247600,
+      "arrival_us": 1787247660200000,
+      "token": "no",
+      "limit": 0.47,
+      "depth": 755.39,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 3,
+        "single": 178.51,
+        "cumulative": 198.51,
+        "one_per_timestamp": 198.51,
+        "fresh_single": 178.51,
+        "fresh_cumulative": 178.51
+      }
+    },
+    {
+      "start": 1787249100,
+      "arrival_us": 1787249160200000,
+      "token": "yes",
+      "limit": 0.3,
+      "depth": 627.46,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 3.571427,
+        "cumulative": 3.571427,
+        "one_per_timestamp": 3.571427,
+        "fresh_single": 3.571427,
+        "fresh_cumulative": 3.571427
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 25,
+        "single": 128.07,
+        "cumulative": 608.409854,
+        "one_per_timestamp": 608.409854,
+        "fresh_single": 128.07,
+        "fresh_cumulative": 608.409854
+      }
+    },
+    {
+      "start": 1787249400,
+      "arrival_us": 1787249460200000,
+      "token": "yes",
+      "limit": 0.49,
+      "depth": 748.6,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 2.173912,
+        "cumulative": 2.173912,
+        "one_per_timestamp": 2.173912,
+        "fresh_single": 2.173912,
+        "fresh_cumulative": 2.173912
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 20,
+        "single": 90.0,
+        "cumulative": 375.703114,
+        "one_per_timestamp": 375.703114,
+        "fresh_single": 90.0,
+        "fresh_cumulative": 375.703114
+      }
+    },
+    {
+      "start": 1787258100,
+      "arrival_us": 1787258160200000,
+      "token": "no",
+      "limit": 0.28,
+      "depth": 550.01,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 2,
+        "single": 428.571427,
+        "cumulative": 436.071427,
+        "one_per_timestamp": 436.071427,
+        "fresh_single": 428.571427,
+        "fresh_cumulative": 436.071427
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 4,
+        "single": 428.571427,
+        "cumulative": 478.889607,
+        "one_per_timestamp": 478.889607,
+        "fresh_single": 428.571427,
+        "fresh_cumulative": 478.889607
+      }
+    },
+    {
+      "start": 1787258400,
+      "arrival_us": 1787258460200000,
+      "token": "yes",
+      "limit": 0.43,
+      "depth": 601.15,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 7,
+        "single": 12.512819,
+        "cumulative": 54.396581,
+        "one_per_timestamp": 54.396581,
+        "fresh_single": 12.512819,
+        "fresh_cumulative": 54.396581
+      }
+    },
+    {
+      "start": 1787259000,
+      "arrival_us": 1787259060200000,
+      "token": "yes",
+      "limit": 0.24,
+      "depth": 830.53,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 50.0,
+        "cumulative": 50.0,
+        "one_per_timestamp": 50.0,
+        "fresh_single": 50.0,
+        "fresh_cumulative": 50.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 5,
+        "single": 73.0,
+        "cumulative": 203.0,
+        "one_per_timestamp": 203.0,
+        "fresh_single": 73.0,
+        "fresh_cumulative": 203.0
+      }
+    },
+    {
+      "start": 1787259300,
+      "arrival_us": 1787259360200000,
+      "token": "no",
+      "limit": 0.38,
+      "depth": 529.65,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 12.62162,
+        "cumulative": 12.62162,
+        "one_per_timestamp": 12.62162,
+        "fresh_single": 12.62162,
+        "fresh_cumulative": 12.62162
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 12.62162,
+        "cumulative": 12.62162,
+        "one_per_timestamp": 12.62162,
+        "fresh_single": 12.62162,
+        "fresh_cumulative": 12.62162
+      }
+    },
+    {
+      "start": 1787261100,
+      "arrival_us": 1787261160200000,
+      "token": "no",
+      "limit": 0.33,
+      "depth": 571.73,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 25.0,
+        "cumulative": 25.0,
+        "one_per_timestamp": 25.0,
+        "fresh_single": 25.0,
+        "fresh_cumulative": 25.0
+      }
+    },
+    {
+      "start": 1787263500,
+      "arrival_us": 1787263560200000,
+      "token": "no",
+      "limit": 0.12,
+      "depth": 508.21,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 4,
+        "single": 100.0,
+        "cumulative": 150.0,
+        "one_per_timestamp": 150.0,
+        "fresh_single": 100.0,
+        "fresh_cumulative": 150.0
+      }
+    },
+    {
+      "start": 1787265300,
+      "arrival_us": 1787265360200000,
+      "token": "no",
+      "limit": 0.15,
+      "depth": 1204.75,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 2,
+        "single": 10.0,
+        "cumulative": 16.666665,
+        "one_per_timestamp": 16.666665,
+        "fresh_single": 10.0,
+        "fresh_cumulative": 16.666665
+      }
+    },
+    {
+      "start": 1787265600,
+      "arrival_us": 1787265660200000,
+      "token": "no",
+      "limit": 0.5,
+      "depth": 529.51,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 3,
+        "single": 90.0,
+        "cumulative": 201.276594,
+        "one_per_timestamp": 201.276594,
+        "fresh_single": 90.0,
+        "fresh_cumulative": 201.276594
+      }
+    },
+    {
+      "start": 1787268000,
+      "arrival_us": 1787268060200000,
+      "token": "yes",
+      "limit": 0.19,
+      "depth": 719.97,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 3,
+        "single": 454.545453,
+        "cumulative": 490.909087,
+        "one_per_timestamp": 490.909087,
+        "fresh_single": 454.545453,
+        "fresh_cumulative": 490.909087
+      }
+    },
+    {
+      "start": 1787269200,
+      "arrival_us": 1787269260200000,
+      "token": "no",
+      "limit": 0.43,
+      "depth": 683.81,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      }
+    },
+    {
+      "start": 1787271600,
+      "arrival_us": 1787271660200000,
+      "token": "yes",
+      "limit": 0.33,
+      "depth": 556.11,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 14.29,
+        "cumulative": 14.29,
+        "one_per_timestamp": 14.29,
+        "fresh_single": 14.29,
+        "fresh_cumulative": 14.29
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 5,
+        "single": 96.363635,
+        "cumulative": 171.865755,
+        "one_per_timestamp": 171.865755,
+        "fresh_single": 96.363635,
+        "fresh_cumulative": 171.865755
+      }
+    },
+    {
+      "start": 1787272500,
+      "arrival_us": 1787272560200000,
+      "token": "yes",
+      "limit": 0.4,
+      "depth": 566.53,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 3.461537,
+        "cumulative": 3.461537,
+        "one_per_timestamp": 3.461537,
+        "fresh_single": 3.461537,
+        "fresh_cumulative": 3.461537
+      }
+    },
+    {
+      "start": 1787278200,
+      "arrival_us": 1787278260200000,
+      "token": "yes",
+      "limit": 0.12,
+      "depth": 769.53,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 41.666665,
+        "cumulative": 41.666665,
+        "one_per_timestamp": 41.666665,
+        "fresh_single": 41.666665,
+        "fresh_cumulative": 41.666665
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 2,
+        "single": 41.666665,
+        "cumulative": 58.33333,
+        "one_per_timestamp": 58.33333,
+        "fresh_single": 41.666665,
+        "fresh_cumulative": 58.33333
+      }
+    },
+    {
+      "start": 1787279100,
+      "arrival_us": 1787279160200000,
+      "token": "no",
+      "limit": 0.17,
+      "depth": 523.55,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 5.882351,
+        "cumulative": 5.882351,
+        "one_per_timestamp": 5.882351,
+        "fresh_single": 5.882351,
+        "fresh_cumulative": 5.882351
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 3,
+        "single": 26.0,
+        "cumulative": 55.882351,
+        "one_per_timestamp": 55.882351,
+        "fresh_single": 26.0,
+        "fresh_cumulative": 55.882351
+      }
+    },
+    {
+      "start": 1787280600,
+      "arrival_us": 1787280660200000,
+      "token": "yes",
+      "limit": 0.5,
+      "depth": 601.97,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      }
+    },
+    {
+      "start": 1787281800,
+      "arrival_us": 1787281860200000,
+      "token": "no",
+      "limit": 0.24,
+      "depth": 567.36,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 8.333332,
+        "cumulative": 8.333332,
+        "one_per_timestamp": 8.333332,
+        "fresh_single": 8.333332,
+        "fresh_cumulative": 8.333332
+      }
+    },
+    {
+      "start": 1787282700,
+      "arrival_us": 1787282760200000,
+      "token": "yes",
+      "limit": 0.27,
+      "depth": 545.41,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 12.444443,
+        "cumulative": 12.444443,
+        "one_per_timestamp": 12.444443,
+        "fresh_single": 12.444443,
+        "fresh_cumulative": 12.444443
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 5,
+        "single": 74.25,
+        "cumulative": 112.435182,
+        "one_per_timestamp": 112.435182,
+        "fresh_single": 74.25,
+        "fresh_cumulative": 112.435182
+      }
+    },
+    {
+      "start": 1787286300,
+      "arrival_us": 1787286360200000,
+      "token": "yes",
+      "limit": 0.14,
+      "depth": 629.97,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      }
+    },
+    {
+      "start": 1787287800,
+      "arrival_us": 1787287860200000,
+      "token": "yes",
+      "limit": 0.4,
+      "depth": 805.85,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 5,
+        "single": 15.0,
+        "cumulative": 57.5,
+        "one_per_timestamp": 57.5,
+        "fresh_single": 15.0,
+        "fresh_cumulative": 57.5
+      }
+    },
+    {
+      "start": 1787289000,
+      "arrival_us": 1787289060200000,
+      "token": "no",
+      "limit": 0.11,
+      "depth": 569.9,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 6,
+        "single": 80.0,
+        "cumulative": 124.0,
+        "one_per_timestamp": 124.0,
+        "fresh_single": 80.0,
+        "fresh_cumulative": 124.0
+      }
+    },
+    {
+      "start": 1787290500,
+      "arrival_us": 1787290560200000,
+      "token": "yes",
+      "limit": 0.3,
+      "depth": 624.99,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 4,
+        "single": 30.0,
+        "cumulative": 61.666665,
+        "one_per_timestamp": 61.666665,
+        "fresh_single": 30.0,
+        "fresh_cumulative": 61.666665
+      }
+    },
+    {
+      "start": 1787296200,
+      "arrival_us": 1787296260200000,
+      "token": "no",
+      "limit": 0.26,
+      "depth": 1246.8,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 8,
+        "single": 192.307691,
+        "cumulative": 360.769224,
+        "one_per_timestamp": 350.769224,
+        "fresh_single": 192.307691,
+        "fresh_cumulative": 360.769224
+      }
+    },
+    {
+      "start": 1787296800,
+      "arrival_us": 1787296860200000,
+      "token": "yes",
+      "limit": 0.37,
+      "depth": 515.44,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 10.0,
+        "cumulative": 10.0,
+        "one_per_timestamp": 10.0,
+        "fresh_single": 10.0,
+        "fresh_cumulative": 10.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 9,
+        "single": 83.592431,
+        "cumulative": 156.925763,
+        "one_per_timestamp": 156.925763,
+        "fresh_single": 83.592431,
+        "fresh_cumulative": 156.925763
+      }
+    },
+    {
+      "start": 1787297100,
+      "arrival_us": 1787297160200000,
+      "token": "no",
+      "limit": 0.49,
+      "depth": 1023.1,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 15,
+        "single": 60.0,
+        "cumulative": 247.365613,
+        "one_per_timestamp": 229.925613,
+        "fresh_single": 60.0,
+        "fresh_cumulative": 247.365613
+      }
+    },
+    {
+      "start": 1787301300,
+      "arrival_us": 1787301360200000,
+      "token": "no",
+      "limit": 0.25,
+      "depth": 1466.47,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 6,
+        "single": 80.0,
+        "cumulative": 160.0,
+        "one_per_timestamp": 160.0,
+        "fresh_single": 80.0,
+        "fresh_cumulative": 160.0
+      }
+    },
+    {
+      "start": 1787303100,
+      "arrival_us": 1787303160200000,
+      "token": "yes",
+      "limit": 0.37,
+      "depth": 584.23,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 2,
+        "single": 8.77,
+        "cumulative": 16.992221,
+        "one_per_timestamp": 16.992221,
+        "fresh_single": 8.77,
+        "fresh_cumulative": 16.992221
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 10,
+        "single": 80.64516,
+        "cumulative": 223.945896,
+        "one_per_timestamp": 223.945896,
+        "fresh_single": 80.64516,
+        "fresh_cumulative": 223.945896
+      }
+    },
+    {
+      "start": 1787307000,
+      "arrival_us": 1787307060200000,
+      "token": "no",
+      "limit": 0.13,
+      "depth": 630.26,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 8.333332,
+        "cumulative": 8.333332,
+        "one_per_timestamp": 8.333332,
+        "fresh_single": 8.333332,
+        "fresh_cumulative": 8.333332
+      }
+    },
+    {
+      "start": 1787307600,
+      "arrival_us": 1787307660200000,
+      "token": "yes",
+      "limit": 0.15,
+      "depth": 779.67,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 2,
+        "single": 71.42857,
+        "cumulative": 78.095235,
+        "one_per_timestamp": 78.095235,
+        "fresh_single": 6.666665,
+        "fresh_cumulative": 6.666665
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 6,
+        "single": 133.0,
+        "cumulative": 311.095235,
+        "one_per_timestamp": 311.095235,
+        "fresh_single": 133.0,
+        "fresh_cumulative": 311.095235
+      }
+    },
+    {
+      "start": 1787307900,
+      "arrival_us": 1787307960200000,
+      "token": "no",
+      "limit": 0.49,
+      "depth": 900.98,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 3,
+        "single": 90.0,
+        "cumulative": 181.6,
+        "one_per_timestamp": 181.6,
+        "fresh_single": 90.0,
+        "fresh_cumulative": 181.6
+      }
+    },
+    {
+      "start": 1787308800,
+      "arrival_us": 1787308860200000,
+      "token": "no",
+      "limit": 0.21,
+      "depth": 646.26,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 23.809522,
+        "cumulative": 23.809522,
+        "one_per_timestamp": 23.809522,
+        "fresh_single": 23.809522,
+        "fresh_cumulative": 23.809522
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 5,
+        "single": 125.0,
+        "cumulative": 164.072678,
+        "one_per_timestamp": 164.072678,
+        "fresh_single": 125.0,
+        "fresh_cumulative": 164.072678
+      }
+    },
+    {
+      "start": 1787309700,
+      "arrival_us": 1787309760200000,
+      "token": "no",
+      "limit": 0.49,
+      "depth": 502.49,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 11.65306,
+        "cumulative": 11.65306,
+        "one_per_timestamp": 11.65306,
+        "fresh_single": 11.65306,
+        "fresh_cumulative": 11.65306
+      }
+    },
+    {
+      "start": 1787312400,
+      "arrival_us": 1787312460200000,
+      "token": "no",
+      "limit": 0.42,
+      "depth": 515.96,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 4,
+        "single": 30.0,
+        "cumulative": 52.380951,
+        "one_per_timestamp": 52.380951,
+        "fresh_single": 30.0,
+        "fresh_cumulative": 52.380951
+      }
+    },
+    {
+      "start": 1787313000,
+      "arrival_us": 1787313060200000,
+      "token": "no",
+      "limit": 0.2,
+      "depth": 708.63,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 4,
+        "single": 235.0,
+        "cumulative": 342.105262,
+        "one_per_timestamp": 342.105262,
+        "fresh_single": 235.0,
+        "fresh_cumulative": 342.105262
+      }
+    },
+    {
+      "start": 1787313900,
+      "arrival_us": 1787313960200000,
+      "token": "no",
+      "limit": 0.21,
+      "depth": 530.36,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 4.761903,
+        "cumulative": 4.761903,
+        "one_per_timestamp": 4.761903,
+        "fresh_single": 4.761903,
+        "fresh_cumulative": 4.761903
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 4,
+        "single": 10.0,
+        "cumulative": 34.761903,
+        "one_per_timestamp": 34.761903,
+        "fresh_single": 10.0,
+        "fresh_cumulative": 34.761903
+      }
+    },
+    {
+      "start": 1787314200,
+      "arrival_us": 1787314260200000,
+      "token": "yes",
+      "limit": 0.26,
+      "depth": 687.85,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 7.115383,
+        "cumulative": 7.115383,
+        "one_per_timestamp": 7.115383,
+        "fresh_single": 7.115383,
+        "fresh_cumulative": 7.115383
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 5,
+        "single": 18.24,
+        "cumulative": 65.355383,
+        "one_per_timestamp": 65.355383,
+        "fresh_single": 18.24,
+        "fresh_cumulative": 65.355383
+      }
+    },
+    {
+      "start": 1787316000,
+      "arrival_us": 1787316060200000,
+      "token": "no",
+      "limit": 0.14,
+      "depth": 638.09,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 3,
+        "single": 25.0,
+        "cumulative": 45.0,
+        "one_per_timestamp": 45.0,
+        "fresh_single": 25.0,
+        "fresh_cumulative": 45.0
+      }
+    },
+    {
+      "start": 1787317800,
+      "arrival_us": 1787317860200000,
+      "token": "yes",
+      "limit": 0.26,
+      "depth": 1223.33,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 4,
+        "single": 25.0,
+        "cumulative": 48.846152,
+        "one_per_timestamp": 48.846152,
+        "fresh_single": 25.0,
+        "fresh_cumulative": 48.846152
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 4,
+        "single": 25.0,
+        "cumulative": 48.846152,
+        "one_per_timestamp": 48.846152,
+        "fresh_single": 25.0,
+        "fresh_cumulative": 48.846152
+      }
+    },
+    {
+      "start": 1787319600,
+      "arrival_us": 1787319660200000,
+      "token": "no",
+      "limit": 0.18,
+      "depth": 718.23,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 3,
+        "single": 58.823528,
+        "cumulative": 70.955879,
+        "one_per_timestamp": 70.955879,
+        "fresh_single": 58.823528,
+        "fresh_cumulative": 70.955879
+      }
+    },
+    {
+      "start": 1787324100,
+      "arrival_us": 1787324160200000,
+      "token": "yes",
+      "limit": 0.3,
+      "depth": 691.66,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 2,
+        "single": 20.0,
+        "cumulative": 30.0,
+        "one_per_timestamp": 30.0,
+        "fresh_single": 20.0,
+        "fresh_cumulative": 30.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 4,
+        "single": 20.0,
+        "cumulative": 47.965516,
+        "one_per_timestamp": 47.965516,
+        "fresh_single": 20.0,
+        "fresh_cumulative": 47.965516
+      }
+    },
+    {
+      "start": 1787325600,
+      "arrival_us": 1787325660200000,
+      "token": "yes",
+      "limit": 0.43,
+      "depth": 983.6,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 4,
+        "single": 115.786362,
+        "cumulative": 155.359619,
+        "one_per_timestamp": 155.359619,
+        "fresh_single": 115.786362,
+        "fresh_cumulative": 155.359619
+      }
+    },
+    {
+      "start": 1787328600,
+      "arrival_us": 1787328660200000,
+      "token": "no",
+      "limit": 0.28,
+      "depth": 802.9,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 71.42857,
+        "cumulative": 71.42857,
+        "one_per_timestamp": 71.42857,
+        "fresh_single": 71.42857,
+        "fresh_cumulative": 71.42857
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 5,
+        "single": 71.42857,
+        "cumulative": 107.142851,
+        "one_per_timestamp": 107.142851,
+        "fresh_single": 71.42857,
+        "fresh_cumulative": 107.142851
+      }
+    },
+    {
+      "start": 1787329200,
+      "arrival_us": 1787329260200000,
+      "token": "yes",
+      "limit": 0.44,
+      "depth": 692.99,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 2.5,
+        "cumulative": 2.5,
+        "one_per_timestamp": 2.5,
+        "fresh_single": 2.5,
+        "fresh_cumulative": 2.5
+      }
+    },
+    {
+      "start": 1787329500,
+      "arrival_us": 1787329560200000,
+      "token": "yes",
+      "limit": 0.36,
+      "depth": 696.0,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 3,
+        "single": 30.5,
+        "cumulative": 53.119045,
+        "one_per_timestamp": 53.119045,
+        "fresh_single": 30.5,
+        "fresh_cumulative": 53.119045
+      }
+    },
+    {
+      "start": 1787330100,
+      "arrival_us": 1787330160200000,
+      "token": "yes",
+      "limit": 0.42,
+      "depth": 519.7,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 2,
+        "single": 4.0,
+        "cumulative": 6.380951,
+        "one_per_timestamp": 6.380951,
+        "fresh_single": 4.0,
+        "fresh_cumulative": 6.380951
+      }
+    },
+    {
+      "start": 1787331300,
+      "arrival_us": 1787331360200000,
+      "token": "yes",
+      "limit": 0.39,
+      "depth": 772.44,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 5.128204,
+        "cumulative": 5.128204,
+        "one_per_timestamp": 5.128204,
+        "fresh_single": 5.128204,
+        "fresh_cumulative": 5.128204
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 3,
+        "single": 10.0,
+        "cumulative": 25.128204,
+        "one_per_timestamp": 25.128204,
+        "fresh_single": 10.0,
+        "fresh_cumulative": 25.128204
+      }
+    },
+    {
+      "start": 1787331900,
+      "arrival_us": 1787331960200000,
+      "token": "no",
+      "limit": 0.36,
+      "depth": 530.12,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 2,
+        "single": 10.0,
+        "cumulative": 20.0,
+        "one_per_timestamp": 20.0,
+        "fresh_single": 10.0,
+        "fresh_cumulative": 20.0
+      }
+    },
+    {
+      "start": 1787332800,
+      "arrival_us": 1787332860200000,
+      "token": "yes",
+      "limit": 0.15,
+      "depth": 595.38,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 11.5,
+        "cumulative": 11.5,
+        "one_per_timestamp": 11.5,
+        "fresh_single": 11.5,
+        "fresh_cumulative": 11.5
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 4,
+        "single": 11.5,
+        "cumulative": 32.928568,
+        "one_per_timestamp": 32.928568,
+        "fresh_single": 11.5,
+        "fresh_cumulative": 32.928568
+      }
+    },
+    {
+      "start": 1787335800,
+      "arrival_us": 1787335860200000,
+      "token": "yes",
+      "limit": 0.25,
+      "depth": 1216.78,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 3,
+        "single": 4.347825,
+        "cumulative": 13.043475,
+        "one_per_timestamp": 13.043475,
+        "fresh_single": 4.347825,
+        "fresh_cumulative": 13.043475
+      }
+    },
+    {
+      "start": 1787336400,
+      "arrival_us": 1787336460200000,
+      "token": "no",
+      "limit": 0.12,
+      "depth": 1463.37,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 2,
+        "single": 12.3,
+        "cumulative": 22.3,
+        "one_per_timestamp": 22.3,
+        "fresh_single": 12.3,
+        "fresh_cumulative": 22.3
+      }
+    },
+    {
+      "start": 1787337600,
+      "arrival_us": 1787337660200000,
+      "token": "no",
+      "limit": 0.5,
+      "depth": 655.63,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 10.0,
+        "cumulative": 10.0,
+        "one_per_timestamp": 10.0,
+        "fresh_single": 10.0,
+        "fresh_cumulative": 10.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 7,
+        "single": 30.0,
+        "cumulative": 79.1,
+        "one_per_timestamp": 79.1,
+        "fresh_single": 30.0,
+        "fresh_cumulative": 79.1
+      }
+    },
+    {
+      "start": 1787339400,
+      "arrival_us": 1787339460200000,
+      "token": "no",
+      "limit": 0.38,
+      "depth": 531.33,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 3,
+        "single": 90.0,
+        "cumulative": 115.657893,
+        "one_per_timestamp": 115.657893,
+        "fresh_single": 90.0,
+        "fresh_cumulative": 115.657893
+      }
+    },
+    {
+      "start": 1787340000,
+      "arrival_us": 1787340060200000,
+      "token": "no",
+      "limit": 0.3,
+      "depth": 520.25,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 4,
+        "single": 28.0,
+        "cumulative": 42.769227,
+        "one_per_timestamp": 42.769227,
+        "fresh_single": 28.0,
+        "fresh_cumulative": 42.769227
+      }
+    },
+    {
+      "start": 1787340300,
+      "arrival_us": 1787340360200000,
+      "token": "no",
+      "limit": 0.24,
+      "depth": 865.05,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 3,
+        "single": 30.0,
+        "cumulative": 38.33333,
+        "one_per_timestamp": 38.33333,
+        "fresh_single": 30.0,
+        "fresh_cumulative": 38.33333
+      }
+    },
+    {
+      "start": 1787341200,
+      "arrival_us": 1787341260200000,
+      "token": "yes",
+      "limit": 0.14,
+      "depth": 514.48,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 3,
+        "single": 35.714284,
+        "cumulative": 107.142852,
+        "one_per_timestamp": 107.142852,
+        "fresh_single": 35.714284,
+        "fresh_cumulative": 107.142852
+      }
+    },
+    {
+      "start": 1787342700,
+      "arrival_us": 1787342760200000,
+      "token": "yes",
+      "limit": 0.19,
+      "depth": 554.62,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 5.263156,
+        "cumulative": 5.263156,
+        "one_per_timestamp": 5.263156,
+        "fresh_single": 5.263156,
+        "fresh_cumulative": 5.263156
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 12,
+        "single": 90.0,
+        "cumulative": 223.715155,
+        "one_per_timestamp": 223.715155,
+        "fresh_single": 90.0,
+        "fresh_cumulative": 223.715155
+      }
+    },
+    {
+      "start": 1787343600,
+      "arrival_us": 1787343660200000,
+      "token": "yes",
+      "limit": 0.31,
+      "depth": 732.8,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 3.225805,
+        "cumulative": 3.225805,
+        "one_per_timestamp": 3.225805,
+        "fresh_single": 3.225805,
+        "fresh_cumulative": 3.225805
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 2,
+        "single": 30.0,
+        "cumulative": 33.225805,
+        "one_per_timestamp": 33.225805,
+        "fresh_single": 30.0,
+        "fresh_cumulative": 33.225805
+      }
+    },
+    {
+      "start": 1787343900,
+      "arrival_us": 1787343960200000,
+      "token": "yes",
+      "limit": 0.27,
+      "depth": 733.67,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 18.518517,
+        "cumulative": 18.518517,
+        "one_per_timestamp": 18.518517,
+        "fresh_single": 18.518517,
+        "fresh_cumulative": 18.518517
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 5,
+        "single": 18.518517,
+        "cumulative": 48.930549,
+        "one_per_timestamp": 48.930549,
+        "fresh_single": 18.518517,
+        "fresh_cumulative": 48.930549
+      }
+    },
+    {
+      "start": 1787344800,
+      "arrival_us": 1787344860200000,
+      "token": "no",
+      "limit": 0.21,
+      "depth": 510.96,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 8,
+        "single": 119.047618,
+        "cumulative": 169.09523,
+        "one_per_timestamp": 169.09523,
+        "fresh_single": 119.047618,
+        "fresh_cumulative": 169.09523
+      }
+    },
+    {
+      "start": 1787345400,
+      "arrival_us": 1787345460200000,
+      "token": "no",
+      "limit": 0.31,
+      "depth": 1215.45,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 3,
+        "single": 22.580644,
+        "cumulative": 29.032254,
+        "one_per_timestamp": 29.032254,
+        "fresh_single": 22.580644,
+        "fresh_cumulative": 29.032254
+      }
+    },
+    {
+      "start": 1787351100,
+      "arrival_us": 1787351160200000,
+      "token": "no",
+      "limit": 0.3,
+      "depth": 538.02,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 2,
+        "single": 30.0,
+        "cumulative": 56.666665,
+        "one_per_timestamp": 56.666665,
+        "fresh_single": 26.666665,
+        "fresh_cumulative": 26.666665
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 4,
+        "single": 30.0,
+        "cumulative": 78.095233,
+        "one_per_timestamp": 78.095233,
+        "fresh_single": 30.0,
+        "fresh_cumulative": 78.095233
+      }
+    },
+    {
+      "start": 1787352000,
+      "arrival_us": 1787352060200000,
+      "token": "no",
+      "limit": 0.47,
+      "depth": 755.73,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 24.75,
+        "cumulative": 24.75,
+        "one_per_timestamp": 24.75,
+        "fresh_single": 24.75,
+        "fresh_cumulative": 24.75
+      }
+    },
+    {
+      "start": 1787352900,
+      "arrival_us": 1787352960200000,
+      "token": "yes",
+      "limit": 0.42,
+      "depth": 650.24,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 2,
+        "single": 5.0,
+        "cumulative": 7.380951,
+        "one_per_timestamp": 7.380951,
+        "fresh_single": 5.0,
+        "fresh_cumulative": 7.380951
+      }
+    },
+    {
+      "start": 1787353800,
+      "arrival_us": 1787353860200000,
+      "token": "yes",
+      "limit": 0.48,
+      "depth": 632.37,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 0,
+        "single": 0,
+        "cumulative": 0.0,
+        "one_per_timestamp": 0.0,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 3,
+        "single": 7.03,
+        "cumulative": 19.875,
+        "one_per_timestamp": 19.875,
+        "fresh_single": 7.03,
+        "fresh_cumulative": 19.875
+      }
+    },
+    {
+      "start": 1787355300,
+      "arrival_us": 1787355360200000,
+      "token": "yes",
+      "limit": 0.48,
+      "depth": 514.45,
+      "250ms": {
+        "duplicates": 0,
+        "unique": 1,
+        "single": 4.340424,
+        "cumulative": 4.340424,
+        "one_per_timestamp": 4.340424,
+        "fresh_single": 0,
+        "fresh_cumulative": 0.0
+      },
+      "2000ms": {
+        "duplicates": 0,
+        "unique": 3,
+        "single": 128.09,
+        "cumulative": 144.058329,
+        "one_per_timestamp": 144.058329,
+        "fresh_single": 128.09,
+        "fresh_cumulative": 144.058329
+      }
+    }
+  ]
+}

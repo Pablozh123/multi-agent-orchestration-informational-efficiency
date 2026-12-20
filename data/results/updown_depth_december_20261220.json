@@ -1,0 +1,3307 @@
+{
+  "scope": "Previously inspected December 5m offset markets. BTC/USD 60s TWAP. Known controls only. No own executions.",
+  "scheduled": 50,
+  "periods": {
+    "known": {
+      "folder": "btc10_20261219",
+      "begin": 1797723900,
+      "end": 1797731100,
+      "scheduled": 16,
+      "statuses": {
+        "observed": 14,
+        "miss": 1,
+        "unknown_pm": 1
+      },
+      "evidence": [
+        {
+          "start": 1797724200,
+          "status": "observed",
+          "manifest": "8c2167e6347b5b51c79a711162b19a83f4e9161bd90f4087d7b03413e33dfacb",
+          "clock": "9f6c2b8ceb3f415965020baaa7b994cef1877fbd848bc353a94f09c910cd69c6",
+          "book": "66970a6c044cff7fc480334b28af0c49b68c5ed3e886163deec0dce54f677496",
+          "settlement": {
+            "strike": 47047.360560493544,
+            "final": 47073.72126102668,
+            "winner": "Up",
+            "audit_sha256": "fb8aa5dedd16ef3a5d21d3abe6798e74ae71305645cd1831a1b8743807c2c84c"
+          },
+          "t": 1797724260000,
+          "side": "down",
+          "cap": 0.45,
+          "depth": 1955.335555
+        },
+        {
+          "start": 1797724500,
+          "status": "observed",
+          "manifest": "59d3c2fb65ebe56a2389c34d7768aa8ae268d140cbf35fa9f2265211fee901a6",
+          "clock": "7c4ff68681b4599c6014d049acc87ca4a88b9754d67a2b5e81041d6a9a74adba",
+          "book": "bce0452f82ad81dcb547e085676ee067e31970a681db3b77480b377c1d829899",
+          "settlement": {
+            "strike": 47073.72126102668,
+            "final": 47046.884643039746,
+            "winner": "Down",
+            "audit_sha256": "0822230f5e4810c385b9458e790b9f527e53d7ac0027f921947e214729f4c98a"
+          },
+          "t": 1797724560000,
+          "side": "up",
+          "cap": 0.34,
+          "depth": 3677.07
+        },
+        {
+          "start": 1797725100,
+          "status": "observed",
+          "manifest": "6a556cb945bfe868339a3a8e9554ff851d2c7e93accd4bff1d71403447d26cc1",
+          "clock": "cf8533cfe4ad2e0dbaf59d6a15f206f62c6aa323ee3c5ed125ebf7f10a54c5a6",
+          "book": "6693fb56d5995cfce9a296d5edd7927640f7345ce4e6a0cf9e91205117c9b35c",
+          "settlement": {
+            "strike": 46875.28983075354,
+            "final": 46909.07865321063,
+            "winner": "Up",
+            "audit_sha256": "758dc85c4909609c43abe852efec3ac2394813fd774dce7dcd5bc0453f910a40"
+          },
+          "t": 1797725160000,
+          "side": "down",
+          "cap": 0.4,
+          "depth": 1595.27
+        },
+        {
+          "start": 1797725400,
+          "status": "observed",
+          "manifest": "26c2ef3c3e7f089089a93a207e01e0732cf9702d84856d2f9d114474883280bc",
+          "clock": "6d7b5d9819c28ea5fa3dbff5f650ee9ce05b2b8aed3d092a6d92413aac4a6104",
+          "book": "84ac1a2487a23d6fcc04ce244c54f9d604d46f44f735e69d4e8e12d29dcdfca7",
+          "settlement": {
+            "strike": 46909.07865321063,
+            "final": 46886.38077834026,
+            "winner": "Down",
+            "audit_sha256": "78b4409c518ec59656bad1b69624116cd5705188d8856b704421e1f90e535d81"
+          },
+          "t": 1797725460000,
+          "side": "down",
+          "cap": 0.5,
+          "depth": 1296.88
+        },
+        {
+          "start": 1797726000,
+          "status": "observed",
+          "manifest": "435ee88f03c9ffd94fd12d98d1c043e3b10b1bace7487e9cadca3316cb222852",
+          "clock": "debdf9c56befbec77ae51b09127c6d2cae28821f765781717ecb0468cae55f62",
+          "book": "c519cc12aeb48532042138bafaf1de2177cf606155412ad8cec77b585b122bf5",
+          "settlement": {
+            "strike": 46845.32738542737,
+            "final": 46866.17432099235,
+            "winner": "Up",
+            "audit_sha256": "5cfb02ed44d0f4dc6ee2bdf29fc65cab5c8293d172449134604d0b43ce35bc53"
+          },
+          "t": 1797726060000,
+          "side": "up",
+          "cap": 0.36,
+          "depth": 1242.92
+        },
+        {
+          "start": 1797726300,
+          "status": "observed",
+          "manifest": "0ad46c1a191eb70c011a1f188ac97cd9f1294438c8cc09cb37de3924eba92942",
+          "clock": "1b3d03d30117aa3107988f5bd942ca8e706788fb54ea8bfe72b4d214a070e26a",
+          "book": "1d2b5239f8cb294ba025a96e7f392a4066eb479699541353aab586c80184f54d",
+          "settlement": {
+            "strike": 46866.17432099235,
+            "final": 46863.50250879173,
+            "winner": "Down",
+            "audit_sha256": "4f36fba62768c89479eaa9ea8c60a5fb18155d4b18e37afb5e1284d09e262b2a"
+          },
+          "t": 1797726360000,
+          "side": "up",
+          "cap": 0.48,
+          "depth": 373.02
+        },
+        {
+          "start": 1797726900,
+          "status": "observed",
+          "manifest": "53ace790d152291867fadef8af4ba984ed03fdc437d2635e346754eb4cdec915",
+          "clock": "1fdab746cbfff645846179a5ea45444ea79f52fd53732b6d89466f515f20ff56",
+          "book": "af464034ecb3ecc046631855605ea5faa2781ac6cf315abe98d1a8e1ff656784",
+          "settlement": {
+            "strike": 46911.35167127486,
+            "final": 46919.03514289308,
+            "winner": "Up",
+            "audit_sha256": "eb3fc0682682eda0768f111dd6c0ed6ebbea39efa24ef6dcf02eb6dbbc7f91e5"
+          },
+          "t": 1797726960000,
+          "side": "down",
+          "cap": 0.25,
+          "depth": 2514.626664
+        },
+        {
+          "start": 1797727200,
+          "status": "miss",
+          "manifest": "c26a853390c7391e852250e89e3e1b5334277753ca9e249d7fde8d4f0a681404",
+          "clock": "02e467718bd707e50b2cb4f582d9773d1926011fb314177d96362288e0299f56",
+          "book": "a2ebe3e5d88dc5b349ffb7db792285c90bbd2f981cacbb172e271f91098e83a6",
+          "settlement": {
+            "strike": 46919.03514289308,
+            "final": 46972.86534760634,
+            "winner": "Up",
+            "audit_sha256": "536aa20e7d307323e7784cdd48a54626227e28042d7675df74851dcc0ad5b98f"
+          },
+          "t": 1797727261350,
+          "side": "down",
+          "cap": 0.11,
+          "depth": 16.1
+        },
+        {
+          "start": 1797727800,
+          "status": "observed",
+          "manifest": "1d549e084bad9e3b11ae565bcb934e761a8f5dd08480d503f267ccce57c45a72",
+          "clock": "6606abe2da762157d92cbbc457935a8a33f5ae3531040ee808461906875ede4c",
+          "book": "0e0e411949653e8e4f97d85fa0e6b5aa2b2ccd99526ee5b080cba56a297ca620",
+          "settlement": {
+            "strike": 46953.56666601401,
+            "final": 46932.787102003735,
+            "winner": "Down",
+            "audit_sha256": "892222a9c4d218eb69d0aa65571bcc2570a2f3435a07e777b9dc2374c7e377ee"
+          },
+          "t": 1797727860000,
+          "side": "down",
+          "cap": 0.3,
+          "depth": 2945.883333
+        },
+        {
+          "start": 1797728100,
+          "status": "observed",
+          "manifest": "70e1bdd076385802f138f2c1fbc96ac0458c80416ea782247de33fe6abe4da5e",
+          "clock": "deb07e15a2328ea9ca25301c7e00318b447ba41ada99c19095bac74a1369177c",
+          "book": "dc500db13055c7e632341f4df826389e6eb514ae61896df714906e9723f820b0",
+          "settlement": {
+            "strike": 46932.787102003735,
+            "final": 46942.16073393864,
+            "winner": "Up",
+            "audit_sha256": "2970c025ad97c99701d34281a20633513ddaa8ac10bcf133c2b22b313a67b799"
+          },
+          "t": 1797728160000,
+          "side": "up",
+          "cap": 0.11,
+          "depth": 175.01
+        },
+        {
+          "start": 1797728700,
+          "status": "observed",
+          "manifest": "5874757ffb4c66591db2f12b4bb8df1150791e609175a925e64adc7bb0200128",
+          "clock": "cc9c7ebacebfdfdd2c81a3588fe9012b2800eceeb74ddd631e22f37fc33d7821",
+          "book": "d6cbb39043838d98b10f37849e8c21caa47f037a4d474ac3ffab171b4825adf9",
+          "settlement": {
+            "strike": 46964.73958559005,
+            "final": 46968.72753891751,
+            "winner": "Up",
+            "audit_sha256": "279a009e199621c9bd67923d365b5738c89016595131235e292a3cb5a8ffea1f"
+          },
+          "t": 1797728760000,
+          "side": "up",
+          "cap": 0.29,
+          "depth": 1682.22
+        },
+        {
+          "start": 1797729000,
+          "status": "observed",
+          "manifest": "2abee5440304c6e7b502c37a14d929db306cbd4e6a54c666dd8b819a339f2511",
+          "clock": "8cc7930c0abb94fa397c0e30650d0160f09234fe0eca4e5e87d1f6b764e69df9",
+          "book": "94f1dead434dee54a34f6f6efba85b9679d1e8b0445bccf8e67f8d234c321585",
+          "settlement": {
+            "strike": 46968.72753891751,
+            "final": 46979.533492438204,
+            "winner": "Up",
+            "audit_sha256": "4571deb7d0b816dd77925c37e7607be05cc221f0905b1ccdc378bb1c3c425a13"
+          },
+          "t": 1797729060000,
+          "side": "up",
+          "cap": 0.49,
+          "depth": 2349.2
+        },
+        {
+          "start": 1797729600,
+          "status": "unknown_pm",
+          "manifest": "66f192b747beda50ce1d84b0757c27deff8c3771ac816bfd159ff2ba8b075dc4",
+          "clock": "61836ae7b6bbae2ba7e3eaded422c5151c4089a332f2baa74f6561545bfd5c81",
+          "book": "dc03fdfdee0d25b9ac93f340f80899d68165b40c74997545cf5ca9acb8b7668f",
+          "settlement": {
+            "strike": 46942.682514016014,
+            "final": 46930.93490659668,
+            "winner": "Down",
+            "audit_sha256": "1bfbc4eaa36b889211e0afeb8fe4f7c32e63140e330e161b22386de81184b528"
+          },
+          "t": 1797729660000,
+          "side": "down",
+          "cap": 0.47,
+          "depth": 98.99
+        },
+        {
+          "start": 1797729900,
+          "status": "observed",
+          "manifest": "ef50378db3a8d2f1dab87d4303b5b198be337eba0e65f9f89d9910feaf39d4f6",
+          "clock": "eb15acab4a0e04ab15417cdc9a83b712b37864e9e4a3bc9b5503f6d048cc631b",
+          "book": "9071a9b1ef4f4287440121b913bbbdecbd729590e889af71f20b82f29bc39683",
+          "settlement": {
+            "strike": 46930.93490659668,
+            "final": 46916.69820594383,
+            "winner": "Down",
+            "audit_sha256": "d0d6a41d4ed463db48f5ca0e10004569a98ed5c85c2cc7ec4d2e3b791984e9a8"
+          },
+          "t": 1797729960000,
+          "side": "down",
+          "cap": 0.44,
+          "depth": 2686.01
+        },
+        {
+          "start": 1797730500,
+          "status": "observed",
+          "manifest": "a2a9b7e6f20a380ac71701a5164ad0d07fd8661791d088fa5068fe409ec6b126",
+          "clock": "efa69f3d93c9d92f05233d2d629298ccf7aa36debefc575395c680be00fce2d5",
+          "book": "51e2f4b94de1157d39c5460286ba5aea181929508a38578ebdf27057f5971c02",
+          "settlement": {
+            "strike": 46976.13008763288,
+            "final": 47013.41329572282,
+            "winner": "Up",
+            "audit_sha256": "d06cdca6f1809578e8c9228040e329d8b9c3c7aca96ac51db71467d5eea13199"
+          },
+          "t": 1797730560000,
+          "side": "down",
+          "cap": 0.15,
+          "depth": 2063.94
+        },
+        {
+          "start": 1797730800,
+          "status": "observed",
+          "manifest": "6ca6f1c66bb7f38feeb6e3d4a21a4bbaf71d7af6a31e8ea3d9cf2499ddd6049b",
+          "clock": "ae0a4ed311a30a3b343d5be17f27c78e7c0c3c3dc62c8d767bbf419d43f1143d",
+          "book": "15c321918f52e6b713d1895f8af225a861dde703c382f70ac00551f3d092af0f",
+          "settlement": {
+            "strike": 47013.41329572282,
+            "final": 46940.30006890633,
+            "winner": "Down",
+            "audit_sha256": "0b4aa18d25ccbbfc785b42e5740368dc866a42addb98ef7249d274e35398aa75"
+          },
+          "t": 1797730860000,
+          "side": "down",
+          "cap": 0.34,
+          "depth": 594.55882
+        }
+      ],
+      "comparison": {
+        "signals": 16,
+        "selected": 12,
+        "plain": {
+          "signals": 16,
+          "offered": 16,
+          "filled": 14,
+          "missed": 1,
+          "unknown": 1,
+          "higher_limit_filled": 0,
+          "cost": 50.39355,
+          "fees": 1.49355,
+          "net": 29.60645,
+          "roi_pct": 58.75,
+          "impact_cents_per_share": 0.0,
+          "adverse": 29.60645,
+          "charged": 24.7819,
+          "without_best_day": -8.13595,
+          "adverse_without_best_day": -8.13595,
+          "charged_without_best_day": -8.13595,
+          "daily": {
+            "2026-12-19": -8.13595,
+            "2026-12-20": 37.7424
+          },
+          "block_95_usd": [
+            -9.0961,
+            69.4865
+          ]
+        },
+        "sizes": {
+          "10": {
+            "signals": 12,
+            "offered": 12,
+            "filled": 12,
+            "missed": 0,
+            "unknown": 0,
+            "higher_limit_filled": 0,
+            "cost": 44.3198,
+            "fees": 1.3198,
+            "net": 25.6802,
+            "roi_pct": 57.943,
+            "impact_cents_per_share": 0.0,
+            "adverse": 25.6802,
+            "charged": 25.6802,
+            "without_best_day": -8.13595,
+            "adverse_without_best_day": -8.13595,
+            "charged_without_best_day": -8.13595,
+            "daily": {
+              "2026-12-19": -8.13595,
+              "2026-12-20": 33.81615
+            },
+            "block_95_usd": [
+              -7.9409,
+              56.6023
+            ]
+          },
+          "25": {
+            "signals": 12,
+            "offered": 12,
+            "filled": 12,
+            "missed": 0,
+            "unknown": 0,
+            "higher_limit_filled": 0,
+            "cost": 110.79951,
+            "fees": 3.29951,
+            "net": 64.20049,
+            "roi_pct": 57.943,
+            "impact_cents_per_share": 0.0,
+            "adverse": 64.20049,
+            "charged": 64.20049,
+            "without_best_day": -20.33988,
+            "adverse_without_best_day": -20.33988,
+            "charged_without_best_day": -20.33988,
+            "daily": {
+              "2026-12-19": -20.33988,
+              "2026-12-20": 84.54037
+            },
+            "block_95_usd": [
+              -19.8522,
+              141.5056
+            ]
+          },
+          "50": {
+            "signals": 12,
+            "offered": 12,
+            "filled": 12,
+            "missed": 0,
+            "unknown": 0,
+            "higher_limit_filled": 0,
+            "cost": 221.599,
+            "fees": 6.599,
+            "net": 128.401,
+            "roi_pct": 57.943,
+            "impact_cents_per_share": 0.0,
+            "adverse": 128.401,
+            "charged": 128.401,
+            "without_best_day": -40.67975,
+            "adverse_without_best_day": -40.67975,
+            "charged_without_best_day": -40.67975,
+            "daily": {
+              "2026-12-19": -40.67975,
+              "2026-12-20": 169.08075
+            },
+            "block_95_usd": [
+              -39.7043,
+              283.0113
+            ]
+          },
+          "100": {
+            "signals": 12,
+            "offered": 12,
+            "filled": 12,
+            "missed": 0,
+            "unknown": 0,
+            "higher_limit_filled": 0,
+            "cost": 443.198,
+            "fees": 13.198,
+            "net": 256.802,
+            "roi_pct": 57.943,
+            "impact_cents_per_share": 0.0,
+            "adverse": 256.802,
+            "charged": 256.802,
+            "without_best_day": -81.3595,
+            "adverse_without_best_day": -81.3595,
+            "charged_without_best_day": -81.3595,
+            "daily": {
+              "2026-12-19": -81.3595,
+              "2026-12-20": 338.1615
+            },
+            "block_95_usd": [
+              -79.4086,
+              566.0226
+            ]
+          },
+          "250": {
+            "signals": 12,
+            "offered": 12,
+            "filled": 12,
+            "missed": 0,
+            "unknown": 0,
+            "higher_limit_filled": 0,
+            "cost": 1107.995,
+            "fees": 32.995,
+            "net": 642.005,
+            "roi_pct": 57.943,
+            "impact_cents_per_share": 0.0,
+            "adverse": 642.005,
+            "charged": 642.005,
+            "without_best_day": -203.39875,
+            "adverse_without_best_day": -203.39875,
+            "charged_without_best_day": -203.39875,
+            "daily": {
+              "2026-12-19": -203.39875,
+              "2026-12-20": 845.40375
+            },
+            "block_95_usd": [
+              -198.5215,
+              1415.0565
+            ]
+          },
+          "500": {
+            "signals": 12,
+            "offered": 12,
+            "filled": 12,
+            "missed": 0,
+            "unknown": 0,
+            "higher_limit_filled": 0,
+            "cost": 2215.99,
+            "fees": 65.99,
+            "net": 1284.01,
+            "roi_pct": 57.943,
+            "impact_cents_per_share": 0.0,
+            "adverse": 1284.01,
+            "charged": 1284.01,
+            "without_best_day": -406.7975,
+            "adverse_without_best_day": -406.7975,
+            "charged_without_best_day": -406.7975,
+            "daily": {
+              "2026-12-19": -406.7975,
+              "2026-12-20": 1690.8075
+            },
+            "block_95_usd": [
+              -397.043,
+              2830.1129
+            ]
+          }
+        }
+      }
+    },
+    "repeat": {
+      "folder": "btc10_check_20261220",
+      "begin": 1797732000,
+      "end": 1797735600,
+      "scheduled": 8,
+      "statuses": {
+        "no_pair": 2,
+        "miss": 1,
+        "observed": 5
+      },
+      "evidence": [
+        {
+          "start": 1797732300,
+          "status": "no_pair",
+          "manifest": "3a62cacd15bd7fb50f43ff518b351de81a07e1a7bfc36fc6b73a50eade0cce8c",
+          "clock": "953fa8c5af32a9653d1a3980c5291e8fa4df60255abc72ab89a506c8d569d87c",
+          "book": "2b0e2d67c11ab1f6fec057086e5ddbca518c97c87d87d9cba245ee0e1e1f88b7",
+          "settlement": {
+            "strike": 46881.07112360382,
+            "final": 46783.36549737085,
+            "winner": "Down",
+            "audit_sha256": "103067120c8d060dd3c6f66053095903302ab63ff2fee63c84ff381d8364eb20"
+          }
+        },
+        {
+          "start": 1797732600,
+          "status": "miss",
+          "manifest": "8b6c2576cf63cffc33cb5dc8f55661b3a9cff7a161d8ac323094fb60824beb15",
+          "clock": "993ef9e742a6e57466833655c7e933c515c3d4c72f0a07959bfdd0863004a0f9",
+          "book": "ae2a64c71c048f08282507797da4999920e87bac3900caf6c2e9626e9c7bfc88",
+          "settlement": {
+            "strike": 46783.36549737085,
+            "final": 46782.2024736793,
+            "winner": "Down",
+            "audit_sha256": "b38781538b5161b30cd3ece75c20d2130c6d8f0b994bfcdbff361014a4f5f780"
+          },
+          "t": 1797732660000,
+          "side": "down",
+          "cap": 0.43,
+          "depth": 45.0
+        },
+        {
+          "start": 1797733200,
+          "status": "observed",
+          "manifest": "4a10cd001b9a54a5ac86504fc03801236952b4d63af3998913ca58824e32c5ee",
+          "clock": "c53332d322847807c3ef56216524642a14a9f56f63ff5c2e1a130c069dee377d",
+          "book": "0981981d9f41196b2c957572aa59844d78d296c7411e49f6619b80dd0711ac78",
+          "settlement": {
+            "strike": 46707.66774273,
+            "final": 46708.26917224227,
+            "winner": "Up",
+            "audit_sha256": "6ee0b739a839a3d82709a9c1c2a7fee516aefd13fd421061b771fe7b9566220e"
+          },
+          "t": 1797733260000,
+          "side": "down",
+          "cap": 0.48,
+          "depth": 2449.56
+        },
+        {
+          "start": 1797733500,
+          "status": "observed",
+          "manifest": "64ef1360ff229d6a2d16d7d18e825f9cb087091007cb55f657545ca2fe838f5e",
+          "clock": "25e56a266a63a0c3c4ae118d6fefa78cce9fabd879027a0a56706af266c32c07",
+          "book": "f84db8945524da6dc79f7d72d856895ccef473759698f87b4ec7cf648f3b69f1",
+          "settlement": {
+            "strike": 46708.26917224227,
+            "final": 46659.86329855498,
+            "winner": "Down",
+            "audit_sha256": "27fd67711c02592d02a3b1074bbd2c5812b1bc2a4cc6ca2704131fb4bbb9ec7d"
+          },
+          "t": 1797733560000,
+          "side": "down",
+          "cap": 0.46,
+          "depth": 1791.81826
+        },
+        {
+          "start": 1797734100,
+          "status": "observed",
+          "manifest": "eacb9cecadc93478dc5e3a43cedaf2f39d3409522a9c2c4cca7d548367ad28e3",
+          "clock": "3883e43b779b6dd4ebdd9496455fe709deb866b15eb0d9e200506e8d5e2ba283",
+          "book": "2a4ca487c64ec8a28ebee041aa52af23b2f6657bf16daf66c7eda4b5018369ea",
+          "settlement": {
+            "strike": 46684.37741949652,
+            "final": 46699.439836240774,
+            "winner": "Up",
+            "audit_sha256": "b2e2e9ee0c524d98294817e433c83e231131c684868af6084ca9d91c3a17bf97"
+          },
+          "t": 1797734160000,
+          "side": "down",
+          "cap": 0.4,
+          "depth": 4048.78
+        },
+        {
+          "start": 1797734400,
+          "status": "observed",
+          "manifest": "e4d3be67f5c57e247783533ed8b0d56541d6aa6e2f34e7aa01d928bd13bbe618",
+          "clock": "483309714a699bdf64c0c655f02d84a1cf6b3f4e574b9e5e490160dcea559cee",
+          "book": "566b555d2ffb14b9a2850d42563a7ea67eaf3102934667c194a6e5ee4fb9e4e7",
+          "settlement": {
+            "strike": 46699.439836240774,
+            "final": 46682.776219967825,
+            "winner": "Down",
+            "audit_sha256": "691d2e3098b6f89ca4cd126a6e3a1f6527329aa1f576429f330d2eb2adfcce3d"
+          },
+          "t": 1797734460000,
+          "side": "down",
+          "cap": 0.47,
+          "depth": 1918.28
+        },
+        {
+          "start": 1797735000,
+          "status": "no_pair",
+          "manifest": "d3f21fc385ac3bde11fddb00bf7c89d4842c6f59a3232c051c825824016713f5",
+          "clock": "a9cfc1b0768faea676aa9dc0ac5d6a6c98b089e6f5664600f8a5e287103ff459",
+          "book": "c321128832d2de928f4cc85af206af0c0cf27efc95e6ac731d2081864d908d8b",
+          "settlement": {
+            "strike": 46609.070297516126,
+            "final": 46601.288299356056,
+            "winner": "Down",
+            "audit_sha256": "6debec979ba6c69e4ec6cd72f57cce9d09d7095e3cd864b0bd88d390c61b9549"
+          }
+        },
+        {
+          "start": 1797735300,
+          "status": "observed",
+          "manifest": "b12587cf3cbe4991d841fa15b4caa257a5736eb97c61a75450441fd3c52561c5",
+          "clock": "dcac870b5a12656dc694babbc5809bee90eeabbce5a3733d5c25e0330bb9f230",
+          "book": "d29fb6fa2a91593482b697fef5c6a89e03b22ca0cb082ba6f6c40f38c58b22e3",
+          "settlement": {
+            "strike": 46601.288299356056,
+            "final": 46644.08585641218,
+            "winner": "Up",
+            "audit_sha256": "05b9b3d00ff5dcf6a01d9e19f3ed9481852b0e577a0c31d8fa5bfd20c2009d6f"
+          },
+          "t": 1797735360000,
+          "side": "up",
+          "cap": 0.41,
+          "depth": 637.536585
+        }
+      ],
+      "comparison": {
+        "signals": 6,
+        "selected": 5,
+        "plain": {
+          "signals": 6,
+          "offered": 6,
+          "filled": 5,
+          "missed": 1,
+          "unknown": 0,
+          "higher_limit_filled": 0,
+          "cost": 22.71345,
+          "fees": 0.61345,
+          "net": 7.28655,
+          "roi_pct": 32.08,
+          "impact_cents_per_share": 0.0,
+          "adverse": 7.28655,
+          "charged": 7.28655,
+          "without_best_day": 0.0,
+          "adverse_without_best_day": 0.0,
+          "charged_without_best_day": 0.0,
+          "daily": {
+            "2026-12-20": 7.28655
+          },
+          "block_95_usd": [
+            0.702,
+            17.6882
+          ]
+        },
+        "sizes": {
+          "10": {
+            "signals": 5,
+            "offered": 5,
+            "filled": 5,
+            "missed": 0,
+            "unknown": 0,
+            "higher_limit_filled": 0,
+            "cost": 22.71345,
+            "fees": 0.61345,
+            "net": 7.28655,
+            "roi_pct": 32.08,
+            "impact_cents_per_share": 0.0,
+            "adverse": 7.28655,
+            "charged": 7.28655,
+            "without_best_day": 0.0,
+            "adverse_without_best_day": 0.0,
+            "charged_without_best_day": 0.0,
+            "daily": {
+              "2026-12-20": 7.28655
+            },
+            "block_95_usd": [
+              1.053,
+              17.3372
+            ]
+          },
+          "25": {
+            "signals": 5,
+            "offered": 5,
+            "filled": 5,
+            "missed": 0,
+            "unknown": 0,
+            "higher_limit_filled": 0,
+            "cost": 56.78363,
+            "fees": 1.53363,
+            "net": 18.21637,
+            "roi_pct": 32.08,
+            "impact_cents_per_share": 0.0,
+            "adverse": 18.21637,
+            "charged": 18.21637,
+            "without_best_day": 0.0,
+            "adverse_without_best_day": 0.0,
+            "charged_without_best_day": 0.0,
+            "daily": {
+              "2026-12-20": 18.21637
+            },
+            "block_95_usd": [
+              2.6325,
+              43.3429
+            ]
+          },
+          "50": {
+            "signals": 5,
+            "offered": 5,
+            "filled": 5,
+            "missed": 0,
+            "unknown": 0,
+            "higher_limit_filled": 0,
+            "cost": 113.56725,
+            "fees": 3.06725,
+            "net": 36.43275,
+            "roi_pct": 32.08,
+            "impact_cents_per_share": 0.0,
+            "adverse": 36.43275,
+            "charged": 36.43275,
+            "without_best_day": 0.0,
+            "adverse_without_best_day": 0.0,
+            "charged_without_best_day": 0.0,
+            "daily": {
+              "2026-12-20": 36.43275
+            },
+            "block_95_usd": [
+              5.265,
+              86.6858
+            ]
+          },
+          "100": {
+            "signals": 5,
+            "offered": 5,
+            "filled": 5,
+            "missed": 0,
+            "unknown": 0,
+            "higher_limit_filled": 0,
+            "cost": 227.1345,
+            "fees": 6.1345,
+            "net": 72.8655,
+            "roi_pct": 32.08,
+            "impact_cents_per_share": 0.0,
+            "adverse": 72.8655,
+            "charged": 72.8655,
+            "without_best_day": 0.0,
+            "adverse_without_best_day": 0.0,
+            "charged_without_best_day": 0.0,
+            "daily": {
+              "2026-12-20": 72.8655
+            },
+            "block_95_usd": [
+              10.53,
+              173.3715
+            ]
+          },
+          "250": {
+            "signals": 5,
+            "offered": 5,
+            "filled": 5,
+            "missed": 0,
+            "unknown": 0,
+            "higher_limit_filled": 0,
+            "cost": 567.83625,
+            "fees": 15.33625,
+            "net": 182.16375,
+            "roi_pct": 32.08,
+            "impact_cents_per_share": 0.0,
+            "adverse": 182.16375,
+            "charged": 182.16375,
+            "without_best_day": 0.0,
+            "adverse_without_best_day": 0.0,
+            "charged_without_best_day": 0.0,
+            "daily": {
+              "2026-12-20": 182.16375
+            },
+            "block_95_usd": [
+              26.325,
+              433.4288
+            ]
+          },
+          "500": {
+            "signals": 5,
+            "offered": 5,
+            "filled": 5,
+            "missed": 0,
+            "unknown": 0,
+            "higher_limit_filled": 0,
+            "cost": 1135.6725,
+            "fees": 30.6725,
+            "net": 364.3275,
+            "roi_pct": 32.08,
+            "impact_cents_per_share": 0.0,
+            "adverse": 364.3275,
+            "charged": 364.3275,
+            "without_best_day": 0.0,
+            "adverse_without_best_day": 0.0,
+            "charged_without_best_day": 0.0,
+            "daily": {
+              "2026-12-20": 364.3275
+            },
+            "block_95_usd": [
+              52.65,
+              866.8575
+            ]
+          }
+        }
+      }
+    },
+    "earlier_19": {
+      "folder": "btc10_20261219",
+      "begin": 1797716700,
+      "end": 1797723900,
+      "scheduled": 16,
+      "statuses": {
+        "observed": 13,
+        "miss": 2,
+        "no_pair": 1
+      },
+      "evidence": [
+        {
+          "start": 1797717000,
+          "status": "observed",
+          "manifest": "8aac7c6d49663682caeb4cf5546ce31ba049fa0848484982287900d898258a09",
+          "clock": "bb946ea069340d58ee8286439610a274ca5e1d76413922493a137c40422397af",
+          "book": "b47100e6b25fcd488536628037432165721318c021c9af62eaca6a251c274e58",
+          "settlement": {
+            "strike": 47236.39958685664,
+            "final": 47235.05816906532,
+            "winner": "Down",
+            "audit_sha256": "74aa0ece7f88010b639e55da4299118e19d75b46396b66ea00ba71bd9ab47d31"
+          },
+          "t": 1797717060000,
+          "side": "down",
+          "cap": 0.21,
+          "depth": 5841.11
+        },
+        {
+          "start": 1797717300,
+          "status": "observed",
+          "manifest": "37f7fb26fad1a427857bb2dc3d9588b412364e6335707aa70c2895a6deb4d40d",
+          "clock": "971b7a9331316b79d443a162ec4be6dd65045437b18ac6fe25fd5f7e073fa9bb",
+          "book": "695ac43583f12b7b76dc84deea65f8901e60a7d9ed5f9e790677a5a75dd36a61",
+          "settlement": {
+            "strike": 47235.05816906532,
+            "final": 47178.62507557352,
+            "winner": "Down",
+            "audit_sha256": "10682258e5573df9a2bb2a58f38884ee79823a7637417d730cbc9d782afc3370"
+          },
+          "t": 1797717360000,
+          "side": "up",
+          "cap": 0.24,
+          "depth": 998.46
+        },
+        {
+          "start": 1797717900,
+          "status": "observed",
+          "manifest": "dd75c84d89d1e3bd20fe656de0f8b5b4aa1f528df1218265ea4c1e51f4deb88f",
+          "clock": "31f327e50c750be26361861486c8d9f6f3b6413554b16dc353d0a15b00959f5b",
+          "book": "a0b50f97f3eb4c705744330de7eda9d2f843fae8e45de3b6c2ebd75fe42292a5",
+          "settlement": {
+            "strike": 47013.81954073676,
+            "final": 47015.54448915819,
+            "winner": "Up",
+            "audit_sha256": "d7734234bf7dabe5bca994753d08f58333c0f379bc201af888b0a2b9784e5022"
+          },
+          "t": 1797717960000,
+          "side": "down",
+          "cap": 0.38,
+          "depth": 1610.65
+        },
+        {
+          "start": 1797718200,
+          "status": "miss",
+          "manifest": "5ffeb45378ce0162b48777e9347fb8c0f31a112fa222898ae8b543dc9b345e1d",
+          "clock": "74aa30525b9f482e5d8317d9ecad8c467985650db182ab20297a8bda2853206c",
+          "book": "f2e91950a811a57d95d8ad9c0acb5bf29cc81fb60b48527b2315938abbaa717b",
+          "settlement": {
+            "strike": 47015.54448915819,
+            "final": 47037.12885638535,
+            "winner": "Up",
+            "audit_sha256": "4b6e877865232931bc9ac14aec0e4cd0c246ad7b1e0be870d5b8e06a26937ecc"
+          },
+          "t": 1797718260000,
+          "side": "down",
+          "cap": 0.19,
+          "depth": 334.87
+        },
+        {
+          "start": 1797718800,
+          "status": "miss",
+          "manifest": "70cbd9f0187c450685775e5d430dabf35c5a09df989c25356ace3aa335f394ff",
+          "clock": "73896036c206bfd6cc3442a32cb4f0a395af9cf1b6600c7575200551d8792db0",
+          "book": "f8a1d689a495a793842c963ba0a029743b56062a82898af3b39a21a307171a48",
+          "settlement": {
+            "strike": 47062.32990024917,
+            "final": 47120.7335703915,
+            "winner": "Up",
+            "audit_sha256": "180ef5561a1665fbdc4a5c3d7ff957c1e0be409722e43810203e44ce8c857f3e"
+          },
+          "t": 1797718860000,
+          "side": "down",
+          "cap": 0.34,
+          "depth": 384.872941
+        },
+        {
+          "start": 1797719100,
+          "status": "observed",
+          "manifest": "8e75f0099683041ba32043be37d84b0142946b4256306252b057ea5f7d867678",
+          "clock": "3238f503129d6ced2292a4f6b35a4b75e519da882961f010f1f26402b9fd3fb8",
+          "book": "369cab6f1b82e02b7d4c3be9fc151717356d19b336b4ea255b0f6532ff6a14ec",
+          "settlement": {
+            "strike": 47120.7335703915,
+            "final": 47111.81486526381,
+            "winner": "Down",
+            "audit_sha256": "74bd73649785e865f145c04f48e4a7b6eebe50dc5a8e9e8d1eb9b85939a8fdd3"
+          },
+          "t": 1797719160000,
+          "side": "down",
+          "cap": 0.5,
+          "depth": 342.04
+        },
+        {
+          "start": 1797719700,
+          "status": "observed",
+          "manifest": "3db4c3d93a35613c221756e7f7dc97c36474834fc9fd286b24d45d6779bbe6ba",
+          "clock": "6a7104b56d8939daa423919e0178f01953844bbe03be46bcd2caad14d2d93831",
+          "book": "f1f2728f011a04a43650d6caefdccd81eadee016c1bd0b4f99a69b51d1ec217f",
+          "settlement": {
+            "strike": 47131.13255066735,
+            "final": 47079.078726349355,
+            "winner": "Down",
+            "audit_sha256": "79a44df03d9f15d3424d233c4fc085ec4fbb07dea64f6c0b0cc45eed46605c8e"
+          },
+          "t": 1797719760000,
+          "side": "up",
+          "cap": 0.41,
+          "depth": 1273.02
+        },
+        {
+          "start": 1797720000,
+          "status": "observed",
+          "manifest": "470d4edd76d01446414f48a3dd1440c23da48dc9df4262354ba73afb2c7d4453",
+          "clock": "0f7a1bc40842a50b6c2482fe502febb460ea3c3fb9619049a969d215a96922a8",
+          "book": "ff8663b4d1033aead2db3f5d0eeb17bee43b0a9e1136f1b90b4f8ec30be77b3c",
+          "settlement": {
+            "strike": 47079.078726349355,
+            "final": 47171.58383483937,
+            "winner": "Up",
+            "audit_sha256": "9056a11dd29911157e3bf5826855c67caf1a2764d4615a6ca7f69c59c437e4ef"
+          },
+          "t": 1797720060600,
+          "side": "up",
+          "cap": 0.48,
+          "depth": 5366.39
+        },
+        {
+          "start": 1797720600,
+          "status": "observed",
+          "manifest": "36e3a21f7ccc8b2c5c785cff1959e910854ac42c078cf9065f26a318f1f21479",
+          "clock": "ba1a77f109e26833e4016dc0fe31feba29e6ee8c2e65d91918b4c722954a22ef",
+          "book": "0aca090ab03803dafa096b4ace2e7914b9773784a2b09bb1017946b6023efc90",
+          "settlement": {
+            "strike": 47142.65081647689,
+            "final": 47124.16940904901,
+            "winner": "Down",
+            "audit_sha256": "6237242818f73161cd63cf53c71013ad1c1fcc9994a9213f5809e33f180c243e"
+          },
+          "t": 1797720660000,
+          "side": "down",
+          "cap": 0.18,
+          "depth": 174.5
+        },
+        {
+          "start": 1797720900,
+          "status": "observed",
+          "manifest": "d0e7ae5ed5c6a6a0d793ff3706378490e1450363cc1fe214bcabf7fe9ab91c03",
+          "clock": "4b67ed996d6585be4e4dd301a225fdfe1d8c7d0a5aa5ca918a3d7895c8c71c2f",
+          "book": "202e9677d3a568d572da95eb3d2e5fdeb4a432ba785fed4cc586d8fdda5939c9",
+          "settlement": {
+            "strike": 47124.16940904901,
+            "final": 47139.87241640594,
+            "winner": "Up",
+            "audit_sha256": "25a2d64034d11d27b11dd15fbdb20cf51ab5bc82e6094e4f9a7b731d9e6e8954"
+          },
+          "t": 1797720960000,
+          "side": "down",
+          "cap": 0.26,
+          "depth": 2767.973075
+        },
+        {
+          "start": 1797721500,
+          "status": "observed",
+          "manifest": "8df97b3bd9cd259f0beec9a56061b9ffd6de0391bf4c5c6339a46daef34e5ed3",
+          "clock": "51f94b811fd81204882861442d0a424749a314cf81a60af4f8794ed8e440775d",
+          "book": "3150c11528027449d0e7095d1280d44b91d47b7882c1844dc45e86e1ac96490b",
+          "settlement": {
+            "strike": 47134.382968915954,
+            "final": 47155.040999544646,
+            "winner": "Up",
+            "audit_sha256": "39baf6c14b7f623983b7634e197ea7b569f2c2ea9273da89295aa2479b4ec5c4"
+          },
+          "t": 1797721561550,
+          "side": "up",
+          "cap": 0.21,
+          "depth": 640.0
+        },
+        {
+          "start": 1797721800,
+          "status": "no_pair",
+          "manifest": "848613487bb0ae5337715796e6e515add73b3f4a1338e85762b33ec62cab4437",
+          "clock": "74fc981271ee352172eabf9e70b9a478cb6e71e8eae017fd0890a9cdf956d627",
+          "book": "f0827ad47fdadeeae5f71a8e29620a6edbfa9211db234ace22c42de6bb7a9266",
+          "settlement": {
+            "strike": 47155.040999544646,
+            "final": 47090.18322607252,
+            "winner": "Down",
+            "audit_sha256": "b9b457f69c123ff37f6b0f6b52032255474b151622bc1f9ac0e562cc7cd8ef87"
+          }
+        },
+        {
+          "start": 1797722400,
+          "status": "observed",
+          "manifest": "56ec9857e33214fab2a38a3edb7852d086bcff050fecb891491835c64ac1abfb",
+          "clock": "9f4425192dce2ff23601529c0abd502d7bfb0efec37d9fa0bc52db2db295222a",
+          "book": "c2785e523c61ad4df6de8acd853b69fd78099b4ad168505649dff4975525e2da",
+          "settlement": {
+            "strike": 47079.56460622301,
+            "final": 47066.39688965917,
+            "winner": "Down",
+            "audit_sha256": "c7e70674b23a58e9d3f0d9264bc3a9d72af4e1b29a532b4e62f44f86208a099b"
+          },
+          "t": 1797722460000,
+          "side": "up",
+          "cap": 0.5,
+          "depth": 1142.0
+        },
+        {
+          "start": 1797722700,
+          "status": "observed",
+          "manifest": "d5db3b35f535e23e7fb7537e9c02a54185c27fe8c085307652be008507ee6f05",
+          "clock": "8e884fc6982a05156e766ac4f277b925502ea104e5525a8d84112cc97ed4b293",
+          "book": "ef095fdf4c9e8df5c6931d27016d1eae5033b5379d7f11c2a32dd4599ca7c9a3",
+          "settlement": {
+            "strike": 47066.39688965917,
+            "final": 47077.659755469365,
+            "winner": "Up",
+            "audit_sha256": "2f59b0d844046234a2e74bf04ceb060dc1e116e63bec721686e20964d463ad95"
+          },
+          "t": 1797722760000,
+          "side": "up",
+          "cap": 0.26,
+          "depth": 4726.77
+        },
+        {
+          "start": 1797723300,
+          "status": "observed",
+          "manifest": "af8c24a98ef267d83014a52a40cae5fe5689bf48b66777f5add94ce068c30cf9",
+          "clock": "b044c343dd63b1d69b14ab52c4e409bdcf74b7d788babd73ba7557af45bf770f",
+          "book": "a9d64cb6565e0f73eb20fa0c3e8860c4a97f6a199a1d546b1f42da77fac8b538",
+          "settlement": {
+            "strike": 47095.95131162597,
+            "final": 47066.28760802125,
+            "winner": "Down",
+            "audit_sha256": "4a77eb71dfcce525aa96e80725822b3d025cb9c1d9df1411d3d07476b4ba096f"
+          },
+          "t": 1797723360000,
+          "side": "down",
+          "cap": 0.44,
+          "depth": 164.0
+        },
+        {
+          "start": 1797723600,
+          "status": "observed",
+          "manifest": "adf1e7f84bae66312ececed9209ac40cf7c43326e21f1929505b125d3f111aeb",
+          "clock": "3cea573ab2e294263df4b8ee5180e7a3ddc22d35bed02a2ffc3020588fd19897",
+          "book": "6187bc7255b55e41d2d3c8fdb55856b229790f2e5f228f8ffbf1fe43a45e0076",
+          "settlement": {
+            "strike": 47066.28760802125,
+            "final": 47094.25866112331,
+            "winner": "Up",
+            "audit_sha256": "531b1e0e0f1739592cf5bc0f8258e96e465adabf73d28f1f4d932b020a30927a"
+          },
+          "t": 1797723660000,
+          "side": "down",
+          "cap": 0.42,
+          "depth": 1192.620476
+        }
+      ],
+      "comparison": {
+        "signals": 15,
+        "selected": 10,
+        "plain": {
+          "signals": 15,
+          "offered": 15,
+          "filled": 13,
+          "missed": 2,
+          "unknown": 0,
+          "higher_limit_filled": 0,
+          "cost": 46.1818,
+          "fees": 1.3818,
+          "net": 23.8182,
+          "roi_pct": 51.575,
+          "impact_cents_per_share": 0.0,
+          "adverse": 23.8182,
+          "charged": 23.8182,
+          "without_best_day": 0.0,
+          "adverse_without_best_day": 0.0,
+          "charged_without_best_day": 0.0,
+          "daily": {
+            "2026-12-19": 23.8182
+          },
+          "block_95_usd": [
+            4.4594,
+            41.9499
+          ]
+        },
+        "sizes": {
+          "10": {
+            "signals": 10,
+            "offered": 10,
+            "filled": 10,
+            "missed": 0,
+            "unknown": 0,
+            "higher_limit_filled": 0,
+            "cost": 34.6598,
+            "fees": 1.0598,
+            "net": 5.3402,
+            "roi_pct": 15.407,
+            "impact_cents_per_share": 0.0,
+            "adverse": 5.3402,
+            "charged": 5.3402,
+            "without_best_day": 0.0,
+            "adverse_without_best_day": 0.0,
+            "charged_without_best_day": 0.0,
+            "daily": {
+              "2026-12-19": 5.3402
+            },
+            "block_95_usd": [
+              -16.2477,
+              27.9923
+            ]
+          },
+          "25": {
+            "signals": 10,
+            "offered": 10,
+            "filled": 10,
+            "missed": 0,
+            "unknown": 0,
+            "higher_limit_filled": 0,
+            "cost": 86.64952,
+            "fees": 2.64952,
+            "net": 13.35048,
+            "roi_pct": 15.407,
+            "impact_cents_per_share": 0.0,
+            "adverse": 13.35048,
+            "charged": 13.35048,
+            "without_best_day": 0.0,
+            "adverse_without_best_day": 0.0,
+            "charged_without_best_day": 0.0,
+            "daily": {
+              "2026-12-19": 13.35048
+            },
+            "block_95_usd": [
+              -40.6193,
+              69.9807
+            ]
+          },
+          "50": {
+            "signals": 10,
+            "offered": 10,
+            "filled": 10,
+            "missed": 0,
+            "unknown": 0,
+            "higher_limit_filled": 0,
+            "cost": 173.299,
+            "fees": 5.299,
+            "net": 26.701,
+            "roi_pct": 15.407,
+            "impact_cents_per_share": 0.0,
+            "adverse": 26.701,
+            "charged": 26.701,
+            "without_best_day": 0.0,
+            "adverse_without_best_day": 0.0,
+            "charged_without_best_day": 0.0,
+            "daily": {
+              "2026-12-19": 26.701
+            },
+            "block_95_usd": [
+              -81.2385,
+              139.9615
+            ]
+          },
+          "100": {
+            "signals": 10,
+            "offered": 10,
+            "filled": 10,
+            "missed": 0,
+            "unknown": 0,
+            "higher_limit_filled": 0,
+            "cost": 346.598,
+            "fees": 10.598,
+            "net": 53.402,
+            "roi_pct": 15.407,
+            "impact_cents_per_share": 0.0,
+            "adverse": 53.402,
+            "charged": 53.402,
+            "without_best_day": 0.0,
+            "adverse_without_best_day": 0.0,
+            "charged_without_best_day": 0.0,
+            "daily": {
+              "2026-12-19": 53.402
+            },
+            "block_95_usd": [
+              -162.4771,
+              279.923
+            ]
+          },
+          "250": {
+            "signals": 10,
+            "offered": 10,
+            "filled": 10,
+            "missed": 0,
+            "unknown": 0,
+            "higher_limit_filled": 0,
+            "cost": 866.495,
+            "fees": 26.495,
+            "net": 133.505,
+            "roi_pct": 15.407,
+            "impact_cents_per_share": 0.0,
+            "adverse": 133.505,
+            "charged": 133.505,
+            "without_best_day": 0.0,
+            "adverse_without_best_day": 0.0,
+            "charged_without_best_day": 0.0,
+            "daily": {
+              "2026-12-19": 133.505
+            },
+            "block_95_usd": [
+              -406.1927,
+              699.8075
+            ]
+          },
+          "500": {
+            "signals": 10,
+            "offered": 10,
+            "filled": 10,
+            "missed": 0,
+            "unknown": 0,
+            "higher_limit_filled": 0,
+            "cost": 1732.99,
+            "fees": 52.99,
+            "net": 267.01,
+            "roi_pct": 15.407,
+            "impact_cents_per_share": 0.0,
+            "adverse": 267.01,
+            "charged": 267.01,
+            "without_best_day": 0.0,
+            "adverse_without_best_day": 0.0,
+            "charged_without_best_day": 0.0,
+            "daily": {
+              "2026-12-19": 267.01
+            },
+            "block_95_usd": [
+              -812.3853,
+              1399.615
+            ]
+          }
+        }
+      }
+    },
+    "earlier_18": {
+      "folder": "btc_depth_20261218",
+      "begin": 1797592500,
+      "end": 1797596100,
+      "scheduled": 8,
+      "statuses": {
+        "incomplete_capture": 2,
+        "observed": 4,
+        "no_pair": 2
+      },
+      "evidence": [
+        {
+          "start": 1797592800,
+          "status": "incomplete_capture",
+          "manifest": "175548bb430336f16593e22c56ba43fc12560b60321750a2aa03a2a3ed3b8fbc",
+          "clock": "926af8ea1628b793971cfd8a2f4e0b69168857b1feee61f5c3ed32921cfba6d1",
+          "book": "95fd77e1ccaae38b8ae6ccc2f9bee446ce4f66777dcfa022534daf27d9b7f935"
+        },
+        {
+          "start": 1797593100,
+          "status": "observed",
+          "manifest": "c332b55edbf386dfbfe754d47b085f8f438b539cc7a0187b4eb406d70c6dff70",
+          "clock": "58b58315fcf8c6188f302acf2223bc975586d7aec73a93159155e03a48fa07ac",
+          "book": "5fb36e1fc49e08b45d46167f660c5d952081f0378188a422f62bb38431082224",
+          "settlement": {
+            "strike": 44508.17674217366,
+            "final": 44450.76590679806,
+            "winner": "Down",
+            "audit_sha256": "4a7fd1cfbaaeb69a6b591ce77303875f688aa6972aef0d5e702c67ac5dcab33d"
+          },
+          "t": 1797593160000,
+          "side": "up",
+          "cap": 0.22,
+          "depth": 557.73
+        },
+        {
+          "start": 1797593700,
+          "status": "observed",
+          "manifest": "78c9b3a15427b09e8827f81a871c7c7404f1c0de8f1c287295379338ed0af7b2",
+          "clock": "c4d891a3f20bb4a77348d74879f64456d1dc796eda6cd5a67758659fe7d6418a",
+          "book": "a377319d0c2569826a3c54705504a7a1536d9b04ea7b7bb1ec7780627ac56790",
+          "settlement": {
+            "strike": 44460.997213908624,
+            "final": 44439.06356781556,
+            "winner": "Down",
+            "audit_sha256": "ef7512ff68ca40fd144e7db33523b7d184ba4b1adbfab423566a53c7df4541e5"
+          },
+          "t": 1797593760000,
+          "side": "up",
+          "cap": 0.35,
+          "depth": 1474.99
+        },
+        {
+          "start": 1797594000,
+          "status": "no_pair",
+          "manifest": "192277e3c81964420a319283d58330a29dc4f7a641a99603776a0c06fa65a405",
+          "clock": "392a78d130692233b2f3bda614361e0fd332ec60571893e229b0b1b7753533bf",
+          "book": "6afd2fb6f0b7f98425008ec75ea2c98a33c888db0109009f0cec03706347b7b7",
+          "settlement": {
+            "strike": 44439.06356781556,
+            "final": 44423.303985932995,
+            "winner": "Down",
+            "audit_sha256": "e7d724a23cb21c1d596d09b1e71bdb6c1169d5785a7c800c2a85358a18e4ed3e"
+          }
+        },
+        {
+          "start": 1797594600,
+          "status": "no_pair",
+          "manifest": "6bc2b8c09b6407fe3c2adbf1c67201cc18c74be4527181c649253a9c67378336",
+          "clock": "ad8ebf1dbc718a57781a8c4b5a5451b04fb68dfa5e68a5b6b35158f474b51a4d",
+          "book": "3f6dd7dde4409072e2dc4c7a80afaac8dca784fa716da0bfdee7b9bcbf253876",
+          "settlement": {
+            "strike": 44478.309371202704,
+            "final": 44482.39869959198,
+            "winner": "Up",
+            "audit_sha256": "ba9584e1926190afbd75aa5fdf0c2e82076eb0023290c98f38d89d10eb925816"
+          }
+        },
+        {
+          "start": 1797594900,
+          "status": "incomplete_capture",
+          "manifest": "807ca7551439555bf11a63cf35c68d762f8419f478c0df935cab5d0d54b8eb77",
+          "clock": "901828082d3b88711a091dd38efff07af7c0e63575080e9ba428d46623409deb",
+          "book": "a1d72a0681339cb8df28fc9f4ddb612d896af8cb58f988908d2599aa380a81fd"
+        },
+        {
+          "start": 1797595500,
+          "status": "observed",
+          "manifest": "182de9d3d4615f2641c7de8aa435e18593ce6409bf5921a05bc92fdec6a4dafd",
+          "clock": "678c95fc3722d9fe3db571ca04fdb7af358b31a47788e6ed1216f40ffff9fb13",
+          "book": "8132957e80dcc577da2a82489a6ffccae1427d5d947051fd159f29999a7b3ebb",
+          "settlement": {
+            "strike": 44498.60358279344,
+            "final": 44467.822649490554,
+            "winner": "Down",
+            "audit_sha256": "74993abbee8c992b60191a7c1008f866f2a22140bd3598db2552c4872a2704f6"
+          },
+          "t": 1797595560000,
+          "side": "down",
+          "cap": 0.47,
+          "depth": 709.451702
+        },
+        {
+          "start": 1797595800,
+          "status": "observed",
+          "manifest": "c325a41ba8e22e75d000369ab3167f065cb5cc976fb452bdcb1005793fb65a6b",
+          "clock": "7b48c8ef420dc6d7694652763b61cc86e8721b472d381956e0fdd998665c6021",
+          "book": "9543a870e1e97b6ea11eaf40dc3ab2df5065f238905cbb7d234de33df0c961d0",
+          "settlement": {
+            "strike": 44467.822649490554,
+            "final": 44520.39927482024,
+            "winner": "Up",
+            "audit_sha256": "4bd3b42ad345e44f236d7aa227f3fd3b0fd4c3004ca90f92b51cf0a1078e1fdb"
+          },
+          "t": 1797595860000,
+          "side": "down",
+          "cap": 0.31,
+          "depth": 3127.214193
+        }
+      ],
+      "comparison": {
+        "signals": 4,
+        "selected": 4,
+        "plain": {
+          "signals": 4,
+          "offered": 4,
+          "filled": 4,
+          "missed": 0,
+          "unknown": 0,
+          "higher_limit_filled": 0,
+          "cost": 13.93105,
+          "fees": 0.43105,
+          "net": -3.93105,
+          "roi_pct": -28.218,
+          "impact_cents_per_share": 0.0,
+          "adverse": -3.93105,
+          "charged": -3.93105,
+          "without_best_day": 0.0,
+          "adverse_without_best_day": 0.0,
+          "charged_without_best_day": 0.0,
+          "daily": {
+            "2026-12-18": -3.93105
+          },
+          "block_95_usd": [
+            -10.8412,
+            5.9055
+          ]
+        },
+        "sizes": {
+          "10": {
+            "signals": 4,
+            "offered": 4,
+            "filled": 4,
+            "missed": 0,
+            "unknown": 0,
+            "higher_limit_filled": 0,
+            "cost": 13.93105,
+            "fees": 0.43105,
+            "net": -3.93105,
+            "roi_pct": -28.218,
+            "impact_cents_per_share": 0.0,
+            "adverse": -3.93105,
+            "charged": -3.93105,
+            "without_best_day": 0.0,
+            "adverse_without_best_day": 0.0,
+            "charged_without_best_day": 0.0,
+            "daily": {
+              "2026-12-18": -3.93105
+            },
+            "block_95_usd": [
+              -10.8412,
+              5.9055
+            ]
+          },
+          "25": {
+            "signals": 4,
+            "offered": 4,
+            "filled": 3,
+            "missed": 1,
+            "unknown": 0,
+            "higher_limit_filled": 0,
+            "cost": 22.76624,
+            "fees": 0.76624,
+            "net": -22.76624,
+            "roi_pct": -100.0,
+            "impact_cents_per_share": 0.0,
+            "adverse": -22.76624,
+            "charged": -22.76624,
+            "without_best_day": 0.0,
+            "adverse_without_best_day": 0.0,
+            "charged_without_best_day": 0.0,
+            "daily": {
+              "2026-12-18": -22.76624
+            },
+            "block_95_usd": [
+              -27.1031,
+              -17.1435
+            ]
+          },
+          "50": {
+            "signals": 4,
+            "offered": 4,
+            "filled": 3,
+            "missed": 1,
+            "unknown": 0,
+            "higher_limit_filled": 0,
+            "cost": 45.5325,
+            "fees": 1.5325,
+            "net": -45.5325,
+            "roi_pct": -100.0,
+            "impact_cents_per_share": 0.0,
+            "adverse": -45.5325,
+            "charged": -45.5325,
+            "without_best_day": 0.0,
+            "adverse_without_best_day": 0.0,
+            "charged_without_best_day": 0.0,
+            "daily": {
+              "2026-12-18": -45.5325
+            },
+            "block_95_usd": [
+              -54.2062,
+              -34.287
+            ]
+          },
+          "100": {
+            "signals": 4,
+            "offered": 4,
+            "filled": 3,
+            "missed": 1,
+            "unknown": 0,
+            "higher_limit_filled": 0,
+            "cost": 91.065,
+            "fees": 3.065,
+            "net": -91.065,
+            "roi_pct": -100.0,
+            "impact_cents_per_share": 0.0,
+            "adverse": -91.065,
+            "charged": -91.065,
+            "without_best_day": 0.0,
+            "adverse_without_best_day": 0.0,
+            "charged_without_best_day": 0.0,
+            "daily": {
+              "2026-12-18": -91.065
+            },
+            "block_95_usd": [
+              -108.4125,
+              -68.574
+            ]
+          },
+          "250": {
+            "signals": 4,
+            "offered": 4,
+            "filled": 3,
+            "missed": 1,
+            "unknown": 0,
+            "higher_limit_filled": 0,
+            "cost": 227.6625,
+            "fees": 7.6625,
+            "net": -227.6625,
+            "roi_pct": -100.0,
+            "impact_cents_per_share": 0.0,
+            "adverse": -227.6625,
+            "charged": -227.6625,
+            "without_best_day": 0.0,
+            "adverse_without_best_day": 0.0,
+            "charged_without_best_day": 0.0,
+            "daily": {
+              "2026-12-18": -227.6625
+            },
+            "block_95_usd": [
+              -271.0312,
+              -171.435
+            ]
+          },
+          "500": {
+            "signals": 4,
+            "offered": 4,
+            "filled": 3,
+            "missed": 1,
+            "unknown": 0,
+            "higher_limit_filled": 0,
+            "cost": 455.325,
+            "fees": 15.325,
+            "net": -455.325,
+            "roi_pct": -100.0,
+            "impact_cents_per_share": 0.0,
+            "adverse": -455.325,
+            "charged": -455.325,
+            "without_best_day": 0.0,
+            "adverse_without_best_day": 0.0,
+            "charged_without_best_day": 0.0,
+            "daily": {
+              "2026-12-18": -455.325
+            },
+            "block_95_usd": [
+              -542.0625,
+              -342.87
+            ]
+          }
+        }
+      }
+    },
+    "earlier_18_last": {
+      "folder": "btc_depth_20261218/last",
+      "begin": 1797596100,
+      "end": 1797597000,
+      "scheduled": 2,
+      "statuses": {
+        "observed": 1,
+        "no_pair": 1
+      },
+      "evidence": [
+        {
+          "start": 1797596400,
+          "status": "observed",
+          "manifest": "42878f7e3fc7a19f6d2c54e6f4e24acc4ec13bfc060b2f63fcca1c8aa413704b",
+          "clock": "96979d30364525fe68897764bb42314d17454cf0c0d7e98063425553daa788ab",
+          "book": "922d3ccf6f97bdb770ae43b29d20354d4047192686efb255f8eaac7ab29b1ac5",
+          "settlement": {
+            "strike": 44521.585173663094,
+            "final": 44515.516751462186,
+            "winner": "Down",
+            "audit_sha256": "d88c9f73c8a55d69da0aff08aaf199758aed11f0459f04acd8a8b0eea556672d"
+          },
+          "t": 1797596460000,
+          "side": "up",
+          "cap": 0.13,
+          "depth": 3450.736151
+        },
+        {
+          "start": 1797596700,
+          "status": "no_pair",
+          "manifest": "be0244ca8c2775dc9c14f8ae831fd26ec9d74b82f95b05676aeacb9942d1408d",
+          "clock": "c8025294c2961e9e4663596f04030c62eaf67b4117d17455fe25e32cdbaa7436",
+          "book": "cf5295604512865fb123c482ed9bec731c6a96e37165a0f83c1f57e43ea38eae",
+          "settlement": {
+            "strike": 44515.516751462186,
+            "final": 44510.47379533164,
+            "winner": "Down",
+            "audit_sha256": "45efc6274ebc9beeed73b01d1311a0d8e2a6296b394cd065b4c9f3c6d21a28de"
+          }
+        }
+      ],
+      "comparison": {
+        "signals": 1,
+        "selected": 1,
+        "plain": {
+          "signals": 1,
+          "offered": 1,
+          "filled": 1,
+          "missed": 0,
+          "unknown": 0,
+          "higher_limit_filled": 0,
+          "cost": 1.35655,
+          "fees": 0.05655,
+          "net": -1.35655,
+          "roi_pct": -100.0,
+          "impact_cents_per_share": 0.0,
+          "adverse": -1.35655,
+          "charged": -1.35655,
+          "without_best_day": 0.0,
+          "adverse_without_best_day": 0.0,
+          "charged_without_best_day": 0.0,
+          "daily": {
+            "2026-12-18": -1.35655
+          }
+        },
+        "sizes": {
+          "10": {
+            "signals": 1,
+            "offered": 1,
+            "filled": 1,
+            "missed": 0,
+            "unknown": 0,
+            "higher_limit_filled": 0,
+            "cost": 1.35655,
+            "fees": 0.05655,
+            "net": -1.35655,
+            "roi_pct": -100.0,
+            "impact_cents_per_share": 0.0,
+            "adverse": -1.35655,
+            "charged": -1.35655,
+            "without_best_day": 0.0,
+            "adverse_without_best_day": 0.0,
+            "charged_without_best_day": 0.0,
+            "daily": {
+              "2026-12-18": -1.35655
+            }
+          },
+          "25": {
+            "signals": 1,
+            "offered": 1,
+            "filled": 1,
+            "missed": 0,
+            "unknown": 0,
+            "higher_limit_filled": 0,
+            "cost": 3.39138,
+            "fees": 0.14138,
+            "net": -3.39138,
+            "roi_pct": -100.0,
+            "impact_cents_per_share": 0.0,
+            "adverse": -3.39138,
+            "charged": -3.39138,
+            "without_best_day": 0.0,
+            "adverse_without_best_day": 0.0,
+            "charged_without_best_day": 0.0,
+            "daily": {
+              "2026-12-18": -3.39138
+            }
+          },
+          "50": {
+            "signals": 1,
+            "offered": 1,
+            "filled": 1,
+            "missed": 0,
+            "unknown": 0,
+            "higher_limit_filled": 0,
+            "cost": 6.78275,
+            "fees": 0.28275,
+            "net": -6.78275,
+            "roi_pct": -100.0,
+            "impact_cents_per_share": 0.0,
+            "adverse": -6.78275,
+            "charged": -6.78275,
+            "without_best_day": 0.0,
+            "adverse_without_best_day": 0.0,
+            "charged_without_best_day": 0.0,
+            "daily": {
+              "2026-12-18": -6.78275
+            }
+          },
+          "100": {
+            "signals": 1,
+            "offered": 1,
+            "filled": 1,
+            "missed": 0,
+            "unknown": 0,
+            "higher_limit_filled": 0,
+            "cost": 13.5655,
+            "fees": 0.5655,
+            "net": -13.5655,
+            "roi_pct": -100.0,
+            "impact_cents_per_share": 0.0,
+            "adverse": -13.5655,
+            "charged": -13.5655,
+            "without_best_day": 0.0,
+            "adverse_without_best_day": 0.0,
+            "charged_without_best_day": 0.0,
+            "daily": {
+              "2026-12-18": -13.5655
+            }
+          },
+          "250": {
+            "signals": 1,
+            "offered": 1,
+            "filled": 1,
+            "missed": 0,
+            "unknown": 0,
+            "higher_limit_filled": 0,
+            "cost": 33.91375,
+            "fees": 1.41375,
+            "net": -33.91375,
+            "roi_pct": -100.0,
+            "impact_cents_per_share": 0.0,
+            "adverse": -33.91375,
+            "charged": -33.91375,
+            "without_best_day": 0.0,
+            "adverse_without_best_day": 0.0,
+            "charged_without_best_day": 0.0,
+            "daily": {
+              "2026-12-18": -33.91375
+            }
+          },
+          "500": {
+            "signals": 1,
+            "offered": 1,
+            "filled": 1,
+            "missed": 0,
+            "unknown": 0,
+            "higher_limit_filled": 0,
+            "cost": 67.8275,
+            "fees": 2.8275,
+            "net": -67.8275,
+            "roi_pct": -100.0,
+            "impact_cents_per_share": 0.0,
+            "adverse": -67.8275,
+            "charged": -67.8275,
+            "without_best_day": 0.0,
+            "adverse_without_best_day": 0.0,
+            "charged_without_best_day": 0.0,
+            "daily": {
+              "2026-12-18": -67.8275
+            }
+          }
+        }
+      }
+    }
+  },
+  "analysis": {
+    "signals": 42,
+    "selected": 32,
+    "plain_10": {
+      "signals": 42,
+      "offered": 42,
+      "filled": 37,
+      "missed": 4,
+      "unknown": 1,
+      "higher_limit_filled": 0,
+      "cost": 134.5764,
+      "fees": 3.9764,
+      "net": 55.4236,
+      "roi_pct": 41.184,
+      "impact_cents_per_share": 0.0,
+      "adverse": 55.4236,
+      "charged": 50.59905,
+      "without_best_day": 10.39465,
+      "adverse_without_best_day": 10.39465,
+      "charged_without_best_day": 10.39465,
+      "daily": {
+        "2026-12-19": 15.68225,
+        "2026-12-20": 45.02895,
+        "2026-12-18": -5.2876
+      },
+      "block_95_usd": [
+        7.6248,
+        104.1893
+      ]
+    },
+    "sizes_200ms": {
+      "5": {
+        "signals": 42,
+        "offered": 36,
+        "filled": 33,
+        "missed": 2,
+        "unknown": 1,
+        "higher_limit_filled": 0,
+        "cost": 64.31668,
+        "fees": 1.86668,
+        "net": 20.68332,
+        "roi_pct": 32.159,
+        "impact_cents_per_share": 0.0,
+        "adverse": 20.68332,
+        "charged": 18.27105,
+        "without_best_day": 1.81251,
+        "adverse_without_best_day": 1.81251,
+        "charged_without_best_day": 1.81251,
+        "daily": {
+          "2026-12-19": 3.77802,
+          "2026-12-20": 18.87081,
+          "2026-12-18": -1.96551
+        },
+        "block_95_usd": [
+          -0.5917,
+          42.1268
+        ]
+      },
+      "10": {
+        "signals": 42,
+        "offered": 42,
+        "filled": 37,
+        "missed": 4,
+        "unknown": 1,
+        "higher_limit_filled": 0,
+        "cost": 134.5764,
+        "fees": 3.9764,
+        "net": 55.4236,
+        "roi_pct": 41.184,
+        "impact_cents_per_share": 0.0,
+        "adverse": 55.4236,
+        "charged": 50.59905,
+        "without_best_day": 10.39465,
+        "adverse_without_best_day": 10.39465,
+        "charged_without_best_day": 10.39465,
+        "daily": {
+          "2026-12-19": 15.68225,
+          "2026-12-20": 45.02895,
+          "2026-12-18": -5.2876
+        },
+        "block_95_usd": [
+          7.6248,
+          104.1893
+        ]
+      },
+      "20": {
+        "signals": 42,
+        "offered": 41,
+        "filled": 37,
+        "missed": 3,
+        "unknown": 1,
+        "higher_limit_filled": 0,
+        "cost": 269.1528,
+        "fees": 7.9528,
+        "net": 110.8472,
+        "roi_pct": 41.184,
+        "impact_cents_per_share": 0.0,
+        "adverse": 110.8472,
+        "charged": 101.1981,
+        "without_best_day": 20.7893,
+        "adverse_without_best_day": 20.7893,
+        "charged_without_best_day": 20.7893,
+        "daily": {
+          "2026-12-19": 31.3645,
+          "2026-12-20": 90.0579,
+          "2026-12-18": -10.5752
+        },
+        "block_95_usd": [
+          15.2496,
+          208.3786
+        ]
+      },
+      "25": {
+        "signals": 42,
+        "offered": 41,
+        "filled": 36,
+        "missed": 4,
+        "unknown": 1,
+        "higher_limit_filled": 0,
+        "cost": 324.37966,
+        "fees": 9.62966,
+        "net": 125.62034,
+        "roi_pct": 38.726,
+        "impact_cents_per_share": 0.0,
+        "adverse": 125.62034,
+        "charged": 113.55896,
+        "without_best_day": 13.04798,
+        "adverse_without_best_day": 13.04798,
+        "charged_without_best_day": 13.04798,
+        "daily": {
+          "2026-12-19": 39.2056,
+          "2026-12-20": 112.57236,
+          "2026-12-18": -26.15762
+        },
+        "block_95_usd": [
+          0.4535,
+          249.1347
+        ]
+      },
+      "50": {
+        "signals": 42,
+        "offered": 40,
+        "filled": 36,
+        "missed": 3,
+        "unknown": 1,
+        "higher_limit_filled": 0,
+        "cost": 648.75925,
+        "fees": 19.25925,
+        "net": 251.24075,
+        "roi_pct": 38.726,
+        "impact_cents_per_share": 0.0,
+        "adverse": 251.24075,
+        "charged": 227.118,
+        "without_best_day": 26.096,
+        "adverse_without_best_day": 26.096,
+        "charged_without_best_day": 26.096,
+        "daily": {
+          "2026-12-19": 78.41125,
+          "2026-12-20": 225.14475,
+          "2026-12-18": -52.31525
+        },
+        "block_95_usd": [
+          0.907,
+          498.2694
+        ]
+      },
+      "100": {
+        "signals": 42,
+        "offered": 39,
+        "filled": 35,
+        "missed": 4,
+        "unknown": 0,
+        "higher_limit_filled": 0,
+        "cost": 1278.7805,
+        "fees": 37.7805,
+        "net": 421.2195,
+        "roi_pct": 32.939,
+        "impact_cents_per_share": 0.0,
+        "adverse": 421.2195,
+        "charged": 421.2195,
+        "without_best_day": -29.07,
+        "adverse_without_best_day": -29.07,
+        "charged_without_best_day": -29.07,
+        "daily": {
+          "2026-12-19": 75.5605,
+          "2026-12-20": 450.2895,
+          "2026-12-18": -104.6305
+        },
+        "block_95_usd": [
+          -70.6888,
+          932.3556
+        ]
+      },
+      "200": {
+        "signals": 42,
+        "offered": 36,
+        "filled": 33,
+        "missed": 3,
+        "unknown": 0,
+        "higher_limit_filled": 0,
+        "cost": 2444.118,
+        "fees": 72.118,
+        "net": 555.882,
+        "roi_pct": 22.744,
+        "impact_cents_per_share": 0.0,
+        "adverse": 555.882,
+        "charged": 555.882,
+        "without_best_day": -167.676,
+        "adverse_without_best_day": -167.676,
+        "charged_without_best_day": -167.676,
+        "daily": {
+          "2026-12-19": 41.585,
+          "2026-12-20": 723.558,
+          "2026-12-18": -209.261
+        },
+        "block_95_usd": [
+          -335.2238,
+          1468.7314
+        ]
+      },
+      "250": {
+        "signals": 42,
+        "offered": 36,
+        "filled": 33,
+        "missed": 3,
+        "unknown": 0,
+        "higher_limit_filled": 0,
+        "cost": 3055.1475,
+        "fees": 90.1475,
+        "net": 694.8525,
+        "roi_pct": 22.744,
+        "impact_cents_per_share": 0.0,
+        "adverse": 694.8525,
+        "charged": 694.8525,
+        "without_best_day": -209.595,
+        "adverse_without_best_day": -209.595,
+        "charged_without_best_day": -209.595,
+        "daily": {
+          "2026-12-19": 51.98125,
+          "2026-12-20": 904.4475,
+          "2026-12-18": -261.57625
+        },
+        "block_95_usd": [
+          -419.0298,
+          1835.9143
+        ]
+      },
+      "500": {
+        "signals": 42,
+        "offered": 32,
+        "filled": 31,
+        "missed": 1,
+        "unknown": 0,
+        "higher_limit_filled": 0,
+        "cost": 5607.805,
+        "fees": 167.805,
+        "net": 1392.195,
+        "roi_pct": 24.826,
+        "impact_cents_per_share": 0.0,
+        "adverse": 1392.195,
+        "charged": 1392.195,
+        "without_best_day": -662.94,
+        "adverse_without_best_day": -662.94,
+        "charged_without_best_day": -662.94,
+        "daily": {
+          "2026-12-19": -139.7875,
+          "2026-12-20": 2055.135,
+          "2026-12-18": -523.1525
+        },
+        "block_95_usd": [
+          -858.2154,
+          3654.7122
+        ]
+      },
+      "1000": {
+        "signals": 42,
+        "offered": 26,
+        "filled": 25,
+        "missed": 1,
+        "unknown": 0,
+        "higher_limit_filled": 0,
+        "cost": 9324.205,
+        "fees": 274.205,
+        "net": 1675.795,
+        "roi_pct": 17.973,
+        "impact_cents_per_share": 0.0,
+        "adverse": 1675.795,
+        "charged": 1675.795,
+        "without_best_day": -1207.79,
+        "adverse_without_best_day": -1207.79,
+        "charged_without_best_day": -1207.79,
+        "daily": {
+          "2026-12-19": -390.065,
+          "2026-12-20": 2883.585,
+          "2026-12-18": -817.725
+        },
+        "block_95_usd": [
+          -2523.273,
+          6107.281
+        ]
+      }
+    },
+    "sweep_200ms": {
+      "100": {
+        "signals": 42,
+        "offered": 42,
+        "filled": 35,
+        "missed": 6,
+        "unknown": 1,
+        "higher_limit_filled": 0,
+        "cost": 1278.7805,
+        "fees": 37.7805,
+        "net": 421.2195,
+        "roi_pct": 32.939,
+        "impact_cents_per_share": 0.0,
+        "adverse": 421.2195,
+        "charged": 371.9715,
+        "without_best_day": -29.07,
+        "adverse_without_best_day": -29.07,
+        "charged_without_best_day": -29.07,
+        "daily": {
+          "2026-12-19": 75.5605,
+          "2026-12-20": 450.2895,
+          "2026-12-18": -104.6305
+        },
+        "block_95_usd": [
+          -70.6888,
+          932.3556
+        ]
+      },
+      "500": {
+        "signals": 42,
+        "offered": 42,
+        "filled": 36,
+        "missed": 5,
+        "unknown": 1,
+        "higher_limit_filled": 5,
+        "cost": 6499.919086,
+        "fees": 192.87803,
+        "net": 2500.080914,
+        "roi_pct": 38.463,
+        "impact_cents_per_share": 0.0669,
+        "adverse": 2500.080914,
+        "charged": 2243.830914,
+        "without_best_day": 253.644424,
+        "adverse_without_best_day": 253.644424,
+        "charged_without_best_day": 253.644424,
+        "daily": {
+          "2026-12-19": 776.796924,
+          "2026-12-20": 2246.43649,
+          "2026-12-18": -523.1525
+        },
+        "block_95_usd": [
+          2.7142,
+          4965.5385
+        ]
+      },
+      "1000": {
+        "signals": 42,
+        "offered": 42,
+        "filled": 36,
+        "missed": 5,
+        "unknown": 1,
+        "higher_limit_filled": 11,
+        "cost": 12745.582472,
+        "fees": 379.8974,
+        "net": 5254.417528,
+        "roi_pct": 41.225,
+        "impact_cents_per_share": 0.1547,
+        "adverse": 5254.417528,
+        "charged": 4731.922528,
+        "without_best_day": 919.680024,
+        "adverse_without_best_day": 919.680024,
+        "charged_without_best_day": 919.680024,
+        "daily": {
+          "2026-12-19": 1965.985024,
+          "2026-12-20": 4334.737503,
+          "2026-12-18": -1046.305
+        },
+        "block_95_usd": [
+          265.7177,
+          10299.8025
+        ]
+      }
+    },
+    "outside_10": {
+      "signals": 10,
+      "offered": 10,
+      "filled": 5,
+      "missed": 4,
+      "unknown": 1,
+      "higher_limit_filled": 0,
+      "cost": 17.59575,
+      "fees": 0.49575,
+      "net": 22.40425,
+      "roi_pct": 127.328,
+      "impact_cents_per_share": 0.0,
+      "adverse": 22.40425,
+      "charged": 17.5797,
+      "without_best_day": 3.92625,
+      "adverse_without_best_day": 3.92625,
+      "charged_without_best_day": -0.8983,
+      "daily": {
+        "2026-12-20": 3.92625,
+        "2026-12-19": 18.478
+      },
+      "block_95_usd": [
+        -1.7732,
+        48.1557
+      ]
+    },
+    "filtered": {
+      "10": {
+        "100": {
+          "signals": 32,
+          "offered": 32,
+          "filled": 32,
+          "missed": 0,
+          "unknown": 0,
+          "higher_limit_filled": 0,
+          "cost": 117.18285,
+          "fees": 3.48285,
+          "net": 32.81715,
+          "roi_pct": 28.005,
+          "impact_cents_per_share": 0.0,
+          "adverse": 32.81715,
+          "charged": 32.81715,
+          "without_best_day": -8.1834,
+          "adverse_without_best_day": -8.1834,
+          "charged_without_best_day": -8.1834
+        },
+        "150": {
+          "signals": 32,
+          "offered": 32,
+          "filled": 32,
+          "missed": 0,
+          "unknown": 0,
+          "higher_limit_filled": 0,
+          "cost": 117.0828,
+          "fees": 3.4828,
+          "net": 32.9172,
+          "roi_pct": 28.114,
+          "impact_cents_per_share": 0.0,
+          "adverse": 32.9172,
+          "charged": 32.9172,
+          "without_best_day": -8.08335,
+          "adverse_without_best_day": -8.08335,
+          "charged_without_best_day": -8.08335
+        },
+        "200": {
+          "signals": 32,
+          "offered": 32,
+          "filled": 32,
+          "missed": 0,
+          "unknown": 0,
+          "higher_limit_filled": 0,
+          "cost": 116.98065,
+          "fees": 3.48065,
+          "net": 33.01935,
+          "roi_pct": 28.226,
+          "impact_cents_per_share": 0.0,
+          "adverse": 33.01935,
+          "charged": 33.01935,
+          "without_best_day": -8.08335,
+          "adverse_without_best_day": -8.08335,
+          "charged_without_best_day": -8.08335,
+          "daily": {
+            "2026-12-19": -2.79575,
+            "2026-12-20": 41.1027,
+            "2026-12-18": -5.2876
+          },
+          "block_95_usd": [
+            -11.5537,
+            76.7501
+          ]
+        },
+        "250": {
+          "signals": 32,
+          "offered": 32,
+          "filled": 32,
+          "missed": 0,
+          "unknown": 0,
+          "higher_limit_filled": 0,
+          "cost": 116.98065,
+          "fees": 3.48065,
+          "net": 33.01935,
+          "roi_pct": 28.226,
+          "impact_cents_per_share": 0.0,
+          "adverse": 33.01935,
+          "charged": 33.01935,
+          "without_best_day": -8.08335,
+          "adverse_without_best_day": -8.08335,
+          "charged_without_best_day": -8.08335
+        },
+        "350": {
+          "signals": 32,
+          "offered": 32,
+          "filled": 30,
+          "missed": 1,
+          "unknown": 1,
+          "higher_limit_filled": 0,
+          "cost": 108.4429,
+          "fees": 3.2429,
+          "net": 21.5571,
+          "roi_pct": 19.879,
+          "impact_cents_per_share": 0.0,
+          "adverse": 21.5571,
+          "charged": 16.73255,
+          "without_best_day": -13.2588,
+          "adverse_without_best_day": -13.2588,
+          "charged_without_best_day": -18.08335
+        },
+        "500": {
+          "signals": 32,
+          "offered": 32,
+          "filled": 29,
+          "missed": 2,
+          "unknown": 1,
+          "higher_limit_filled": 0,
+          "cost": 102.61325,
+          "fees": 3.11325,
+          "net": 17.38675,
+          "roi_pct": 16.944,
+          "impact_cents_per_share": 0.0,
+          "adverse": 17.38675,
+          "charged": 12.5622,
+          "without_best_day": -12.6564,
+          "adverse_without_best_day": -12.6564,
+          "charged_without_best_day": -17.48095
+        },
+        "1000": {
+          "signals": 32,
+          "offered": 32,
+          "filled": 25,
+          "missed": 3,
+          "unknown": 4,
+          "higher_limit_filled": 0,
+          "cost": 87.62078,
+          "fees": 2.67078,
+          "net": 32.37922,
+          "roi_pct": 36.954,
+          "impact_cents_per_share": 0.02,
+          "adverse": 23.28892,
+          "charged": 18.46437,
+          "without_best_day": -3.46515,
+          "adverse_without_best_day": -8.43545,
+          "charged_without_best_day": -13.26
+        }
+      },
+      "25": {
+        "100": {
+          "signals": 32,
+          "offered": 32,
+          "filled": 32,
+          "missed": 0,
+          "unknown": 0,
+          "higher_limit_filled": 0,
+          "cost": 292.95714,
+          "fees": 8.70714,
+          "net": 82.04286,
+          "roi_pct": 28.005,
+          "impact_cents_per_share": 0.0,
+          "adverse": 82.04286,
+          "charged": 82.04286,
+          "without_best_day": -20.45851,
+          "adverse_without_best_day": -20.45851,
+          "charged_without_best_day": -20.45851
+        },
+        "150": {
+          "signals": 32,
+          "offered": 32,
+          "filled": 32,
+          "missed": 0,
+          "unknown": 0,
+          "higher_limit_filled": 0,
+          "cost": 292.70702,
+          "fees": 8.70702,
+          "net": 82.29298,
+          "roi_pct": 28.114,
+          "impact_cents_per_share": 0.0,
+          "adverse": 82.29298,
+          "charged": 82.29298,
+          "without_best_day": -20.20839,
+          "adverse_without_best_day": -20.20839,
+          "charged_without_best_day": -20.20839
+        },
+        "200": {
+          "signals": 32,
+          "offered": 32,
+          "filled": 31,
+          "missed": 1,
+          "unknown": 0,
+          "higher_limit_filled": 0,
+          "cost": 280.39028,
+          "fees": 8.39028,
+          "net": 69.60972,
+          "roi_pct": 24.826,
+          "impact_cents_per_share": 0.0,
+          "adverse": 69.60972,
+          "charged": 69.60972,
+          "without_best_day": -33.14702,
+          "adverse_without_best_day": -33.14702,
+          "charged_without_best_day": -33.14702,
+          "daily": {
+            "2026-12-19": -6.9894,
+            "2026-12-20": 102.75674,
+            "2026-12-18": -26.15762
+          },
+          "block_95_usd": [
+            -42.7609,
+            181.5668
+          ]
+        },
+        "250": {
+          "signals": 32,
+          "offered": 32,
+          "filled": 31,
+          "missed": 1,
+          "unknown": 0,
+          "higher_limit_filled": 0,
+          "cost": 280.39028,
+          "fees": 8.39028,
+          "net": 69.60972,
+          "roi_pct": 24.826,
+          "impact_cents_per_share": 0.0,
+          "adverse": 69.60972,
+          "charged": 69.60972,
+          "without_best_day": -33.14702,
+          "adverse_without_best_day": -33.14702,
+          "charged_without_best_day": -33.14702
+        },
+        "350": {
+          "signals": 32,
+          "offered": 32,
+          "filled": 30,
+          "missed": 1,
+          "unknown": 1,
+          "higher_limit_filled": 0,
+          "cost": 271.10728,
+          "fees": 8.10728,
+          "net": 53.89272,
+          "roi_pct": 19.879,
+          "impact_cents_per_share": 0.0,
+          "adverse": 53.89272,
+          "charged": 41.83134,
+          "without_best_day": -33.14702,
+          "adverse_without_best_day": -33.14702,
+          "charged_without_best_day": -45.2084
+        },
+        "500": {
+          "signals": 32,
+          "offered": 32,
+          "filled": 29,
+          "missed": 2,
+          "unknown": 1,
+          "higher_limit_filled": 0,
+          "cost": 256.53316,
+          "fees": 7.78316,
+          "net": 43.46684,
+          "roi_pct": 16.944,
+          "impact_cents_per_share": 0.0,
+          "adverse": 43.46684,
+          "charged": 31.40546,
+          "without_best_day": -31.64102,
+          "adverse_without_best_day": -31.64102,
+          "charged_without_best_day": -43.7024
+        },
+        "1000": {
+          "signals": 32,
+          "offered": 32,
+          "filled": 25,
+          "missed": 3,
+          "unknown": 4,
+          "higher_limit_filled": 0,
+          "cost": 219.1273,
+          "fees": 6.6773,
+          "net": 80.8727,
+          "roi_pct": 36.907,
+          "impact_cents_per_share": 0.032,
+          "adverse": 58.14695,
+          "charged": 46.08557,
+          "without_best_day": -8.66289,
+          "adverse_without_best_day": -21.08864,
+          "charged_without_best_day": -33.15002
+        }
+      },
+      "50": {
+        "100": {
+          "signals": 32,
+          "offered": 32,
+          "filled": 32,
+          "missed": 0,
+          "unknown": 0,
+          "higher_limit_filled": 0,
+          "cost": 585.91425,
+          "fees": 17.41425,
+          "net": 164.08575,
+          "roi_pct": 28.005,
+          "impact_cents_per_share": 0.0,
+          "adverse": 164.08575,
+          "charged": 164.08575,
+          "without_best_day": -40.917,
+          "adverse_without_best_day": -40.917,
+          "charged_without_best_day": -40.917
+        },
+        "150": {
+          "signals": 32,
+          "offered": 32,
+          "filled": 31,
+          "missed": 1,
+          "unknown": 0,
+          "higher_limit_filled": 0,
+          "cost": 561.29125,
+          "fees": 16.79125,
+          "net": 138.70875,
+          "roi_pct": 24.712,
+          "impact_cents_per_share": 0.0,
+          "adverse": 138.70875,
+          "charged": 138.70875,
+          "without_best_day": -66.294,
+          "adverse_without_best_day": -66.294,
+          "charged_without_best_day": -66.294
+        },
+        "200": {
+          "signals": 32,
+          "offered": 32,
+          "filled": 31,
+          "missed": 1,
+          "unknown": 0,
+          "higher_limit_filled": 0,
+          "cost": 560.7805,
+          "fees": 16.7805,
+          "net": 139.2195,
+          "roi_pct": 24.826,
+          "impact_cents_per_share": 0.0,
+          "adverse": 139.2195,
+          "charged": 139.2195,
+          "without_best_day": -66.294,
+          "adverse_without_best_day": -66.294,
+          "charged_without_best_day": -66.294,
+          "daily": {
+            "2026-12-19": -13.97875,
+            "2026-12-20": 205.5135,
+            "2026-12-18": -52.31525
+          },
+          "block_95_usd": [
+            -85.5218,
+            363.1336
+          ]
+        },
+        "250": {
+          "signals": 32,
+          "offered": 32,
+          "filled": 30,
+          "missed": 2,
+          "unknown": 0,
+          "higher_limit_filled": 0,
+          "cost": 539.67575,
+          "fees": 16.17575,
+          "net": 160.32425,
+          "roi_pct": 29.708,
+          "impact_cents_per_share": 0.0,
+          "adverse": 160.32425,
+          "charged": 160.32425,
+          "without_best_day": -45.18925,
+          "adverse_without_best_day": -45.18925,
+          "charged_without_best_day": -45.18925
+        },
+        "350": {
+          "signals": 32,
+          "offered": 32,
+          "filled": 30,
+          "missed": 1,
+          "unknown": 1,
+          "higher_limit_filled": 0,
+          "cost": 542.2145,
+          "fees": 16.2145,
+          "net": 107.7855,
+          "roi_pct": 19.879,
+          "impact_cents_per_share": 0.0,
+          "adverse": 107.7855,
+          "charged": 83.66275,
+          "without_best_day": -66.294,
+          "adverse_without_best_day": -66.294,
+          "charged_without_best_day": -90.41675
+        },
+        "500": {
+          "signals": 32,
+          "offered": 32,
+          "filled": 28,
+          "missed": 3,
+          "unknown": 1,
+          "higher_limit_filled": 0,
+          "cost": 491.9615,
+          "fees": 14.9615,
+          "net": 108.0385,
+          "roi_pct": 21.961,
+          "impact_cents_per_share": 0.0,
+          "adverse": 108.0385,
+          "charged": 83.91575,
+          "without_best_day": -42.17725,
+          "adverse_without_best_day": -42.17725,
+          "charged_without_best_day": -66.3
+        },
+        "1000": {
+          "signals": 32,
+          "offered": 32,
+          "filled": 24,
+          "missed": 4,
+          "unknown": 4,
+          "higher_limit_filled": 0,
+          "cost": 422.27003,
+          "fees": 12.82003,
+          "net": 177.72997,
+          "roi_pct": 42.089,
+          "impact_cents_per_share": 0.0375,
+          "adverse": 132.27847,
+          "charged": 108.15572,
+          "without_best_day": -1.291,
+          "adverse_without_best_day": -26.1425,
+          "charged_without_best_day": -50.26525
+        }
+      },
+      "100": {
+        "100": {
+          "signals": 32,
+          "offered": 32,
+          "filled": 32,
+          "missed": 0,
+          "unknown": 0,
+          "higher_limit_filled": 0,
+          "cost": 1171.8285,
+          "fees": 34.8285,
+          "net": 328.1715,
+          "roi_pct": 28.005,
+          "impact_cents_per_share": 0.0,
+          "adverse": 328.1715,
+          "charged": 328.1715,
+          "without_best_day": -81.834,
+          "adverse_without_best_day": -81.834,
+          "charged_without_best_day": -81.834
+        },
+        "150": {
+          "signals": 32,
+          "offered": 32,
+          "filled": 31,
+          "missed": 1,
+          "unknown": 0,
+          "higher_limit_filled": 0,
+          "cost": 1122.5825,
+          "fees": 33.5825,
+          "net": 277.4175,
+          "roi_pct": 24.712,
+          "impact_cents_per_share": 0.0,
+          "adverse": 277.4175,
+          "charged": 277.4175,
+          "without_best_day": -132.588,
+          "adverse_without_best_day": -132.588,
+          "charged_without_best_day": -132.588
+        },
+        "200": {
+          "signals": 32,
+          "offered": 32,
+          "filled": 31,
+          "missed": 1,
+          "unknown": 0,
+          "higher_limit_filled": 0,
+          "cost": 1121.561,
+          "fees": 33.561,
+          "net": 278.439,
+          "roi_pct": 24.826,
+          "impact_cents_per_share": 0.0,
+          "adverse": 278.439,
+          "charged": 278.439,
+          "without_best_day": -132.588,
+          "adverse_without_best_day": -132.588,
+          "charged_without_best_day": -132.588,
+          "daily": {
+            "2026-12-19": -27.9575,
+            "2026-12-20": 411.027,
+            "2026-12-18": -104.6305
+          },
+          "block_95_usd": [
+            -171.0436,
+            726.2672
+          ]
+        },
+        "250": {
+          "signals": 32,
+          "offered": 32,
+          "filled": 30,
+          "missed": 2,
+          "unknown": 0,
+          "higher_limit_filled": 0,
+          "cost": 1079.3515,
+          "fees": 32.3515,
+          "net": 320.6485,
+          "roi_pct": 29.708,
+          "impact_cents_per_share": 0.0,
+          "adverse": 320.6485,
+          "charged": 320.6485,
+          "without_best_day": -90.3785,
+          "adverse_without_best_day": -90.3785,
+          "charged_without_best_day": -90.3785
+        },
+        "350": {
+          "signals": 32,
+          "offered": 32,
+          "filled": 30,
+          "missed": 1,
+          "unknown": 1,
+          "higher_limit_filled": 0,
+          "cost": 1084.429,
+          "fees": 32.429,
+          "net": 215.571,
+          "roi_pct": 19.879,
+          "impact_cents_per_share": 0.0,
+          "adverse": 215.571,
+          "charged": 167.3255,
+          "without_best_day": -132.588,
+          "adverse_without_best_day": -132.588,
+          "charged_without_best_day": -180.8335
+        },
+        "500": {
+          "signals": 32,
+          "offered": 32,
+          "filled": 28,
+          "missed": 3,
+          "unknown": 1,
+          "higher_limit_filled": 0,
+          "cost": 983.923,
+          "fees": 29.923,
+          "net": 216.077,
+          "roi_pct": 21.961,
+          "impact_cents_per_share": 0.0,
+          "adverse": 216.077,
+          "charged": 167.8315,
+          "without_best_day": -84.3545,
+          "adverse_without_best_day": -84.3545,
+          "charged_without_best_day": -132.6
+        },
+        "1000": {
+          "signals": 32,
+          "offered": 32,
+          "filled": 24,
+          "missed": 4,
+          "unknown": 4,
+          "higher_limit_filled": 0,
+          "cost": 844.59028,
+          "fees": 25.64028,
+          "net": 355.40972,
+          "roi_pct": 42.081,
+          "impact_cents_per_share": 0.0396,
+          "adverse": 264.50672,
+          "charged": 216.26122,
+          "without_best_day": -2.582,
+          "adverse_without_best_day": -52.285,
+          "charged_without_best_day": -100.5305
+        }
+      },
+      "250": {
+        "100": {
+          "signals": 32,
+          "offered": 32,
+          "filled": 31,
+          "missed": 1,
+          "unknown": 0,
+          "higher_limit_filled": 0,
+          "cost": 2808.9575,
+          "fees": 83.9575,
+          "net": 691.0425,
+          "roi_pct": 24.601,
+          "impact_cents_per_share": 0.0,
+          "adverse": 691.0425,
+          "charged": 691.0425,
+          "without_best_day": -333.97125,
+          "adverse_without_best_day": -333.97125,
+          "charged_without_best_day": -333.97125
+        },
+        "150": {
+          "signals": 32,
+          "offered": 32,
+          "filled": 31,
+          "missed": 1,
+          "unknown": 0,
+          "higher_limit_filled": 0,
+          "cost": 2806.45625,
+          "fees": 83.95625,
+          "net": 693.54375,
+          "roi_pct": 24.712,
+          "impact_cents_per_share": 0.0,
+          "adverse": 693.54375,
+          "charged": 693.54375,
+          "without_best_day": -331.47,
+          "adverse_without_best_day": -331.47,
+          "charged_without_best_day": -331.47
+        },
+        "200": {
+          "signals": 32,
+          "offered": 32,
+          "filled": 31,
+          "missed": 1,
+          "unknown": 0,
+          "higher_limit_filled": 0,
+          "cost": 2803.9025,
+          "fees": 83.9025,
+          "net": 696.0975,
+          "roi_pct": 24.826,
+          "impact_cents_per_share": 0.0,
+          "adverse": 696.0975,
+          "charged": 696.0975,
+          "without_best_day": -331.47,
+          "adverse_without_best_day": -331.47,
+          "charged_without_best_day": -331.47,
+          "daily": {
+            "2026-12-19": -69.89375,
+            "2026-12-20": 1027.5675,
+            "2026-12-18": -261.57625
+          },
+          "block_95_usd": [
+            -427.609,
+            1815.668
+          ]
+        },
+        "250": {
+          "signals": 32,
+          "offered": 32,
+          "filled": 30,
+          "missed": 2,
+          "unknown": 0,
+          "higher_limit_filled": 0,
+          "cost": 2698.37875,
+          "fees": 80.87875,
+          "net": 801.62125,
+          "roi_pct": 29.708,
+          "impact_cents_per_share": 0.0,
+          "adverse": 801.62125,
+          "charged": 801.62125,
+          "without_best_day": -225.94625,
+          "adverse_without_best_day": -225.94625,
+          "charged_without_best_day": -225.94625
+        },
+        "350": {
+          "signals": 32,
+          "offered": 32,
+          "filled": 30,
+          "missed": 1,
+          "unknown": 1,
+          "higher_limit_filled": 0,
+          "cost": 2711.0725,
+          "fees": 81.0725,
+          "net": 538.9275,
+          "roi_pct": 19.879,
+          "impact_cents_per_share": 0.0,
+          "adverse": 538.9275,
+          "charged": 418.31375,
+          "without_best_day": -331.47,
+          "adverse_without_best_day": -331.47,
+          "charged_without_best_day": -452.08375
+        },
+        "500": {
+          "signals": 32,
+          "offered": 32,
+          "filled": 28,
+          "missed": 3,
+          "unknown": 1,
+          "higher_limit_filled": 0,
+          "cost": 2459.8075,
+          "fees": 74.8075,
+          "net": 540.1925,
+          "roi_pct": 21.961,
+          "impact_cents_per_share": 0.0,
+          "adverse": 540.1925,
+          "charged": 419.57875,
+          "without_best_day": -210.88625,
+          "adverse_without_best_day": -210.88625,
+          "charged_without_best_day": -331.5
+        },
+        "1000": {
+          "signals": 32,
+          "offered": 32,
+          "filled": 24,
+          "missed": 4,
+          "unknown": 4,
+          "higher_limit_filled": 0,
+          "cost": 2111.55103,
+          "fees": 64.10103,
+          "net": 888.44897,
+          "roi_pct": 42.076,
+          "impact_cents_per_share": 0.0408,
+          "adverse": 661.19147,
+          "charged": 540.57772,
+          "without_best_day": -6.455,
+          "adverse_without_best_day": -130.7125,
+          "charged_without_best_day": -251.32625
+        }
+      },
+      "500": {
+        "100": {
+          "signals": 32,
+          "offered": 32,
+          "filled": 31,
+          "missed": 1,
+          "unknown": 0,
+          "higher_limit_filled": 0,
+          "cost": 5617.915,
+          "fees": 167.915,
+          "net": 1382.085,
+          "roi_pct": 24.601,
+          "impact_cents_per_share": 0.0,
+          "adverse": 1382.085,
+          "charged": 1382.085,
+          "without_best_day": -667.9425,
+          "adverse_without_best_day": -667.9425,
+          "charged_without_best_day": -667.9425
+        },
+        "150": {
+          "signals": 32,
+          "offered": 32,
+          "filled": 30,
+          "missed": 2,
+          "unknown": 0,
+          "higher_limit_filled": 0,
+          "cost": 5401.865,
+          "fees": 161.865,
+          "net": 1098.135,
+          "roi_pct": 20.329,
+          "impact_cents_per_share": 0.0,
+          "adverse": 1098.135,
+          "charged": 1098.135,
+          "without_best_day": -662.94,
+          "adverse_without_best_day": -662.94,
+          "charged_without_best_day": -662.94
+        },
+        "200": {
+          "signals": 32,
+          "offered": 32,
+          "filled": 31,
+          "missed": 1,
+          "unknown": 0,
+          "higher_limit_filled": 0,
+          "cost": 5607.805,
+          "fees": 167.805,
+          "net": 1392.195,
+          "roi_pct": 24.826,
+          "impact_cents_per_share": 0.0,
+          "adverse": 1392.195,
+          "charged": 1392.195,
+          "without_best_day": -662.94,
+          "adverse_without_best_day": -662.94,
+          "charged_without_best_day": -662.94,
+          "daily": {
+            "2026-12-19": -139.7875,
+            "2026-12-20": 2055.135,
+            "2026-12-18": -523.1525
+          },
+          "block_95_usd": [
+            -855.2179,
+            3631.336
+          ]
+        },
+        "250": {
+          "signals": 32,
+          "offered": 32,
+          "filled": 30,
+          "missed": 2,
+          "unknown": 0,
+          "higher_limit_filled": 0,
+          "cost": 5396.7575,
+          "fees": 161.7575,
+          "net": 1603.2425,
+          "roi_pct": 29.708,
+          "impact_cents_per_share": 0.0,
+          "adverse": 1603.2425,
+          "charged": 1603.2425,
+          "without_best_day": -451.8925,
+          "adverse_without_best_day": -451.8925,
+          "charged_without_best_day": -451.8925
+        },
+        "350": {
+          "signals": 32,
+          "offered": 32,
+          "filled": 30,
+          "missed": 1,
+          "unknown": 1,
+          "higher_limit_filled": 0,
+          "cost": 5422.145,
+          "fees": 162.145,
+          "net": 1077.855,
+          "roi_pct": 19.879,
+          "impact_cents_per_share": 0.0,
+          "adverse": 1077.855,
+          "charged": 836.6275,
+          "without_best_day": -662.94,
+          "adverse_without_best_day": -662.94,
+          "charged_without_best_day": -904.1675
+        },
+        "500": {
+          "signals": 32,
+          "offered": 32,
+          "filled": 28,
+          "missed": 3,
+          "unknown": 1,
+          "higher_limit_filled": 0,
+          "cost": 4919.615,
+          "fees": 149.615,
+          "net": 1080.385,
+          "roi_pct": 21.961,
+          "impact_cents_per_share": 0.0,
+          "adverse": 1080.385,
+          "charged": 839.1575,
+          "without_best_day": -421.7725,
+          "adverse_without_best_day": -421.7725,
+          "charged_without_best_day": -663.0
+        },
+        "1000": {
+          "signals": 32,
+          "offered": 32,
+          "filled": 22,
+          "missed": 6,
+          "unknown": 4,
+          "higher_limit_filled": 0,
+          "cost": 3890.30285,
+          "fees": 117.90335,
+          "net": 1109.69715,
+          "roi_pct": 28.525,
+          "impact_cents_per_share": 0.0673,
+          "adverse": 655.18215,
+          "charged": 413.95465,
+          "without_best_day": -403.7625,
+          "adverse_without_best_day": -652.2775,
+          "charged_without_best_day": -893.505
+        }
+      }
+    },
+    "matched_10": {
+      "count": 28,
+      "by_ms": {
+        "100": {
+          "filled": 28,
+          "net": 36.732
+        },
+        "150": {
+          "filled": 28,
+          "net": 36.83205
+        },
+        "200": {
+          "filled": 28,
+          "net": 36.9342
+        },
+        "250": {
+          "filled": 28,
+          "net": 36.9342
+        },
+        "350": {
+          "filled": 27,
+          "net": 30.6474
+        },
+        "500": {
+          "filled": 26,
+          "net": 26.47705
+        },
+        "1000": {
+          "filled": 25,
+          "net": 32.37922
+        }
+      },
+      "paired_vs_200": {
+        "100": {
+          "count": 32,
+          "net": 32.81715,
+          "base_200": 33.01935
+        },
+        "150": {
+          "count": 32,
+          "net": 32.9172,
+          "base_200": 33.01935
+        },
+        "250": {
+          "count": 32,
+          "net": 33.01935,
+          "base_200": 33.01935
+        },
+        "350": {
+          "count": 31,
+          "net": 21.5571,
+          "base_200": 27.8439
+        },
+        "500": {
+          "count": 31,
+          "net": 17.38675,
+          "base_200": 27.8439
+        },
+        "1000": {
+          "count": 28,
+          "net": 32.37922,
+          "base_200": 36.9342
+        }
+      }
+    },
+    "half": {
+      "10": {
+        "signals": 32,
+        "offered": 32,
+        "filled": 32,
+        "missed": 0,
+        "unknown": 0,
+        "higher_limit_filled": 0,
+        "cost": 116.98065,
+        "fees": 3.48065,
+        "net": 33.01935,
+        "roi_pct": 28.226,
+        "impact_cents_per_share": 0.0,
+        "adverse": 33.01935,
+        "charged": 33.01935,
+        "without_best_day": -8.08335,
+        "adverse_without_best_day": -8.08335,
+        "charged_without_best_day": -8.08335
+      },
+      "50": {
+        "signals": 32,
+        "offered": 32,
+        "filled": 31,
+        "missed": 1,
+        "unknown": 0,
+        "higher_limit_filled": 0,
+        "cost": 560.7805,
+        "fees": 16.7805,
+        "net": 139.2195,
+        "roi_pct": 24.826,
+        "impact_cents_per_share": 0.0,
+        "adverse": 139.2195,
+        "charged": 139.2195,
+        "without_best_day": -66.294,
+        "adverse_without_best_day": -66.294,
+        "charged_without_best_day": -66.294
+      },
+      "100": {
+        "signals": 32,
+        "offered": 32,
+        "filled": 31,
+        "missed": 1,
+        "unknown": 0,
+        "higher_limit_filled": 0,
+        "cost": 1121.561,
+        "fees": 33.561,
+        "net": 278.439,
+        "roi_pct": 24.826,
+        "impact_cents_per_share": 0.0,
+        "adverse": 278.439,
+        "charged": 278.439,
+        "without_best_day": -132.588,
+        "adverse_without_best_day": -132.588,
+        "charged_without_best_day": -132.588
+      },
+      "500": {
+        "signals": 32,
+        "offered": 32,
+        "filled": 27,
+        "missed": 5,
+        "unknown": 0,
+        "higher_limit_filled": 0,
+        "cost": 4900.9525,
+        "fees": 145.9525,
+        "net": 599.0475,
+        "roi_pct": 12.223,
+        "impact_cents_per_share": 0.0,
+        "adverse": 599.0475,
+        "charged": 599.0475,
+        "without_best_day": -842.745,
+        "adverse_without_best_day": -842.745,
+        "charged_without_best_day": -842.745
+      }
+    },
+    "nearby": {
+      "400": {
+        "signals": 32,
+        "offered": 32,
+        "filled": 32,
+        "missed": 0,
+        "unknown": 0,
+        "higher_limit_filled": 0,
+        "cost": 116.98065,
+        "fees": 3.48065,
+        "net": 33.01935,
+        "roi_pct": 28.226,
+        "impact_cents_per_share": 0.0,
+        "adverse": 33.01935,
+        "charged": 33.01935,
+        "without_best_day": -8.08335,
+        "adverse_without_best_day": -8.08335,
+        "charged_without_best_day": -8.08335,
+        "daily": {
+          "2026-12-19": -2.79575,
+          "2026-12-20": 41.1027,
+          "2026-12-18": -5.2876
+        },
+        "block_95_usd": [
+          -11.5537,
+          76.7501
+        ]
+      },
+      "450": {
+        "signals": 32,
+        "offered": 32,
+        "filled": 32,
+        "missed": 0,
+        "unknown": 0,
+        "higher_limit_filled": 0,
+        "cost": 116.98065,
+        "fees": 3.48065,
+        "net": 33.01935,
+        "roi_pct": 28.226,
+        "impact_cents_per_share": 0.0,
+        "adverse": 33.01935,
+        "charged": 33.01935,
+        "without_best_day": -8.08335,
+        "adverse_without_best_day": -8.08335,
+        "charged_without_best_day": -8.08335,
+        "daily": {
+          "2026-12-19": -2.79575,
+          "2026-12-20": 41.1027,
+          "2026-12-18": -5.2876
+        },
+        "block_95_usd": [
+          -11.5537,
+          76.7501
+        ]
+      },
+      "550": {
+        "signals": 32,
+        "offered": 32,
+        "filled": 32,
+        "missed": 0,
+        "unknown": 0,
+        "higher_limit_filled": 0,
+        "cost": 116.98065,
+        "fees": 3.48065,
+        "net": 33.01935,
+        "roi_pct": 28.226,
+        "impact_cents_per_share": 0.0,
+        "adverse": 33.01935,
+        "charged": 33.01935,
+        "without_best_day": -8.08335,
+        "adverse_without_best_day": -8.08335,
+        "charged_without_best_day": -8.08335,
+        "daily": {
+          "2026-12-19": -2.79575,
+          "2026-12-20": 41.1027,
+          "2026-12-18": -5.2876
+        },
+        "block_95_usd": [
+          -11.5537,
+          76.7501
+        ]
+      },
+      "600": {
+        "signals": 30,
+        "offered": 30,
+        "filled": 30,
+        "missed": 0,
+        "unknown": 0,
+        "higher_limit_filled": 0,
+        "cost": 111.18265,
+        "fees": 3.28265,
+        "net": 28.81735,
+        "roi_pct": 25.919,
+        "impact_cents_per_share": 0.0,
+        "adverse": 28.81735,
+        "charged": 28.81735,
+        "without_best_day": -5.79755,
+        "adverse_without_best_day": -5.79755,
+        "charged_without_best_day": -5.79755,
+        "daily": {
+          "2026-12-19": -2.79575,
+          "2026-12-20": 34.6149,
+          "2026-12-18": -3.0018
+        },
+        "block_95_usd": [
+          -13.1798,
+          71.7664
+        ]
+      }
+    },
+    "split": {
+      "5": {
+        "signals": 40,
+        "cost": 658.40835,
+        "net": 261.59165,
+        "zero": 2,
+        "partial": 1,
+        "full": 36,
+        "unknown": 1,
+        "orders_visible": 182
+      },
+      "10": {
+        "signals": 39,
+        "cost": 1305.2938,
+        "net": 504.7062,
+        "zero": 2,
+        "partial": 2,
+        "full": 35,
+        "unknown": 0,
+        "orders_visible": 361
+      },
+      "20": {
+        "signals": 36,
+        "cost": 2453.7671,
+        "net": 566.2329,
+        "zero": 2,
+        "partial": 1,
+        "full": 33,
+        "unknown": 0,
+        "orders_visible": 662
+      },
+      "25": {
+        "signals": 36,
+        "cost": 3064.7966,
+        "net": 705.2034,
+        "zero": 2,
+        "partial": 1,
+        "full": 33,
+        "unknown": 0,
+        "orders_visible": 827
+      },
+      "50": {
+        "signals": 32,
+        "cost": 5617.4541,
+        "net": 1402.5459,
+        "zero": 0,
+        "partial": 1,
+        "full": 31,
+        "unknown": 0,
+        "orders_visible": 1552
+      },
+      "100": {
+        "signals": 26,
+        "cost": 9733.63715,
+        "net": 1266.36285,
+        "zero": 0,
+        "partial": 1,
+        "full": 25,
+        "unknown": 0,
+        "orders_visible": 2597
+      }
+    }
+  }
+}

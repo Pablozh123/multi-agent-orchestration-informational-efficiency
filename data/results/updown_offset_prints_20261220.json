@@ -1,0 +1,5191 @@
+{
+  "revision": "f846bf0a142e3697b463b28f327542d315ea0d7f",
+  "hashes": {
+    "trades/date=2026-08-18/part-0.parquet": "fda4423f06cdca8c600c1f8ebea4a3a8e8aa9c6dc1ab09d1976bdc55d36d7119",
+    "l2/date=2026-08-18/part-0.parquet": "39f60c8c0c2df9197d9064605e900debc8d656ea0f8d2ee3086be3c43be66987",
+    "trades/date=2026-08-19/part-0.parquet": "66efcbe9378301cfed374c2fa2a21ee4cb3836b6cc3e67970bec76f3f0687243",
+    "l2/date=2026-08-19/part-0.parquet": "a3da9b9594117c996181c5e3703b02b4fcb3db2cde154c3e355bb5f14aeec79e",
+    "trades/date=2026-08-20/part-0.parquet": "7776fe884d984d9e259fe0e805c5d4ba96f0a79941b2230d6e099238d7adc19f",
+    "l2/date=2026-08-20/part-0.parquet": "0733f0b2d5e3cae2df74e64dda06b4c709c5be061a16dbc617c40e4b9b0196c5",
+    "trades/date=2026-08-21/part-0.parquet": "a684d2846a42f12286a45466e5bf7770b4651c456d89e5630871cf7cc171ce9c",
+    "l2/date=2026-08-21/part-0.parquet": "4b8100508cb3ce07543170c0945e9679b725684c07b45108159791407006b359"
+  },
+  "scheduled": 768,
+  "by_day": {
+    "18": {
+      "markets_with_trades": 192,
+      "book": {
+        "yes": {
+          "counts": {
+            "yes": 16647,
+            "neither": 2981,
+            "stale": 9375,
+            "ambiguous": 4813,
+            "inverted": 4
+          },
+          "first": {
+            "yes": 138,
+            "neither": 53
+          },
+          "market_votes": {
+            "yes": 191
+          },
+          "separated": 19632,
+          "aligned_pct": 84.795,
+          "first_aligned_pct": 72.251
+        },
+        "no": {
+          "counts": {
+            "neither": 3150,
+            "yes": 16575,
+            "stale": 9316,
+            "ambiguous": 4974,
+            "inverted": 2
+          },
+          "first": {
+            "neither": 69,
+            "yes": 121,
+            "inverted": 1
+          },
+          "market_votes": {
+            "yes": 191
+          },
+          "separated": 19727,
+          "aligned_pct": 84.022,
+          "first_aligned_pct": 63.351
+        }
+      },
+      "price_change": {
+        "yes": {
+          "counts": {
+            "yes": 23144,
+            "neither": 3664,
+            "ambiguous": 6957,
+            "inverted": 5,
+            "stale": 50
+          },
+          "first": {
+            "yes": 108,
+            "neither": 83
+          },
+          "market_votes": {
+            "yes": 191
+          },
+          "separated": 26813,
+          "aligned_pct": 86.316,
+          "first_aligned_pct": 56.545
+        },
+        "no": {
+          "counts": {
+            "neither": 3808,
+            "yes": 23057,
+            "ambiguous": 7103,
+            "stale": 47,
+            "inverted": 2
+          },
+          "first": {
+            "neither": 87,
+            "yes": 104
+          },
+          "market_votes": {
+            "yes": 191
+          },
+          "separated": 26867,
+          "aligned_pct": 85.819,
+          "first_aligned_pct": 54.45
+        }
+      }
+    },
+    "19": {
+      "markets_with_trades": 165,
+      "book": {
+        "yes": {
+          "counts": {
+            "yes": 21833,
+            "stale": 7340,
+            "neither": 3674,
+            "ambiguous": 6974,
+            "inverted": 8
+          },
+          "first": {
+            "yes": 122,
+            "neither": 40,
+            "inverted": 1
+          },
+          "market_votes": {
+            "yes": 163
+          },
+          "separated": 25515,
+          "aligned_pct": 85.569,
+          "first_aligned_pct": 74.847
+        },
+        "no": {
+          "counts": {
+            "stale": 7204,
+            "yes": 20483,
+            "neither": 3251,
+            "ambiguous": 6660,
+            "inverted": 5
+          },
+          "first": {
+            "yes": 109,
+            "neither": 53,
+            "inverted": 1
+          },
+          "market_votes": {
+            "yes": 163
+          },
+          "separated": 23739,
+          "aligned_pct": 86.284,
+          "first_aligned_pct": 66.871
+        }
+      },
+      "price_change": {
+        "yes": {
+          "counts": {
+            "yes": 26943,
+            "neither": 4101,
+            "ambiguous": 8608,
+            "inverted": 7,
+            "stale": 170
+          },
+          "first": {
+            "yes": 114,
+            "neither": 47,
+            "inverted": 2
+          },
+          "market_votes": {
+            "yes": 163
+          },
+          "separated": 31051,
+          "aligned_pct": 86.77,
+          "first_aligned_pct": 69.939
+        },
+        "no": {
+          "counts": {
+            "yes": 25348,
+            "neither": 3683,
+            "ambiguous": 8348,
+            "inverted": 6,
+            "stale": 218
+          },
+          "first": {
+            "yes": 99,
+            "neither": 63,
+            "inverted": 1
+          },
+          "market_votes": {
+            "yes": 163
+          },
+          "separated": 29037,
+          "aligned_pct": 87.296,
+          "first_aligned_pct": 60.736
+        }
+      }
+    },
+    "20": {
+      "markets_with_trades": 192,
+      "book": {
+        "yes": {
+          "counts": {
+            "neither": 3767,
+            "yes": 23568,
+            "ambiguous": 7348,
+            "stale": 8818,
+            "inverted": 3
+          },
+          "first": {
+            "neither": 44,
+            "yes": 148
+          },
+          "market_votes": {
+            "yes": 192
+          },
+          "separated": 27338,
+          "aligned_pct": 86.21,
+          "first_aligned_pct": 77.083
+        },
+        "no": {
+          "counts": {
+            "ambiguous": 7011,
+            "yes": 22894,
+            "neither": 3477,
+            "stale": 8416,
+            "inverted": 3
+          },
+          "first": {
+            "yes": 146,
+            "neither": 45,
+            "inverted": 1
+          },
+          "market_votes": {
+            "yes": 192
+          },
+          "separated": 26374,
+          "aligned_pct": 86.805,
+          "first_aligned_pct": 76.042
+        }
+      },
+      "price_change": {
+        "yes": {
+          "counts": {
+            "neither": 4330,
+            "yes": 29634,
+            "ambiguous": 9261,
+            "stale": 276,
+            "inverted": 3
+          },
+          "first": {
+            "neither": 56,
+            "yes": 136
+          },
+          "market_votes": {
+            "yes": 192
+          },
+          "separated": 33967,
+          "aligned_pct": 87.244,
+          "first_aligned_pct": 70.833
+        },
+        "no": {
+          "counts": {
+            "ambiguous": 8833,
+            "yes": 28717,
+            "neither": 3993,
+            "stale": 257,
+            "inverted": 1
+          },
+          "first": {
+            "yes": 134,
+            "neither": 57,
+            "inverted": 1
+          },
+          "market_votes": {
+            "yes": 192
+          },
+          "separated": 32711,
+          "aligned_pct": 87.79,
+          "first_aligned_pct": 69.792
+        }
+      }
+    },
+    "21": {
+      "markets_with_trades": 192,
+      "book": {
+        "yes": {
+          "counts": {
+            "ambiguous": 7215,
+            "stale": 14697,
+            "yes": 21426,
+            "neither": 4902,
+            "inverted": 1
+          },
+          "first": {
+            "yes": 133,
+            "neither": 59
+          },
+          "market_votes": {
+            "yes": 192
+          },
+          "separated": 26329,
+          "aligned_pct": 81.378,
+          "first_aligned_pct": 69.271
+        },
+        "no": {
+          "counts": {
+            "stale": 13842,
+            "neither": 4420,
+            "yes": 20142,
+            "ambiguous": 6680,
+            "inverted": 1
+          },
+          "first": {
+            "neither": 51,
+            "yes": 141
+          },
+          "market_votes": {
+            "yes": 192
+          },
+          "separated": 24563,
+          "aligned_pct": 82.001,
+          "first_aligned_pct": 73.438
+        }
+      },
+      "price_change": {
+        "yes": {
+          "counts": {
+            "ambiguous": 10285,
+            "yes": 31938,
+            "neither": 5774,
+            "stale": 243,
+            "inverted": 1
+          },
+          "first": {
+            "yes": 129,
+            "neither": 63
+          },
+          "market_votes": {
+            "yes": 192
+          },
+          "separated": 37713,
+          "aligned_pct": 84.687,
+          "first_aligned_pct": 67.188
+        },
+        "no": {
+          "counts": {
+            "yes": 30064,
+            "neither": 5288,
+            "ambiguous": 9550,
+            "stale": 182,
+            "inverted": 1
+          },
+          "first": {
+            "yes": 133,
+            "neither": 59
+          },
+          "market_votes": {
+            "yes": 192
+          },
+          "separated": 35353,
+          "aligned_pct": 85.039,
+          "first_aligned_pct": 69.271
+        }
+      }
+    }
+  },
+  "alignment": {
+    "book": {
+      "yes": {
+        "counts": {
+          "yes": 83474,
+          "neither": 15324,
+          "stale": 40230,
+          "ambiguous": 26350,
+          "inverted": 16
+        },
+        "first": {
+          "yes": 541,
+          "neither": 196,
+          "inverted": 1
+        },
+        "market_votes": {
+          "yes": 738
+        },
+        "separated": 98814,
+        "aligned_pct": 84.476,
+        "first_aligned_pct": 73.306
+      },
+      "no": {
+        "counts": {
+          "neither": 14298,
+          "yes": 80094,
+          "stale": 38778,
+          "ambiguous": 25325,
+          "inverted": 11
+        },
+        "first": {
+          "neither": 218,
+          "yes": 517,
+          "inverted": 3
+        },
+        "market_votes": {
+          "yes": 738
+        },
+        "separated": 94403,
+        "aligned_pct": 84.843,
+        "first_aligned_pct": 70.054
+      }
+    },
+    "price_change": {
+      "yes": {
+        "counts": {
+          "yes": 111659,
+          "neither": 17869,
+          "ambiguous": 35111,
+          "inverted": 16,
+          "stale": 739
+        },
+        "first": {
+          "yes": 487,
+          "neither": 249,
+          "inverted": 2
+        },
+        "market_votes": {
+          "yes": 738
+        },
+        "separated": 129544,
+        "aligned_pct": 86.194,
+        "first_aligned_pct": 65.989
+      },
+      "no": {
+        "counts": {
+          "neither": 16772,
+          "yes": 107186,
+          "ambiguous": 33834,
+          "stale": 704,
+          "inverted": 10
+        },
+        "first": {
+          "neither": 266,
+          "yes": 470,
+          "inverted": 2
+        },
+        "market_votes": {
+          "yes": 738
+        },
+        "separated": 123968,
+        "aligned_pct": 86.463,
+        "first_aligned_pct": 63.686
+      }
+    }
+  },
+  "control_sha256": "c0680bbb5951a16c10100384562b7d37747d10860237e21b4fa039667863ddba",
+  "purchases": {
+    "events": 748,
+    "observed": 592,
+    "without_prints": 0,
+    "reported": 476,
+    "reported_pct": 80.405,
+    "fresh": 476,
+    "fresh_pct": 80.405,
+    "both_in_window": 475,
+    "both_in_window_pct": 80.236,
+    "rows": [
+      {
+        "start": 1787011500,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 773000
+      },
+      {
+        "start": 1787011800,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 636000
+      },
+      {
+        "start": 1787012400,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 511000
+      },
+      {
+        "start": 1787012700,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 469000
+      },
+      {
+        "start": 1787013300,
+        "outcome": "no",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787013600,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 138000
+      },
+      {
+        "start": 1787015100,
+        "outcome": "no",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787015400,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 48000
+      },
+      {
+        "start": 1787016000,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1051000
+      },
+      {
+        "start": 1787016300,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1113000
+      },
+      {
+        "start": 1787016900,
+        "outcome": "yes",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787017200,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 222000
+      },
+      {
+        "start": 1787017800,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1945000
+      },
+      {
+        "start": 1787018100,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 6000
+      },
+      {
+        "start": 1787020500,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 221000
+      },
+      {
+        "start": 1787021400,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 150000
+      },
+      {
+        "start": 1787021700,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 411000
+      },
+      {
+        "start": 1787022300,
+        "outcome": "yes",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787022600,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 511000
+      },
+      {
+        "start": 1787023500,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1181000
+      },
+      {
+        "start": 1787024100,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 85000
+      },
+      {
+        "start": 1787024400,
+        "outcome": "no",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787025000,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 62000
+      },
+      {
+        "start": 1787025300,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 69000
+      },
+      {
+        "start": 1787025900,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 117000
+      },
+      {
+        "start": 1787026200,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 170000
+      },
+      {
+        "start": 1787026800,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1275000
+      },
+      {
+        "start": 1787027100,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 601000
+      },
+      {
+        "start": 1787028000,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 581000
+      },
+      {
+        "start": 1787028600,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1553000
+      },
+      {
+        "start": 1787028900,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1622000
+      },
+      {
+        "start": 1787029500,
+        "outcome": "no",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787029800,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1137000
+      },
+      {
+        "start": 1787030700,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 910000
+      },
+      {
+        "start": 1787031300,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1268000
+      },
+      {
+        "start": 1787032200,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1150000
+      },
+      {
+        "start": 1787032500,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 231000
+      },
+      {
+        "start": 1787033100,
+        "outcome": "no",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787034000,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1959000
+      },
+      {
+        "start": 1787034300,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 871000
+      },
+      {
+        "start": 1787034900,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1268000
+      },
+      {
+        "start": 1787035200,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1000000
+      },
+      {
+        "start": 1787035800,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 955000
+      },
+      {
+        "start": 1787036100,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1139000
+      },
+      {
+        "start": 1787036700,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 150000
+      },
+      {
+        "start": 1787037000,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 351000
+      },
+      {
+        "start": 1787037600,
+        "outcome": "yes",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787037900,
+        "outcome": "no",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787038500,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1157000
+      },
+      {
+        "start": 1787038800,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 535000
+      },
+      {
+        "start": 1787039400,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 815000
+      },
+      {
+        "start": 1787040300,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 222000
+      },
+      {
+        "start": 1787041200,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 29000
+      },
+      {
+        "start": 1787041500,
+        "outcome": "no",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787042400,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 176000
+      },
+      {
+        "start": 1787043000,
+        "outcome": "no",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787043900,
+        "outcome": "yes",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787044200,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 478000
+      },
+      {
+        "start": 1787044800,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1308000
+      },
+      {
+        "start": 1787045100,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 62000
+      },
+      {
+        "start": 1787045700,
+        "outcome": "no",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787046000,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 938000
+      },
+      {
+        "start": 1787046600,
+        "outcome": "yes",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787046900,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 633000
+      },
+      {
+        "start": 1787047500,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 442000
+      },
+      {
+        "start": 1787047800,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1373000
+      },
+      {
+        "start": 1787048400,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1077000
+      },
+      {
+        "start": 1787048700,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1782000
+      },
+      {
+        "start": 1787049300,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1072000
+      },
+      {
+        "start": 1787049600,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 250000
+      },
+      {
+        "start": 1787050200,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 281000
+      },
+      {
+        "start": 1787050500,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1238000
+      },
+      {
+        "start": 1787051100,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 46000
+      },
+      {
+        "start": 1787051400,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 210000
+      },
+      {
+        "start": 1787052000,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 718000
+      },
+      {
+        "start": 1787052300,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 736000
+      },
+      {
+        "start": 1787052900,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1350000
+      },
+      {
+        "start": 1787053200,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 250000
+      },
+      {
+        "start": 1787053800,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1253000
+      },
+      {
+        "start": 1787054100,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1251000
+      },
+      {
+        "start": 1787054700,
+        "outcome": "no",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787055000,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 658000
+      },
+      {
+        "start": 1787055600,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 404000
+      },
+      {
+        "start": 1787055900,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 657000
+      },
+      {
+        "start": 1787056500,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1096000
+      },
+      {
+        "start": 1787056800,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 556000
+      },
+      {
+        "start": 1787057700,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1242000
+      },
+      {
+        "start": 1787058300,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 849000
+      },
+      {
+        "start": 1787059200,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1172000
+      },
+      {
+        "start": 1787059500,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 594000
+      },
+      {
+        "start": 1787060100,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 891000
+      },
+      {
+        "start": 1787060400,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 80000
+      },
+      {
+        "start": 1787061900,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 84000
+      },
+      {
+        "start": 1787062200,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": false,
+        "first_lag_us": 1991000
+      },
+      {
+        "start": 1787062800,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 55000
+      },
+      {
+        "start": 1787063700,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 445000
+      },
+      {
+        "start": 1787064000,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1169000
+      },
+      {
+        "start": 1787065800,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1381000
+      },
+      {
+        "start": 1787066400,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1055000
+      },
+      {
+        "start": 1787066700,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 49000
+      },
+      {
+        "start": 1787067300,
+        "outcome": "yes",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787067600,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1124000
+      },
+      {
+        "start": 1787068200,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1235000
+      },
+      {
+        "start": 1787068500,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1877000
+      },
+      {
+        "start": 1787069100,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 154000
+      },
+      {
+        "start": 1787069400,
+        "outcome": "yes",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787070000,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 605000
+      },
+      {
+        "start": 1787070300,
+        "outcome": "no",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787070900,
+        "outcome": "no",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787071200,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 783000
+      },
+      {
+        "start": 1787071800,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 413000
+      },
+      {
+        "start": 1787072100,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 422000
+      },
+      {
+        "start": 1787072700,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1156000
+      },
+      {
+        "start": 1787073000,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 459000
+      },
+      {
+        "start": 1787073600,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 489000
+      },
+      {
+        "start": 1787074500,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 455000
+      },
+      {
+        "start": 1787074800,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 724000
+      },
+      {
+        "start": 1787075700,
+        "outcome": "yes",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787076300,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1277000
+      },
+      {
+        "start": 1787077500,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1153000
+      },
+      {
+        "start": 1787078100,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1474000
+      },
+      {
+        "start": 1787078400,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 204000
+      },
+      {
+        "start": 1787079000,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 304000
+      },
+      {
+        "start": 1787079300,
+        "outcome": "yes",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787079900,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 345000
+      },
+      {
+        "start": 1787080200,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 182000
+      },
+      {
+        "start": 1787080800,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 227000
+      },
+      {
+        "start": 1787081100,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1402000
+      },
+      {
+        "start": 1787081700,
+        "outcome": "yes",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787082000,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 670000
+      },
+      {
+        "start": 1787082600,
+        "outcome": "no",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787082900,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 848000
+      },
+      {
+        "start": 1787083500,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 416000
+      },
+      {
+        "start": 1787083800,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 59000
+      },
+      {
+        "start": 1787084700,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 435000
+      },
+      {
+        "start": 1787085300,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 353000
+      },
+      {
+        "start": 1787085600,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 42000
+      },
+      {
+        "start": 1787086200,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 189000
+      },
+      {
+        "start": 1787086500,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 664000
+      },
+      {
+        "start": 1787087100,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 597000
+      },
+      {
+        "start": 1787087400,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 833000
+      },
+      {
+        "start": 1787088000,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1072000
+      },
+      {
+        "start": 1787088300,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1498000
+      },
+      {
+        "start": 1787088900,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 694000
+      },
+      {
+        "start": 1787089200,
+        "outcome": "yes",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787089800,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1179000
+      },
+      {
+        "start": 1787090100,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1724000
+      },
+      {
+        "start": 1787090700,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 942000
+      },
+      {
+        "start": 1787091000,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 908000
+      },
+      {
+        "start": 1787091600,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 740000
+      },
+      {
+        "start": 1787091900,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 27000
+      },
+      {
+        "start": 1787092500,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 61000
+      },
+      {
+        "start": 1787092800,
+        "outcome": "yes",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787093400,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1830000
+      },
+      {
+        "start": 1787094600,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 776000
+      },
+      {
+        "start": 1787095200,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1103000
+      },
+      {
+        "start": 1787096100,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 344000
+      },
+      {
+        "start": 1787096400,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 760000
+      },
+      {
+        "start": 1787097300,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 638000
+      },
+      {
+        "start": 1787097900,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 461000
+      },
+      {
+        "start": 1787098200,
+        "outcome": "yes",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787098800,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 630000
+      },
+      {
+        "start": 1787099100,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 455000
+      },
+      {
+        "start": 1787100000,
+        "outcome": "yes",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787100900,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 442000
+      },
+      {
+        "start": 1787101500,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 650000
+      },
+      {
+        "start": 1787101800,
+        "outcome": "yes",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787102400,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 341000
+      },
+      {
+        "start": 1787103300,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 252000
+      },
+      {
+        "start": 1787103600,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 0
+      },
+      {
+        "start": 1787104200,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1236000
+      },
+      {
+        "start": 1787104500,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1404000
+      },
+      {
+        "start": 1787105100,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1350000
+      },
+      {
+        "start": 1787105400,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 589000
+      },
+      {
+        "start": 1787106000,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 524000
+      },
+      {
+        "start": 1787106300,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 329000
+      },
+      {
+        "start": 1787107200,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1028000
+      },
+      {
+        "start": 1787108700,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1551000
+      },
+      {
+        "start": 1787109000,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 315000
+      },
+      {
+        "start": 1787109900,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 628000
+      },
+      {
+        "start": 1787110800,
+        "outcome": "yes",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787111400,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 50000
+      },
+      {
+        "start": 1787111700,
+        "outcome": "yes",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787118000,
+        "outcome": "no",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787118600,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 18000
+      },
+      {
+        "start": 1787118900,
+        "outcome": "no",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787119500,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 309000
+      },
+      {
+        "start": 1787119800,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 169000
+      },
+      {
+        "start": 1787120700,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 212000
+      },
+      {
+        "start": 1787121300,
+        "outcome": "no",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787121600,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1199000
+      },
+      {
+        "start": 1787122200,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 848000
+      },
+      {
+        "start": 1787122500,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1048000
+      },
+      {
+        "start": 1787123400,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 151000
+      },
+      {
+        "start": 1787124000,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1412000
+      },
+      {
+        "start": 1787124300,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 290000
+      },
+      {
+        "start": 1787124900,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 488000
+      },
+      {
+        "start": 1787125200,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 57000
+      },
+      {
+        "start": 1787125800,
+        "outcome": "yes",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787126100,
+        "outcome": "yes",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787126700,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 244000
+      },
+      {
+        "start": 1787127000,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 195000
+      },
+      {
+        "start": 1787127600,
+        "outcome": "no",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787127900,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 258000
+      },
+      {
+        "start": 1787128500,
+        "outcome": "no",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787128800,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 196000
+      },
+      {
+        "start": 1787137500,
+        "outcome": "no",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787137800,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1651000
+      },
+      {
+        "start": 1787138400,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 857000
+      },
+      {
+        "start": 1787138700,
+        "outcome": "yes",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787139300,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 942000
+      },
+      {
+        "start": 1787140200,
+        "outcome": "no",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787140500,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 292000
+      },
+      {
+        "start": 1787141100,
+        "outcome": "yes",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787142000,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 159000
+      },
+      {
+        "start": 1787143200,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 607000
+      },
+      {
+        "start": 1787144100,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 429000
+      },
+      {
+        "start": 1787144700,
+        "outcome": "yes",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787145000,
+        "outcome": "no",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787145600,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1919000
+      },
+      {
+        "start": 1787145900,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 669000
+      },
+      {
+        "start": 1787146500,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 79000
+      },
+      {
+        "start": 1787146800,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 45000
+      },
+      {
+        "start": 1787148300,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 11000
+      },
+      {
+        "start": 1787149500,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 115000
+      },
+      {
+        "start": 1787150400,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1604000
+      },
+      {
+        "start": 1787151300,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 185000
+      },
+      {
+        "start": 1787152800,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 235000
+      },
+      {
+        "start": 1787153100,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 78000
+      },
+      {
+        "start": 1787154000,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 349000
+      },
+      {
+        "start": 1787154900,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 113000
+      },
+      {
+        "start": 1787155800,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 178000
+      },
+      {
+        "start": 1787156400,
+        "outcome": "no",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787156700,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 778000
+      },
+      {
+        "start": 1787157300,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 848000
+      },
+      {
+        "start": 1787157600,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 157000
+      },
+      {
+        "start": 1787158500,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 328000
+      },
+      {
+        "start": 1787160300,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 983000
+      },
+      {
+        "start": 1787161200,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 34000
+      },
+      {
+        "start": 1787162100,
+        "outcome": "no",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787162700,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 121000
+      },
+      {
+        "start": 1787163000,
+        "outcome": "no",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787163600,
+        "outcome": "no",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787164500,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 821000
+      },
+      {
+        "start": 1787164800,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 812000
+      },
+      {
+        "start": 1787165400,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 951000
+      },
+      {
+        "start": 1787165700,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1220000
+      },
+      {
+        "start": 1787166300,
+        "outcome": "yes",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787166600,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 471000
+      },
+      {
+        "start": 1787167200,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 810000
+      },
+      {
+        "start": 1787167500,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1404000
+      },
+      {
+        "start": 1787168100,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 555000
+      },
+      {
+        "start": 1787168400,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 18000
+      },
+      {
+        "start": 1787169000,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 970000
+      },
+      {
+        "start": 1787169300,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 45000
+      },
+      {
+        "start": 1787169900,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1420000
+      },
+      {
+        "start": 1787170200,
+        "outcome": "yes",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787170800,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 470000
+      },
+      {
+        "start": 1787171100,
+        "outcome": "no",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787171700,
+        "outcome": "yes",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787174400,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 137000
+      },
+      {
+        "start": 1787174700,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 475000
+      },
+      {
+        "start": 1787175300,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1148000
+      },
+      {
+        "start": 1787175600,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 433000
+      },
+      {
+        "start": 1787176500,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1067000
+      },
+      {
+        "start": 1787177100,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 135000
+      },
+      {
+        "start": 1787177400,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 6000
+      },
+      {
+        "start": 1787178000,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 420000
+      },
+      {
+        "start": 1787178300,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 103000
+      },
+      {
+        "start": 1787178900,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 311000
+      },
+      {
+        "start": 1787179200,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 510000
+      },
+      {
+        "start": 1787180100,
+        "outcome": "no",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787180700,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 534000
+      },
+      {
+        "start": 1787181000,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 529000
+      },
+      {
+        "start": 1787181600,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 649000
+      },
+      {
+        "start": 1787181900,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 319000
+      },
+      {
+        "start": 1787182500,
+        "outcome": "yes",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787182800,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 613000
+      },
+      {
+        "start": 1787184300,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 120000
+      },
+      {
+        "start": 1787184600,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 304000
+      },
+      {
+        "start": 1787185200,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 212000
+      },
+      {
+        "start": 1787185500,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 212000
+      },
+      {
+        "start": 1787186100,
+        "outcome": "yes",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787186400,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 154000
+      },
+      {
+        "start": 1787187000,
+        "outcome": "no",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787187900,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 238000
+      },
+      {
+        "start": 1787188200,
+        "outcome": "yes",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787188800,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 383000
+      },
+      {
+        "start": 1787189100,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1120000
+      },
+      {
+        "start": 1787189700,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 409000
+      },
+      {
+        "start": 1787190000,
+        "outcome": "no",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787190900,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 722000
+      },
+      {
+        "start": 1787191500,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 241000
+      },
+      {
+        "start": 1787191800,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 163000
+      },
+      {
+        "start": 1787192400,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1182000
+      },
+      {
+        "start": 1787192700,
+        "outcome": "yes",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787193300,
+        "outcome": "yes",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787193600,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1721000
+      },
+      {
+        "start": 1787194200,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 58000
+      },
+      {
+        "start": 1787194500,
+        "outcome": "yes",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787195100,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 481000
+      },
+      {
+        "start": 1787195400,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 806000
+      },
+      {
+        "start": 1787196000,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 147000
+      },
+      {
+        "start": 1787196300,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 223000
+      },
+      {
+        "start": 1787196900,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1763000
+      },
+      {
+        "start": 1787197200,
+        "outcome": "no",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787197800,
+        "outcome": "yes",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787198700,
+        "outcome": "no",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787199000,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 920000
+      },
+      {
+        "start": 1787199600,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 224000
+      },
+      {
+        "start": 1787199900,
+        "outcome": "no",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787200500,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1265000
+      },
+      {
+        "start": 1787200800,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 779000
+      },
+      {
+        "start": 1787201700,
+        "outcome": "yes",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787202300,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 638000
+      },
+      {
+        "start": 1787202600,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 149000
+      },
+      {
+        "start": 1787203200,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1167000
+      },
+      {
+        "start": 1787203500,
+        "outcome": "no",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787204100,
+        "outcome": "no",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787204400,
+        "outcome": "yes",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787205000,
+        "outcome": "no",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787205300,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1466000
+      },
+      {
+        "start": 1787205900,
+        "outcome": "no",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787206200,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1077000
+      },
+      {
+        "start": 1787207100,
+        "outcome": "yes",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787207700,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 864000
+      },
+      {
+        "start": 1787208000,
+        "outcome": "no",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787208600,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 600000
+      },
+      {
+        "start": 1787209800,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 331000
+      },
+      {
+        "start": 1787210400,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 58000
+      },
+      {
+        "start": 1787210700,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 85000
+      },
+      {
+        "start": 1787211300,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 68000
+      },
+      {
+        "start": 1787211600,
+        "outcome": "yes",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787212200,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 245000
+      },
+      {
+        "start": 1787212500,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 73000
+      },
+      {
+        "start": 1787213100,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 344000
+      },
+      {
+        "start": 1787214300,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 879000
+      },
+      {
+        "start": 1787214900,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 859000
+      },
+      {
+        "start": 1787215200,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 201000
+      },
+      {
+        "start": 1787215800,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1294000
+      },
+      {
+        "start": 1787216700,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 298000
+      },
+      {
+        "start": 1787217000,
+        "outcome": "no",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787217600,
+        "outcome": "yes",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787217900,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 267000
+      },
+      {
+        "start": 1787218500,
+        "outcome": "no",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787219400,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 6000
+      },
+      {
+        "start": 1787222100,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 428000
+      },
+      {
+        "start": 1787222400,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 272000
+      },
+      {
+        "start": 1787223000,
+        "outcome": "yes",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787223300,
+        "outcome": "yes",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787223900,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1245000
+      },
+      {
+        "start": 1787224200,
+        "outcome": "yes",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787224800,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 8000
+      },
+      {
+        "start": 1787225100,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1855000
+      },
+      {
+        "start": 1787225700,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 332000
+      },
+      {
+        "start": 1787226000,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 730000
+      },
+      {
+        "start": 1787226900,
+        "outcome": "yes",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787227800,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 607000
+      },
+      {
+        "start": 1787228400,
+        "outcome": "no",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787229300,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 77000
+      },
+      {
+        "start": 1787229600,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1108000
+      },
+      {
+        "start": 1787230500,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 841000
+      },
+      {
+        "start": 1787231100,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 254000
+      },
+      {
+        "start": 1787231400,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 280000
+      },
+      {
+        "start": 1787232000,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 389000
+      },
+      {
+        "start": 1787232300,
+        "outcome": "yes",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787233800,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 305000
+      },
+      {
+        "start": 1787234100,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 53000
+      },
+      {
+        "start": 1787234700,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 168000
+      },
+      {
+        "start": 1787235000,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 56000
+      },
+      {
+        "start": 1787235600,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 552000
+      },
+      {
+        "start": 1787235900,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 710000
+      },
+      {
+        "start": 1787236500,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 37000
+      },
+      {
+        "start": 1787236800,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1153000
+      },
+      {
+        "start": 1787237700,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1015000
+      },
+      {
+        "start": 1787238300,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 252000
+      },
+      {
+        "start": 1787238600,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 110000
+      },
+      {
+        "start": 1787239500,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1157000
+      },
+      {
+        "start": 1787240100,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 50000
+      },
+      {
+        "start": 1787240400,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1267000
+      },
+      {
+        "start": 1787241000,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 228000
+      },
+      {
+        "start": 1787241300,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 936000
+      },
+      {
+        "start": 1787241900,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 116000
+      },
+      {
+        "start": 1787243100,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 286000
+      },
+      {
+        "start": 1787243700,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 777000
+      },
+      {
+        "start": 1787244000,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 759000
+      },
+      {
+        "start": 1787244600,
+        "outcome": "no",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787244900,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 748000
+      },
+      {
+        "start": 1787245500,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 374000
+      },
+      {
+        "start": 1787245800,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 248000
+      },
+      {
+        "start": 1787246400,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 370000
+      },
+      {
+        "start": 1787246700,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1252000
+      },
+      {
+        "start": 1787247600,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 579000
+      },
+      {
+        "start": 1787248200,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 322000
+      },
+      {
+        "start": 1787248500,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 587000
+      },
+      {
+        "start": 1787250000,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1148000
+      },
+      {
+        "start": 1787250300,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 746000
+      },
+      {
+        "start": 1787250900,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1155000
+      },
+      {
+        "start": 1787251200,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 65000
+      },
+      {
+        "start": 1787251800,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 746000
+      },
+      {
+        "start": 1787252100,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 469000
+      },
+      {
+        "start": 1787252700,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 465000
+      },
+      {
+        "start": 1787253000,
+        "outcome": "no",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787253600,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1319000
+      },
+      {
+        "start": 1787253900,
+        "outcome": "no",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787254500,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 277000
+      },
+      {
+        "start": 1787254800,
+        "outcome": "no",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787255400,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 808000
+      },
+      {
+        "start": 1787255700,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 812000
+      },
+      {
+        "start": 1787256300,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 223000
+      },
+      {
+        "start": 1787256600,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 323000
+      },
+      {
+        "start": 1787257200,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 910000
+      },
+      {
+        "start": 1787258100,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 184000
+      },
+      {
+        "start": 1787258400,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 403000
+      },
+      {
+        "start": 1787259000,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 12000
+      },
+      {
+        "start": 1787259900,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 504000
+      },
+      {
+        "start": 1787260200,
+        "outcome": "no",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787260800,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 870000
+      },
+      {
+        "start": 1787261100,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 469000
+      },
+      {
+        "start": 1787262000,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 403000
+      },
+      {
+        "start": 1787262600,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 405000
+      },
+      {
+        "start": 1787262900,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1009000
+      },
+      {
+        "start": 1787263500,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 940000
+      },
+      {
+        "start": 1787263800,
+        "outcome": "no",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787264400,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 494000
+      },
+      {
+        "start": 1787265300,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 370000
+      },
+      {
+        "start": 1787265600,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 466000
+      },
+      {
+        "start": 1787266200,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 305000
+      },
+      {
+        "start": 1787266500,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1250000
+      },
+      {
+        "start": 1787269200,
+        "outcome": "no",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787269800,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1425000
+      },
+      {
+        "start": 1787270100,
+        "outcome": "yes",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787270700,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 254000
+      },
+      {
+        "start": 1787271000,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 219000
+      },
+      {
+        "start": 1787271600,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 232000
+      },
+      {
+        "start": 1787271900,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 660000
+      },
+      {
+        "start": 1787272500,
+        "outcome": "yes",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787273700,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 146000
+      },
+      {
+        "start": 1787274300,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 134000
+      },
+      {
+        "start": 1787274600,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 480000
+      },
+      {
+        "start": 1787276100,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 900000
+      },
+      {
+        "start": 1787276400,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 372000
+      },
+      {
+        "start": 1787277900,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 490000
+      },
+      {
+        "start": 1787278200,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 167000
+      },
+      {
+        "start": 1787278800,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 248000
+      },
+      {
+        "start": 1787279100,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1492000
+      },
+      {
+        "start": 1787279700,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 595000
+      },
+      {
+        "start": 1787280600,
+        "outcome": "yes",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787280900,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1144000
+      },
+      {
+        "start": 1787281500,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 754000
+      },
+      {
+        "start": 1787281800,
+        "outcome": "no",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787282400,
+        "outcome": "no",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787282700,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 28000
+      },
+      {
+        "start": 1787283300,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 212000
+      },
+      {
+        "start": 1787284200,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1019000
+      },
+      {
+        "start": 1787284500,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 154000
+      },
+      {
+        "start": 1787285100,
+        "outcome": "yes",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787286000,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1033000
+      },
+      {
+        "start": 1787286300,
+        "outcome": "yes",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787286900,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 620000
+      },
+      {
+        "start": 1787287200,
+        "outcome": "yes",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787287800,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1064000
+      },
+      {
+        "start": 1787288100,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 569000
+      },
+      {
+        "start": 1787288700,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 536000
+      },
+      {
+        "start": 1787289000,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1365000
+      },
+      {
+        "start": 1787289600,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 533000
+      },
+      {
+        "start": 1787289900,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 109000
+      },
+      {
+        "start": 1787290500,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 463000
+      },
+      {
+        "start": 1787291400,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 775000
+      },
+      {
+        "start": 1787291700,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 327000
+      },
+      {
+        "start": 1787292300,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 634000
+      },
+      {
+        "start": 1787293200,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 605000
+      },
+      {
+        "start": 1787293500,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 237000
+      },
+      {
+        "start": 1787294100,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 406000
+      },
+      {
+        "start": 1787294400,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 223000
+      },
+      {
+        "start": 1787295000,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 242000
+      },
+      {
+        "start": 1787295300,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1065000
+      },
+      {
+        "start": 1787296200,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 448000
+      },
+      {
+        "start": 1787297100,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 469000
+      },
+      {
+        "start": 1787297700,
+        "outcome": "no",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787298000,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 138000
+      },
+      {
+        "start": 1787298600,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 545000
+      },
+      {
+        "start": 1787298900,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 653000
+      },
+      {
+        "start": 1787299500,
+        "outcome": "yes",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787299800,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 772000
+      },
+      {
+        "start": 1787300400,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 53000
+      },
+      {
+        "start": 1787300700,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 406000
+      },
+      {
+        "start": 1787301300,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 286000
+      },
+      {
+        "start": 1787301600,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 164000
+      },
+      {
+        "start": 1787302500,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 189000
+      },
+      {
+        "start": 1787303400,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 313000
+      },
+      {
+        "start": 1787304300,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 706000
+      },
+      {
+        "start": 1787304900,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 275000
+      },
+      {
+        "start": 1787305200,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 236000
+      },
+      {
+        "start": 1787305800,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 28000
+      },
+      {
+        "start": 1787306100,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 454000
+      },
+      {
+        "start": 1787306700,
+        "outcome": "no",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787307000,
+        "outcome": "no",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787307600,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 247000
+      },
+      {
+        "start": 1787307900,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 347000
+      },
+      {
+        "start": 1787308500,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 704000
+      },
+      {
+        "start": 1787308800,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 121000
+      },
+      {
+        "start": 1787309400,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 142000
+      },
+      {
+        "start": 1787309700,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 541000
+      },
+      {
+        "start": 1787310300,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 71000
+      },
+      {
+        "start": 1787310600,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 240000
+      },
+      {
+        "start": 1787311200,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 26000
+      },
+      {
+        "start": 1787311500,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 49000
+      },
+      {
+        "start": 1787312100,
+        "outcome": "no",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787312400,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 277000
+      },
+      {
+        "start": 1787313000,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 445000
+      },
+      {
+        "start": 1787313300,
+        "outcome": "yes",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787313900,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 621000
+      },
+      {
+        "start": 1787314800,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 879000
+      },
+      {
+        "start": 1787315100,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 226000
+      },
+      {
+        "start": 1787315700,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1079000
+      },
+      {
+        "start": 1787316000,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 648000
+      },
+      {
+        "start": 1787316600,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 254000
+      },
+      {
+        "start": 1787317800,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 204000
+      },
+      {
+        "start": 1787318400,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 427000
+      },
+      {
+        "start": 1787318700,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 109000
+      },
+      {
+        "start": 1787319600,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 687000
+      },
+      {
+        "start": 1787320200,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 798000
+      },
+      {
+        "start": 1787320500,
+        "outcome": "no",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787321400,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 240000
+      },
+      {
+        "start": 1787322300,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 508000
+      },
+      {
+        "start": 1787322900,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1047000
+      },
+      {
+        "start": 1787323200,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1401000
+      },
+      {
+        "start": 1787323800,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 192000
+      },
+      {
+        "start": 1787324100,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 6000
+      },
+      {
+        "start": 1787324700,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 87000
+      },
+      {
+        "start": 1787325000,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 218000
+      },
+      {
+        "start": 1787325600,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 527000
+      },
+      {
+        "start": 1787325900,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 970000
+      },
+      {
+        "start": 1787326500,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 197000
+      },
+      {
+        "start": 1787326800,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1027000
+      },
+      {
+        "start": 1787327400,
+        "outcome": "no",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787327700,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 747000
+      },
+      {
+        "start": 1787328300,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 573000
+      },
+      {
+        "start": 1787328600,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 72000
+      },
+      {
+        "start": 1787329200,
+        "outcome": "yes",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787329500,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 877000
+      },
+      {
+        "start": 1787330100,
+        "outcome": "yes",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787330400,
+        "outcome": "no",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787331300,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 823000
+      },
+      {
+        "start": 1787331900,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 610000
+      },
+      {
+        "start": 1787332200,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 241000
+      },
+      {
+        "start": 1787332800,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 174000
+      },
+      {
+        "start": 1787333100,
+        "outcome": "no",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787333700,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 158000
+      },
+      {
+        "start": 1787334000,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 580000
+      },
+      {
+        "start": 1787334600,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1207000
+      },
+      {
+        "start": 1787334900,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 175000
+      },
+      {
+        "start": 1787335500,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1090000
+      },
+      {
+        "start": 1787336400,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 986000
+      },
+      {
+        "start": 1787336700,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 386000
+      },
+      {
+        "start": 1787337600,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 53000
+      },
+      {
+        "start": 1787338500,
+        "outcome": "no",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787339100,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 58000
+      },
+      {
+        "start": 1787339400,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 524000
+      },
+      {
+        "start": 1787340300,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 577000
+      },
+      {
+        "start": 1787340900,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1827000
+      },
+      {
+        "start": 1787341200,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 525000
+      },
+      {
+        "start": 1787341800,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 112000
+      },
+      {
+        "start": 1787342700,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 363000
+      },
+      {
+        "start": 1787343000,
+        "outcome": "no",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787343600,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 772000
+      },
+      {
+        "start": 1787343900,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 123000
+      },
+      {
+        "start": 1787344500,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 490000
+      },
+      {
+        "start": 1787344800,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 972000
+      },
+      {
+        "start": 1787345400,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 372000
+      },
+      {
+        "start": 1787345700,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 664000
+      },
+      {
+        "start": 1787346300,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1787000
+      },
+      {
+        "start": 1787347200,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 120000
+      },
+      {
+        "start": 1787347500,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 175000
+      },
+      {
+        "start": 1787348100,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 598000
+      },
+      {
+        "start": 1787348400,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 105000
+      },
+      {
+        "start": 1787349000,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 129000
+      },
+      {
+        "start": 1787349900,
+        "outcome": "no",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787350200,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 617000
+      },
+      {
+        "start": 1787350800,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 329000
+      },
+      {
+        "start": 1787351100,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 142000
+      },
+      {
+        "start": 1787352000,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1777000
+      },
+      {
+        "start": 1787352600,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1222000
+      },
+      {
+        "start": 1787352900,
+        "outcome": "yes",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787353500,
+        "outcome": "no",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1404000
+      },
+      {
+        "start": 1787353800,
+        "outcome": "yes",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787354400,
+        "outcome": "yes",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787354700,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1173000
+      },
+      {
+        "start": 1787355300,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 901000
+      },
+      {
+        "start": 1787355600,
+        "outcome": "yes",
+        "reported": false,
+        "fresh": false,
+        "both_in_window": false,
+        "first_lag_us": null
+      },
+      {
+        "start": 1787356500,
+        "outcome": "yes",
+        "reported": true,
+        "fresh": true,
+        "both_in_window": true,
+        "first_lag_us": 1496000
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "paired": {
+    "decisions": 326,
+    "by_delay": {
+      "200ms": {
+        "observed": 316,
+        "net_usd": 49.72995
+      },
+      "150ms": {
+        "observed": 318,
+        "net_usd": 50.12527
+      },
+      "350ms": {
+        "observed": 310,
+        "net_usd": 22.21355
+      },
+      "500ms": {
+        "observed": 307,
+        "net_usd": 9.1606
+      },
+      "1000ms": {
+        "observed": 291,
+        "net_usd": 21.8985
+      },
+      "200ms_half": {
+        "observed": 312,
+        "net_usd": 54.95644
+      }
+    }
+  },
+  "with_public_buy": {
+    "markets": 476,
+    "net_usd": 10.3602,
+    "visible_without_best_day_usd": -45.34698
+  }
+}

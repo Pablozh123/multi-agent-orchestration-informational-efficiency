@@ -56,17 +56,19 @@ def below_minimum(quote: tuple, limit: float, size: int) -> bool:
     return quote[0] is None and len(quote) > 5 and depth(quote[5], limit) >= size
 
 
-def snapshots(frames: Iterable, audit: Counter, offset: int = 600) -> Iterator:
+def snapshots(frames: Iterable, audit: Counter, offset: int = 600, *, step_ms: int = STEP) -> Iterator:
     """No carry beyond EOF. Invalidate lagged updates, locked books and reconnects."""
+    if step_ms <= 0:
+        raise ValueError("Expected a positive sampling interval")
     state = {}
     tick = epoch = None
     for now, session, updates in frames:
         audit["frames"] += 1
         if tick is None:
-            tick = ((now + STEP - 1) // STEP) * STEP
+            tick = ((now + step_ms - 1) // step_ms) * step_ms
         while tick < now:
             yield tick, {k: v for k, v in state.items() if tick <= v[4]}
-            tick += STEP
+            tick += step_ms
         if session != epoch:
             state.clear()
             epoch = session

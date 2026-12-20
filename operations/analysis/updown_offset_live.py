@@ -14,7 +14,11 @@ from operations.analysis.updown_settlement import resolution
 from operations.collectors.updown_offset_capture import BASE, publish, slots
 
 
-def inspect_slot(base: Path, start: int) -> tuple[str, dict | None]:
+def inspect_slot(
+    base: Path, start: int, *, tape: dict | None = None
+) -> tuple[str, dict | None]:
+    if tape:
+        raise ValueError("Expected an empty output tape")
     folder = base / str(start)
     book = folder / "btc.json"
     audit = folder / "outcome.json"
@@ -29,7 +33,8 @@ def inspect_slot(base: Path, start: int) -> tuple[str, dict | None]:
         return "incomplete", None
     if not audit.exists():
         return "unsettled", None
-    tape, markets, sources = defaultdict(dict), {}, {}
+    tape = defaultdict(dict) if tape is None else tape
+    markets, sources = {}, {}
     read_block(book, "pm", markets, {10: tape}, sources, 0)
     (m,) = manifest["markets"]
     if (

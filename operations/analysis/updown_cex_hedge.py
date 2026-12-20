@@ -399,10 +399,10 @@ def settled(root: Path, market: dict) -> dict | None:
     )
 
 
-def control_case(tape: dict, m: dict) -> dict:
+def control_case(tape: dict, m: dict, *, step_ms: int = 50) -> dict:
     """Separate PM-only control, without conditioning on any Limitless data."""
     begin = m["start"] * 1000 + 60000
-    for t in range(begin, begin + 2000, 50):
+    for t in range(begin, begin + 2000, step_ms):
         books = tape.get(t, {})
         up, down = books.get(m["up"]), books.get(m["down"])
         if any(not v or v[0] is None or not v[6] for v in (up, down)):

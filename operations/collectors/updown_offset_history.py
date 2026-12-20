@@ -1,6 +1,7 @@
 """Anonymous, pinned BTC 5m archive for four UTC dates. No trading or outcome analysis."""
 
 import json
+import re
 import shutil
 from collections import Counter
 from datetime import datetime, timedelta, timezone
@@ -114,10 +115,15 @@ def _request(client: requests.Session, name: str, part: Path, size: int) -> None
                 dest.write(chunk)
 
 
-def fetch(client: requests.Session, name: str, root: Path) -> Path:
-    if name not in FILES:
+def fetch(client: requests.Session, name: str, root: Path, files: dict = FILES) -> Path:
+    if name not in files or (
+        name != MARKETS
+        and not re.fullmatch(
+            r"(?:l2|trades)/date=2026-08-(?:0[89]|1[0-9]|2[01])/part-0\.parquet", name
+        )
+    ):
         raise ValueError("Unexpected archive path")
-    size, expected = FILES[name]
+    size, expected = files[name]
     path = root / name
     part = path.with_suffix(".partial")
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -141,16 +147,16 @@ def fetch(client: requests.Session, name: str, root: Path) -> Path:
     return path
 
 
-def select_markets(table: pa.Table) -> pa.Table:
-    start = datetime(2026, 8, 18, tzinfo=timezone.utc)
-    expected = {start + timedelta(minutes=5 * i) for i in range(288 * len(DAYS))}
+def select_markets(table: pa.Table, days: range = DAYS) -> pa.Table:
+    start = datetime(2026, 8, days.start, tzinfo=timezone.utc)
+    expected = {start + timedelta(minutes=5 * i) for i in range(288 * len(days))}
     indices = []
     columns = table.select(
         ["market_slug", "start_time", "end_time", "l2_rows"]
     ).to_pylist()
     for i, row in enumerate(columns):
         t = row["start_time"]
-        if not start <= t < start + timedelta(days=len(DAYS)):
+        if not start <= t < start + timedelta(days=len(days)):
             continue
         if (
             t not in expected
@@ -190,16 +196,20 @@ def validate_day(path: Path, expected: dict[str, int], trades: bool = False) -> 
 
 
 def download() -> None:
-    ROOT.mkdir(parents=True, exist_ok=True)
-    total = sum(size for size, _ in FILES.values())
-    if total > MAX_BYTES or shutil.disk_usage(ROOT).free < total + 500_000_000:
+    download_to(ROOT, DAYS, FILES)
+
+
+def download_to(root: Path, days: range, files: dict) -> None:
+    root.mkdir(parents=True, exist_ok=True)
+    total = sum(size for size, _ in files.values())
+    if total > MAX_BYTES or shutil.disk_usage(root).free < total + 500_000_000:
         raise OSError("Insufficient disk or download budget")
     with requests.Session() as client:
         client.trust_env = False
-        with TemporaryDirectory(dir=ROOT) as tmp:
-            raw = fetch(client, MARKETS, Path(tmp))
-            subset = select_markets(pq.read_table(raw))
-            dest = ROOT / MARKETS
+        with TemporaryDirectory(dir=root) as tmp:
+            raw = fetch(client, MARKETS, Path(tmp), files)
+            subset = select_markets(pq.read_table(raw), days)
+            dest = root / MARKETS
             pq.write_table(subset, dest.with_suffix(".partial"), compression="zstd")
             dest.with_suffix(".partial").replace(dest)
         manifest = dict(
@@ -207,26 +217,26 @@ def download() -> None:
             revision=REVISION,
             source_bytes=total,
             market_rows=subset.num_rows,
-            source_markets_sha256=FILES[MARKETS][1],
+            source_markets_sha256=files[MARKETS][1],
             markets_sha256=digest(dest),
             files={},
         )
         roster = subset.select(["start_time", "market_slug", "l2_rows"]).to_pylist()
-        for day in DAYS:
+        for day in days:
             expected = {
                 row["market_slug"]: row["l2_rows"]
                 for row in roster
                 if row["start_time"].day == day
             }
             for kind in ("l2", "trades"):
-                name = f"{kind}/date=2026-08-{day}/part-0.parquet"
-                path = fetch(client, name, ROOT)
+                name = f"{kind}/date=2026-08-{day:02}/part-0.parquet"
+                path = fetch(client, name, root, files)
                 rows = validate_day(path, expected, kind == "trades")
                 manifest["files"][name] = dict(
-                    rows=rows, bytes=FILES[name][0], sha256=FILES[name][1]
+                    rows=rows, bytes=files[name][0], sha256=files[name][1]
                 )
                 print("verified", name, rows, flush=True)
-    path = ROOT / "manifest.json"
+    path = root / "manifest.json"
     path.with_suffix(".tmp").write_text(json.dumps(manifest, indent=2, allow_nan=False))
     path.with_suffix(".tmp").replace(path)
 

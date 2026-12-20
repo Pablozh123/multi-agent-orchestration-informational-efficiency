@@ -1,5 +1,11 @@
 # STATUS.md
 
+## BTC-Tiefensignal, Verkauf und Absicherung, 20. Dezember 2026
+
+[Prüfplan, Auswertung und Live-Anleitung](docs/project/BTC_EXIT_2026-12-20.md). Von 768 untersuchten Varianten lieferten 640 modellierte Einstiege. Keine positive Untergrenze nach gemeinsamer Korrektur. Bei mindestens 500 sichtbar und zehn gekauften Anteilen Halten +52.10 USD, Verkauf bei Sekunde 90 −49.33 USD. Nur 154 von 186 Ausstiegen zum gesetzten Limit sichtbar. Auch in der getrennten CEX-Kontrolle kein verlässlicher Vorteil.
+
+Seit 19:05 UTC läuft die ergänzende Aufnahme für 566 geplante Starts mit getrennten Fenstern bei Sekunde 90 und 240. Erste Bilanz am 21. Dezember um 07:15 Uhr Zürich. `python -m operations.analysis.updown_exit_thresholds --live` und `python -m operations.analysis.updown_exit_study --live` getrennt vom 576er-Haupttest prüfen. 477 Up/Down-Tests und separat alle 2’096 Projekttests bestanden. Vier bestehende Review-Sperren ausserhalb der Änderung. Geplanter nächster Commit nach dem Lauf ist `docs(analysis): report prospective BTC depth and exit results`.
+
 ## BTC-Grössen und Latenz, 20. Dezember 2026
 
 [Grössen, Buchliquidität und Latenz](docs/project/BTC_GROESSEN_2026-12-20.md) sowie [Gegenprobe des Tiefenfilters](docs/project/BTC_TIEFENFILTER_2026-12-20.md). Auf 1’478 Signalen mit 60-Sekunden-Abrechnung waren bei 200 ms 84.9 % der Zehnerkäufe und 11.0 % der 500er zum Limit sichtbar. Netto −281.53 bzw. +4’066.79 USD. Bei halber Tiefe fiel das 500er-Modell auf −527.04 USD. Die getrennte 30-Sekunden-Kontrolle bestätigte den Befund nicht. Kein belastbarer Vorteil, keine echten Orders.

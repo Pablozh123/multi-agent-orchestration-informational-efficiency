@@ -14116,3 +14116,29 @@ Aussageprüfung im Monitor, feste Whale-Schwelle, ML-Umfang und
 Live-Trading-Schutz in anderen Modulen. Commit-Plan und Diff separat
 geprüft. Nächster Commit nach einer weiteren unabhängigen Stichprobe
 `feat(analysis): prüfe BTC-Gegentiefe für zehn Stück mit öffentlichen Abschlüssen`.
+
+## 20.12.2026, BTC 10 Stück auf Polymarket und Limitless
+
+Die [Wiederholung und Gesamtprüfung](BTC10_WIEDERHOLUNG_2026-12-20.md)
+verbindet 64 Marktpaare mit 16 neuen Paaren. Alle 60 Zeitblöcke bestanden
+die Uhrprüfung. Die strikte Zweibörsenvariante ergibt −4.30 USD im Stressmodell,
+die separate 5m-Kontrolle ohne gleichzeitigen 15m-Start +32.07 USD bei Belastung
+des unklaren Kaufs. Ausführbarkeit bleibt offen. Vier alternative Handelsplätze
+geprüft. Keine Orders, alle Aufnahmen beendet.
+
+Geprüft mit `python -m operations.analysis.updown_ten_live`,
+`python -m operations.analysis.updown_ten_repeat`,
+`python -m operations.analysis.updown_control_prints` und
+`python -m operations.analysis.updown_ten_evidence`. Hauptbericht identisch
+reproduziert, 16 Viertelstundenauszüge mit 35 Signalen verglichen.
+`python -m pytest -q` für die 343 Up/Down-Tests, `python -m ruff check`
+für die geänderten Python-Dateien und `graphify update .` bestanden.
+`python -m operations.project.update_status` ergab 1’945 bestandene Tests.
+Nächster Schritt ist die bereits definierte 5m-Teilgruppe an anderen Tagen.
+
+`python -m operations.project.review_check` bestätigte 1’945 Tests, meldete
+aber vier bestehende Befunde ausserhalb der BTC-Änderungen. Es geht um die
+Formulierung im Monitor, die feste Schwelle im Maduro-Fall, den ML-Umfang in
+speaker.py und die Handelsprüfung in auto_arm2.py und execution.py.
+Keine Freigabe für die nächste empirische Phase. Der Walk Test führte über
+STATUS zum Gesamtbericht und bestätigte 29 lokale Links in sieben Dokumenten.

@@ -1,5 +1,15 @@
 # STATUS.md
 
+## BTC 10 Stück, 20. Dezember 2026
+
+[Gesamtergebnis, Eingaben und Wiederholung](docs/project/BTC10_WIEDERHOLUNG_2026-12-20.md).
+Die öffentlichen Aufnahmen sind beendet. 80 abgerechnete Marktpaare,
+kein ausführbarer Arbitragevorteil belegt. Offene Spur ist der ungesicherte
+5m-Einstieg ab Sekunde 60 ohne zeitgleichen 15m-Start. Als einzige Regel
+auf neuen Tagen prüfen. Sichtbare Tiefe und eigene Ausführung trennen.
+343 Up/Down-Tests und 1’945 Projekttests bestanden. Ruff ohne Befund.
+Der projektweite Review hat separate offene Befunde. Keine Orders.
+
 ## BTC mit synchroner Empfangsuhr, 18. Dezember 2026
 
 [Messung zu BTC 5m und 15m](docs/project/BTC_DEPTH_2026-12-18.md).

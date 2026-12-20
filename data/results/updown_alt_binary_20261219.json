@@ -1,0 +1,3194 @@
+{
+  "kalshi": {
+    "series": "KXBTC15M",
+    "open_kxbtc5m": 0,
+    "contract_terms": "https://assets.kalshi.com/contract_terms/CRYPTO.pdf",
+    "archive": {
+      "start": 1796814000,
+      "end": 1797591600,
+      "paired": 848,
+      "missing": [
+        1796889600,
+        1796890500,
+        1796891400,
+        1796892300,
+        1796893200,
+        1796894100,
+        1796895000,
+        1796895900,
+        1797494400,
+        1797495300,
+        1797496200,
+        1797497100,
+        1797498000,
+        1797498900,
+        1797499800,
+        1797500700
+      ],
+      "pm_kalshi": {
+        "Down_Down": 434,
+        "Up_Up": 409,
+        "Down_Up": 3,
+        "Up_Down": 2
+      },
+      "ordered": {
+        "one": 843,
+        "neither": 2,
+        "both": 3
+      },
+      "median_abs_strike_usd": 2.163519,
+      "disagreements": [
+        {
+          "start": 1796834700,
+          "pm_strike": 50692.97299488727,
+          "kalshi": {
+            "ticker": "KXBTC15M-26DEC091200-00",
+            "start": 1796834700,
+            "end": 1796835600,
+            "strike": 50702.01,
+            "close": 50702.22,
+            "winner": "Up"
+          },
+          "pm": "Down",
+          "coverage": "neither"
+        },
+        {
+          "start": 1796850000,
+          "pm_strike": 50133.638074747294,
+          "kalshi": {
+            "ticker": "KXBTC15M-26DEC091615-15",
+            "start": 1796850000,
+            "end": 1796850900,
+            "strike": 50142.32,
+            "close": 50139.97,
+            "winner": "Down"
+          },
+          "pm": "Up",
+          "coverage": "both"
+        },
+        {
+          "start": 1796980500,
+          "pm_strike": 46536.43206585683,
+          "kalshi": {
+            "ticker": "KXBTC15M-26DEC110430-30",
+            "start": 1796980500,
+            "end": 1796981400,
+            "strike": 46532.16,
+            "close": 46533.69,
+            "winner": "Up"
+          },
+          "pm": "Down",
+          "coverage": "both"
+        },
+        {
+          "start": 1797181200,
+          "pm_strike": 47634.69244323914,
+          "kalshi": {
+            "ticker": "KXBTC15M-26DEC131215-15",
+            "start": 1797181200,
+            "end": 1797182100,
+            "strike": 47626.7,
+            "close": 47626.89,
+            "winner": "Up"
+          },
+          "pm": "Down",
+          "coverage": "both"
+        },
+        {
+          "start": 1797333300,
+          "pm_strike": 45379.89952170162,
+          "kalshi": {
+            "ticker": "KXBTC15M-26DEC150630-30",
+            "start": 1797333300,
+            "end": 1797334200,
+            "strike": 45378.73,
+            "close": 45373.54,
+            "winner": "Down"
+          },
+          "pm": "Up",
+          "coverage": "neither"
+        }
+      ]
+    },
+    "live": {
+      "blocks": [
+        {
+          "start": 1797717300,
+          "rows": 143,
+          "residual_ms": 2,
+          "errors": 0,
+          "included": true
+        },
+        {
+          "start": 1797717600,
+          "rows": 0,
+          "residual_ms": 1,
+          "errors": 0,
+          "included": false
+        },
+        {
+          "start": 1797717900,
+          "rows": 281,
+          "residual_ms": 1,
+          "errors": 0,
+          "included": true
+        },
+        {
+          "start": 1797718200,
+          "rows": 282,
+          "residual_ms": 0,
+          "errors": 0,
+          "included": true
+        },
+        {
+          "start": 1797718500,
+          "rows": 0,
+          "residual_ms": 2,
+          "errors": 0,
+          "included": false
+        },
+        {
+          "start": 1797718800,
+          "rows": 281,
+          "residual_ms": 0,
+          "errors": 0,
+          "included": true
+        },
+        {
+          "start": 1797719100,
+          "rows": 282,
+          "residual_ms": 3,
+          "errors": 0,
+          "included": true
+        }
+      ],
+      "markets": [
+        "KXBTC15M-26DEC191700-00",
+        "KXBTC15M-26DEC191715-15",
+        "KXBTC15M-26DEC191730-30"
+      ],
+      "books": 1269,
+      "both_10": 1108,
+      "rtt_ms_median": 114,
+      "enough_10": {
+        "up": 1216,
+        "down": 1161
+      },
+      "median_both_cost_usd": 10.0772,
+      "min_both_cost_usd": 10.0121,
+      "median_10_cost_usd": {
+        "up": 1.05775,
+        "down": 4.6733
+      }
+    }
+  },
+  "outfox": {
+    "terms": [
+      {
+        "id": "binaryPriceExternal",
+        "operator": ">",
+        "fallback_24h": 0.5,
+        "sha256": "a08550d0061c58dbab6cca4e79688492fdc6d9fe76d7f8d5a66829223e68600b",
+        "global_scale": "1.0",
+        "fox_scales": {
+          "None": 30
+        },
+        "received_ms": 1797718270527
+      },
+      {
+        "id": "binaryPriceExternal",
+        "operator": ">",
+        "fallback_24h": 0.5,
+        "sha256": "a08550d0061c58dbab6cca4e79688492fdc6d9fe76d7f8d5a66829223e68600b",
+        "global_scale": "1.0",
+        "fox_scales": {
+          "None": 30
+        },
+        "received_ms": 1797730654446
+      }
+    ],
+    "clock_residuals_ms": [
+      0,
+      0,
+      0,
+      4,
+      0,
+      1,
+      2,
+      1,
+      -2,
+      1,
+      1,
+      1,
+      1,
+      2,
+      0,
+      3,
+      1,
+      1,
+      1,
+      0,
+      3,
+      2,
+      -1,
+      3,
+      -1,
+      1,
+      1,
+      0,
+      -1,
+      3,
+      2,
+      1,
+      2,
+      -1,
+      3,
+      -2,
+      0,
+      -1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      2,
+      1,
+      1
+    ],
+    "markets": {
+      "5m": {
+        "markets": 47,
+        "books": 24509,
+        "median_rtt_ms": 226,
+        "median_spread": 0.99953,
+        "median_age_ms": 579,
+        "age_0_500ms": 8726,
+        "age_0_1000ms": 24507,
+        "support": {
+          "10": {
+            "sides": 48916,
+            "full": 48644,
+            "minimum": 0,
+            "both_visible_again": 43804,
+            "both_above_floor": 0,
+            "no_followup": 1322
+          },
+          "50": {
+            "sides": 48916,
+            "full": 48641,
+            "minimum": 48512,
+            "both_visible_again": 43769,
+            "both_above_floor": 43642,
+            "no_followup": 1322
+          }
+        },
+        "settlements": {
+          "pm_fox": {
+            "Down_Down": 24,
+            "Up_Up": 23
+          },
+          "verified": 47,
+          "ordered": {
+            "one": 47
+          },
+          "median_abs_strike_usd": 0.002416,
+          "max_abs_strike_usd": 0.00492443,
+          "exceptions": []
+        }
+      },
+      "15m": {
+        "markets": 16,
+        "books": 24513,
+        "median_rtt_ms": 226,
+        "median_spread": 0.07,
+        "median_age_ms": 582,
+        "age_0_500ms": 8503,
+        "age_0_1000ms": 24508,
+        "support": {
+          "10": {
+            "sides": 48894,
+            "full": 48772,
+            "minimum": 0,
+            "both_visible_again": 40626,
+            "both_above_floor": 0,
+            "no_followup": 1320
+          },
+          "50": {
+            "sides": 48894,
+            "full": 48772,
+            "minimum": 43334,
+            "both_visible_again": 40623,
+            "both_above_floor": 35424,
+            "no_followup": 1320
+          }
+        },
+        "settlements": {
+          "pm_fox": {
+            "Down_Down": 10,
+            "Up_Up": 6
+          },
+          "verified": 16,
+          "ordered": {
+            "one": 16
+          },
+          "median_abs_strike_usd": 0.002463,
+          "max_abs_strike_usd": 0.00492443,
+          "exceptions": []
+        }
+      }
+    },
+    "mirror": {
+      "ws_blocks": 47,
+      "yes_updates": 1568,
+      "no_updates": 1568,
+      "synchronous": 1565,
+      "mirrored": 1565,
+      "unique_yes_prints": 7,
+      "unique_yes_prints_ge_10": 5
+    }
+  },
+  "pairs": {
+    "start": 1797717000,
+    "planned_stop": 1797731100,
+    "aligned_slots": [
+      1797717008,
+      1797717308,
+      1797717609,
+      1797717908,
+      1797718208,
+      1797718508,
+      1797718808,
+      1797719108,
+      1797719408,
+      1797719708,
+      1797720008,
+      1797720308,
+      1797720608,
+      1797720908,
+      1797721208,
+      1797721508,
+      1797721808,
+      1797722108,
+      1797722408,
+      1797722708,
+      1797723008,
+      1797723308,
+      1797723608,
+      1797723908,
+      1797724208,
+      1797724508,
+      1797724808,
+      1797725108,
+      1797725408,
+      1797725708,
+      1797726008,
+      1797726308,
+      1797726608,
+      1797726908,
+      1797727208,
+      1797727508,
+      1797727808,
+      1797728108,
+      1797728408,
+      1797728708,
+      1797729008,
+      1797729308,
+      1797729608,
+      1797729908,
+      1797730208,
+      1797730508,
+      1797730808
+    ],
+    "inputs_sha256": "a9a5cb42e652776ee421b943ccf4051b5da35a10600e0e0fa973d3c8e877917a",
+    "frozen_pm_lm": {
+      "fresh": 20,
+      "ordered": 7,
+      "enough_10": 20,
+      "nominal": 0,
+      "minimum": 0,
+      "signals": 34,
+      "original_status": {
+        "pair": 24,
+        "unknown_hedge": 6,
+        "miss": 2,
+        "unknown_pm": 2
+      }
+    },
+    "simultaneous": {
+      "limitless_15m_10": {
+        "markets": 16,
+        "counts": {
+          "up_depth": 16453,
+          "down_depth": 16415,
+          "down_positive": 934,
+          "up_positive": 502,
+          "up_ordered_positive": 165,
+          "down_ordered_positive": 600
+        }
+      },
+      "limitless_15m_50": {
+        "markets": 16,
+        "counts": {
+          "up_depth": 15987,
+          "down_depth": 16282,
+          "down_positive": 732,
+          "up_positive": 379,
+          "up_ordered_positive": 95,
+          "up_above_floor": 56,
+          "down_ordered_positive": 438,
+          "down_above_floor": 224
+        }
+      },
+      "limitless_5m_10": {
+        "markets": 47,
+        "counts": {
+          "up_depth": 6780,
+          "down_depth": 6438,
+          "down_positive": 15,
+          "down_ordered_positive": 15,
+          "up_positive": 43
+        }
+      },
+      "limitless_5m_50": {
+        "markets": 47,
+        "counts": {
+          "up_depth": 6517,
+          "down_depth": 6178,
+          "down_positive": 15,
+          "down_ordered_positive": 15,
+          "up_positive": 41
+        }
+      },
+      "pm_15m_10": {
+        "markets": 16,
+        "counts": {
+          "up_depth": 17034,
+          "down_depth": 18737,
+          "down_positive": 40,
+          "up_positive": 43,
+          "up_ordered_positive": 14,
+          "down_ordered_positive": 17
+        }
+      },
+      "pm_15m_50": {
+        "markets": 16,
+        "counts": {
+          "up_depth": 19609,
+          "down_depth": 19778,
+          "down_positive": 41,
+          "up_positive": 45,
+          "up_ordered_positive": 15,
+          "up_above_floor": 15,
+          "down_ordered_positive": 18,
+          "down_above_floor": 17
+        }
+      },
+      "pm_5m_10": {
+        "markets": 47,
+        "counts": {
+          "up_depth": 14703,
+          "down_depth": 15259
+        }
+      },
+      "pm_5m_50": {
+        "markets": 47,
+        "counts": {
+          "up_depth": 16401,
+          "down_depth": 16737
+        }
+      }
+    },
+    "signals": {
+      "pm_10": {
+        "signals": 0,
+        "above_floor": 0,
+        "side": {},
+        "minutes": {},
+        "limit_net_usd": null,
+        "visible_net_usd": null,
+        "high_fee_positive": 0,
+        "median_remaining_s": null,
+        "delays": {
+          "300": {
+            "status": {},
+            "sampled_throughout": 0,
+            "stress_usd": null,
+            "stress_high_fee_usd": null,
+            "median_ms": null
+          },
+          "600": {
+            "status": {},
+            "sampled_throughout": 0,
+            "stress_usd": null,
+            "stress_high_fee_usd": null,
+            "median_ms": null
+          },
+          "1000": {
+            "status": {},
+            "sampled_throughout": 0,
+            "stress_usd": null,
+            "stress_high_fee_usd": null,
+            "median_ms": null
+          }
+        },
+        "periods": {
+          "first_hour": {
+            "signals": 0,
+            "base": {
+              "status": {},
+              "sampled_throughout": 0,
+              "stress_usd": null,
+              "stress_high_fee_usd": null,
+              "median_ms": null
+            }
+          },
+          "last_hour": {
+            "signals": 0,
+            "base": {
+              "status": {},
+              "sampled_throughout": 0,
+              "stress_usd": null,
+              "stress_high_fee_usd": null,
+              "median_ms": null
+            }
+          }
+        }
+      },
+      "pm_50": {
+        "signals": 0,
+        "above_floor": 0,
+        "side": {},
+        "minutes": {},
+        "limit_net_usd": null,
+        "visible_net_usd": null,
+        "high_fee_positive": 0,
+        "median_remaining_s": null,
+        "delays": {
+          "300": {
+            "status": {},
+            "sampled_throughout": 0,
+            "stress_usd": null,
+            "stress_high_fee_usd": null,
+            "median_ms": null
+          },
+          "600": {
+            "status": {},
+            "sampled_throughout": 0,
+            "stress_usd": null,
+            "stress_high_fee_usd": null,
+            "median_ms": null
+          },
+          "1000": {
+            "status": {},
+            "sampled_throughout": 0,
+            "stress_usd": null,
+            "stress_high_fee_usd": null,
+            "median_ms": null
+          }
+        },
+        "periods": {
+          "first_hour": {
+            "signals": 0,
+            "base": {
+              "status": {},
+              "sampled_throughout": 0,
+              "stress_usd": null,
+              "stress_high_fee_usd": null,
+              "median_ms": null
+            }
+          },
+          "last_hour": {
+            "signals": 0,
+            "base": {
+              "status": {},
+              "sampled_throughout": 0,
+              "stress_usd": null,
+              "stress_high_fee_usd": null,
+              "median_ms": null
+            }
+          }
+        }
+      },
+      "limitless_10": {
+        "signals": 13,
+        "above_floor": 0,
+        "side": {
+          "up": 3,
+          "down": 10
+        },
+        "minutes": {
+          "15": 12,
+          "5": 1
+        },
+        "limit_net_usd": 5.57871,
+        "visible_net_usd": 5.78029,
+        "high_fee_positive": 10,
+        "median_remaining_s": 807.35,
+        "delays": {
+          "300": {
+            "status": {
+              "both": 8,
+              "first_only": 4,
+              "unknown_first": 1
+            },
+            "sampled_throughout": 0,
+            "stress_usd": -18.54971,
+            "stress_high_fee_usd": -19.55771,
+            "median_ms": 2181.0
+          },
+          "600": {
+            "status": {
+              "both": 8,
+              "first_only": 4,
+              "unknown_first": 1
+            },
+            "sampled_throughout": 0,
+            "stress_usd": -18.44971,
+            "stress_high_fee_usd": -19.45771,
+            "median_ms": 2557.5
+          },
+          "1000": {
+            "status": {
+              "both": 8,
+              "first_only": 4,
+              "unknown_first": 1
+            },
+            "sampled_throughout": 0,
+            "stress_usd": -18.44971,
+            "stress_high_fee_usd": -19.45771,
+            "median_ms": 2857.5
+          }
+        },
+        "periods": {
+          "first_hour": {
+            "signals": 3,
+            "base": {
+              "status": {
+                "both": 1,
+                "first_only": 2
+              },
+              "sampled_throughout": 0,
+              "stress_usd": -10.82679,
+              "stress_high_fee_usd": -10.95279,
+              "median_ms": 2068
+            }
+          },
+          "last_hour": {
+            "signals": 3,
+            "base": {
+              "status": {
+                "first_only": 1,
+                "both": 2
+              },
+              "sampled_throughout": 0,
+              "stress_usd": -3.51664,
+              "stress_high_fee_usd": -3.76864,
+              "median_ms": 2520
+            }
+          }
+        }
+      },
+      "limitless_50": {
+        "signals": 8,
+        "above_floor": 8,
+        "side": {
+          "down": 6,
+          "up": 2
+        },
+        "minutes": {
+          "15": 8
+        },
+        "limit_net_usd": 10.93381,
+        "visible_net_usd": 12.81409,
+        "high_fee_positive": 6,
+        "median_remaining_s": 835.875,
+        "delays": {
+          "300": {
+            "status": {
+              "first_only": 2,
+              "both": 5,
+              "below_minimum": 1
+            },
+            "sampled_throughout": 0,
+            "stress_usd": -78.97591,
+            "stress_high_fee_usd": -82.12591,
+            "median_ms": 2413.5
+          },
+          "600": {
+            "status": {
+              "first_only": 2,
+              "both": 5,
+              "below_minimum": 1
+            },
+            "sampled_throughout": 0,
+            "stress_usd": -78.97591,
+            "stress_high_fee_usd": -82.12591,
+            "median_ms": 2557.5
+          },
+          "1000": {
+            "status": {
+              "first_only": 3,
+              "both": 4,
+              "below_minimum": 1
+            },
+            "sampled_throughout": 0,
+            "stress_usd": -97.90591,
+            "stress_high_fee_usd": -100.42591,
+            "median_ms": 2974.5
+          }
+        },
+        "periods": {
+          "first_hour": {
+            "signals": 1,
+            "base": {
+              "status": {
+                "first_only": 1
+              },
+              "sampled_throughout": 0,
+              "stress_usd": -28.26798,
+              "stress_high_fee_usd": -28.26798,
+              "median_ms": 1987
+            }
+          },
+          "last_hour": {
+            "signals": 3,
+            "base": {
+              "status": {
+                "first_only": 1,
+                "both": 2
+              },
+              "sampled_throughout": 0,
+              "stress_usd": -17.59528,
+              "stress_high_fee_usd": -18.85528,
+              "median_ms": 2520
+            }
+          }
+        }
+      }
+    },
+    "adaptive_from": 1797720300,
+    "adaptive_signals": {
+      "pm": {
+        "signals": 0,
+        "above_floor": 0,
+        "side": {},
+        "minutes": {},
+        "limit_net_usd": null,
+        "visible_net_usd": null,
+        "high_fee_positive": 0,
+        "median_remaining_s": null,
+        "delays": {
+          "300": {
+            "status": {},
+            "sampled_throughout": 0,
+            "stress_usd": null,
+            "stress_high_fee_usd": null,
+            "median_ms": null
+          },
+          "600": {
+            "status": {},
+            "sampled_throughout": 0,
+            "stress_usd": null,
+            "stress_high_fee_usd": null,
+            "median_ms": null
+          },
+          "1000": {
+            "status": {},
+            "sampled_throughout": 0,
+            "stress_usd": null,
+            "stress_high_fee_usd": null,
+            "median_ms": null
+          }
+        }
+      },
+      "limitless": {
+        "signals": 10,
+        "above_floor": 10,
+        "side": {
+          "down": 8,
+          "up": 2
+        },
+        "minutes": {
+          "15": 9,
+          "5": 1
+        },
+        "limit_net_usd": 17.68821,
+        "visible_net_usd": 23.22563,
+        "high_fee_positive": 8,
+        "median_remaining_s": 814.75,
+        "delays": {
+          "300": {
+            "status": {
+              "first_only": 2,
+              "unknown_first": 1,
+              "both": 6,
+              "below_minimum": 1
+            },
+            "sampled_throughout": 0,
+            "stress_usd": -52.00637,
+            "stress_high_fee_usd": -54.52637,
+            "median_ms": 2364
+          },
+          "600": {
+            "status": {
+              "first_only": 2,
+              "unknown_first": 1,
+              "both": 6,
+              "below_minimum": 1
+            },
+            "sampled_throughout": 0,
+            "stress_usd": -52.00637,
+            "stress_high_fee_usd": -54.52637,
+            "median_ms": 2520
+          },
+          "1000": {
+            "status": {
+              "first_only": 3,
+              "unknown_first": 1,
+              "both": 5,
+              "below_minimum": 1
+            },
+            "sampled_throughout": 0,
+            "stress_usd": -59.57837,
+            "stress_high_fee_usd": -61.84637,
+            "median_ms": 2956
+          }
+        }
+      }
+    },
+    "adaptive_events": [
+      {
+        "t": 1797720392650,
+        "ref": 1797720391400,
+        "epoch": 0,
+        "side": "down",
+        "market": "btc-up-or-down-15-min-1797720300",
+        "venue": "limitless",
+        "strike": "47171.583834839400000000",
+        "fox_threshold": "47171.58",
+        "outcome": 79197,
+        "minutes": 15,
+        "shares": 30,
+        "adaptive": true,
+        "remaining_s": 807.35,
+        "minimum": true,
+        "limit": 0.553,
+        "hedge_limit": 0.42,
+        "limit_net": 0.39721,
+        "visible_net": 0.39721,
+        "age_ms": 615,
+        "rest_ms": 224,
+        "delays": {
+          "300": {
+            "status": "first_only",
+            "stress": -16.96079,
+            "shown": 0,
+            "receipt_ms": 1987,
+            "book_ms": 1533
+          },
+          "600": {
+            "status": "first_only",
+            "stress": -16.96079,
+            "shown": 0,
+            "receipt_ms": 1987,
+            "book_ms": 1533
+          },
+          "1000": {
+            "status": "first_only",
+            "stress": -16.96079,
+            "shown": 0,
+            "receipt_ms": 2488,
+            "book_ms": 2069
+          }
+        }
+      },
+      {
+        "t": 1797721775700,
+        "ref": 1797721774450,
+        "epoch": 0,
+        "side": "down",
+        "market": "btc-up-or-down-15-min-1797721200",
+        "venue": "limitless",
+        "strike": "47139.872416405900000000",
+        "fox_threshold": "47139.87",
+        "outcome": 79208,
+        "minutes": 15,
+        "shares": 20,
+        "adaptive": true,
+        "remaining_s": 324.3,
+        "minimum": true,
+        "limit": 0.412,
+        "hedge_limit": 0.56,
+        "limit_net": 0.28974,
+        "visible_net": 0.28974,
+        "age_ms": 339,
+        "rest_ms": 220,
+        "delays": {
+          "300": {
+            "status": "unknown_first",
+            "stress": -8.48226
+          },
+          "600": {
+            "status": "unknown_first",
+            "stress": -8.48226
+          },
+          "1000": {
+            "status": "unknown_first",
+            "stress": -8.48226
+          }
+        }
+      },
+      {
+        "t": 1797722149300,
+        "ref": 1797722148000,
+        "epoch": 0,
+        "side": "down",
+        "market": "btc-up-or-down-15-min-1797722100",
+        "venue": "limitless",
+        "strike": "47090.183226072500000000",
+        "fox_threshold": "47090.18",
+        "outcome": 79225,
+        "minutes": 15,
+        "shares": 30,
+        "adaptive": true,
+        "remaining_s": 850.7,
+        "minimum": true,
+        "limit": 0.603,
+        "hedge_limit": 0.38,
+        "limit_net": 0.10891,
+        "visible_net": 0.10891,
+        "age_ms": 658,
+        "rest_ms": 242,
+        "delays": {
+          "300": {
+            "status": "both",
+            "stress": 0.10891,
+            "shown": 30,
+            "receipt_ms": 2110,
+            "book_ms": 1494,
+            "first_ms": 750,
+            "sampled_throughout": false
+          },
+          "600": {
+            "status": "both",
+            "stress": 0.10891,
+            "shown": 30,
+            "receipt_ms": 2595,
+            "book_ms": 2026,
+            "first_ms": 750,
+            "sampled_throughout": false
+          },
+          "1000": {
+            "status": "both",
+            "stress": 0.10891,
+            "shown": 30,
+            "receipt_ms": 2595,
+            "book_ms": 2026,
+            "first_ms": 750,
+            "sampled_throughout": false
+          }
+        }
+      },
+      {
+        "t": 1797724469500,
+        "ref": 1797724468250,
+        "epoch": 0,
+        "side": "up",
+        "market": "btc-up-or-down-15-min-1797723900",
+        "venue": "limitless",
+        "strike": "47094.258661123300000000",
+        "fox_threshold": "47094.26",
+        "outcome": 79245,
+        "minutes": 15,
+        "shares": 20,
+        "adaptive": true,
+        "remaining_s": 330.5,
+        "minimum": true,
+        "limit": 0.351,
+        "hedge_limit": 0.62,
+        "limit_net": 0.3242,
+        "visible_net": 0.86585,
+        "age_ms": 466,
+        "rest_ms": 227,
+        "delays": {
+          "300": {
+            "status": "both",
+            "stress": 0.86585,
+            "shown": 20,
+            "receipt_ms": 2364,
+            "book_ms": 1696,
+            "first_ms": 700,
+            "sampled_throughout": false
+          },
+          "600": {
+            "status": "both",
+            "stress": 0.86585,
+            "shown": 20,
+            "receipt_ms": 2364,
+            "book_ms": 1696,
+            "first_ms": 700,
+            "sampled_throughout": false
+          },
+          "1000": {
+            "status": "first_only",
+            "stress": -6.70615,
+            "shown": 0,
+            "receipt_ms": 2863,
+            "book_ms": 2234
+          }
+        }
+      },
+      {
+        "t": 1797724877850,
+        "ref": 1797724876550,
+        "epoch": 0,
+        "side": "down",
+        "market": "btc-up-or-down-15-min-1797724800",
+        "venue": "limitless",
+        "strike": "47046.884643039700000000",
+        "fox_threshold": "47046.88",
+        "outcome": 79258,
+        "minutes": 15,
+        "shares": 50,
+        "adaptive": true,
+        "remaining_s": 822.15,
+        "minimum": true,
+        "limit": 0.722,
+        "hedge_limit": 0.2,
+        "limit_net": 3.32821,
+        "visible_net": 4.62908,
+        "age_ms": 997,
+        "rest_ms": 269,
+        "delays": {
+          "300": {
+            "status": "below_minimum",
+            "stress": -35.30092,
+            "shown": 50,
+            "receipt_ms": 2487,
+            "book_ms": 1576
+          },
+          "600": {
+            "status": "below_minimum",
+            "stress": -35.30092,
+            "shown": 50,
+            "receipt_ms": 2993,
+            "book_ms": 2662
+          },
+          "1000": {
+            "status": "below_minimum",
+            "stress": -35.30092,
+            "shown": 50,
+            "receipt_ms": 2993,
+            "book_ms": 2662
+          }
+        }
+      },
+      {
+        "t": 1797724881150,
+        "ref": 1797724879850,
+        "epoch": 0,
+        "side": "down",
+        "market": "btc-up-or-down-5-min-1797724800",
+        "venue": "limitless",
+        "strike": "47046.884643039700000000",
+        "fox_threshold": "47046.88",
+        "outcome": 79257,
+        "minutes": 5,
+        "shares": 70,
+        "adaptive": true,
+        "remaining_s": 218.85,
+        "minimum": true,
+        "limit": 0.679,
+        "hedge_limit": 0.16046,
+        "limit_net": 10.37694,
+        "visible_net": 14.07184,
+        "age_ms": 638,
+        "rest_ms": 250,
+        "delays": {
+          "300": {
+            "status": "both",
+            "stress": 14.07184,
+            "shown": 70,
+            "receipt_ms": 1721,
+            "book_ms": 1077,
+            "first_ms": 500,
+            "sampled_throughout": false
+          },
+          "600": {
+            "status": "both",
+            "stress": 14.07184,
+            "shown": 70,
+            "receipt_ms": 2194,
+            "book_ms": 1677,
+            "first_ms": 500,
+            "sampled_throughout": false
+          },
+          "1000": {
+            "status": "both",
+            "stress": 14.07184,
+            "shown": 70,
+            "receipt_ms": 2694,
+            "book_ms": 2213,
+            "first_ms": 500,
+            "sampled_throughout": false
+          }
+        }
+      },
+      {
+        "t": 1797725738150,
+        "ref": 1797725736850,
+        "epoch": 0,
+        "side": "down",
+        "market": "btc-up-or-down-15-min-1797725700",
+        "venue": "limitless",
+        "strike": "46886.380778340300000000",
+        "fox_threshold": "46886.38",
+        "outcome": 79283,
+        "minutes": 15,
+        "shares": 30,
+        "adaptive": true,
+        "remaining_s": 861.85,
+        "minimum": true,
+        "limit": 0.503,
+        "hedge_limit": 0.47,
+        "limit_net": 0.39301,
+        "visible_net": 0.39301,
+        "age_ms": 817,
+        "rest_ms": 240,
+        "delays": {
+          "300": {
+            "status": "both",
+            "stress": 0.39301,
+            "shown": 30,
+            "receipt_ms": 2463,
+            "book_ms": 1861,
+            "first_ms": 850,
+            "sampled_throughout": false
+          },
+          "600": {
+            "status": "both",
+            "stress": 0.39301,
+            "shown": 30,
+            "receipt_ms": 2463,
+            "book_ms": 1861,
+            "first_ms": 850,
+            "sampled_throughout": false
+          },
+          "1000": {
+            "status": "both",
+            "stress": 0.39301,
+            "shown": 30,
+            "receipt_ms": 2956,
+            "book_ms": 2406,
+            "first_ms": 850,
+            "sampled_throughout": false
+          }
+        }
+      },
+      {
+        "t": 1797727550400,
+        "ref": 1797727549100,
+        "epoch": 0,
+        "side": "up",
+        "market": "btc-up-or-down-15-min-1797727500",
+        "venue": "limitless",
+        "strike": "46972.865347606300000000",
+        "fox_threshold": "46972.87",
+        "outcome": 79305,
+        "minutes": 15,
+        "shares": 20,
+        "adaptive": true,
+        "remaining_s": 849.6,
+        "minimum": true,
+        "limit": 0.442,
+        "hedge_limit": 0.54,
+        "limit_net": 0.08536,
+        "visible_net": 0.08536,
+        "age_ms": 694,
+        "rest_ms": 224,
+        "delays": {
+          "300": {
+            "status": "first_only",
+            "stress": -9.08664,
+            "shown": 0,
+            "receipt_ms": 2662,
+            "book_ms": 2014
+          },
+          "600": {
+            "status": "first_only",
+            "stress": -9.08664,
+            "shown": 0,
+            "receipt_ms": 2662,
+            "book_ms": 2014
+          },
+          "1000": {
+            "status": "first_only",
+            "stress": -9.08664,
+            "shown": 0,
+            "receipt_ms": 3164,
+            "book_ms": 2549
+          }
+        }
+      },
+      {
+        "t": 1797728539650,
+        "ref": 1797728538350,
+        "epoch": 0,
+        "side": "down",
+        "market": "btc-up-or-down-15-min-1797728400",
+        "venue": "limitless",
+        "strike": "46942.160733938600000000",
+        "fox_threshold": "46942.16",
+        "outcome": 79316,
+        "minutes": 15,
+        "shares": 20,
+        "adaptive": true,
+        "remaining_s": 760.35,
+        "minimum": true,
+        "limit": 0.279,
+        "hedge_limit": 0.64,
+        "limit_net": 1.39084,
+        "visible_net": 1.39084,
+        "age_ms": 444,
+        "rest_ms": 290,
+        "delays": {
+          "300": {
+            "status": "both",
+            "stress": 1.39084,
+            "shown": 20,
+            "receipt_ms": 2520,
+            "book_ms": 1702,
+            "first_ms": 850,
+            "sampled_throughout": false
+          },
+          "600": {
+            "status": "both",
+            "stress": 1.39084,
+            "shown": 20,
+            "receipt_ms": 2520,
+            "book_ms": 1702,
+            "first_ms": 850,
+            "sampled_throughout": false
+          },
+          "1000": {
+            "status": "both",
+            "stress": 1.39084,
+            "shown": 20,
+            "receipt_ms": 3180,
+            "book_ms": 2773,
+            "first_ms": 850,
+            "sampled_throughout": false
+          }
+        }
+      },
+      {
+        "t": 1797729349300,
+        "ref": 1797729348050,
+        "epoch": 0,
+        "side": "down",
+        "market": "btc-up-or-down-15-min-1797729300",
+        "venue": "limitless",
+        "strike": "46979.533492438200000000",
+        "fox_threshold": "46979.53",
+        "outcome": 79335,
+        "minutes": 15,
+        "shares": 30,
+        "adaptive": true,
+        "remaining_s": 850.7,
+        "minimum": true,
+        "limit": 0.523,
+        "hedge_limit": 0.43,
+        "limit_net": 0.99379,
+        "visible_net": 0.99379,
+        "age_ms": 814,
+        "rest_ms": 226,
+        "delays": {
+          "300": {
+            "status": "both",
+            "stress": 0.99379,
+            "shown": 30,
+            "receipt_ms": 2047,
+            "book_ms": 1336,
+            "first_ms": 750,
+            "sampled_throughout": false
+          },
+          "600": {
+            "status": "both",
+            "stress": 0.99379,
+            "shown": 30,
+            "receipt_ms": 2684,
+            "book_ms": 1874,
+            "first_ms": 750,
+            "sampled_throughout": false
+          },
+          "1000": {
+            "status": "both",
+            "stress": 0.99379,
+            "shown": 30,
+            "receipt_ms": 3181,
+            "book_ms": 2396,
+            "first_ms": 750,
+            "sampled_throughout": false
+          }
+        }
+      }
+    ],
+    "exploratory_first_quote": {
+      "pm_10": {
+        "signals": 11,
+        "above_floor": 0,
+        "side": {
+          "up": 6,
+          "down": 5
+        },
+        "minutes": {
+          "15": 11
+        },
+        "limit_net_usd": 1.50959,
+        "visible_net_usd": 1.50959,
+        "high_fee_positive": 5,
+        "median_remaining_s": 552.2,
+        "delays": {
+          "300": {
+            "status": {
+              "first_only": 10,
+              "unknown_first": 1
+            },
+            "sampled_throughout": 0,
+            "stress_usd": -36.02349,
+            "stress_high_fee_usd": -36.02349,
+            "median_ms": 1481.5
+          },
+          "600": {
+            "status": {
+              "first_only": 10,
+              "unknown_first": 1
+            },
+            "sampled_throughout": 0,
+            "stress_usd": -36.02349,
+            "stress_high_fee_usd": -36.02349,
+            "median_ms": 1980.0
+          },
+          "1000": {
+            "status": {
+              "both": 1,
+              "first_only": 9,
+              "unknown_first": 1
+            },
+            "sampled_throughout": 0,
+            "stress_usd": -33.53749,
+            "stress_high_fee_usd": -33.66349,
+            "median_ms": 2374.5
+          }
+        }
+      },
+      "pm_50": {
+        "signals": 11,
+        "above_floor": 11,
+        "side": {
+          "up": 6,
+          "down": 5
+        },
+        "minutes": {
+          "15": 11
+        },
+        "limit_net_usd": 10.59294,
+        "visible_net_usd": 10.59294,
+        "high_fee_positive": 6,
+        "median_remaining_s": 552.2,
+        "delays": {
+          "300": {
+            "status": {
+              "first_only": 10,
+              "unknown_first": 1
+            },
+            "sampled_throughout": 0,
+            "stress_usd": -178.08544,
+            "stress_high_fee_usd": -178.08544,
+            "median_ms": 1483.0
+          },
+          "600": {
+            "status": {
+              "first_only": 10,
+              "unknown_first": 1
+            },
+            "sampled_throughout": 0,
+            "stress_usd": -178.08544,
+            "stress_high_fee_usd": -178.08544,
+            "median_ms": 1979.5
+          },
+          "1000": {
+            "status": {
+              "both": 1,
+              "first_only": 9,
+              "unknown_first": 1
+            },
+            "sampled_throughout": 0,
+            "stress_usd": -165.65544,
+            "stress_high_fee_usd": -166.28544,
+            "median_ms": 2195.0
+          }
+        }
+      },
+      "limitless_10": {
+        "signals": 15,
+        "above_floor": 0,
+        "side": {
+          "up": 5,
+          "down": 10
+        },
+        "minutes": {
+          "15": 14,
+          "5": 1
+        },
+        "limit_net_usd": 3.83102,
+        "visible_net_usd": 4.14886,
+        "high_fee_positive": 6,
+        "median_remaining_s": 786.4,
+        "delays": {
+          "300": {
+            "status": {
+              "both": 7,
+              "first_only": 6,
+              "unknown_first": 2
+            },
+            "sampled_throughout": 0,
+            "stress_usd": -46.03914,
+            "stress_high_fee_usd": -46.92114,
+            "median_ms": 2062
+          },
+          "600": {
+            "status": {
+              "both": 6,
+              "first_only": 7,
+              "unknown_first": 2
+            },
+            "sampled_throughout": 0,
+            "stress_usd": -50.52514,
+            "stress_high_fee_usd": -51.28114,
+            "median_ms": 2510
+          },
+          "1000": {
+            "status": {
+              "both": 7,
+              "first_only": 6,
+              "unknown_first": 2
+            },
+            "sampled_throughout": 0,
+            "stress_usd": -45.23914,
+            "stress_high_fee_usd": -46.12114,
+            "median_ms": 3011
+          }
+        }
+      },
+      "limitless_50": {
+        "signals": 12,
+        "above_floor": 12,
+        "side": {
+          "up": 4,
+          "down": 8
+        },
+        "minutes": {
+          "15": 12
+        },
+        "limit_net_usd": 8.3824,
+        "visible_net_usd": 8.96181,
+        "high_fee_positive": 5,
+        "median_remaining_s": 798.425,
+        "delays": {
+          "300": {
+            "status": {
+              "both": 7,
+              "first_only": 4,
+              "unknown_first": 1
+            },
+            "sampled_throughout": 1,
+            "stress_usd": -142.68819,
+            "stress_high_fee_usd": -147.09819,
+            "median_ms": 2062
+          },
+          "600": {
+            "status": {
+              "both": 6,
+              "first_only": 5,
+              "unknown_first": 1
+            },
+            "sampled_throughout": 1,
+            "stress_usd": -165.11819,
+            "stress_high_fee_usd": -168.89819,
+            "median_ms": 2510
+          },
+          "1000": {
+            "status": {
+              "both": 7,
+              "first_only": 4,
+              "unknown_first": 1
+            },
+            "sampled_throughout": 1,
+            "stress_usd": -141.68819,
+            "stress_high_fee_usd": -146.09819,
+            "median_ms": 2954
+          }
+        }
+      }
+    },
+    "first_quote_lm_50": [
+      {
+        "t": 1797718632000,
+        "ref": null,
+        "epoch": 0,
+        "side": "up",
+        "market": "btc-up-or-down-15-min-1797718500",
+        "venue": "limitless",
+        "strike": "47037.128856385400000000",
+        "fox_threshold": "47037.13",
+        "outcome": 79175,
+        "minutes": 15,
+        "shares": 50,
+        "adaptive": false,
+        "remaining_s": 768.0,
+        "minimum": true,
+        "limit": 0.593,
+        "hedge_limit": 0.39,
+        "limit_net": 0.17662,
+        "visible_net": 0.17662,
+        "age_ms": 559,
+        "rest_ms": 223,
+        "delays": {
+          "300": {
+            "status": "both",
+            "stress": 0.67662,
+            "shown": 50,
+            "receipt_ms": 2050,
+            "book_ms": 1609,
+            "first_ms": 750,
+            "sampled_throughout": false
+          },
+          "600": {
+            "status": "both",
+            "stress": 0.67662,
+            "shown": 50,
+            "receipt_ms": 2050,
+            "book_ms": 1609,
+            "first_ms": 750,
+            "sampled_throughout": false
+          },
+          "1000": {
+            "status": "both",
+            "stress": 1.67662,
+            "shown": 50,
+            "receipt_ms": 2622,
+            "book_ms": 2148,
+            "first_ms": 750,
+            "sampled_throughout": false
+          }
+        }
+      },
+      {
+        "t": 1797719913050,
+        "ref": null,
+        "epoch": 0,
+        "side": "down",
+        "market": "btc-up-or-down-15-min-1797719400",
+        "venue": "limitless",
+        "strike": "47111.814865263800000000",
+        "fox_threshold": "47111.81",
+        "outcome": 79185,
+        "minutes": 15,
+        "shares": 50,
+        "adaptive": false,
+        "remaining_s": 386.95,
+        "minimum": true,
+        "limit": 0.501,
+        "hedge_limit": 0.46,
+        "limit_net": 1.255,
+        "visible_net": 1.255,
+        "age_ms": 475,
+        "rest_ms": 238,
+        "delays": {
+          "300": {
+            "status": "both",
+            "stress": 3.755,
+            "shown": 50,
+            "receipt_ms": 2043,
+            "book_ms": 1678,
+            "first_ms": 750,
+            "sampled_throughout": true
+          },
+          "600": {
+            "status": "both",
+            "stress": 3.755,
+            "shown": 50,
+            "receipt_ms": 2043,
+            "book_ms": 1678,
+            "first_ms": 750,
+            "sampled_throughout": true
+          },
+          "1000": {
+            "status": "both",
+            "stress": 3.755,
+            "shown": 50,
+            "receipt_ms": 2562,
+            "book_ms": 2205,
+            "first_ms": 750,
+            "sampled_throughout": true
+          }
+        }
+      },
+      {
+        "t": 1797720389550,
+        "ref": null,
+        "epoch": 0,
+        "side": "down",
+        "market": "btc-up-or-down-15-min-1797720300",
+        "venue": "limitless",
+        "strike": "47171.583834839400000000",
+        "fox_threshold": "47171.58",
+        "outcome": 79197,
+        "minutes": 15,
+        "shares": 50,
+        "adaptive": false,
+        "remaining_s": 810.45,
+        "minimum": true,
+        "limit": 0.553,
+        "hedge_limit": 0.43,
+        "limit_net": 0.16202,
+        "visible_net": 0.16202,
+        "age_ms": 748,
+        "rest_ms": 223,
+        "delays": {
+          "300": {
+            "status": "both",
+            "stress": 0.66202,
+            "shown": 50,
+            "receipt_ms": 2085,
+            "book_ms": 1407,
+            "first_ms": 750,
+            "sampled_throughout": false
+          },
+          "600": {
+            "status": "both",
+            "stress": 0.66202,
+            "shown": 50,
+            "receipt_ms": 2585,
+            "book_ms": 1947,
+            "first_ms": 750,
+            "sampled_throughout": false
+          },
+          "1000": {
+            "status": "both",
+            "stress": 0.66202,
+            "shown": 50,
+            "receipt_ms": 3085,
+            "book_ms": 2485,
+            "first_ms": 750,
+            "sampled_throughout": false
+          }
+        }
+      },
+      {
+        "t": 1797721562200,
+        "ref": null,
+        "epoch": 0,
+        "side": "down",
+        "market": "btc-up-or-down-15-min-1797721200",
+        "venue": "limitless",
+        "strike": "47139.872416405900000000",
+        "fox_threshold": "47139.87",
+        "outcome": 79208,
+        "minutes": 15,
+        "shares": 50,
+        "adaptive": false,
+        "remaining_s": 537.8,
+        "minimum": true,
+        "limit": 0.672,
+        "hedge_limit": 0.31,
+        "limit_net": 0.27896,
+        "visible_net": 0.27896,
+        "age_ms": 720,
+        "rest_ms": 290,
+        "delays": {
+          "300": {
+            "status": "first_only",
+            "stress": -34.15104,
+            "shown": 0,
+            "receipt_ms": 2042,
+            "book_ms": 1429
+          },
+          "600": {
+            "status": "first_only",
+            "stress": -34.15104,
+            "shown": 0,
+            "receipt_ms": 2514,
+            "book_ms": 1960
+          },
+          "1000": {
+            "status": "first_only",
+            "stress": -34.15104,
+            "shown": 0,
+            "receipt_ms": 3035,
+            "book_ms": 2511
+          }
+        }
+      },
+      {
+        "t": 1797722144250,
+        "ref": null,
+        "epoch": 0,
+        "side": "down",
+        "market": "btc-up-or-down-15-min-1797722100",
+        "venue": "limitless",
+        "strike": "47090.183226072500000000",
+        "fox_threshold": "47090.18",
+        "outcome": 79225,
+        "minutes": 15,
+        "shares": 50,
+        "adaptive": false,
+        "remaining_s": 855.75,
+        "minimum": true,
+        "limit": 0.603,
+        "hedge_limit": 0.37,
+        "limit_net": 0.68152,
+        "visible_net": 0.68152,
+        "age_ms": 480,
+        "rest_ms": 403,
+        "delays": {
+          "300": {
+            "status": "first_only",
+            "stress": -30.74848,
+            "shown": 0,
+            "receipt_ms": 2234,
+            "book_ms": 1695
+          },
+          "600": {
+            "status": "first_only",
+            "stress": -30.74848,
+            "shown": 0,
+            "receipt_ms": 2234,
+            "book_ms": 1695
+          },
+          "1000": {
+            "status": "first_only",
+            "stress": -30.74848,
+            "shown": 0,
+            "receipt_ms": 2807,
+            "book_ms": 2246
+          }
+        }
+      },
+      {
+        "t": 1797723113600,
+        "ref": null,
+        "epoch": 0,
+        "side": "up",
+        "market": "btc-up-or-down-15-min-1797723000",
+        "venue": "limitless",
+        "strike": "47077.659755469400000000",
+        "fox_threshold": "47077.66",
+        "outcome": 79237,
+        "minutes": 15,
+        "shares": 50,
+        "adaptive": false,
+        "remaining_s": 786.4,
+        "minimum": true,
+        "limit": 0.609,
+        "hedge_limit": 0.36,
+        "limit_net": 0.8847,
+        "visible_net": 0.8847,
+        "age_ms": 645,
+        "rest_ms": 221,
+        "delays": {
+          "300": {
+            "status": "first_only",
+            "stress": -31.0453,
+            "shown": 0,
+            "receipt_ms": 2166,
+            "book_ms": 1523
+          },
+          "600": {
+            "status": "first_only",
+            "stress": -31.0453,
+            "shown": 0,
+            "receipt_ms": 2668,
+            "book_ms": 2064
+          },
+          "1000": {
+            "status": "first_only",
+            "stress": -31.0453,
+            "shown": 0,
+            "receipt_ms": 2668,
+            "book_ms": 2064
+          }
+        }
+      },
+      {
+        "t": 1797724468000,
+        "ref": null,
+        "epoch": 0,
+        "side": "up",
+        "market": "btc-up-or-down-15-min-1797723900",
+        "venue": "limitless",
+        "strike": "47094.258661123300000000",
+        "fox_threshold": "47094.26",
+        "outcome": 79245,
+        "minutes": 15,
+        "shares": 50,
+        "adaptive": false,
+        "remaining_s": 332.0,
+        "minimum": true,
+        "limit": 0.351,
+        "hedge_limit": 0.63,
+        "limit_net": 0.3105,
+        "visible_net": 0.85173,
+        "age_ms": 576,
+        "rest_ms": 233,
+        "delays": {
+          "300": {
+            "status": "both",
+            "stress": 1.35173,
+            "shown": 50,
+            "receipt_ms": 1994,
+            "book_ms": 1577,
+            "first_ms": 700,
+            "sampled_throughout": false
+          },
+          "600": {
+            "status": "both",
+            "stress": 1.35173,
+            "shown": 50,
+            "receipt_ms": 1994,
+            "book_ms": 1577,
+            "first_ms": 700,
+            "sampled_throughout": false
+          },
+          "1000": {
+            "status": "both",
+            "stress": 1.35173,
+            "shown": 50,
+            "receipt_ms": 2694,
+            "book_ms": 2118,
+            "first_ms": 700,
+            "sampled_throughout": false
+          }
+        }
+      },
+      {
+        "t": 1797724847650,
+        "ref": null,
+        "epoch": 0,
+        "side": "down",
+        "market": "btc-up-or-down-15-min-1797724800",
+        "venue": "limitless",
+        "strike": "47046.884643039700000000",
+        "fox_threshold": "47046.88",
+        "outcome": 79258,
+        "minutes": 15,
+        "shares": 50,
+        "adaptive": false,
+        "remaining_s": 852.35,
+        "minimum": true,
+        "limit": 0.603,
+        "hedge_limit": 0.37,
+        "limit_net": 0.68152,
+        "visible_net": 0.68152,
+        "age_ms": 782,
+        "rest_ms": 227,
+        "delays": {
+          "300": {
+            "status": "unknown_first",
+            "stress": -30.74848
+          },
+          "600": {
+            "status": "unknown_first",
+            "stress": -30.74848
+          },
+          "1000": {
+            "status": "unknown_first",
+            "stress": -30.74848
+          }
+        }
+      },
+      {
+        "t": 1797725736650,
+        "ref": null,
+        "epoch": 0,
+        "side": "down",
+        "market": "btc-up-or-down-15-min-1797725700",
+        "venue": "limitless",
+        "strike": "46886.380778340300000000",
+        "fox_threshold": "46886.38",
+        "outcome": 79283,
+        "minutes": 15,
+        "shares": 50,
+        "adaptive": false,
+        "remaining_s": 863.35,
+        "minimum": true,
+        "limit": 0.503,
+        "hedge_limit": 0.48,
+        "limit_net": 0.15502,
+        "visible_net": 0.15502,
+        "age_ms": 425,
+        "rest_ms": 393,
+        "delays": {
+          "300": {
+            "status": "both",
+            "stress": 0.65502,
+            "shown": 50,
+            "receipt_ms": 2452,
+            "book_ms": 1762,
+            "first_ms": 800,
+            "sampled_throughout": false
+          },
+          "600": {
+            "status": "both",
+            "stress": 0.65502,
+            "shown": 50,
+            "receipt_ms": 2452,
+            "book_ms": 1762,
+            "first_ms": 800,
+            "sampled_throughout": false
+          },
+          "1000": {
+            "status": "both",
+            "stress": 0.65502,
+            "shown": 50,
+            "receipt_ms": 2954,
+            "book_ms": 2300,
+            "first_ms": 800,
+            "sampled_throughout": false
+          }
+        }
+      },
+      {
+        "t": 1797727548350,
+        "ref": null,
+        "epoch": 0,
+        "side": "up",
+        "market": "btc-up-or-down-15-min-1797727500",
+        "venue": "limitless",
+        "strike": "46972.865347606300000000",
+        "fox_threshold": "46972.87",
+        "outcome": 79305,
+        "minutes": 15,
+        "shares": 50,
+        "adaptive": false,
+        "remaining_s": 851.65,
+        "minimum": true,
+        "limit": 0.443,
+        "hedge_limit": 0.54,
+        "limit_net": 0.16312,
+        "visible_net": 0.2013,
+        "age_ms": 428,
+        "rest_ms": 222,
+        "delays": {
+          "300": {
+            "status": "both",
+            "stress": 0.2013,
+            "shown": 50,
+            "receipt_ms": 2011,
+            "book_ms": 1356,
+            "first_ms": 750,
+            "sampled_throughout": false
+          },
+          "600": {
+            "status": "first_only",
+            "stress": -22.7287,
+            "shown": 0,
+            "receipt_ms": 2510,
+            "book_ms": 1882
+          },
+          "1000": {
+            "status": "both",
+            "stress": 0.2013,
+            "shown": 50,
+            "receipt_ms": 3011,
+            "book_ms": 2447,
+            "first_ms": 750,
+            "sampled_throughout": false
+          }
+        }
+      },
+      {
+        "t": 1797728537550,
+        "ref": null,
+        "epoch": 0,
+        "side": "down",
+        "market": "btc-up-or-down-15-min-1797728400",
+        "venue": "limitless",
+        "strike": "46942.160733938600000000",
+        "fox_threshold": "46942.16",
+        "outcome": 79316,
+        "minutes": 15,
+        "shares": 50,
+        "adaptive": false,
+        "remaining_s": 762.45,
+        "minimum": true,
+        "limit": 0.279,
+        "hedge_limit": 0.64,
+        "limit_net": 3.4771,
+        "visible_net": 3.4771,
+        "age_ms": 482,
+        "rest_ms": 279,
+        "delays": {
+          "300": {
+            "status": "both",
+            "stress": 3.4771,
+            "shown": 50,
+            "receipt_ms": 2091,
+            "book_ms": 1656,
+            "first_ms": 950,
+            "sampled_throughout": false
+          },
+          "600": {
+            "status": "both",
+            "stress": 3.9771,
+            "shown": 50,
+            "receipt_ms": 2568,
+            "book_ms": 2183,
+            "first_ms": 950,
+            "sampled_throughout": false
+          },
+          "1000": {
+            "status": "both",
+            "stress": 3.4771,
+            "shown": 50,
+            "receipt_ms": 3129,
+            "book_ms": 2728,
+            "first_ms": 950,
+            "sampled_throughout": false
+          }
+        }
+      },
+      {
+        "t": 1797729332150,
+        "ref": null,
+        "epoch": 0,
+        "side": "down",
+        "market": "btc-up-or-down-15-min-1797729300",
+        "venue": "limitless",
+        "strike": "46979.533492438200000000",
+        "fox_threshold": "46979.53",
+        "outcome": 79335,
+        "minutes": 15,
+        "shares": 50,
+        "adaptive": false,
+        "remaining_s": 867.85,
+        "minimum": true,
+        "limit": 0.523,
+        "hedge_limit": 0.46,
+        "limit_net": 0.15632,
+        "visible_net": 0.15632,
+        "age_ms": 814,
+        "rest_ms": 236,
+        "delays": {
+          "300": {
+            "status": "first_only",
+            "stress": -26.77368,
+            "shown": 0,
+            "receipt_ms": 2062,
+            "book_ms": 1336
+          },
+          "600": {
+            "status": "first_only",
+            "stress": -26.77368,
+            "shown": 0,
+            "receipt_ms": 2583,
+            "book_ms": 1841
+          },
+          "1000": {
+            "status": "first_only",
+            "stress": -26.77368,
+            "shown": 0,
+            "receipt_ms": 3084,
+            "book_ms": 2345
+          }
+        }
+      }
+    ],
+    "forward_lm_15m_50": {
+      "start_ms": 1797721200000,
+      "signals": 9,
+      "above_floor": 9,
+      "side": {
+        "down": 6,
+        "up": 3
+      },
+      "minutes": {
+        "15": 9
+      },
+      "limit_net_usd": 6.78876,
+      "visible_net_usd": 7.36817,
+      "high_fee_positive": 4,
+      "median_remaining_s": 851.65,
+      "delays": {
+        "300": {
+          "status": {
+            "first_only": 4,
+            "both": 4,
+            "unknown_first": 1
+          },
+          "sampled_throughout": 0,
+          "stress_usd": -147.78183,
+          "stress_high_fee_usd": -150.30183,
+          "median_ms": 2076.5,
+          "at_limits_usd": -149.36124
+        },
+        "600": {
+          "status": {
+            "first_only": 5,
+            "both": 3,
+            "unknown_first": 1
+          },
+          "sampled_throughout": 0,
+          "stress_usd": -170.21183,
+          "stress_high_fee_usd": -172.10183,
+          "median_ms": 2512.0,
+          "at_limits_usd": -172.25306
+        },
+        "1000": {
+          "status": {
+            "first_only": 4,
+            "both": 4,
+            "unknown_first": 1
+          },
+          "sampled_throughout": 0,
+          "stress_usd": -147.78183,
+          "stress_high_fee_usd": -150.30183,
+          "median_ms": 2982.5,
+          "at_limits_usd": -149.36124
+        }
+      }
+    },
+    "events": [
+      {
+        "t": 1797718890750,
+        "ref": 1797718889450,
+        "epoch": 0,
+        "side": "up",
+        "market": "btc-up-or-down-15-min-1797718500",
+        "venue": "limitless",
+        "strike": "47037.128856385400000000",
+        "fox_threshold": "47037.13",
+        "outcome": 79175,
+        "minutes": 15,
+        "shares": 10,
+        "adaptive": false,
+        "remaining_s": 509.25,
+        "minimum": false,
+        "limit": 0.78,
+        "hedge_limit": 0.18,
+        "limit_net": 0.3002,
+        "visible_net": 0.3002,
+        "age_ms": 646,
+        "rest_ms": 246,
+        "delays": {
+          "300": {
+            "status": "both",
+            "stress": 0.3002,
+            "shown": 10,
+            "receipt_ms": 2068,
+            "book_ms": 1566,
+            "first_ms": 850,
+            "sampled_throughout": false
+          },
+          "600": {
+            "status": "both",
+            "stress": 0.3002,
+            "shown": 10,
+            "receipt_ms": 2759,
+            "book_ms": 2112,
+            "first_ms": 850,
+            "sampled_throughout": false
+          },
+          "1000": {
+            "status": "both",
+            "stress": 0.3002,
+            "shown": 10,
+            "receipt_ms": 2759,
+            "book_ms": 2112,
+            "first_ms": 850,
+            "sampled_throughout": false
+          }
+        }
+      },
+      {
+        "t": 1797719422700,
+        "ref": 1797719421400,
+        "epoch": 0,
+        "side": "down",
+        "market": "btc-up-or-down-15-min-1797719400",
+        "venue": "limitless",
+        "strike": "47111.814865263800000000",
+        "fox_threshold": "47111.81",
+        "outcome": 79185,
+        "minutes": 15,
+        "shares": 10,
+        "adaptive": false,
+        "remaining_s": 877.3,
+        "minimum": false,
+        "limit": 0.543,
+        "hedge_limit": 0.44,
+        "limit_net": 0.03192,
+        "visible_net": 0.11261,
+        "age_ms": 449,
+        "rest_ms": 227,
+        "delays": {
+          "300": {
+            "status": "first_only",
+            "stress": -5.47339,
+            "shown": 0,
+            "receipt_ms": 2252,
+            "book_ms": 1685
+          },
+          "600": {
+            "status": "first_only",
+            "stress": -5.47339,
+            "shown": 0,
+            "receipt_ms": 2252,
+            "book_ms": 1685
+          },
+          "1000": {
+            "status": "first_only",
+            "stress": -5.47339,
+            "shown": 0,
+            "receipt_ms": 2754,
+            "book_ms": 2205
+          }
+        }
+      },
+      {
+        "t": 1797720392650,
+        "ref": 1797720391400,
+        "epoch": 0,
+        "side": "down",
+        "market": "btc-up-or-down-15-min-1797720300",
+        "venue": "limitless",
+        "strike": "47171.583834839400000000",
+        "fox_threshold": "47171.58",
+        "outcome": 79197,
+        "minutes": 15,
+        "shares": 10,
+        "adaptive": false,
+        "remaining_s": 807.35,
+        "minimum": false,
+        "limit": 0.553,
+        "hedge_limit": 0.42,
+        "limit_net": 0.1324,
+        "visible_net": 0.1324,
+        "age_ms": 615,
+        "rest_ms": 224,
+        "delays": {
+          "300": {
+            "status": "first_only",
+            "stress": -5.6536,
+            "shown": 0,
+            "receipt_ms": 1987,
+            "book_ms": 1533
+          },
+          "600": {
+            "status": "first_only",
+            "stress": -5.6536,
+            "shown": 0,
+            "receipt_ms": 1987,
+            "book_ms": 1533
+          },
+          "1000": {
+            "status": "first_only",
+            "stress": -5.6536,
+            "shown": 0,
+            "receipt_ms": 2488,
+            "book_ms": 2069
+          }
+        }
+      },
+      {
+        "t": 1797720392650,
+        "ref": 1797720391400,
+        "epoch": 0,
+        "side": "down",
+        "market": "btc-up-or-down-15-min-1797720300",
+        "venue": "limitless",
+        "strike": "47171.583834839400000000",
+        "fox_threshold": "47171.58",
+        "outcome": 79197,
+        "minutes": 15,
+        "shares": 50,
+        "adaptive": false,
+        "remaining_s": 807.35,
+        "minimum": true,
+        "limit": 0.553,
+        "hedge_limit": 0.42,
+        "limit_net": 0.66202,
+        "visible_net": 0.66202,
+        "age_ms": 615,
+        "rest_ms": 224,
+        "delays": {
+          "300": {
+            "status": "first_only",
+            "stress": -28.26798,
+            "shown": 0,
+            "receipt_ms": 1987,
+            "book_ms": 1533
+          },
+          "600": {
+            "status": "first_only",
+            "stress": -28.26798,
+            "shown": 0,
+            "receipt_ms": 1987,
+            "book_ms": 1533
+          },
+          "1000": {
+            "status": "first_only",
+            "stress": -28.26798,
+            "shown": 0,
+            "receipt_ms": 2488,
+            "book_ms": 2069
+          }
+        }
+      },
+      {
+        "t": 1797721775700,
+        "ref": 1797721774450,
+        "epoch": 0,
+        "side": "down",
+        "market": "btc-up-or-down-15-min-1797721200",
+        "venue": "limitless",
+        "strike": "47139.872416405900000000",
+        "fox_threshold": "47139.87",
+        "outcome": 79208,
+        "minutes": 15,
+        "shares": 10,
+        "adaptive": false,
+        "remaining_s": 324.3,
+        "minimum": false,
+        "limit": 0.412,
+        "hedge_limit": 0.56,
+        "limit_net": 0.14487,
+        "visible_net": 0.14487,
+        "age_ms": 339,
+        "rest_ms": 220,
+        "delays": {
+          "300": {
+            "status": "unknown_first",
+            "stress": -4.24113
+          },
+          "600": {
+            "status": "unknown_first",
+            "stress": -4.24113
+          },
+          "1000": {
+            "status": "unknown_first",
+            "stress": -4.24113
+          }
+        }
+      },
+      {
+        "t": 1797722149300,
+        "ref": 1797722148000,
+        "epoch": 0,
+        "side": "down",
+        "market": "btc-up-or-down-15-min-1797722100",
+        "venue": "limitless",
+        "strike": "47090.183226072500000000",
+        "fox_threshold": "47090.18",
+        "outcome": 79225,
+        "minutes": 15,
+        "shares": 10,
+        "adaptive": false,
+        "remaining_s": 850.7,
+        "minimum": false,
+        "limit": 0.603,
+        "hedge_limit": 0.38,
+        "limit_net": 0.0363,
+        "visible_net": 0.0363,
+        "age_ms": 658,
+        "rest_ms": 242,
+        "delays": {
+          "300": {
+            "status": "both",
+            "stress": 0.0363,
+            "shown": 10,
+            "receipt_ms": 2110,
+            "book_ms": 1494,
+            "first_ms": 750,
+            "sampled_throughout": false
+          },
+          "600": {
+            "status": "both",
+            "stress": 0.0363,
+            "shown": 10,
+            "receipt_ms": 2595,
+            "book_ms": 2026,
+            "first_ms": 750,
+            "sampled_throughout": false
+          },
+          "1000": {
+            "status": "both",
+            "stress": 0.0363,
+            "shown": 10,
+            "receipt_ms": 2595,
+            "book_ms": 2026,
+            "first_ms": 750,
+            "sampled_throughout": false
+          }
+        }
+      },
+      {
+        "t": 1797722149300,
+        "ref": 1797722148000,
+        "epoch": 0,
+        "side": "down",
+        "market": "btc-up-or-down-15-min-1797722100",
+        "venue": "limitless",
+        "strike": "47090.183226072500000000",
+        "fox_threshold": "47090.18",
+        "outcome": 79225,
+        "minutes": 15,
+        "shares": 50,
+        "adaptive": false,
+        "remaining_s": 850.7,
+        "minimum": true,
+        "limit": 0.603,
+        "hedge_limit": 0.38,
+        "limit_net": 0.18152,
+        "visible_net": 0.18152,
+        "age_ms": 658,
+        "rest_ms": 242,
+        "delays": {
+          "300": {
+            "status": "both",
+            "stress": 0.18152,
+            "shown": 50,
+            "receipt_ms": 2110,
+            "book_ms": 1494,
+            "first_ms": 750,
+            "sampled_throughout": false
+          },
+          "600": {
+            "status": "both",
+            "stress": 0.18152,
+            "shown": 50,
+            "receipt_ms": 2595,
+            "book_ms": 2026,
+            "first_ms": 750,
+            "sampled_throughout": false
+          },
+          "1000": {
+            "status": "both",
+            "stress": 0.18152,
+            "shown": 50,
+            "receipt_ms": 2595,
+            "book_ms": 2026,
+            "first_ms": 750,
+            "sampled_throughout": false
+          }
+        }
+      },
+      {
+        "t": 1797724467500,
+        "ref": 1797724466250,
+        "epoch": 0,
+        "side": "up",
+        "market": "btc-up-or-down-15-min-1797723900",
+        "venue": "limitless",
+        "strike": "47094.258661123300000000",
+        "fox_threshold": "47094.26",
+        "outcome": 79245,
+        "minutes": 15,
+        "shares": 10,
+        "adaptive": false,
+        "remaining_s": 332.5,
+        "minimum": false,
+        "limit": 0.31,
+        "hedge_limit": 0.65,
+        "limit_net": 0.27905,
+        "visible_net": 0.27905,
+        "age_ms": 605,
+        "rest_ms": 226,
+        "delays": {
+          "300": {
+            "status": "both",
+            "stress": 0.57905,
+            "shown": 10,
+            "receipt_ms": 1991,
+            "book_ms": 1534,
+            "first_ms": 650,
+            "sampled_throughout": false
+          },
+          "600": {
+            "status": "both",
+            "stress": 0.57905,
+            "shown": 10,
+            "receipt_ms": 1991,
+            "book_ms": 1534,
+            "first_ms": 650,
+            "sampled_throughout": false
+          },
+          "1000": {
+            "status": "both",
+            "stress": 0.57905,
+            "shown": 10,
+            "receipt_ms": 2494,
+            "book_ms": 2077,
+            "first_ms": 650,
+            "sampled_throughout": false
+          }
+        }
+      },
+      {
+        "t": 1797724469500,
+        "ref": 1797724468250,
+        "epoch": 0,
+        "side": "up",
+        "market": "btc-up-or-down-15-min-1797723900",
+        "venue": "limitless",
+        "strike": "47094.258661123300000000",
+        "fox_threshold": "47094.26",
+        "outcome": 79245,
+        "minutes": 15,
+        "shares": 50,
+        "adaptive": false,
+        "remaining_s": 330.5,
+        "minimum": true,
+        "limit": 0.351,
+        "hedge_limit": 0.62,
+        "limit_net": 0.8105,
+        "visible_net": 1.35173,
+        "age_ms": 466,
+        "rest_ms": 227,
+        "delays": {
+          "300": {
+            "status": "both",
+            "stress": 1.35173,
+            "shown": 50,
+            "receipt_ms": 2364,
+            "book_ms": 1696,
+            "first_ms": 700,
+            "sampled_throughout": false
+          },
+          "600": {
+            "status": "both",
+            "stress": 1.35173,
+            "shown": 50,
+            "receipt_ms": 2364,
+            "book_ms": 1696,
+            "first_ms": 700,
+            "sampled_throughout": false
+          },
+          "1000": {
+            "status": "first_only",
+            "stress": -17.57827,
+            "shown": 0,
+            "receipt_ms": 2863,
+            "book_ms": 2234
+          }
+        }
+      },
+      {
+        "t": 1797724877850,
+        "ref": 1797724876550,
+        "epoch": 0,
+        "side": "down",
+        "market": "btc-up-or-down-15-min-1797724800",
+        "venue": "limitless",
+        "strike": "47046.884643039700000000",
+        "fox_threshold": "47046.88",
+        "outcome": 79258,
+        "minutes": 15,
+        "shares": 10,
+        "adaptive": false,
+        "remaining_s": 822.15,
+        "minimum": false,
+        "limit": 0.682,
+        "hedge_limit": 0.2,
+        "limit_net": 1.05756,
+        "visible_net": 1.15078,
+        "age_ms": 997,
+        "rest_ms": 269,
+        "delays": {
+          "300": {
+            "status": "both",
+            "stress": 1.75078,
+            "shown": 10,
+            "receipt_ms": 2487,
+            "book_ms": 1576,
+            "first_ms": 850,
+            "sampled_throughout": false
+          },
+          "600": {
+            "status": "both",
+            "stress": 1.85078,
+            "shown": 10,
+            "receipt_ms": 2993,
+            "book_ms": 2662,
+            "first_ms": 850,
+            "sampled_throughout": false
+          },
+          "1000": {
+            "status": "both",
+            "stress": 1.85078,
+            "shown": 10,
+            "receipt_ms": 2993,
+            "book_ms": 2662,
+            "first_ms": 850,
+            "sampled_throughout": false
+          }
+        }
+      },
+      {
+        "t": 1797724877850,
+        "ref": 1797724876550,
+        "epoch": 0,
+        "side": "down",
+        "market": "btc-up-or-down-15-min-1797724800",
+        "venue": "limitless",
+        "strike": "47046.884643039700000000",
+        "fox_threshold": "47046.88",
+        "outcome": 79258,
+        "minutes": 15,
+        "shares": 50,
+        "adaptive": false,
+        "remaining_s": 822.15,
+        "minimum": true,
+        "limit": 0.722,
+        "hedge_limit": 0.2,
+        "limit_net": 3.32821,
+        "visible_net": 4.62908,
+        "age_ms": 997,
+        "rest_ms": 269,
+        "delays": {
+          "300": {
+            "status": "below_minimum",
+            "stress": -35.30092,
+            "shown": 50,
+            "receipt_ms": 2487,
+            "book_ms": 1576
+          },
+          "600": {
+            "status": "below_minimum",
+            "stress": -35.30092,
+            "shown": 50,
+            "receipt_ms": 2993,
+            "book_ms": 2662
+          },
+          "1000": {
+            "status": "below_minimum",
+            "stress": -35.30092,
+            "shown": 50,
+            "receipt_ms": 2993,
+            "book_ms": 2662
+          }
+        }
+      },
+      {
+        "t": 1797724881150,
+        "ref": 1797724879850,
+        "epoch": 0,
+        "side": "down",
+        "market": "btc-up-or-down-5-min-1797724800",
+        "venue": "limitless",
+        "strike": "47046.884643039700000000",
+        "fox_threshold": "47046.88",
+        "outcome": 79257,
+        "minutes": 5,
+        "shares": 10,
+        "adaptive": false,
+        "remaining_s": 218.85,
+        "minimum": false,
+        "limit": 0.619,
+        "hedge_limit": 0.16046,
+        "limit_net": 2.07348,
+        "visible_net": 2.10115,
+        "age_ms": 638,
+        "rest_ms": 250,
+        "delays": {
+          "300": {
+            "status": "both",
+            "stress": 2.10115,
+            "shown": 10,
+            "receipt_ms": 1721,
+            "book_ms": 1077,
+            "first_ms": 500,
+            "sampled_throughout": false
+          },
+          "600": {
+            "status": "both",
+            "stress": 2.10115,
+            "shown": 10,
+            "receipt_ms": 2194,
+            "book_ms": 1677,
+            "first_ms": 500,
+            "sampled_throughout": false
+          },
+          "1000": {
+            "status": "both",
+            "stress": 2.10115,
+            "shown": 10,
+            "receipt_ms": 2694,
+            "book_ms": 2213,
+            "first_ms": 500,
+            "sampled_throughout": false
+          }
+        }
+      },
+      {
+        "t": 1797725738150,
+        "ref": 1797725736850,
+        "epoch": 0,
+        "side": "down",
+        "market": "btc-up-or-down-15-min-1797725700",
+        "venue": "limitless",
+        "strike": "46886.380778340300000000",
+        "fox_threshold": "46886.38",
+        "outcome": 79283,
+        "minutes": 15,
+        "shares": 10,
+        "adaptive": false,
+        "remaining_s": 861.85,
+        "minimum": false,
+        "limit": 0.503,
+        "hedge_limit": 0.47,
+        "limit_net": 0.131,
+        "visible_net": 0.131,
+        "age_ms": 817,
+        "rest_ms": 240,
+        "delays": {
+          "300": {
+            "status": "both",
+            "stress": 0.131,
+            "shown": 10,
+            "receipt_ms": 2463,
+            "book_ms": 1861,
+            "first_ms": 850,
+            "sampled_throughout": false
+          },
+          "600": {
+            "status": "both",
+            "stress": 0.131,
+            "shown": 10,
+            "receipt_ms": 2463,
+            "book_ms": 1861,
+            "first_ms": 850,
+            "sampled_throughout": false
+          },
+          "1000": {
+            "status": "both",
+            "stress": 0.131,
+            "shown": 10,
+            "receipt_ms": 2956,
+            "book_ms": 2406,
+            "first_ms": 850,
+            "sampled_throughout": false
+          }
+        }
+      },
+      {
+        "t": 1797725738150,
+        "ref": 1797725736850,
+        "epoch": 0,
+        "side": "down",
+        "market": "btc-up-or-down-15-min-1797725700",
+        "venue": "limitless",
+        "strike": "46886.380778340300000000",
+        "fox_threshold": "46886.38",
+        "outcome": 79283,
+        "minutes": 15,
+        "shares": 50,
+        "adaptive": false,
+        "remaining_s": 861.85,
+        "minimum": true,
+        "limit": 0.503,
+        "hedge_limit": 0.47,
+        "limit_net": 0.65502,
+        "visible_net": 0.65502,
+        "age_ms": 817,
+        "rest_ms": 240,
+        "delays": {
+          "300": {
+            "status": "both",
+            "stress": 0.65502,
+            "shown": 50,
+            "receipt_ms": 2463,
+            "book_ms": 1861,
+            "first_ms": 850,
+            "sampled_throughout": false
+          },
+          "600": {
+            "status": "both",
+            "stress": 0.65502,
+            "shown": 50,
+            "receipt_ms": 2463,
+            "book_ms": 1861,
+            "first_ms": 850,
+            "sampled_throughout": false
+          },
+          "1000": {
+            "status": "both",
+            "stress": 0.65502,
+            "shown": 50,
+            "receipt_ms": 2956,
+            "book_ms": 2406,
+            "first_ms": 850,
+            "sampled_throughout": false
+          }
+        }
+      },
+      {
+        "t": 1797726722900,
+        "ref": 1797726721600,
+        "epoch": 0,
+        "side": "down",
+        "market": "btc-up-or-down-15-min-1797726600",
+        "venue": "limitless",
+        "strike": "46863.502508791700000000",
+        "fox_threshold": "46863.5",
+        "outcome": 79294,
+        "minutes": 15,
+        "shares": 10,
+        "adaptive": false,
+        "remaining_s": 777.1,
+        "minimum": false,
+        "limit": 0.444,
+        "hedge_limit": 0.51,
+        "limit_net": 0.32257,
+        "visible_net": 0.32257,
+        "age_ms": 397,
+        "rest_ms": 225,
+        "delays": {
+          "300": {
+            "status": "first_only",
+            "stress": -4.56343,
+            "shown": 0,
+            "receipt_ms": 3245,
+            "book_ms": 2836
+          },
+          "600": {
+            "status": "first_only",
+            "stress": -4.56343,
+            "shown": 0,
+            "receipt_ms": 3245,
+            "book_ms": 2836
+          },
+          "1000": {
+            "status": "first_only",
+            "stress": -4.56343,
+            "shown": 0,
+            "receipt_ms": 3245,
+            "book_ms": 2836
+          }
+        }
+      },
+      {
+        "t": 1797727550400,
+        "ref": 1797727549100,
+        "epoch": 0,
+        "side": "up",
+        "market": "btc-up-or-down-15-min-1797727500",
+        "venue": "limitless",
+        "strike": "46972.865347606300000000",
+        "fox_threshold": "46972.87",
+        "outcome": 79305,
+        "minutes": 15,
+        "shares": 10,
+        "adaptive": false,
+        "remaining_s": 849.6,
+        "minimum": false,
+        "limit": 0.442,
+        "hedge_limit": 0.54,
+        "limit_net": 0.04268,
+        "visible_net": 0.04268,
+        "age_ms": 694,
+        "rest_ms": 224,
+        "delays": {
+          "300": {
+            "status": "first_only",
+            "stress": -4.54332,
+            "shown": 0,
+            "receipt_ms": 2662,
+            "book_ms": 2014
+          },
+          "600": {
+            "status": "first_only",
+            "stress": -4.54332,
+            "shown": 0,
+            "receipt_ms": 2662,
+            "book_ms": 2014
+          },
+          "1000": {
+            "status": "first_only",
+            "stress": -4.54332,
+            "shown": 0,
+            "receipt_ms": 3164,
+            "book_ms": 2549
+          }
+        }
+      },
+      {
+        "t": 1797727550400,
+        "ref": 1797727549100,
+        "epoch": 0,
+        "side": "up",
+        "market": "btc-up-or-down-15-min-1797727500",
+        "venue": "limitless",
+        "strike": "46972.865347606300000000",
+        "fox_threshold": "46972.87",
+        "outcome": 79305,
+        "minutes": 15,
+        "shares": 50,
+        "adaptive": false,
+        "remaining_s": 849.6,
+        "minimum": true,
+        "limit": 0.443,
+        "hedge_limit": 0.54,
+        "limit_net": 0.16312,
+        "visible_net": 0.2013,
+        "age_ms": 694,
+        "rest_ms": 224,
+        "delays": {
+          "300": {
+            "status": "first_only",
+            "stress": -22.7287,
+            "shown": 0,
+            "receipt_ms": 2662,
+            "book_ms": 2014
+          },
+          "600": {
+            "status": "first_only",
+            "stress": -22.7287,
+            "shown": 0,
+            "receipt_ms": 2662,
+            "book_ms": 2014
+          },
+          "1000": {
+            "status": "first_only",
+            "stress": -22.7287,
+            "shown": 0,
+            "receipt_ms": 3164,
+            "book_ms": 2549
+          }
+        }
+      },
+      {
+        "t": 1797728539650,
+        "ref": 1797728538350,
+        "epoch": 0,
+        "side": "down",
+        "market": "btc-up-or-down-15-min-1797728400",
+        "venue": "limitless",
+        "strike": "46942.160733938600000000",
+        "fox_threshold": "46942.16",
+        "outcome": 79316,
+        "minutes": 15,
+        "shares": 10,
+        "adaptive": false,
+        "remaining_s": 760.35,
+        "minimum": false,
+        "limit": 0.279,
+        "hedge_limit": 0.64,
+        "limit_net": 0.69542,
+        "visible_net": 0.69542,
+        "age_ms": 444,
+        "rest_ms": 290,
+        "delays": {
+          "300": {
+            "status": "both",
+            "stress": 0.69542,
+            "shown": 10,
+            "receipt_ms": 2520,
+            "book_ms": 1702,
+            "first_ms": 850,
+            "sampled_throughout": false
+          },
+          "600": {
+            "status": "both",
+            "stress": 0.69542,
+            "shown": 10,
+            "receipt_ms": 2520,
+            "book_ms": 1702,
+            "first_ms": 850,
+            "sampled_throughout": false
+          },
+          "1000": {
+            "status": "both",
+            "stress": 0.69542,
+            "shown": 10,
+            "receipt_ms": 3180,
+            "book_ms": 2773,
+            "first_ms": 850,
+            "sampled_throughout": false
+          }
+        }
+      },
+      {
+        "t": 1797728539650,
+        "ref": 1797728538350,
+        "epoch": 0,
+        "side": "down",
+        "market": "btc-up-or-down-15-min-1797728400",
+        "venue": "limitless",
+        "strike": "46942.160733938600000000",
+        "fox_threshold": "46942.16",
+        "outcome": 79316,
+        "minutes": 15,
+        "shares": 50,
+        "adaptive": false,
+        "remaining_s": 760.35,
+        "minimum": true,
+        "limit": 0.279,
+        "hedge_limit": 0.64,
+        "limit_net": 3.4771,
+        "visible_net": 3.4771,
+        "age_ms": 444,
+        "rest_ms": 290,
+        "delays": {
+          "300": {
+            "status": "both",
+            "stress": 3.4771,
+            "shown": 50,
+            "receipt_ms": 2520,
+            "book_ms": 1702,
+            "first_ms": 850,
+            "sampled_throughout": false
+          },
+          "600": {
+            "status": "both",
+            "stress": 3.4771,
+            "shown": 50,
+            "receipt_ms": 2520,
+            "book_ms": 1702,
+            "first_ms": 850,
+            "sampled_throughout": false
+          },
+          "1000": {
+            "status": "both",
+            "stress": 3.4771,
+            "shown": 50,
+            "receipt_ms": 3180,
+            "book_ms": 2773,
+            "first_ms": 850,
+            "sampled_throughout": false
+          }
+        }
+      },
+      {
+        "t": 1797729349300,
+        "ref": 1797729348050,
+        "epoch": 0,
+        "side": "down",
+        "market": "btc-up-or-down-15-min-1797729300",
+        "venue": "limitless",
+        "strike": "46979.533492438200000000",
+        "fox_threshold": "46979.53",
+        "outcome": 79335,
+        "minutes": 15,
+        "shares": 10,
+        "adaptive": false,
+        "remaining_s": 850.7,
+        "minimum": false,
+        "limit": 0.523,
+        "hedge_limit": 0.43,
+        "limit_net": 0.33126,
+        "visible_net": 0.33126,
+        "age_ms": 814,
+        "rest_ms": 226,
+        "delays": {
+          "300": {
+            "status": "both",
+            "stress": 0.33126,
+            "shown": 10,
+            "receipt_ms": 2047,
+            "book_ms": 1336,
+            "first_ms": 750,
+            "sampled_throughout": false
+          },
+          "600": {
+            "status": "both",
+            "stress": 0.33126,
+            "shown": 10,
+            "receipt_ms": 2684,
+            "book_ms": 1874,
+            "first_ms": 750,
+            "sampled_throughout": false
+          },
+          "1000": {
+            "status": "both",
+            "stress": 0.33126,
+            "shown": 10,
+            "receipt_ms": 3181,
+            "book_ms": 2396,
+            "first_ms": 750,
+            "sampled_throughout": false
+          }
+        }
+      },
+      {
+        "t": 1797729349300,
+        "ref": 1797729348050,
+        "epoch": 0,
+        "side": "down",
+        "market": "btc-up-or-down-15-min-1797729300",
+        "venue": "limitless",
+        "strike": "46979.533492438200000000",
+        "fox_threshold": "46979.53",
+        "outcome": 79335,
+        "minutes": 15,
+        "shares": 50,
+        "adaptive": false,
+        "remaining_s": 850.7,
+        "minimum": true,
+        "limit": 0.523,
+        "hedge_limit": 0.43,
+        "limit_net": 1.65632,
+        "visible_net": 1.65632,
+        "age_ms": 814,
+        "rest_ms": 226,
+        "delays": {
+          "300": {
+            "status": "both",
+            "stress": 1.65632,
+            "shown": 50,
+            "receipt_ms": 2047,
+            "book_ms": 1336,
+            "first_ms": 750,
+            "sampled_throughout": false
+          },
+          "600": {
+            "status": "both",
+            "stress": 1.65632,
+            "shown": 50,
+            "receipt_ms": 2684,
+            "book_ms": 1874,
+            "first_ms": 750,
+            "sampled_throughout": false
+          },
+          "1000": {
+            "status": "both",
+            "stress": 1.65632,
+            "shown": 50,
+            "receipt_ms": 3181,
+            "book_ms": 2396,
+            "first_ms": 750,
+            "sampled_throughout": false
+          }
+        }
+      }
+    ]
+  },
+  "assumptions": {
+    "shares": [
+      10,
+      50
+    ],
+    "floor_usdc": 10,
+    "settlement_fee": 0.0014,
+    "high_fee": 0.014,
+    "first_ack_ms": 250,
+    "fox_lags_ms": [
+      300,
+      600,
+      1000
+    ],
+    "own_fills_observed": false
+  }
+}

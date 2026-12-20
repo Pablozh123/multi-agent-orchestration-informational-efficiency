@@ -33,9 +33,11 @@ def load(path: Path) -> dict:
     return json.loads(path.read_bytes())
 
 
-def recording_blocks(stamps: list[int], preview: bool) -> list[int]:
-    a, b = split(stamps)
-    if not stamps or (not preview and len(a + b) != 48):
+def recording_blocks(
+    stamps: list[int], preview: bool, begin: int = START, count: int = 48
+) -> list[int]:
+    a, b = split(stamps, begin, count)
+    if not stamps or (not preview and len(a + b) != count):
         raise ValueError("Incomplete recording. Use --preview for partial diagnostics.")
     return a + b
 
@@ -236,10 +238,10 @@ def replay(
     return records, inputs, sizes
 
 
-def study(base: Path, preview: bool) -> dict:
+def study(base: Path, preview: bool, begin: int = START, count: int = 48) -> dict:
     root = base / "extended/data/live"
     clock = {int(p.stem): load(p) for p in (root / "updown_timing").glob("*.json")}
-    stamps = recording_blocks(list(clock), preview)
+    stamps = recording_blocks(list(clock), preview, begin, count)
     valid = eligible_blocks(root)
     if not valid or not valid.issubset(stamps):
         raise ValueError("Missing clock checks")
@@ -289,7 +291,7 @@ def study(base: Path, preview: bool) -> dict:
     report = dict(
         preview=preview,
         protocol="docs/project/BTC10_LIVE_2026-12-19.md",
-        start=START,
+        start=begin,
         size=N,
         blocks=stamps,
         eligible=len(valid),
@@ -328,7 +330,7 @@ def study(base: Path, preview: bool) -> dict:
                             if r["variant"] == mode and r["block"] in part
                         ]
                     )
-                    for part in split(stamps)
+                    for part in split(stamps, begin, count)
                 ],
             )
             for mode in ("same", "cross")
@@ -336,7 +338,7 @@ def study(base: Path, preview: bool) -> dict:
         overall=statistics(final),
         halves=[
             statistics([r for r in final if r["block"] in part])
-            for part in split(stamps)
+            for part in split(stamps, begin, count)
         ],
     )
     report["public"]["input_digest"] = sha256(

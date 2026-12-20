@@ -145,3 +145,13 @@ def test_trade_size_and_prior_display_are_joint_conditions():
     assert r["displayed_ge10_before_delay"] == 2
     assert r["observed_ge10_and_displayed"] == 1
     assert not r["exact_single_buys_ge10"]
+
+
+def test_new_hour_cannot_include_a_market_from_original_window():
+    t = 1797732000
+    stamps = list(range(t + 8, t + 3600, 300))
+    assert recording_blocks(stamps, False, t, 12) == stamps
+    with pytest.raises(ValueError):
+        recording_blocks([stamps[0] - 300] + stamps[1:], False, t, 12)
+    with pytest.raises(ValueError):
+        recording_blocks(stamps[1:], False, t, 12)

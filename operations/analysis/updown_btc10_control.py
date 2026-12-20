@@ -128,16 +128,20 @@ def summary(events: list[dict], label: str) -> dict:
     )
 
 
-def analyse(root: Path) -> dict:
+def analyse(root: Path, begin: int = BEGIN, end: int = END) -> dict:
+    if begin % 300 or end % 900 or end - begin < 900:
+        raise ValueError(
+            "Expected complete BTC periods through a quarter-hour boundary"
+        )
     blocks = {}
     for stamp in eligible_blocks(root) or ():
-        if BEGIN <= stamp < END:
+        if begin <= stamp < end:
             start = stamp // 300 * 300
             if start in blocks:
                 raise ValueError("Duplicate five-minute capture")
             blocks[start] = stamp
     inputs, events = {}, []
-    for start in range(BEGIN, END, 300):
+    for start in range(begin, end, 300):
         markets, tape, sources = {}, defaultdict(dict), {}
         b = blocks.get(start)
         path = root / "updown" / str(b) / "btc.json"
@@ -182,8 +186,8 @@ def analyse(root: Path) -> dict:
     }
     return dict(
         method="docs/project/BTC10_CONTROL_2026-12-20.md",
-        start=BEGIN,
-        end=END,
+        start=begin,
+        end=end,
         complete=all(e.get("settlement") for e in events),
         shares=N,
         primary="200ms",

@@ -189,3 +189,15 @@ def test_malformed_contract_is_not_a_miss(tmp_path, monkeypatch):
     monkeypatch.setattr(c, "read_block", bad_market)
     with pytest.raises(ValueError, match="Inconsistent"):
         c.analyse(tmp_path)
+
+
+def test_separate_hour_counts_every_scheduled_market_and_excludes_earlier_books(
+    tmp_path,
+):
+    setup_blocks(tmp_path, [c.BEGIN + 8])
+    r = c.analyse(tmp_path, 1797732000, 1797735600)
+    assert not r["complete"] and not r["inputs"]
+    assert r["groups"]["5m_only"]["200ms"]["scheduled"] == 12
+    assert r["groups"]["15m_only"]["200ms"]["scheduled"] == 4
+    with pytest.raises(ValueError):
+        c.analyse(tmp_path, 1797732010, 1797735600)

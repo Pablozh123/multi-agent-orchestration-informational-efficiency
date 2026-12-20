@@ -29,15 +29,19 @@ def prior_size(grid: dict, market: dict, event: dict) -> float | None:
     return depth(first[5], event["price"])
 
 
-def split(stamps: Iterable[int]) -> tuple[list[int], list[int]]:
+def split(
+    stamps: Iterable[int], begin: int = START, count: int = 48
+) -> tuple[list[int], list[int]]:
     """The split is by planned UTC time, never by the number of successful recordings."""
+    if begin % 900 or count <= 0 or count % 6:
+        raise ValueError("Expected two whole sets of quarter-hours")
     halves = ([], [])
     seen = set()
     for stamp in sorted(stamps):
-        block = (stamp - START) // 300
-        if block in seen or not 0 <= block < 48:
+        block = (stamp - begin) // 300
+        if block in seen or not 0 <= block < count:
             raise ValueError("Duplicate or out-of-scope block")
-        halves[block // 24].append(stamp)
+        halves[block // (count // 2)].append(stamp)
         seen.add(block)
     return halves
 

@@ -151,8 +151,7 @@ def attach(
     )
 
 
-def statistics(cases: list[dict]) -> dict:
-    ordered = [c for c in cases if c["ordered_strikes"]]
+def delay_stress(cases: list[dict]) -> dict:
     stress = {}
     for ms in NETWORK:
         outcomes = [c["network_ms"][str(ms)] for c in cases]
@@ -160,10 +159,25 @@ def statistics(cases: list[dict]) -> dict:
             statuses=Counter(r[0] for r in outcomes),
             stress_usd=round(sum(r[1] for r in outcomes), 6) if outcomes else None,
         )
+    return stress
+
+
+def statistics(cases: list[dict]) -> dict:
+    ordered = [c for c in cases if c["ordered_strikes"]]
+    times = {"first_60s": [], "middle": [], "last_60s": []}
+    for case in ordered:
+        if case["t"] - case["start"] * 1000 < 60000:
+            times["first_60s"].append(case)
+        elif case["remaining_s"] <= 60:
+            times["last_60s"].append(case)
+        else:
+            times["middle"].append(case)
     return dict(
         all=compare(cases),
         ordered=compare(ordered),
-        network_ms=stress,
+        ordered_time={k: compare(v) for k, v in times.items()},
+        network_ms=delay_stress(cases),
+        ordered_network_ms=delay_stress(ordered),
         by_duration={
             k: compare([c for c in cases if f"-{k}-" in c["market"]])
             for k in ("5m", "15m")
@@ -284,6 +298,13 @@ def study(base: Path, preview: bool) -> dict:
         reserve_blocks=sum("reserve" in clock[t] for t in valid),
         median_residual_ms=median(residual),
         max_residual_ms=max(residual),
+        max_wall_jump_ms=max(
+            abs(
+                clock[t]["wall_minus_anchor_end_ms"]
+                - clock[t]["wall_minus_anchor_start_ms"]
+            )
+            for t in valid
+        ),
         inputs=inputs,
         contracts=summary,
         contract_counts=Counter(s.split("-")[2] for s in results),

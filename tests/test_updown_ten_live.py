@@ -27,6 +27,8 @@ def record():
     return dict(
         market="btc-updown-5m-1797716700",
         t=1797716780000,
+        start=1797716700,
+        remaining_s=220,
         side="up",
         hedge_side="Down",
         ordered_strikes=True,
@@ -102,6 +104,10 @@ def test_period_stats_exclude_wrong_direction_from_strict_test_only():
     assert result["ordered"]["signals"] == 1
     assert result["by_duration"]["5m"]["stress_usd"] == 0.2
     assert result["network_ms"][50]["stress_usd"] == 0.4
+    assert result["ordered_network_ms"][50]["stress_usd"] == 0.2
+    assert result["ordered_time"]["middle"]["signals"] == 1
+    assert result["ordered_time"]["first_60s"]["signals"] == 0
+    assert result["ordered_time"]["last_60s"]["signals"] == 0
     assert result["ordered"]["post_settlement"]["first_leg_only_usd"] == -4
     assert result["ordered"]["post_settlement"]["pair_if_filled_usd"] == 0.2
     assert result["ordered"]["post_settlement"]["full_book_pairs"] == 1

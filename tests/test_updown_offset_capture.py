@@ -5,6 +5,26 @@ import pytest
 from operations.collectors import updown_offset_capture as c
 
 
+def test_pre_capture_retry_is_bounded_and_never_uses_a_late_input(monkeypatch):
+    calls = []
+
+    def probe():
+        calls.append(1)
+        if len(calls) < 2:
+            raise ValueError("temporary")
+        return 3
+
+    monkeypatch.setattr(c.time, "sleep", lambda _: None)
+    ref = c.Anchor(c.time.monotonic_ns(), 1000)
+    assert c.retry(probe, ref, 100) == 3
+    calls.clear()
+    with pytest.raises(ValueError):
+        c.retry(probe, ref, 1)
+    assert len(calls) <= 1
+    with pytest.raises(ValueError):
+        c.retry(lambda: int("bad"), ref, 100)
+
+
 def test_fixed_prospective_window_has_no_simultaneous_start():
     slots = c.slots()
     assert len(set(slots)) == len(slots) == 576

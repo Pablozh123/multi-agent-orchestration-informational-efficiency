@@ -1,11 +1,15 @@
 """Prospective read-only Polymarket samples for 576 fixed BTC starts. No credentials."""
 
 import argparse
+from collections.abc import Callable
 from concurrent.futures import ThreadPoolExecutor
 import json
 from pathlib import Path
 import shutil
 import time
+from typing import TypeVar
+
+import requests
 
 from operations.analysis.updown_settlement import fetch, resolution
 from operations.collectors import updown_feed as feed
@@ -13,6 +17,7 @@ from operations.collectors.updown_clock import Anchor, consensus, probe
 
 BASE = Path(__file__).resolve().parents[2] / "data/live/btc500_20261220"
 FIRST = 1797789000
+T = TypeVar("T")
 
 
 def slots() -> list[int]:
@@ -49,13 +54,25 @@ def publish(path: Path, value: dict) -> None:
     temp.replace(path)
 
 
+def retry(operation: Callable[[], T], ref: Anchor, until: int) -> T:
+    """Retry clock or metadata acquisition only, never the trading decision."""
+    for attempt in range(3):
+        try:
+            return operation()
+        except ValueError, requests.RequestException, KeyError, TypeError, IndexError:
+            if attempt == 2 or ref.ms() + 1000 >= until * 1000:
+                raise
+            time.sleep(0.6)
+    raise AssertionError("unreachable")
+
+
 def collect(base: Path, start: int, ref: Anchor) -> Anchor:
     if start not in slots() or ref.ms() >= (start + 56) * 1000:
         raise ValueError("Late or unplanned observation")
     folder = base / str(start)
     folder.mkdir()
-    ref, initial = calibrate(ref)
-    contract = feed.market("btc", 300, start, ref=ref)
+    ref, initial = retry(lambda: calibrate(ref), ref, start + 48)
+    contract = retry(lambda: feed.market("btc", 300, start, ref=ref), ref, start + 56)
     sleep_to(start + 48, ref)
     began = ref.ms()
     if began >= (start + 58) * 1000:
@@ -63,7 +80,7 @@ def collect(base: Path, start: int, ref: Anchor) -> Anchor:
     report = feed.capture(
         folder / "btc.pm.gz", "btc", start + 70, {contract["up"], contract["down"]}, ref
     )
-    after, last = calibrate(ref)
+    after, last = retry(lambda: calibrate(ref), ref, start + 120)
     residual = after.ms() - ref.ms()
     publish(
         folder / "btc.json",
@@ -119,13 +136,16 @@ def run(base: Path) -> None:
     for start in slots():
         if ref.ms() >= (start + 56) * 1000 or (base / str(start) / "btc.json").exists():
             continue
-        sleep_to(start + 28, ref)
+        sleep_to(start + 14, ref)
         if shutil.disk_usage(base).free < 3_000_000_000:
             raise OSError("Insufficient disk capacity")
         try:
             ref = collect(base, start, ref)
         except Exception as exc:
-            print("capture", start, type(exc).__name__, flush=True)
+            reason = (
+                str(exc)[:100] if isinstance(exc, ValueError) else type(exc).__name__
+            )
+            print("capture", start, reason, flush=True)
         audit(base, ref, 3)
     for delay in (450, 650, 1000):
         sleep_to(slots()[-1] + delay, ref)

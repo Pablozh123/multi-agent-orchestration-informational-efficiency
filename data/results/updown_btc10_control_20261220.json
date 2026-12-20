@@ -1,0 +1,3835 @@
+{
+  "method": "docs/project/BTC10_CONTROL_2026-12-20.md",
+  "start": 1797723900,
+  "end": 1797731100,
+  "complete": true,
+  "shares": 10,
+  "primary": "200ms",
+  "inputs": {
+    "1797723908": {
+      "sha256": "8145cdb444847a93c682e97980bda9bdadd36e1ebfa175b990efbab56a1a898d",
+      "tape_sha256": "dfc9be396344d7cd7cb732aed8f3ab7e5fd627c6c46961071a490aa713052ed2",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 128242,
+        "lagged_token_updates": 11078
+      },
+      "timing_sha256": "77ea9a53696435086e33884016a47c7acd9ba97fbe23cb658cc86066b47308dd"
+    },
+    "1797724208": {
+      "sha256": "8c2167e6347b5b51c79a711162b19a83f4e9161bd90f4087d7b03413e33dfacb",
+      "tape_sha256": "66970a6c044cff7fc480334b28af0c49b68c5ed3e886163deec0dce54f677496",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 160270,
+        "lagged_token_updates": 23366
+      },
+      "timing_sha256": "9f6c2b8ceb3f415965020baaa7b994cef1877fbd848bc353a94f09c910cd69c6"
+    },
+    "1797724508": {
+      "sha256": "59d3c2fb65ebe56a2389c34d7768aa8ae268d140cbf35fa9f2265211fee901a6",
+      "tape_sha256": "bce0452f82ad81dcb547e085676ee067e31970a681db3b77480b377c1d829899",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 131316,
+        "lagged_token_updates": 3182
+      },
+      "timing_sha256": "7c4ff68681b4599c6014d049acc87ca4a88b9754d67a2b5e81041d6a9a74adba"
+    },
+    "1797724808": {
+      "sha256": "f76b4169e0d50530ff54f84b20cee783986fe6be597743cd1d04be8b2e054bfa",
+      "tape_sha256": "bedaac7177c33dfd226adcfa79fb21a994d8d959f68d888161a073a61023b474",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 165870,
+        "lagged_token_updates": 23230
+      },
+      "timing_sha256": "77f255ef70cd93c0058a8b62422605acef51a5e35533e687fc586ee711f0185e"
+    },
+    "1797725108": {
+      "sha256": "6a556cb945bfe868339a3a8e9554ff851d2c7e93accd4bff1d71403447d26cc1",
+      "tape_sha256": "6693fb56d5995cfce9a296d5edd7927640f7345ce4e6a0cf9e91205117c9b35c",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 181644,
+        "lagged_token_updates": 12791
+      },
+      "timing_sha256": "cf8533cfe4ad2e0dbaf59d6a15f206f62c6aa323ee3c5ed125ebf7f10a54c5a6"
+    },
+    "1797725408": {
+      "sha256": "26c2ef3c3e7f089089a93a207e01e0732cf9702d84856d2f9d114474883280bc",
+      "tape_sha256": "84ac1a2487a23d6fcc04ce244c54f9d604d46f44f735e69d4e8e12d29dcdfca7",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 128537,
+        "lagged_token_updates": 7748
+      },
+      "timing_sha256": "6d7b5d9819c28ea5fa3dbff5f650ee9ce05b2b8aed3d092a6d92413aac4a6104"
+    },
+    "1797725708": {
+      "sha256": "0629b7b1c59c4f4db3b50860483b98b3bdafce43432c9940a033a9d874b8ba67",
+      "tape_sha256": "7d049adc4ea2d87028296223840d79c10d04c74c43fcc65e2f6522e4989cc868",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 167497,
+        "lagged_token_updates": 26510
+      },
+      "timing_sha256": "deb1a502f92344be43a61ad6c5df617decaccfc90fdf421e2af9f6e2f0ae9ccc"
+    },
+    "1797726008": {
+      "sha256": "435ee88f03c9ffd94fd12d98d1c043e3b10b1bace7487e9cadca3316cb222852",
+      "tape_sha256": "c519cc12aeb48532042138bafaf1de2177cf606155412ad8cec77b585b122bf5",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 167398,
+        "lagged_token_updates": 38597
+      },
+      "timing_sha256": "debdf9c56befbec77ae51b09127c6d2cae28821f765781717ecb0468cae55f62"
+    },
+    "1797726308": {
+      "sha256": "0ad46c1a191eb70c011a1f188ac97cd9f1294438c8cc09cb37de3924eba92942",
+      "tape_sha256": "1d2b5239f8cb294ba025a96e7f392a4066eb479699541353aab586c80184f54d",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 191111,
+        "lagged_token_updates": 42704
+      },
+      "timing_sha256": "1b3d03d30117aa3107988f5bd942ca8e706788fb54ea8bfe72b4d214a070e26a"
+    },
+    "1797726608": {
+      "sha256": "ceef234ada238c7fff8168200e58859c0825a5ccf48c884190b6154ee373cc4d",
+      "tape_sha256": "44137c9e9a99523bc313047a0f9361d363f4ed2ad382c9823a068f83d657e426",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 166626,
+        "lagged_token_updates": 27102
+      },
+      "timing_sha256": "bea9fe95bb3d728285ea8ffec89ee6e7bce934d73aa9335cac2bfa48f3114428"
+    },
+    "1797726908": {
+      "sha256": "53ace790d152291867fadef8af4ba984ed03fdc437d2635e346754eb4cdec915",
+      "tape_sha256": "af464034ecb3ecc046631855605ea5faa2781ac6cf315abe98d1a8e1ff656784",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 184172,
+        "locked_token_updates": 6,
+        "lagged_token_updates": 1134
+      },
+      "timing_sha256": "1fdab746cbfff645846179a5ea45444ea79f52fd53732b6d89466f515f20ff56"
+    },
+    "1797727208": {
+      "sha256": "c26a853390c7391e852250e89e3e1b5334277753ca9e249d7fde8d4f0a681404",
+      "tape_sha256": "a2ebe3e5d88dc5b349ffb7db792285c90bbd2f981cacbb172e271f91098e83a6",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 120704,
+        "lagged_token_updates": 826
+      },
+      "timing_sha256": "02e467718bd707e50b2cb4f582d9773d1926011fb314177d96362288e0299f56"
+    },
+    "1797727508": {
+      "sha256": "18b594b03264b5ce17b8238635f5160bccf3c273bfc16aacb199e92f30da359a",
+      "tape_sha256": "9fe75f64a7c48e11154c9de4aafab43de580eecdc3fd61fe0e4380ba05d25dd2",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 167329,
+        "lagged_token_updates": 29473
+      },
+      "timing_sha256": "eeac780fd5fb9a8cf49b931d44624fa1b0484d8de6869e6c31343016e31cf304"
+    },
+    "1797727808": {
+      "sha256": "1d549e084bad9e3b11ae565bcb934e761a8f5dd08480d503f267ccce57c45a72",
+      "tape_sha256": "0e0e411949653e8e4f97d85fa0e6b5aa2b2ccd99526ee5b080cba56a297ca620",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 178510,
+        "lagged_token_updates": 44666
+      },
+      "timing_sha256": "6606abe2da762157d92cbbc457935a8a33f5ae3531040ee808461906875ede4c"
+    },
+    "1797728108": {
+      "sha256": "70e1bdd076385802f138f2c1fbc96ac0458c80416ea782247de33fe6abe4da5e",
+      "tape_sha256": "dc500db13055c7e632341f4df826389e6eb514ae61896df714906e9723f820b0",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 174106,
+        "lagged_token_updates": 24696
+      },
+      "timing_sha256": "deb07e15a2328ea9ca25301c7e00318b447ba41ada99c19095bac74a1369177c"
+    },
+    "1797728408": {
+      "sha256": "57fa421d22460a00a0acac7f4bbdc4faffa30c239bac35c994b5ef8144837daa",
+      "tape_sha256": "8fff0014e1b83d27c61cddaa0e8cf81a95835f4231989f33a5680fd29e4b9998",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 192761,
+        "lagged_token_updates": 49556
+      },
+      "timing_sha256": "16efa757d1b6c0b39ed9136becc6326272a6dbda7694122a635dbd6741f83c44"
+    },
+    "1797728708": {
+      "sha256": "5874757ffb4c66591db2f12b4bb8df1150791e609175a925e64adc7bb0200128",
+      "tape_sha256": "d6cbb39043838d98b10f37849e8c21caa47f037a4d474ac3ffab171b4825adf9",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 189291,
+        "lagged_token_updates": 31925
+      },
+      "timing_sha256": "cc9c7ebacebfdfdd2c81a3588fe9012b2800eceeb74ddd631e22f37fc33d7821"
+    },
+    "1797729008": {
+      "sha256": "2abee5440304c6e7b502c37a14d929db306cbd4e6a54c666dd8b819a339f2511",
+      "tape_sha256": "94f1dead434dee54a34f6f6efba85b9679d1e8b0445bccf8e67f8d234c321585",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 197701,
+        "lagged_token_updates": 69232
+      },
+      "timing_sha256": "8cc7930c0abb94fa397c0e30650d0160f09234fe0eca4e5e87d1f6b764e69df9"
+    },
+    "1797729308": {
+      "sha256": "e70c206a0314289ef874366ca1f81179656e46f2d2951c4f598fa312adce8f2a",
+      "tape_sha256": "e5e64493855e3772dc7d73e69329b2a388dcb5de4eed88d932beadba8c0a0b06",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 154648,
+        "lagged_token_updates": 22040
+      },
+      "timing_sha256": "615db1a6540016f7aea7b407c461fbef9b313ea249a1bc94c2353654bfa2c8e9"
+    },
+    "1797729608": {
+      "sha256": "66f192b747beda50ce1d84b0757c27deff8c3771ac816bfd159ff2ba8b075dc4",
+      "tape_sha256": "dc03fdfdee0d25b9ac93f340f80899d68165b40c74997545cf5ca9acb8b7668f",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 172918,
+        "lagged_token_updates": 34972
+      },
+      "timing_sha256": "61836ae7b6bbae2ba7e3eaded422c5151c4089a332f2baa74f6561545bfd5c81"
+    },
+    "1797729908": {
+      "sha256": "ef50378db3a8d2f1dab87d4303b5b198be337eba0e65f9f89d9910feaf39d4f6",
+      "tape_sha256": "9071a9b1ef4f4287440121b913bbbdecbd729590e889af71f20b82f29bc39683",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 154254,
+        "lagged_token_updates": 21232
+      },
+      "timing_sha256": "eb15acab4a0e04ab15417cdc9a83b712b37864e9e4a3bc9b5503f6d048cc631b"
+    },
+    "1797730208": {
+      "sha256": "42b6e54137f441169cc5ffc05774d7ef74fdc16b3b959631df3413a86029353e",
+      "tape_sha256": "da70ed655fdb3e29e42aeaf1163b9d27c9ea9e92efa2c801c3973198c4b6ef45",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 153288,
+        "lagged_token_updates": 25226
+      },
+      "timing_sha256": "5a8072a7b392aef32b6254f59423d28aac35666afa36ce58c8106e26572f6606"
+    },
+    "1797730508": {
+      "sha256": "a2a9b7e6f20a380ac71701a5164ad0d07fd8661791d088fa5068fe409ec6b126",
+      "tape_sha256": "51e2f4b94de1157d39c5460286ba5aea181929508a38578ebdf27057f5971c02",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 167782,
+        "lagged_token_updates": 11101
+      },
+      "timing_sha256": "efa69f3d93c9d92f05233d2d629298ccf7aa36debefc575395c680be00fce2d5"
+    },
+    "1797730808": {
+      "sha256": "6ca6f1c66bb7f38feeb6e3d4a21a4bbaf71d7af6a31e8ea3d9cf2499ddd6049b",
+      "tape_sha256": "15c321918f52e6b713d1895f8af225a861dde703c382f70ac00551f3d092af0f",
+      "errors": 0,
+      "capped": false,
+      "audit": {
+        "frames": 131966,
+        "lagged_token_updates": 970
+      },
+      "timing_sha256": "ae0a4ed311a30a3b343d5be17f27c78e7c0c3c3dc62c8d767bbf419d43f1143d"
+    }
+  },
+  "events": [
+    {
+      "start": 1797723900,
+      "minutes": 5,
+      "decision": {
+        "t": 1797723960000,
+        "market": "btc-updown-5m-1797723900",
+        "side": "up",
+        "pm_limit": 0.13,
+        "status": "observed",
+        "pm_cost": 1.35655
+      },
+      "rate": 0.05,
+      "quotes": {
+        "up": {
+          "cost_usd": 1.35655,
+          "receipt_ms": 1797723959989,
+          "top_ask": [
+            0.13,
+            2909.907692
+          ],
+          "top_bid": [
+            0.12,
+            698.79
+          ]
+        },
+        "down": {
+          "cost_usd": 8.8528,
+          "receipt_ms": 1797723959989,
+          "top_ask": [
+            0.88,
+            698.79
+          ],
+          "top_bid": [
+            0.87,
+            2909.907692
+          ]
+        }
+      },
+      "at_limit_shares": 2909.907692,
+      "max_cost_usd": 1.35655,
+      "trials": {
+        "200ms": {
+          "at_limit_shares": 2838.907692,
+          "receipt_ms": 1797723960197,
+          "status": "observed",
+          "cost_usd": 1.35655,
+          "fee_usd": 0.05655
+        },
+        "150ms": {
+          "at_limit_shares": 2844.907692,
+          "receipt_ms": 1797723960139,
+          "status": "observed",
+          "cost_usd": 1.35655,
+          "fee_usd": 0.05655
+        },
+        "350ms": {
+          "at_limit_shares": 2500.907692,
+          "receipt_ms": 1797723960338,
+          "status": "observed",
+          "cost_usd": 1.35655,
+          "fee_usd": 0.05655
+        },
+        "500ms": {
+          "at_limit_shares": 1709.907692,
+          "receipt_ms": 1797723960497,
+          "status": "observed",
+          "cost_usd": 1.35655,
+          "fee_usd": 0.05655
+        },
+        "1000ms": {
+          "at_limit_shares": 2024.497692,
+          "receipt_ms": 1797723960997,
+          "status": "observed",
+          "cost_usd": 1.35655,
+          "fee_usd": 0.05655
+        },
+        "200ms_half": {
+          "at_limit_shares": 1419.453846,
+          "receipt_ms": 1797723960197,
+          "status": "observed",
+          "cost_usd": 1.35655,
+          "fee_usd": 0.05655
+        }
+      },
+      "settlement": {
+        "strike": 47094.25866112331,
+        "final": 47047.360560493544,
+        "winner": "Down",
+        "audit_sha256": "bc13a4895359a53386a305255ecd570e5bdbbb0eb209875bef9d3055941a0ad1"
+      }
+    },
+    {
+      "start": 1797723900,
+      "minutes": 15,
+      "decision": {
+        "t": 1797723960000,
+        "market": "btc-updown-15m-1797723900",
+        "side": "up",
+        "pm_limit": 0.31,
+        "status": "observed",
+        "pm_cost": 3.20695
+      },
+      "rate": 0.05,
+      "quotes": {
+        "up": {
+          "cost_usd": 3.20695,
+          "receipt_ms": 1797723959947,
+          "top_ask": [
+            0.31,
+            560.0
+          ],
+          "top_bid": [
+            0.3,
+            747.37
+          ]
+        },
+        "down": {
+          "cost_usd": 7.105,
+          "receipt_ms": 1797723959947,
+          "top_ask": [
+            0.7,
+            747.37
+          ],
+          "top_bid": [
+            0.69,
+            560.0
+          ]
+        }
+      },
+      "at_limit_shares": 560.0,
+      "max_cost_usd": 3.20695,
+      "trials": {
+        "200ms": {
+          "at_limit_shares": 476.0,
+          "receipt_ms": 1797723960183,
+          "status": "observed",
+          "cost_usd": 3.20695,
+          "fee_usd": 0.10695
+        },
+        "150ms": {
+          "at_limit_shares": 518.0,
+          "receipt_ms": 1797723960129,
+          "status": "observed",
+          "cost_usd": 3.20695,
+          "fee_usd": 0.10695
+        },
+        "350ms": {
+          "at_limit_shares": 476.0,
+          "receipt_ms": 1797723960345,
+          "status": "observed",
+          "cost_usd": 3.20695,
+          "fee_usd": 0.10695
+        },
+        "500ms": {
+          "at_limit_shares": 368.0,
+          "receipt_ms": 1797723960480,
+          "status": "observed",
+          "cost_usd": 3.20695,
+          "fee_usd": 0.10695
+        },
+        "1000ms": {
+          "at_limit_shares": 149.8,
+          "receipt_ms": 1797723960982,
+          "status": "observed",
+          "cost_usd": 3.20695,
+          "fee_usd": 0.10695
+        },
+        "200ms_half": {
+          "at_limit_shares": 238.0,
+          "receipt_ms": 1797723960183,
+          "status": "observed",
+          "cost_usd": 3.20695,
+          "fee_usd": 0.10695
+        }
+      },
+      "settlement": {
+        "strike": 47094.25866112331,
+        "final": 47046.884643039746,
+        "winner": "Down",
+        "audit_sha256": "70e912acd9f2409b43afb914634d3b2c96860e87c2622666a4ac8d489c87b424"
+      }
+    },
+    {
+      "start": 1797724200,
+      "minutes": 5,
+      "decision": {
+        "t": 1797724260000,
+        "market": "btc-updown-5m-1797724200",
+        "side": "down",
+        "pm_limit": 0.45,
+        "status": "observed",
+        "pm_cost": 4.62375
+      },
+      "rate": 0.05,
+      "quotes": {
+        "up": {
+          "cost_usd": 5.7232,
+          "receipt_ms": 1797724260000,
+          "top_ask": [
+            0.56,
+            628.499999
+          ],
+          "top_bid": [
+            0.55,
+            1955.335555
+          ]
+        },
+        "down": {
+          "cost_usd": 4.62375,
+          "receipt_ms": 1797724260000,
+          "top_ask": [
+            0.45,
+            1955.335555
+          ],
+          "top_bid": [
+            0.44,
+            628.499999
+          ]
+        }
+      },
+      "at_limit_shares": 1955.335555,
+      "max_cost_usd": 4.62375,
+      "trials": {
+        "200ms": {
+          "at_limit_shares": 1909.885555,
+          "receipt_ms": 1797724260200,
+          "status": "observed",
+          "cost_usd": 4.62375,
+          "fee_usd": 0.12375
+        },
+        "150ms": {
+          "at_limit_shares": 1909.885555,
+          "receipt_ms": 1797724260150,
+          "status": "observed",
+          "cost_usd": 4.62375,
+          "fee_usd": 0.12375
+        },
+        "350ms": {
+          "at_limit_shares": 1904.885555,
+          "receipt_ms": 1797724260345,
+          "status": "observed",
+          "cost_usd": 4.62375,
+          "fee_usd": 0.12375
+        },
+        "500ms": {
+          "at_limit_shares": 1899.885555,
+          "receipt_ms": 1797724260499,
+          "status": "observed",
+          "cost_usd": 4.62375,
+          "fee_usd": 0.12375
+        },
+        "1000ms": {
+          "at_limit_shares": 1881.275555,
+          "receipt_ms": 1797724260999,
+          "status": "observed",
+          "cost_usd": 4.62375,
+          "fee_usd": 0.12375
+        },
+        "200ms_half": {
+          "at_limit_shares": 954.942778,
+          "receipt_ms": 1797724260200,
+          "status": "observed",
+          "cost_usd": 4.62375,
+          "fee_usd": 0.12375
+        }
+      },
+      "settlement": {
+        "strike": 47047.360560493544,
+        "final": 47073.72126102668,
+        "winner": "Up",
+        "audit_sha256": "fb8aa5dedd16ef3a5d21d3abe6798e74ae71305645cd1831a1b8743807c2c84c"
+      }
+    },
+    {
+      "start": 1797724500,
+      "minutes": 5,
+      "decision": {
+        "t": 1797724560000,
+        "market": "btc-updown-5m-1797724500",
+        "side": "up",
+        "pm_limit": 0.34,
+        "status": "observed",
+        "pm_cost": 3.5122
+      },
+      "rate": 0.05,
+      "quotes": {
+        "up": {
+          "cost_usd": 3.5122,
+          "receipt_ms": 1797724560000,
+          "top_ask": [
+            0.34,
+            3677.07
+          ],
+          "top_bid": [
+            0.33,
+            62.776119
+          ]
+        },
+        "down": {
+          "cost_usd": 6.81055,
+          "receipt_ms": 1797724560000,
+          "top_ask": [
+            0.67,
+            62.776119
+          ],
+          "top_bid": [
+            0.66,
+            3677.07
+          ]
+        }
+      },
+      "at_limit_shares": 3677.07,
+      "max_cost_usd": 3.5122,
+      "trials": {
+        "200ms": {
+          "at_limit_shares": 3239.08,
+          "receipt_ms": 1797724560199,
+          "status": "observed",
+          "cost_usd": 3.5122,
+          "fee_usd": 0.1122
+        },
+        "150ms": {
+          "at_limit_shares": 3677.08,
+          "receipt_ms": 1797724560150,
+          "status": "observed",
+          "cost_usd": 3.5122,
+          "fee_usd": 0.1122
+        },
+        "350ms": {
+          "at_limit_shares": 3238.08,
+          "receipt_ms": 1797724560350,
+          "status": "observed",
+          "cost_usd": 3.5122,
+          "fee_usd": 0.1122
+        },
+        "500ms": {
+          "at_limit_shares": 3421.08,
+          "receipt_ms": 1797724560500,
+          "status": "observed",
+          "cost_usd": 3.5122,
+          "fee_usd": 0.1122
+        },
+        "1000ms": {
+          "at_limit_shares": 3472.08,
+          "receipt_ms": 1797724560999,
+          "status": "observed",
+          "cost_usd": 3.5122,
+          "fee_usd": 0.1122
+        },
+        "200ms_half": {
+          "at_limit_shares": 1619.54,
+          "receipt_ms": 1797724560199,
+          "status": "observed",
+          "cost_usd": 3.5122,
+          "fee_usd": 0.1122
+        }
+      },
+      "settlement": {
+        "strike": 47073.72126102668,
+        "final": 47046.884643039746,
+        "winner": "Down",
+        "audit_sha256": "0822230f5e4810c385b9458e790b9f527e53d7ac0027f921947e214729f4c98a"
+      }
+    },
+    {
+      "start": 1797724800,
+      "minutes": 5,
+      "decision": {
+        "t": 1797724860000,
+        "market": "btc-updown-5m-1797724800",
+        "side": "up",
+        "pm_limit": 0.21,
+        "status": "observed",
+        "pm_cost": 2.18295
+      },
+      "rate": 0.05,
+      "quotes": {
+        "up": {
+          "cost_usd": 2.18295,
+          "receipt_ms": 1797724859999,
+          "top_ask": [
+            0.21,
+            270.47619
+          ],
+          "top_bid": [
+            0.2,
+            5322.6725
+          ]
+        },
+        "down": {
+          "cost_usd": 8.08,
+          "receipt_ms": 1797724859999,
+          "top_ask": [
+            0.8,
+            5322.6725
+          ],
+          "top_bid": [
+            0.79,
+            270.47619
+          ]
+        }
+      },
+      "at_limit_shares": 270.47619,
+      "max_cost_usd": 2.18295,
+      "trials": {
+        "200ms": {
+          "at_limit_shares": 205.47619,
+          "receipt_ms": 1797724860198,
+          "status": "observed",
+          "cost_usd": 2.18295,
+          "fee_usd": 0.08295
+        },
+        "150ms": {
+          "at_limit_shares": 289.47619,
+          "receipt_ms": 1797724860150,
+          "status": "observed",
+          "cost_usd": 2.18295,
+          "fee_usd": 0.08295
+        },
+        "350ms": {
+          "at_limit_shares": 205.47619,
+          "receipt_ms": 1797724860349,
+          "status": "observed",
+          "cost_usd": 2.18295,
+          "fee_usd": 0.08295
+        },
+        "500ms": {
+          "at_limit_shares": 205.47619,
+          "receipt_ms": 1797724860500,
+          "status": "observed",
+          "cost_usd": 2.18295,
+          "fee_usd": 0.08295
+        },
+        "1000ms": {
+          "at_limit_shares": 255.47619,
+          "receipt_ms": 1797724861000,
+          "status": "observed",
+          "cost_usd": 2.18295,
+          "fee_usd": 0.08295
+        },
+        "200ms_half": {
+          "at_limit_shares": 102.738095,
+          "receipt_ms": 1797724860198,
+          "status": "observed",
+          "cost_usd": 2.18295,
+          "fee_usd": 0.08295
+        }
+      },
+      "settlement": {
+        "strike": 47046.884643039746,
+        "final": 46875.28983075354,
+        "winner": "Down",
+        "audit_sha256": "3063558357c03c6b4c1bbc57fc11a93950a0311616f16e46620fcd32f87d2961"
+      }
+    },
+    {
+      "start": 1797724800,
+      "minutes": 15,
+      "decision": {
+        "t": 1797724860000,
+        "market": "btc-updown-15m-1797724800",
+        "side": "up",
+        "pm_limit": 0.35,
+        "status": "miss"
+      },
+      "rate": 0.05,
+      "quotes": {
+        "up": {
+          "cost_usd": 3.61375,
+          "receipt_ms": 1797724859963,
+          "top_ask": [
+            0.35,
+            35.0
+          ],
+          "top_bid": [
+            0.34,
+            2102.434545
+          ]
+        },
+        "down": {
+          "cost_usd": 6.7122,
+          "receipt_ms": 1797724859963,
+          "top_ask": [
+            0.66,
+            2102.434545
+          ],
+          "top_bid": [
+            0.65,
+            35.0
+          ]
+        }
+      },
+      "at_limit_shares": 35.0,
+      "max_cost_usd": 3.61375,
+      "trials": {
+        "200ms": {
+          "at_limit_shares": 0,
+          "receipt_ms": 1797724860185,
+          "status": "miss"
+        },
+        "150ms": {
+          "at_limit_shares": 0,
+          "receipt_ms": 1797724860150,
+          "status": "miss"
+        },
+        "350ms": {
+          "at_limit_shares": 0,
+          "receipt_ms": 1797724860338,
+          "status": "miss"
+        },
+        "500ms": {
+          "at_limit_shares": 0,
+          "receipt_ms": 1797724860492,
+          "status": "miss"
+        },
+        "1000ms": {
+          "at_limit_shares": 0,
+          "receipt_ms": 1797724860964,
+          "status": "miss"
+        },
+        "200ms_half": {
+          "at_limit_shares": 0,
+          "receipt_ms": 1797724860185,
+          "status": "miss"
+        }
+      },
+      "settlement": {
+        "strike": 47046.884643039746,
+        "final": 46886.38077834026,
+        "winner": "Down",
+        "audit_sha256": "08d26902f12529648dc55a209500b751fbb9992658b86097dd06ebf68f1d6279"
+      }
+    },
+    {
+      "start": 1797725100,
+      "minutes": 5,
+      "decision": {
+        "t": 1797725160000,
+        "market": "btc-updown-5m-1797725100",
+        "side": "down",
+        "pm_limit": 0.4,
+        "status": "observed",
+        "pm_cost": 4.12
+      },
+      "rate": 0.05,
+      "quotes": {
+        "up": {
+          "cost_usd": 6.21895,
+          "receipt_ms": 1797725159997,
+          "top_ask": [
+            0.61,
+            2562.27
+          ],
+          "top_bid": [
+            0.6,
+            1595.27
+          ]
+        },
+        "down": {
+          "cost_usd": 4.12,
+          "receipt_ms": 1797725159997,
+          "top_ask": [
+            0.4,
+            1595.27
+          ],
+          "top_bid": [
+            0.39,
+            2562.27
+          ]
+        }
+      },
+      "at_limit_shares": 1595.27,
+      "max_cost_usd": 4.12,
+      "trials": {
+        "200ms": {
+          "at_limit_shares": 1650.27,
+          "receipt_ms": 1797725160200,
+          "status": "observed",
+          "cost_usd": 4.12,
+          "fee_usd": 0.12
+        },
+        "150ms": {
+          "at_limit_shares": 1650.27,
+          "receipt_ms": 1797725160150,
+          "status": "observed",
+          "cost_usd": 4.12,
+          "fee_usd": 0.12
+        },
+        "350ms": {
+          "at_limit_shares": 1827.57,
+          "receipt_ms": 1797725160350,
+          "status": "observed",
+          "cost_usd": 4.12,
+          "fee_usd": 0.12
+        },
+        "500ms": {
+          "at_limit_shares": 1902.57,
+          "receipt_ms": 1797725160500,
+          "status": "observed",
+          "cost_usd": 4.12,
+          "fee_usd": 0.12
+        },
+        "1000ms": {
+          "status": "unknown_pm"
+        },
+        "200ms_half": {
+          "at_limit_shares": 825.135,
+          "receipt_ms": 1797725160200,
+          "status": "observed",
+          "cost_usd": 4.12,
+          "fee_usd": 0.12
+        }
+      },
+      "settlement": {
+        "strike": 46875.28983075354,
+        "final": 46909.07865321063,
+        "winner": "Up",
+        "audit_sha256": "758dc85c4909609c43abe852efec3ac2394813fd774dce7dcd5bc0453f910a40"
+      }
+    },
+    {
+      "start": 1797725400,
+      "minutes": 5,
+      "decision": {
+        "t": 1797725460000,
+        "market": "btc-updown-5m-1797725400",
+        "side": "down",
+        "pm_limit": 0.5,
+        "status": "observed",
+        "pm_cost": 5.125
+      },
+      "rate": 0.05,
+      "quotes": {
+        "up": {
+          "cost_usd": 5.22495,
+          "receipt_ms": 1797725459999,
+          "top_ask": [
+            0.51,
+            3002.702547
+          ],
+          "top_bid": [
+            0.5,
+            1296.88
+          ]
+        },
+        "down": {
+          "cost_usd": 5.125,
+          "receipt_ms": 1797725459999,
+          "top_ask": [
+            0.5,
+            1296.88
+          ],
+          "top_bid": [
+            0.49,
+            3002.702547
+          ]
+        }
+      },
+      "at_limit_shares": 1296.88,
+      "max_cost_usd": 5.125,
+      "trials": {
+        "200ms": {
+          "at_limit_shares": 1345.88,
+          "receipt_ms": 1797725460200,
+          "status": "observed",
+          "cost_usd": 5.125,
+          "fee_usd": 0.125
+        },
+        "150ms": {
+          "at_limit_shares": 1345.88,
+          "receipt_ms": 1797725460149,
+          "status": "observed",
+          "cost_usd": 5.125,
+          "fee_usd": 0.125
+        },
+        "350ms": {
+          "at_limit_shares": 751.88,
+          "receipt_ms": 1797725460350,
+          "status": "observed",
+          "cost_usd": 5.125,
+          "fee_usd": 0.125
+        },
+        "500ms": {
+          "at_limit_shares": 0,
+          "receipt_ms": 1797725460500,
+          "status": "miss"
+        },
+        "1000ms": {
+          "at_limit_shares": 0,
+          "receipt_ms": 1797725461000,
+          "status": "miss"
+        },
+        "200ms_half": {
+          "at_limit_shares": 672.94,
+          "receipt_ms": 1797725460200,
+          "status": "observed",
+          "cost_usd": 5.125,
+          "fee_usd": 0.125
+        }
+      },
+      "settlement": {
+        "strike": 46909.07865321063,
+        "final": 46886.38077834026,
+        "winner": "Down",
+        "audit_sha256": "78b4409c518ec59656bad1b69624116cd5705188d8856b704421e1f90e535d81"
+      }
+    },
+    {
+      "start": 1797725700,
+      "minutes": 5,
+      "decision": {
+        "t": 1797725760000,
+        "market": "btc-updown-5m-1797725700",
+        "side": "up",
+        "pm_limit": 0.5,
+        "status": "miss"
+      },
+      "rate": 0.05,
+      "quotes": {
+        "up": {
+          "cost_usd": 5.125,
+          "receipt_ms": 1797725759997,
+          "top_ask": [
+            0.5,
+            71.99
+          ],
+          "top_bid": [
+            0.49,
+            2798.946078
+          ]
+        },
+        "down": {
+          "cost_usd": 5.22495,
+          "receipt_ms": 1797725759997,
+          "top_ask": [
+            0.51,
+            2798.946078
+          ],
+          "top_bid": [
+            0.5,
+            71.99
+          ]
+        }
+      },
+      "at_limit_shares": 71.99,
+      "max_cost_usd": 5.125,
+      "trials": {
+        "200ms": {
+          "at_limit_shares": 5.0,
+          "receipt_ms": 1797725760176,
+          "status": "miss"
+        },
+        "150ms": {
+          "at_limit_shares": 5.0,
+          "receipt_ms": 1797725760145,
+          "status": "miss"
+        },
+        "350ms": {
+          "status": "unknown_pm"
+        },
+        "500ms": {
+          "status": "unknown_pm"
+        },
+        "1000ms": {
+          "at_limit_shares": 0,
+          "receipt_ms": 1797725760999,
+          "status": "miss"
+        },
+        "200ms_half": {
+          "at_limit_shares": 2.5,
+          "receipt_ms": 1797725760176,
+          "status": "miss"
+        }
+      },
+      "settlement": {
+        "strike": 46886.38077834026,
+        "final": 46845.32738542737,
+        "winner": "Down",
+        "audit_sha256": "ec53aaf7214a901e7a0a952668a5e428d842f0fa2438a5451838314fcd3c6001"
+      }
+    },
+    {
+      "start": 1797725700,
+      "minutes": 15,
+      "decision": {
+        "t": 1797725760000,
+        "market": "btc-updown-15m-1797725700",
+        "side": "down",
+        "pm_limit": 0.5,
+        "status": "observed",
+        "pm_cost": 5.125
+      },
+      "rate": 0.05,
+      "quotes": {
+        "up": {
+          "cost_usd": 5.22495,
+          "receipt_ms": 1797725759996,
+          "top_ask": [
+            0.51,
+            379.0
+          ],
+          "top_bid": [
+            0.5,
+            1099.06
+          ]
+        },
+        "down": {
+          "cost_usd": 5.125,
+          "receipt_ms": 1797725759996,
+          "top_ask": [
+            0.5,
+            1099.06
+          ],
+          "top_bid": [
+            0.49,
+            379.0
+          ]
+        }
+      },
+      "at_limit_shares": 1099.06,
+      "max_cost_usd": 5.125,
+      "trials": {
+        "200ms": {
+          "at_limit_shares": 3108.06,
+          "receipt_ms": 1797725760176,
+          "status": "observed",
+          "cost_usd": 5.125,
+          "fee_usd": 0.125
+        },
+        "150ms": {
+          "at_limit_shares": 1283.06,
+          "receipt_ms": 1797725760145,
+          "status": "observed",
+          "cost_usd": 5.125,
+          "fee_usd": 0.125
+        },
+        "350ms": {
+          "status": "unknown_pm"
+        },
+        "500ms": {
+          "status": "unknown_pm"
+        },
+        "1000ms": {
+          "at_limit_shares": 4786.35,
+          "receipt_ms": 1797725760999,
+          "status": "observed",
+          "cost_usd": 5.02495,
+          "fee_usd": 0.12495
+        },
+        "200ms_half": {
+          "at_limit_shares": 1554.03,
+          "receipt_ms": 1797725760176,
+          "status": "observed",
+          "cost_usd": 5.125,
+          "fee_usd": 0.125
+        }
+      },
+      "settlement": {
+        "strike": 46886.38077834026,
+        "final": 46863.50250879173,
+        "winner": "Down",
+        "audit_sha256": "10306a221d74d480ab3f84685975063000c61e0d093a17bc24e294ff036bcf13"
+      }
+    },
+    {
+      "start": 1797726000,
+      "minutes": 5,
+      "decision": {
+        "t": 1797726060000,
+        "market": "btc-updown-5m-1797726000",
+        "side": "up",
+        "pm_limit": 0.36,
+        "status": "observed",
+        "pm_cost": 3.7152
+      },
+      "rate": 0.05,
+      "quotes": {
+        "up": {
+          "cost_usd": 3.7152,
+          "receipt_ms": 1797726059999,
+          "top_ask": [
+            0.36,
+            1242.92
+          ],
+          "top_bid": [
+            0.35,
+            1287.461538
+          ]
+        },
+        "down": {
+          "cost_usd": 6.61375,
+          "receipt_ms": 1797726059999,
+          "top_ask": [
+            0.65,
+            1287.461538
+          ],
+          "top_bid": [
+            0.64,
+            1242.92
+          ]
+        }
+      },
+      "at_limit_shares": 1242.92,
+      "max_cost_usd": 3.7152,
+      "trials": {
+        "200ms": {
+          "at_limit_shares": 1486.92,
+          "receipt_ms": 1797726060199,
+          "status": "observed",
+          "cost_usd": 3.7152,
+          "fee_usd": 0.1152
+        },
+        "150ms": {
+          "at_limit_shares": 1371.92,
+          "receipt_ms": 1797726060148,
+          "status": "observed",
+          "cost_usd": 3.7152,
+          "fee_usd": 0.1152
+        },
+        "350ms": {
+          "at_limit_shares": 900.92,
+          "receipt_ms": 1797726060350,
+          "status": "observed",
+          "cost_usd": 3.7152,
+          "fee_usd": 0.1152
+        },
+        "500ms": {
+          "at_limit_shares": 900.92,
+          "receipt_ms": 1797726060499,
+          "status": "observed",
+          "cost_usd": 3.7152,
+          "fee_usd": 0.1152
+        },
+        "1000ms": {
+          "at_limit_shares": 1212.92,
+          "receipt_ms": 1797726061000,
+          "status": "observed",
+          "cost_usd": 3.7152,
+          "fee_usd": 0.1152
+        },
+        "200ms_half": {
+          "at_limit_shares": 743.46,
+          "receipt_ms": 1797726060199,
+          "status": "observed",
+          "cost_usd": 3.7152,
+          "fee_usd": 0.1152
+        }
+      },
+      "settlement": {
+        "strike": 46845.32738542737,
+        "final": 46866.17432099235,
+        "winner": "Up",
+        "audit_sha256": "5cfb02ed44d0f4dc6ee2bdf29fc65cab5c8293d172449134604d0b43ce35bc53"
+      }
+    },
+    {
+      "start": 1797726300,
+      "minutes": 5,
+      "decision": {
+        "t": 1797726360000,
+        "market": "btc-updown-5m-1797726300",
+        "side": "up",
+        "pm_limit": 0.48,
+        "status": "observed",
+        "pm_cost": 4.9248
+      },
+      "rate": 0.05,
+      "quotes": {
+        "up": {
+          "cost_usd": 4.9248,
+          "receipt_ms": 1797726359999,
+          "top_ask": [
+            0.48,
+            373.02
+          ],
+          "top_bid": [
+            0.47,
+            4119.67
+          ]
+        },
+        "down": {
+          "cost_usd": 5.42455,
+          "receipt_ms": 1797726359999,
+          "top_ask": [
+            0.53,
+            4119.67
+          ],
+          "top_bid": [
+            0.52,
+            373.02
+          ]
+        }
+      },
+      "at_limit_shares": 373.02,
+      "max_cost_usd": 4.9248,
+      "trials": {
+        "200ms": {
+          "at_limit_shares": 372.96,
+          "receipt_ms": 1797726360200,
+          "status": "observed",
+          "cost_usd": 4.9248,
+          "fee_usd": 0.1248
+        },
+        "150ms": {
+          "at_limit_shares": 392.96,
+          "receipt_ms": 1797726360150,
+          "status": "observed",
+          "cost_usd": 4.9248,
+          "fee_usd": 0.1248
+        },
+        "350ms": {
+          "at_limit_shares": 448.79,
+          "receipt_ms": 1797726360348,
+          "status": "observed",
+          "cost_usd": 4.9248,
+          "fee_usd": 0.1248
+        },
+        "500ms": {
+          "at_limit_shares": 0,
+          "receipt_ms": 1797726360500,
+          "status": "miss"
+        },
+        "1000ms": {
+          "at_limit_shares": 0,
+          "receipt_ms": 1797726360996,
+          "status": "miss"
+        },
+        "200ms_half": {
+          "at_limit_shares": 186.48,
+          "receipt_ms": 1797726360200,
+          "status": "observed",
+          "cost_usd": 4.9248,
+          "fee_usd": 0.1248
+        }
+      },
+      "settlement": {
+        "strike": 46866.17432099235,
+        "final": 46863.50250879173,
+        "winner": "Down",
+        "audit_sha256": "4f36fba62768c89479eaa9ea8c60a5fb18155d4b18e37afb5e1284d09e262b2a"
+      }
+    },
+    {
+      "start": 1797726600,
+      "minutes": 5,
+      "decision": {
+        "t": 1797726660000,
+        "market": "btc-updown-5m-1797726600",
+        "side": "down",
+        "pm_limit": 0.28,
+        "status": "observed",
+        "pm_cost": 2.9008
+      },
+      "rate": 0.05,
+      "quotes": {
+        "up": {
+          "cost_usd": 7.39855,
+          "receipt_ms": 1797726659996,
+          "top_ask": [
+            0.73,
+            37.0
+          ],
+          "top_bid": [
+            0.72,
+            2237.777142
+          ]
+        },
+        "down": {
+          "cost_usd": 2.9008,
+          "receipt_ms": 1797726659996,
+          "top_ask": [
+            0.28,
+            2237.777142
+          ],
+          "top_bid": [
+            0.27,
+            37.0
+          ]
+        }
+      },
+      "at_limit_shares": 2237.777142,
+      "max_cost_usd": 2.9008,
+      "trials": {
+        "200ms": {
+          "at_limit_shares": 2132.777142,
+          "receipt_ms": 1797726660199,
+          "status": "observed",
+          "cost_usd": 2.9008,
+          "fee_usd": 0.1008
+        },
+        "150ms": {
+          "at_limit_shares": 2177.777142,
+          "receipt_ms": 1797726660148,
+          "status": "observed",
+          "cost_usd": 2.9008,
+          "fee_usd": 0.1008
+        },
+        "350ms": {
+          "at_limit_shares": 2252.777142,
+          "receipt_ms": 1797726660349,
+          "status": "observed",
+          "cost_usd": 2.9008,
+          "fee_usd": 0.1008
+        },
+        "500ms": {
+          "at_limit_shares": 2237.777142,
+          "receipt_ms": 1797726660500,
+          "status": "observed",
+          "cost_usd": 2.9008,
+          "fee_usd": 0.1008
+        },
+        "1000ms": {
+          "at_limit_shares": 2247.777142,
+          "receipt_ms": 1797726660996,
+          "status": "observed",
+          "cost_usd": 2.9008,
+          "fee_usd": 0.1008
+        },
+        "200ms_half": {
+          "at_limit_shares": 1066.388571,
+          "receipt_ms": 1797726660199,
+          "status": "observed",
+          "cost_usd": 2.9008,
+          "fee_usd": 0.1008
+        }
+      },
+      "settlement": {
+        "strike": 46863.50250879173,
+        "final": 46911.35167127486,
+        "winner": "Up",
+        "audit_sha256": "7953c2a8d287917d0089ed56ba0d3a80565c51d9aa54c2f54540fe20acfa36fa"
+      }
+    },
+    {
+      "start": 1797726600,
+      "minutes": 15,
+      "decision": {
+        "t": 1797726660000,
+        "market": "btc-updown-15m-1797726600",
+        "side": "down",
+        "pm_limit": 0.37,
+        "status": "observed",
+        "pm_cost": 3.81655
+      },
+      "rate": 0.05,
+      "quotes": {
+        "up": {
+          "cost_usd": 6.5152,
+          "receipt_ms": 1797726659989,
+          "top_ask": [
+            0.64,
+            1051.88
+          ],
+          "top_bid": [
+            0.63,
+            444.09
+          ]
+        },
+        "down": {
+          "cost_usd": 3.81655,
+          "receipt_ms": 1797726659989,
+          "top_ask": [
+            0.37,
+            444.09
+          ],
+          "top_bid": [
+            0.36,
+            1051.88
+          ]
+        }
+      },
+      "at_limit_shares": 444.09,
+      "max_cost_usd": 3.81655,
+      "trials": {
+        "200ms": {
+          "at_limit_shares": 322.71,
+          "receipt_ms": 1797726660174,
+          "status": "observed",
+          "cost_usd": 3.81655,
+          "fee_usd": 0.11655
+        },
+        "150ms": {
+          "at_limit_shares": 322.71,
+          "receipt_ms": 1797726660147,
+          "status": "observed",
+          "cost_usd": 3.81655,
+          "fee_usd": 0.11655
+        },
+        "350ms": {
+          "at_limit_shares": 451.13,
+          "receipt_ms": 1797726660342,
+          "status": "observed",
+          "cost_usd": 3.81655,
+          "fee_usd": 0.11655
+        },
+        "500ms": {
+          "at_limit_shares": 381.13,
+          "receipt_ms": 1797726660497,
+          "status": "observed",
+          "cost_usd": 3.81655,
+          "fee_usd": 0.11655
+        },
+        "1000ms": {
+          "at_limit_shares": 322.71,
+          "receipt_ms": 1797726660994,
+          "status": "observed",
+          "cost_usd": 3.81655,
+          "fee_usd": 0.11655
+        },
+        "200ms_half": {
+          "at_limit_shares": 161.355,
+          "receipt_ms": 1797726660174,
+          "status": "observed",
+          "cost_usd": 3.81655,
+          "fee_usd": 0.11655
+        }
+      },
+      "settlement": {
+        "strike": 46863.50250879173,
+        "final": 46972.86534760634,
+        "winner": "Up",
+        "audit_sha256": "60578a90a97aa04812867a0e6d3d3cf6a7fb399e118a6ad6c85b188a78466872"
+      }
+    },
+    {
+      "start": 1797726900,
+      "minutes": 5,
+      "decision": {
+        "t": 1797726960000,
+        "market": "btc-updown-5m-1797726900",
+        "side": "down",
+        "pm_limit": 0.25,
+        "status": "observed",
+        "pm_cost": 2.59375
+      },
+      "rate": 0.05,
+      "quotes": {
+        "up": {
+          "cost_usd": 7.6912,
+          "receipt_ms": 1797726959998,
+          "top_ask": [
+            0.76,
+            868.01
+          ],
+          "top_bid": [
+            0.75,
+            2514.626664
+          ]
+        },
+        "down": {
+          "cost_usd": 2.59375,
+          "receipt_ms": 1797726959998,
+          "top_ask": [
+            0.25,
+            2514.626664
+          ],
+          "top_bid": [
+            0.24,
+            868.01
+          ]
+        }
+      },
+      "at_limit_shares": 2514.626664,
+      "max_cost_usd": 2.59375,
+      "trials": {
+        "200ms": {
+          "at_limit_shares": 2834.606664,
+          "receipt_ms": 1797726960196,
+          "status": "observed",
+          "cost_usd": 2.59375,
+          "fee_usd": 0.09375
+        },
+        "150ms": {
+          "at_limit_shares": 2834.606664,
+          "receipt_ms": 1797726960148,
+          "status": "observed",
+          "cost_usd": 2.59375,
+          "fee_usd": 0.09375
+        },
+        "350ms": {
+          "at_limit_shares": 2784.606664,
+          "receipt_ms": 1797726960346,
+          "status": "observed",
+          "cost_usd": 2.59375,
+          "fee_usd": 0.09375
+        },
+        "500ms": {
+          "at_limit_shares": 2767.116664,
+          "receipt_ms": 1797726960499,
+          "status": "observed",
+          "cost_usd": 2.59375,
+          "fee_usd": 0.09375
+        },
+        "1000ms": {
+          "at_limit_shares": 10620.72333,
+          "receipt_ms": 1797726961000,
+          "status": "observed",
+          "cost_usd": 2.38855,
+          "fee_usd": 0.08855
+        },
+        "200ms_half": {
+          "at_limit_shares": 1417.303332,
+          "receipt_ms": 1797726960196,
+          "status": "observed",
+          "cost_usd": 2.59375,
+          "fee_usd": 0.09375
+        }
+      },
+      "settlement": {
+        "strike": 46911.35167127486,
+        "final": 46919.03514289308,
+        "winner": "Up",
+        "audit_sha256": "eb3fc0682682eda0768f111dd6c0ed6ebbea39efa24ef6dcf02eb6dbbc7f91e5"
+      }
+    },
+    {
+      "start": 1797727200,
+      "minutes": 5,
+      "decision": {
+        "t": 1797727261350,
+        "market": "btc-updown-5m-1797727200",
+        "side": "down",
+        "pm_limit": 0.11,
+        "status": "miss"
+      },
+      "rate": 0.05,
+      "quotes": {
+        "up": {
+          "cost_usd": 9.14095,
+          "receipt_ms": 1797727261350,
+          "top_ask": [
+            0.91,
+            822.22
+          ],
+          "top_bid": [
+            0.9,
+            6.1
+          ]
+        },
+        "down": {
+          "cost_usd": 1.08554,
+          "receipt_ms": 1797727261350,
+          "top_ask": [
+            0.1,
+            6.1
+          ],
+          "top_bid": [
+            0.09,
+            822.22
+          ]
+        }
+      },
+      "at_limit_shares": 16.1,
+      "max_cost_usd": 1.14895,
+      "trials": {
+        "200ms": {
+          "at_limit_shares": 0,
+          "receipt_ms": 1797727261546,
+          "status": "miss"
+        },
+        "150ms": {
+          "status": "unknown_pm"
+        },
+        "350ms": {
+          "at_limit_shares": 0,
+          "receipt_ms": 1797727261694,
+          "status": "miss"
+        },
+        "500ms": {
+          "at_limit_shares": 0,
+          "receipt_ms": 1797727261849,
+          "status": "miss"
+        },
+        "1000ms": {
+          "at_limit_shares": 0,
+          "receipt_ms": 1797727262347,
+          "status": "miss"
+        },
+        "200ms_half": {
+          "at_limit_shares": 0,
+          "receipt_ms": 1797727261546,
+          "status": "miss"
+        }
+      },
+      "settlement": {
+        "strike": 46919.03514289308,
+        "final": 46972.86534760634,
+        "winner": "Up",
+        "audit_sha256": "536aa20e7d307323e7784cdd48a54626227e28042d7675df74851dcc0ad5b98f"
+      }
+    },
+    {
+      "start": 1797727500,
+      "minutes": 5,
+      "decision": {
+        "t": 1797727560000,
+        "market": "btc-updown-5m-1797727500",
+        "side": "down",
+        "pm_limit": 0.35,
+        "status": "observed",
+        "pm_cost": 3.61375
+      },
+      "rate": 0.05,
+      "quotes": {
+        "up": {
+          "cost_usd": 6.7122,
+          "receipt_ms": 1797727560000,
+          "top_ask": [
+            0.66,
+            1896.777576
+          ],
+          "top_bid": [
+            0.65,
+            15.0
+          ]
+        },
+        "down": {
+          "cost_usd": 3.61375,
+          "receipt_ms": 1797727560000,
+          "top_ask": [
+            0.35,
+            15.0
+          ],
+          "top_bid": [
+            0.34,
+            1896.777576
+          ]
+        }
+      },
+      "at_limit_shares": 15.0,
+      "max_cost_usd": 3.61375,
+      "trials": {
+        "200ms": {
+          "at_limit_shares": 1473.06,
+          "receipt_ms": 1797727560200,
+          "status": "observed",
+          "cost_usd": 3.61375,
+          "fee_usd": 0.11375
+        },
+        "150ms": {
+          "at_limit_shares": 1037.06,
+          "receipt_ms": 1797727560150,
+          "status": "observed",
+          "cost_usd": 3.61375,
+          "fee_usd": 0.11375
+        },
+        "350ms": {
+          "at_limit_shares": 1493.06,
+          "receipt_ms": 1797727560348,
+          "status": "observed",
+          "cost_usd": 3.61375,
+          "fee_usd": 0.11375
+        },
+        "500ms": {
+          "at_limit_shares": 946.0,
+          "receipt_ms": 1797727560500,
+          "status": "observed",
+          "cost_usd": 3.61375,
+          "fee_usd": 0.11375
+        },
+        "1000ms": {
+          "at_limit_shares": 1227.83,
+          "receipt_ms": 1797727560999,
+          "status": "observed",
+          "cost_usd": 3.61375,
+          "fee_usd": 0.11375
+        },
+        "200ms_half": {
+          "at_limit_shares": 736.53,
+          "receipt_ms": 1797727560200,
+          "status": "observed",
+          "cost_usd": 3.61375,
+          "fee_usd": 0.11375
+        }
+      },
+      "settlement": {
+        "strike": 46972.86534760634,
+        "final": 46953.56666601401,
+        "winner": "Down",
+        "audit_sha256": "81d67f9995e1757228dabc4910af1468bd901c9e489836c60cddeb68772fc570"
+      }
+    },
+    {
+      "start": 1797727500,
+      "minutes": 15,
+      "decision": {
+        "t": 1797727560000,
+        "market": "btc-updown-15m-1797727500",
+        "side": "down",
+        "pm_limit": 0.43,
+        "status": "observed",
+        "pm_cost": 4.42255
+      },
+      "rate": 0.05,
+      "quotes": {
+        "up": {
+          "cost_usd": 5.9218,
+          "receipt_ms": 1797727559990,
+          "top_ask": [
+            0.58,
+            266.0
+          ],
+          "top_bid": [
+            0.57,
+            1137.0
+          ]
+        },
+        "down": {
+          "cost_usd": 4.42255,
+          "receipt_ms": 1797727559990,
+          "top_ask": [
+            0.43,
+            1137.0
+          ],
+          "top_bid": [
+            0.42,
+            266.0
+          ]
+        }
+      },
+      "at_limit_shares": 1137.0,
+      "max_cost_usd": 4.42255,
+      "trials": {
+        "200ms": {
+          "at_limit_shares": 1132.0,
+          "receipt_ms": 1797727560195,
+          "status": "observed",
+          "cost_usd": 4.42255,
+          "fee_usd": 0.12255
+        },
+        "150ms": {
+          "at_limit_shares": 1132.0,
+          "receipt_ms": 1797727560147,
+          "status": "observed",
+          "cost_usd": 4.42255,
+          "fee_usd": 0.12255
+        },
+        "350ms": {
+          "at_limit_shares": 1132.0,
+          "receipt_ms": 1797727560318,
+          "status": "observed",
+          "cost_usd": 4.42255,
+          "fee_usd": 0.12255
+        },
+        "500ms": {
+          "at_limit_shares": 1132.0,
+          "receipt_ms": 1797727560453,
+          "status": "observed",
+          "cost_usd": 4.42255,
+          "fee_usd": 0.12255
+        },
+        "1000ms": {
+          "at_limit_shares": 1232.0,
+          "receipt_ms": 1797727560964,
+          "status": "observed",
+          "cost_usd": 4.42255,
+          "fee_usd": 0.12255
+        },
+        "200ms_half": {
+          "at_limit_shares": 566.0,
+          "receipt_ms": 1797727560195,
+          "status": "observed",
+          "cost_usd": 4.42255,
+          "fee_usd": 0.12255
+        }
+      },
+      "settlement": {
+        "strike": 46972.86534760634,
+        "final": 46942.16073393864,
+        "winner": "Down",
+        "audit_sha256": "c755d14c7e366a80120887df900499d878a2c22b10a1b2fffc632312b06f4576"
+      }
+    },
+    {
+      "start": 1797727800,
+      "minutes": 5,
+      "decision": {
+        "t": 1797727860000,
+        "market": "btc-updown-5m-1797727800",
+        "side": "down",
+        "pm_limit": 0.3,
+        "status": "observed",
+        "pm_cost": 3.105
+      },
+      "rate": 0.05,
+      "quotes": {
+        "up": {
+          "cost_usd": 7.20295,
+          "receipt_ms": 1797727859996,
+          "top_ask": [
+            0.71,
+            413.0
+          ],
+          "top_bid": [
+            0.7,
+            2945.883333
+          ]
+        },
+        "down": {
+          "cost_usd": 3.105,
+          "receipt_ms": 1797727859996,
+          "top_ask": [
+            0.3,
+            2945.883333
+          ],
+          "top_bid": [
+            0.29,
+            413.0
+          ]
+        }
+      },
+      "at_limit_shares": 2945.883333,
+      "max_cost_usd": 3.105,
+      "trials": {
+        "200ms": {
+          "at_limit_shares": 2625.883333,
+          "receipt_ms": 1797727860199,
+          "status": "observed",
+          "cost_usd": 3.105,
+          "fee_usd": 0.105
+        },
+        "150ms": {
+          "at_limit_shares": 2625.883333,
+          "receipt_ms": 1797727860150,
+          "status": "observed",
+          "cost_usd": 3.105,
+          "fee_usd": 0.105
+        },
+        "350ms": {
+          "at_limit_shares": 2584.216666,
+          "receipt_ms": 1797727860350,
+          "status": "observed",
+          "cost_usd": 3.105,
+          "fee_usd": 0.105
+        },
+        "500ms": {
+          "at_limit_shares": 2584.216666,
+          "receipt_ms": 1797727860499,
+          "status": "observed",
+          "cost_usd": 3.105,
+          "fee_usd": 0.105
+        },
+        "1000ms": {
+          "at_limit_shares": 2414.883333,
+          "receipt_ms": 1797727861000,
+          "status": "observed",
+          "cost_usd": 3.105,
+          "fee_usd": 0.105
+        },
+        "200ms_half": {
+          "at_limit_shares": 1312.941667,
+          "receipt_ms": 1797727860199,
+          "status": "observed",
+          "cost_usd": 3.105,
+          "fee_usd": 0.105
+        }
+      },
+      "settlement": {
+        "strike": 46953.56666601401,
+        "final": 46932.787102003735,
+        "winner": "Down",
+        "audit_sha256": "892222a9c4d218eb69d0aa65571bcc2570a2f3435a07e777b9dc2374c7e377ee"
+      }
+    },
+    {
+      "start": 1797728100,
+      "minutes": 5,
+      "decision": {
+        "t": 1797728160000,
+        "market": "btc-updown-5m-1797728100",
+        "side": "up",
+        "pm_limit": 0.11,
+        "status": "observed",
+        "pm_cost": 1.14895
+      },
+      "rate": 0.05,
+      "quotes": {
+        "up": {
+          "cost_usd": 1.14895,
+          "receipt_ms": 1797728160000,
+          "top_ask": [
+            0.11,
+            175.01
+          ],
+          "top_bid": [
+            0.1,
+            3435.84557
+          ]
+        },
+        "down": {
+          "cost_usd": 9.045,
+          "receipt_ms": 1797728160000,
+          "top_ask": [
+            0.9,
+            3435.84557
+          ],
+          "top_bid": [
+            0.89,
+            175.01
+          ]
+        }
+      },
+      "at_limit_shares": 175.01,
+      "max_cost_usd": 1.14895,
+      "trials": {
+        "200ms": {
+          "at_limit_shares": 139.99,
+          "receipt_ms": 1797728160200,
+          "status": "observed",
+          "cost_usd": 1.14895,
+          "fee_usd": 0.04895
+        },
+        "150ms": {
+          "at_limit_shares": 159.99,
+          "receipt_ms": 1797728160149,
+          "status": "observed",
+          "cost_usd": 1.14895,
+          "fee_usd": 0.04895
+        },
+        "350ms": {
+          "at_limit_shares": 139.99,
+          "receipt_ms": 1797728160350,
+          "status": "observed",
+          "cost_usd": 1.14895,
+          "fee_usd": 0.04895
+        },
+        "500ms": {
+          "at_limit_shares": 139.99,
+          "receipt_ms": 1797728160500,
+          "status": "observed",
+          "cost_usd": 1.14895,
+          "fee_usd": 0.04895
+        },
+        "1000ms": {
+          "at_limit_shares": 139.99,
+          "receipt_ms": 1797728160998,
+          "status": "observed",
+          "cost_usd": 1.14895,
+          "fee_usd": 0.04895
+        },
+        "200ms_half": {
+          "at_limit_shares": 69.995,
+          "receipt_ms": 1797728160200,
+          "status": "observed",
+          "cost_usd": 1.14895,
+          "fee_usd": 0.04895
+        }
+      },
+      "settlement": {
+        "strike": 46932.787102003735,
+        "final": 46942.16073393864,
+        "winner": "Up",
+        "audit_sha256": "2970c025ad97c99701d34281a20633513ddaa8ac10bcf133c2b22b313a67b799"
+      }
+    },
+    {
+      "start": 1797728400,
+      "minutes": 5,
+      "decision": {
+        "t": 1797728460750,
+        "market": "btc-updown-5m-1797728400",
+        "side": "down",
+        "pm_limit": 0.36,
+        "status": "observed",
+        "pm_cost": 3.7152
+      },
+      "rate": 0.05,
+      "quotes": {
+        "up": {
+          "cost_usd": 6.61375,
+          "receipt_ms": 1797728460749,
+          "top_ask": [
+            0.65,
+            199.886923
+          ],
+          "top_bid": [
+            0.64,
+            2864.23
+          ]
+        },
+        "down": {
+          "cost_usd": 3.7152,
+          "receipt_ms": 1797728460749,
+          "top_ask": [
+            0.36,
+            2864.23
+          ],
+          "top_bid": [
+            0.35,
+            199.886923
+          ]
+        }
+      },
+      "at_limit_shares": 2864.23,
+      "max_cost_usd": 3.7152,
+      "trials": {
+        "200ms": {
+          "at_limit_shares": 2818.06,
+          "receipt_ms": 1797728460950,
+          "status": "observed",
+          "cost_usd": 3.7152,
+          "fee_usd": 0.1152
+        },
+        "150ms": {
+          "at_limit_shares": 2879.06,
+          "receipt_ms": 1797728460900,
+          "status": "observed",
+          "cost_usd": 3.7152,
+          "fee_usd": 0.1152
+        },
+        "350ms": {
+          "at_limit_shares": 3111.99,
+          "receipt_ms": 1797728461099,
+          "status": "observed",
+          "cost_usd": 3.7152,
+          "fee_usd": 0.1152
+        },
+        "500ms": {
+          "at_limit_shares": 2839.77,
+          "receipt_ms": 1797728461249,
+          "status": "observed",
+          "cost_usd": 3.7152,
+          "fee_usd": 0.1152
+        },
+        "1000ms": {
+          "at_limit_shares": 2818.982222,
+          "receipt_ms": 1797728461749,
+          "status": "observed",
+          "cost_usd": 3.7152,
+          "fee_usd": 0.1152
+        },
+        "200ms_half": {
+          "at_limit_shares": 1409.03,
+          "receipt_ms": 1797728460950,
+          "status": "observed",
+          "cost_usd": 3.7152,
+          "fee_usd": 0.1152
+        }
+      },
+      "settlement": {
+        "strike": 46942.16073393864,
+        "final": 46964.73958559005,
+        "winner": "Up",
+        "audit_sha256": "98619bf12c213088fa3062ee906267073251b9ad4a476ab6dd293ba418a7e20e"
+      }
+    },
+    {
+      "start": 1797728400,
+      "minutes": 15,
+      "decision": {
+        "t": 1797728460750,
+        "market": "btc-updown-15m-1797728400",
+        "side": "down",
+        "pm_limit": 0.43,
+        "status": "observed",
+        "pm_cost": 4.42255
+      },
+      "rate": 0.05,
+      "quotes": {
+        "up": {
+          "cost_usd": 5.9218,
+          "receipt_ms": 1797728460748,
+          "top_ask": [
+            0.58,
+            125.551724
+          ],
+          "top_bid": [
+            0.57,
+            1390.04
+          ]
+        },
+        "down": {
+          "cost_usd": 4.42255,
+          "receipt_ms": 1797728460748,
+          "top_ask": [
+            0.43,
+            1390.04
+          ],
+          "top_bid": [
+            0.42,
+            125.551724
+          ]
+        }
+      },
+      "at_limit_shares": 1390.04,
+      "max_cost_usd": 4.42255,
+      "trials": {
+        "200ms": {
+          "at_limit_shares": 1372.04,
+          "receipt_ms": 1797728460949,
+          "status": "observed",
+          "cost_usd": 4.42255,
+          "fee_usd": 0.12255
+        },
+        "150ms": {
+          "at_limit_shares": 1432.04,
+          "receipt_ms": 1797728460892,
+          "status": "observed",
+          "cost_usd": 4.42255,
+          "fee_usd": 0.12255
+        },
+        "350ms": {
+          "at_limit_shares": 1360.04,
+          "receipt_ms": 1797728461098,
+          "status": "observed",
+          "cost_usd": 4.42255,
+          "fee_usd": 0.12255
+        },
+        "500ms": {
+          "at_limit_shares": 1390.04,
+          "receipt_ms": 1797728461226,
+          "status": "observed",
+          "cost_usd": 4.42255,
+          "fee_usd": 0.12255
+        },
+        "1000ms": {
+          "at_limit_shares": 1689.04,
+          "receipt_ms": 1797728461749,
+          "status": "observed",
+          "cost_usd": 4.42255,
+          "fee_usd": 0.12255
+        },
+        "200ms_half": {
+          "at_limit_shares": 686.02,
+          "receipt_ms": 1797728460949,
+          "status": "observed",
+          "cost_usd": 4.42255,
+          "fee_usd": 0.12255
+        }
+      },
+      "settlement": {
+        "strike": 46942.16073393864,
+        "final": 46979.533492438204,
+        "winner": "Up",
+        "audit_sha256": "5f292118974b0fb85ca716e19c1fac874947c718d645fe6395e370ffadb46f93"
+      }
+    },
+    {
+      "start": 1797728700,
+      "minutes": 5,
+      "decision": {
+        "t": 1797728760000,
+        "market": "btc-updown-5m-1797728700",
+        "side": "up",
+        "pm_limit": 0.29,
+        "status": "observed",
+        "pm_cost": 2.9008
+      },
+      "rate": 0.05,
+      "quotes": {
+        "up": {
+          "cost_usd": 3.00295,
+          "receipt_ms": 1797728760000,
+          "top_ask": [
+            0.29,
+            1682.22
+          ],
+          "top_bid": [
+            0.28,
+            5.0
+          ]
+        },
+        "down": {
+          "cost_usd": 7.34967,
+          "receipt_ms": 1797728760000,
+          "top_ask": [
+            0.72,
+            5.0
+          ],
+          "top_bid": [
+            0.71,
+            1682.22
+          ]
+        }
+      },
+      "at_limit_shares": 1682.22,
+      "max_cost_usd": 3.00295,
+      "trials": {
+        "200ms": {
+          "at_limit_shares": 3980.82,
+          "receipt_ms": 1797728760199,
+          "status": "observed",
+          "cost_usd": 2.9008,
+          "fee_usd": 0.1008
+        },
+        "150ms": {
+          "at_limit_shares": 1767.22,
+          "receipt_ms": 1797728760148,
+          "status": "observed",
+          "cost_usd": 3.00295,
+          "fee_usd": 0.10295
+        },
+        "350ms": {
+          "at_limit_shares": 4115.33,
+          "receipt_ms": 1797728760347,
+          "status": "observed",
+          "cost_usd": 2.9008,
+          "fee_usd": 0.1008
+        },
+        "500ms": {
+          "at_limit_shares": 6736.14,
+          "receipt_ms": 1797728760497,
+          "status": "observed",
+          "cost_usd": 2.79855,
+          "fee_usd": 0.09855
+        },
+        "1000ms": {
+          "at_limit_shares": 13275.45,
+          "receipt_ms": 1797728760997,
+          "status": "observed",
+          "cost_usd": 2.4912,
+          "fee_usd": 0.0912
+        },
+        "200ms_half": {
+          "at_limit_shares": 1990.41,
+          "receipt_ms": 1797728760199,
+          "status": "observed",
+          "cost_usd": 2.9008,
+          "fee_usd": 0.1008
+        }
+      },
+      "settlement": {
+        "strike": 46964.73958559005,
+        "final": 46968.72753891751,
+        "winner": "Up",
+        "audit_sha256": "279a009e199621c9bd67923d365b5738c89016595131235e292a3cb5a8ffea1f"
+      }
+    },
+    {
+      "start": 1797729000,
+      "minutes": 5,
+      "decision": {
+        "t": 1797729060000,
+        "market": "btc-updown-5m-1797729000",
+        "side": "up",
+        "pm_limit": 0.49,
+        "status": "observed",
+        "pm_cost": 5.02495
+      },
+      "rate": 0.05,
+      "quotes": {
+        "up": {
+          "cost_usd": 5.02495,
+          "receipt_ms": 1797729060000,
+          "top_ask": [
+            0.49,
+            2349.2
+          ],
+          "top_bid": [
+            0.48,
+            593.706153
+          ]
+        },
+        "down": {
+          "cost_usd": 5.3248,
+          "receipt_ms": 1797729060000,
+          "top_ask": [
+            0.52,
+            593.706153
+          ],
+          "top_bid": [
+            0.51,
+            2349.2
+          ]
+        }
+      },
+      "at_limit_shares": 2349.2,
+      "max_cost_usd": 5.02495,
+      "trials": {
+        "200ms": {
+          "at_limit_shares": 2324.19,
+          "receipt_ms": 1797729060198,
+          "status": "observed",
+          "cost_usd": 5.02495,
+          "fee_usd": 0.12495
+        },
+        "150ms": {
+          "at_limit_shares": 2324.19,
+          "receipt_ms": 1797729060149,
+          "status": "observed",
+          "cost_usd": 5.02495,
+          "fee_usd": 0.12495
+        },
+        "350ms": {
+          "at_limit_shares": 2259.19,
+          "receipt_ms": 1797729060349,
+          "status": "observed",
+          "cost_usd": 5.02495,
+          "fee_usd": 0.12495
+        },
+        "500ms": {
+          "at_limit_shares": 2621.19,
+          "receipt_ms": 1797729060500,
+          "status": "observed",
+          "cost_usd": 5.02495,
+          "fee_usd": 0.12495
+        },
+        "1000ms": {
+          "at_limit_shares": 4407.8,
+          "receipt_ms": 1797729060999,
+          "status": "observed",
+          "cost_usd": 4.67398,
+          "fee_usd": 0.12398
+        },
+        "200ms_half": {
+          "at_limit_shares": 1162.095,
+          "receipt_ms": 1797729060198,
+          "status": "observed",
+          "cost_usd": 5.02495,
+          "fee_usd": 0.12495
+        }
+      },
+      "settlement": {
+        "strike": 46968.72753891751,
+        "final": 46979.533492438204,
+        "winner": "Up",
+        "audit_sha256": "4571deb7d0b816dd77925c37e7607be05cc221f0905b1ccdc378bb1c3c425a13"
+      }
+    },
+    {
+      "start": 1797729300,
+      "minutes": 5,
+      "decision": {
+        "t": 1797729360000,
+        "market": "btc-updown-5m-1797729300",
+        "side": "up",
+        "pm_limit": 0.28,
+        "status": "observed",
+        "pm_cost": 2.9008
+      },
+      "rate": 0.05,
+      "quotes": {
+        "up": {
+          "cost_usd": 2.9008,
+          "receipt_ms": 1797729360000,
+          "top_ask": [
+            0.28,
+            962.0
+          ],
+          "top_bid": [
+            0.27,
+            1893.92
+          ]
+        },
+        "down": {
+          "cost_usd": 7.39855,
+          "receipt_ms": 1797729360000,
+          "top_ask": [
+            0.73,
+            1893.92
+          ],
+          "top_bid": [
+            0.72,
+            962.0
+          ]
+        }
+      },
+      "at_limit_shares": 962.0,
+      "max_cost_usd": 2.9008,
+      "trials": {
+        "200ms": {
+          "at_limit_shares": 863.408571,
+          "receipt_ms": 1797729360198,
+          "status": "observed",
+          "cost_usd": 2.9008,
+          "fee_usd": 0.1008
+        },
+        "150ms": {
+          "at_limit_shares": 933.428571,
+          "receipt_ms": 1797729360143,
+          "status": "observed",
+          "cost_usd": 2.9008,
+          "fee_usd": 0.1008
+        },
+        "350ms": {
+          "at_limit_shares": 851.408571,
+          "receipt_ms": 1797729360344,
+          "status": "observed",
+          "cost_usd": 2.9008,
+          "fee_usd": 0.1008
+        },
+        "500ms": {
+          "at_limit_shares": 1270.738571,
+          "receipt_ms": 1797729360500,
+          "status": "observed",
+          "cost_usd": 2.9008,
+          "fee_usd": 0.1008
+        },
+        "1000ms": {
+          "at_limit_shares": 319.88,
+          "receipt_ms": 1797729360999,
+          "status": "observed",
+          "cost_usd": 2.9008,
+          "fee_usd": 0.1008
+        },
+        "200ms_half": {
+          "at_limit_shares": 431.704286,
+          "receipt_ms": 1797729360198,
+          "status": "observed",
+          "cost_usd": 2.9008,
+          "fee_usd": 0.1008
+        }
+      },
+      "settlement": {
+        "strike": 46979.533492438204,
+        "final": 46942.682514016014,
+        "winner": "Down",
+        "audit_sha256": "6bb9ecba334f73d060b294ae3c47585f3e0a564fdd470768401ee49711bafeb9"
+      }
+    },
+    {
+      "start": 1797729300,
+      "minutes": 15,
+      "decision": {
+        "t": 1797729360000,
+        "market": "btc-updown-15m-1797729300",
+        "side": "up",
+        "pm_limit": 0.4,
+        "status": "observed",
+        "pm_cost": 4.12
+      },
+      "rate": 0.05,
+      "quotes": {
+        "up": {
+          "cost_usd": 4.12,
+          "receipt_ms": 1797729359973,
+          "top_ask": [
+            0.4,
+            1509.67
+          ],
+          "top_bid": [
+            0.39,
+            224.33
+          ]
+        },
+        "down": {
+          "cost_usd": 6.21895,
+          "receipt_ms": 1797729359973,
+          "top_ask": [
+            0.61,
+            224.33
+          ],
+          "top_bid": [
+            0.6,
+            1509.67
+          ]
+        }
+      },
+      "at_limit_shares": 1509.67,
+      "max_cost_usd": 4.12,
+      "trials": {
+        "200ms": {
+          "at_limit_shares": 1659.67,
+          "receipt_ms": 1797729360185,
+          "status": "observed",
+          "cost_usd": 4.12,
+          "fee_usd": 0.12
+        },
+        "150ms": {
+          "at_limit_shares": 1659.67,
+          "receipt_ms": 1797729360133,
+          "status": "observed",
+          "cost_usd": 4.12,
+          "fee_usd": 0.12
+        },
+        "350ms": {
+          "at_limit_shares": 1659.67,
+          "receipt_ms": 1797729360347,
+          "status": "observed",
+          "cost_usd": 4.12,
+          "fee_usd": 0.12
+        },
+        "500ms": {
+          "at_limit_shares": 1499.67,
+          "receipt_ms": 1797729360499,
+          "status": "observed",
+          "cost_usd": 4.12,
+          "fee_usd": 0.12
+        },
+        "1000ms": {
+          "at_limit_shares": 995.67,
+          "receipt_ms": 1797729360999,
+          "status": "observed",
+          "cost_usd": 4.12,
+          "fee_usd": 0.12
+        },
+        "200ms_half": {
+          "at_limit_shares": 829.835,
+          "receipt_ms": 1797729360185,
+          "status": "observed",
+          "cost_usd": 4.12,
+          "fee_usd": 0.12
+        }
+      },
+      "settlement": {
+        "strike": 46979.533492438204,
+        "final": 46916.69820594383,
+        "winner": "Down",
+        "audit_sha256": "3673dd678977a42c6128bda8022a85ed99bd7284294f38af4f4466f7248ebab4"
+      }
+    },
+    {
+      "start": 1797729600,
+      "minutes": 5,
+      "decision": {
+        "t": 1797729660000,
+        "market": "btc-updown-5m-1797729600",
+        "side": "down",
+        "pm_limit": 0.47,
+        "status": "unknown_pm"
+      },
+      "rate": 0.05,
+      "quotes": {
+        "up": {
+          "cost_usd": 5.62375,
+          "receipt_ms": 1797729659977,
+          "top_ask": [
+            0.55,
+            3330.32
+          ],
+          "top_bid": [
+            0.54,
+            5.0
+          ]
+        },
+        "down": {
+          "cost_usd": 4.77438,
+          "receipt_ms": 1797729659977,
+          "top_ask": [
+            0.46,
+            5.0
+          ],
+          "top_bid": [
+            0.45,
+            3330.32
+          ]
+        }
+      },
+      "at_limit_shares": 98.99,
+      "max_cost_usd": 4.82455,
+      "trials": {
+        "200ms": {
+          "status": "unknown_pm"
+        },
+        "150ms": {
+          "status": "unknown_pm"
+        },
+        "350ms": {
+          "status": "unknown_pm"
+        },
+        "500ms": {
+          "status": "unknown_pm"
+        },
+        "1000ms": {
+          "status": "unknown_pm"
+        },
+        "200ms_half": {
+          "status": "unknown_pm"
+        }
+      },
+      "settlement": {
+        "strike": 46942.682514016014,
+        "final": 46930.93490659668,
+        "winner": "Down",
+        "audit_sha256": "1bfbc4eaa36b889211e0afeb8fe4f7c32e63140e330e161b22386de81184b528"
+      }
+    },
+    {
+      "start": 1797729900,
+      "minutes": 5,
+      "decision": {
+        "t": 1797729960000,
+        "market": "btc-updown-5m-1797729900",
+        "side": "down",
+        "pm_limit": 0.44,
+        "status": "observed",
+        "pm_cost": 4.5232
+      },
+      "rate": 0.05,
+      "quotes": {
+        "up": {
+          "cost_usd": 5.82255,
+          "receipt_ms": 1797729959999,
+          "top_ask": [
+            0.57,
+            556.0
+          ],
+          "top_bid": [
+            0.56,
+            2686.01
+          ]
+        },
+        "down": {
+          "cost_usd": 4.5232,
+          "receipt_ms": 1797729959999,
+          "top_ask": [
+            0.44,
+            2686.01
+          ],
+          "top_bid": [
+            0.43,
+            556.0
+          ]
+        }
+      },
+      "at_limit_shares": 2686.01,
+      "max_cost_usd": 4.5232,
+      "trials": {
+        "200ms": {
+          "at_limit_shares": 2821.01,
+          "receipt_ms": 1797729960198,
+          "status": "observed",
+          "cost_usd": 4.5232,
+          "fee_usd": 0.1232
+        },
+        "150ms": {
+          "at_limit_shares": 2755.65,
+          "receipt_ms": 1797729960150,
+          "status": "observed",
+          "cost_usd": 4.5232,
+          "fee_usd": 0.1232
+        },
+        "350ms": {
+          "at_limit_shares": 2845.01,
+          "receipt_ms": 1797729960350,
+          "status": "observed",
+          "cost_usd": 4.5232,
+          "fee_usd": 0.1232
+        },
+        "500ms": {
+          "at_limit_shares": 2263.78,
+          "receipt_ms": 1797729960500,
+          "status": "observed",
+          "cost_usd": 4.5232,
+          "fee_usd": 0.1232
+        },
+        "1000ms": {
+          "at_limit_shares": 360.0,
+          "receipt_ms": 1797729961000,
+          "status": "observed",
+          "cost_usd": 4.5232,
+          "fee_usd": 0.1232
+        },
+        "200ms_half": {
+          "at_limit_shares": 1410.505,
+          "receipt_ms": 1797729960198,
+          "status": "observed",
+          "cost_usd": 4.5232,
+          "fee_usd": 0.1232
+        }
+      },
+      "settlement": {
+        "strike": 46930.93490659668,
+        "final": 46916.69820594383,
+        "winner": "Down",
+        "audit_sha256": "d0d6a41d4ed463db48f5ca0e10004569a98ed5c85c2cc7ec4d2e3b791984e9a8"
+      }
+    },
+    {
+      "start": 1797730200,
+      "minutes": 5,
+      "decision": {
+        "t": 1797730260000,
+        "market": "btc-updown-5m-1797730200",
+        "side": "up",
+        "pm_limit": 0.45,
+        "status": "observed",
+        "pm_cost": 4.62375
+      },
+      "rate": 0.05,
+      "quotes": {
+        "up": {
+          "cost_usd": 4.62375,
+          "receipt_ms": 1797730259999,
+          "top_ask": [
+            0.45,
+            1856.627176
+          ],
+          "top_bid": [
+            0.44,
+            370.408569
+          ]
+        },
+        "down": {
+          "cost_usd": 5.7232,
+          "receipt_ms": 1797730259999,
+          "top_ask": [
+            0.56,
+            370.408569
+          ],
+          "top_bid": [
+            0.55,
+            1856.627176
+          ]
+        }
+      },
+      "at_limit_shares": 1856.627176,
+      "max_cost_usd": 4.62375,
+      "trials": {
+        "200ms": {
+          "at_limit_shares": 1926.627176,
+          "receipt_ms": 1797730260199,
+          "status": "observed",
+          "cost_usd": 4.62375,
+          "fee_usd": 0.12375
+        },
+        "150ms": {
+          "at_limit_shares": 1856.627176,
+          "receipt_ms": 1797730260148,
+          "status": "observed",
+          "cost_usd": 4.62375,
+          "fee_usd": 0.12375
+        },
+        "350ms": {
+          "at_limit_shares": 1931.627176,
+          "receipt_ms": 1797730260350,
+          "status": "observed",
+          "cost_usd": 4.62375,
+          "fee_usd": 0.12375
+        },
+        "500ms": {
+          "at_limit_shares": 2673.287176,
+          "receipt_ms": 1797730260489,
+          "status": "observed",
+          "cost_usd": 4.62375,
+          "fee_usd": 0.12375
+        },
+        "1000ms": {
+          "status": "unknown_pm"
+        },
+        "200ms_half": {
+          "at_limit_shares": 963.313588,
+          "receipt_ms": 1797730260199,
+          "status": "observed",
+          "cost_usd": 4.62375,
+          "fee_usd": 0.12375
+        }
+      },
+      "settlement": {
+        "strike": 46916.69820594383,
+        "final": 46976.13008763288,
+        "winner": "Up",
+        "audit_sha256": "2da9282ac8fd9b2de3f68a4db7c8981db72c9d0607148db2e4194a04befef452"
+      }
+    },
+    {
+      "start": 1797730200,
+      "minutes": 15,
+      "decision": {
+        "t": 1797730260000,
+        "market": "btc-updown-15m-1797730200",
+        "side": "up",
+        "pm_limit": 0.46,
+        "status": "observed",
+        "pm_cost": 4.7242
+      },
+      "rate": 0.05,
+      "quotes": {
+        "up": {
+          "cost_usd": 4.7242,
+          "receipt_ms": 1797730260000,
+          "top_ask": [
+            0.46,
+            1018.0
+          ],
+          "top_bid": [
+            0.45,
+            225.0
+          ]
+        },
+        "down": {
+          "cost_usd": 5.62375,
+          "receipt_ms": 1797730260000,
+          "top_ask": [
+            0.55,
+            225.0
+          ],
+          "top_bid": [
+            0.54,
+            1018.0
+          ]
+        }
+      },
+      "at_limit_shares": 1018.0,
+      "max_cost_usd": 4.7242,
+      "trials": {
+        "200ms": {
+          "at_limit_shares": 988.0,
+          "receipt_ms": 1797730260194,
+          "status": "observed",
+          "cost_usd": 4.7242,
+          "fee_usd": 0.1242
+        },
+        "150ms": {
+          "at_limit_shares": 918.0,
+          "receipt_ms": 1797730260148,
+          "status": "observed",
+          "cost_usd": 4.7242,
+          "fee_usd": 0.1242
+        },
+        "350ms": {
+          "at_limit_shares": 988.0,
+          "receipt_ms": 1797730260342,
+          "status": "observed",
+          "cost_usd": 4.7242,
+          "fee_usd": 0.1242
+        },
+        "500ms": {
+          "at_limit_shares": 1539.0,
+          "receipt_ms": 1797730260489,
+          "status": "observed",
+          "cost_usd": 4.7242,
+          "fee_usd": 0.1242
+        },
+        "1000ms": {
+          "status": "unknown_pm"
+        },
+        "200ms_half": {
+          "at_limit_shares": 494.0,
+          "receipt_ms": 1797730260194,
+          "status": "observed",
+          "cost_usd": 4.7242,
+          "fee_usd": 0.1242
+        }
+      },
+      "settlement": {
+        "strike": 46916.69820594383,
+        "final": 46940.30006890633,
+        "winner": "Up",
+        "audit_sha256": "9bfc53f89d81c4bfecffe32f1cba4c0560087a40ad4f164aa997e97086c3d3e7"
+      }
+    },
+    {
+      "start": 1797730500,
+      "minutes": 5,
+      "decision": {
+        "t": 1797730560000,
+        "market": "btc-updown-5m-1797730500",
+        "side": "down",
+        "pm_limit": 0.15,
+        "status": "observed",
+        "pm_cost": 1.56375
+      },
+      "rate": 0.05,
+      "quotes": {
+        "up": {
+          "cost_usd": 8.6602,
+          "receipt_ms": 1797730559999,
+          "top_ask": [
+            0.86,
+            1637.046286
+          ],
+          "top_bid": [
+            0.85,
+            2063.94
+          ]
+        },
+        "down": {
+          "cost_usd": 1.56375,
+          "receipt_ms": 1797730559999,
+          "top_ask": [
+            0.15,
+            2063.94
+          ],
+          "top_bid": [
+            0.14,
+            1637.046286
+          ]
+        }
+      },
+      "at_limit_shares": 2063.94,
+      "max_cost_usd": 1.56375,
+      "trials": {
+        "200ms": {
+          "at_limit_shares": 2141.75,
+          "receipt_ms": 1797730560200,
+          "status": "observed",
+          "cost_usd": 1.56375,
+          "fee_usd": 0.06375
+        },
+        "150ms": {
+          "at_limit_shares": 2185.75,
+          "receipt_ms": 1797730560150,
+          "status": "observed",
+          "cost_usd": 1.56375,
+          "fee_usd": 0.06375
+        },
+        "350ms": {
+          "at_limit_shares": 2118.75,
+          "receipt_ms": 1797730560339,
+          "status": "observed",
+          "cost_usd": 1.56375,
+          "fee_usd": 0.06375
+        },
+        "500ms": {
+          "at_limit_shares": 5054.23,
+          "receipt_ms": 1797730560500,
+          "status": "observed",
+          "cost_usd": 1.56375,
+          "fee_usd": 0.06375
+        },
+        "1000ms": {
+          "at_limit_shares": 10071.52,
+          "receipt_ms": 1797730561000,
+          "status": "observed",
+          "cost_usd": 1.2528,
+          "fee_usd": 0.0528
+        },
+        "200ms_half": {
+          "at_limit_shares": 1070.875,
+          "receipt_ms": 1797730560200,
+          "status": "observed",
+          "cost_usd": 1.56375,
+          "fee_usd": 0.06375
+        }
+      },
+      "settlement": {
+        "strike": 46976.13008763288,
+        "final": 47013.41329572282,
+        "winner": "Up",
+        "audit_sha256": "d06cdca6f1809578e8c9228040e329d8b9c3c7aca96ac51db71467d5eea13199"
+      }
+    },
+    {
+      "start": 1797730800,
+      "minutes": 5,
+      "decision": {
+        "t": 1797730860000,
+        "market": "btc-updown-5m-1797730800",
+        "side": "down",
+        "pm_limit": 0.34,
+        "status": "observed",
+        "pm_cost": 3.5122
+      },
+      "rate": 0.05,
+      "quotes": {
+        "up": {
+          "cost_usd": 6.81055,
+          "receipt_ms": 1797730860000,
+          "top_ask": [
+            0.67,
+            1514.572092
+          ],
+          "top_bid": [
+            0.66,
+            594.55882
+          ]
+        },
+        "down": {
+          "cost_usd": 3.5122,
+          "receipt_ms": 1797730860000,
+          "top_ask": [
+            0.34,
+            594.55882
+          ],
+          "top_bid": [
+            0.33,
+            1514.572092
+          ]
+        }
+      },
+      "at_limit_shares": 594.55882,
+      "max_cost_usd": 3.5122,
+      "trials": {
+        "200ms": {
+          "at_limit_shares": 629.852937,
+          "receipt_ms": 1797730860200,
+          "status": "observed",
+          "cost_usd": 3.5122,
+          "fee_usd": 0.1122
+        },
+        "150ms": {
+          "at_limit_shares": 629.852937,
+          "receipt_ms": 1797730860150,
+          "status": "observed",
+          "cost_usd": 3.5122,
+          "fee_usd": 0.1122
+        },
+        "350ms": {
+          "at_limit_shares": 5.0,
+          "receipt_ms": 1797730860350,
+          "status": "miss"
+        },
+        "500ms": {
+          "at_limit_shares": 5.0,
+          "receipt_ms": 1797730860500,
+          "status": "miss"
+        },
+        "1000ms": {
+          "at_limit_shares": 0,
+          "receipt_ms": 1797730861000,
+          "status": "miss"
+        },
+        "200ms_half": {
+          "at_limit_shares": 314.926468,
+          "receipt_ms": 1797730860200,
+          "status": "observed",
+          "cost_usd": 3.5122,
+          "fee_usd": 0.1122
+        }
+      },
+      "settlement": {
+        "strike": 47013.41329572282,
+        "final": 46940.30006890633,
+        "winner": "Down",
+        "audit_sha256": "0b4aa18d25ccbbfc785b42e5740368dc866a42addb98ef7249d274e35398aa75"
+      }
+    }
+  ],
+  "groups": {
+    "all": {
+      "200ms": {
+        "scheduled": 32,
+        "decisions": 32,
+        "statuses": {
+          "observed": 28,
+          "miss": 3,
+          "unknown_pm": 1
+        },
+        "unsettled": 0,
+        "wins": 13,
+        "losses": 15,
+        "cost_usd": 101.52515,
+        "fee_usd": 3.02515,
+        "payout_usd": 130,
+        "net_usd": 28.47485,
+        "per_market_usd": 0.88983906,
+        "at_limit_net_usd": 28.3727,
+        "unknown_charged_net_usd": 23.6503,
+        "drop_best_win_net_usd": 19.6238,
+        "drop_best_quarter_net_usd": 0.7651,
+        "quarters_usd": {
+          "1797723900": -12.69945,
+          "1797724800": -1.42795,
+          "1797725700": 6.235,
+          "1797726600": -9.3111,
+          "1797727500": 27.70975,
+          "1797728400": 3.9365,
+          "1797729300": -1.544,
+          "1797730200": 15.5761
+        }
+      },
+      "150ms": {
+        "scheduled": 32,
+        "decisions": 32,
+        "statuses": {
+          "observed": 28,
+          "miss": 2,
+          "unknown_pm": 2
+        },
+        "unsettled": 0,
+        "wins": 13,
+        "losses": 15,
+        "cost_usd": 101.6273,
+        "fee_usd": 3.0273,
+        "payout_usd": 130,
+        "net_usd": 28.3727,
+        "per_market_usd": 0.88664688,
+        "at_limit_net_usd": 28.3727,
+        "unknown_charged_net_usd": 22.3992,
+        "drop_best_win_net_usd": 19.52165,
+        "drop_best_quarter_net_usd": 0.66295,
+        "quarters_usd": {
+          "1797723900": -12.69945,
+          "1797724800": -1.42795,
+          "1797725700": 6.235,
+          "1797726600": -9.3111,
+          "1797727500": 27.70975,
+          "1797728400": 3.83435,
+          "1797729300": -1.544,
+          "1797730200": 15.5761
+        }
+      },
+      "350ms": {
+        "scheduled": 32,
+        "decisions": 32,
+        "statuses": {
+          "observed": 26,
+          "miss": 3,
+          "unknown_pm": 3
+        },
+        "unsettled": 0,
+        "wins": 11,
+        "losses": 15,
+        "cost_usd": 92.88795,
+        "fee_usd": 2.78795,
+        "payout_usd": 110,
+        "net_usd": 17.11205,
+        "per_market_usd": 0.53475156,
+        "at_limit_net_usd": 17.0099,
+        "unknown_charged_net_usd": 2.0375,
+        "drop_best_win_net_usd": 8.261,
+        "drop_best_quarter_net_usd": -10.5977,
+        "quarters_usd": {
+          "1797723900": -12.69945,
+          "1797724800": -1.42795,
+          "1797725700": 1.36,
+          "1797726600": -9.3111,
+          "1797727500": 27.70975,
+          "1797728400": 3.9365,
+          "1797729300": -1.544,
+          "1797730200": 9.0883
+        }
+      },
+      "500ms": {
+        "scheduled": 32,
+        "decisions": 32,
+        "statuses": {
+          "observed": 24,
+          "miss": 5,
+          "unknown_pm": 3
+        },
+        "unsettled": 0,
+        "wins": 10,
+        "losses": 14,
+        "cost_usd": 82.7359,
+        "fee_usd": 2.5359,
+        "payout_usd": 100,
+        "net_usd": 17.2641,
+        "per_market_usd": 0.53950312,
+        "at_limit_net_usd": 17.0597,
+        "unknown_charged_net_usd": 2.18955,
+        "drop_best_win_net_usd": 8.41305,
+        "drop_best_quarter_net_usd": -10.44565,
+        "quarters_usd": {
+          "1797723900": -12.69945,
+          "1797724800": -6.30295,
+          "1797725700": 6.2848,
+          "1797726600": -9.3111,
+          "1797727500": 27.70975,
+          "1797728400": 4.03875,
+          "1797729300": -1.544,
+          "1797730200": 9.0883
+        }
+      },
+      "1000ms": {
+        "scheduled": 32,
+        "decisions": 32,
+        "statuses": {
+          "observed": 22,
+          "miss": 6,
+          "unknown_pm": 4
+        },
+        "unsettled": 0,
+        "wins": 9,
+        "losses": 13,
+        "cost_usd": 73.11843,
+        "fee_usd": 2.26843,
+        "payout_usd": 90,
+        "net_usd": 16.88157,
+        "per_market_usd": 0.52754906,
+        "at_limit_net_usd": 15.40265,
+        "unknown_charged_net_usd": -1.41093,
+        "drop_best_win_net_usd": 8.03052,
+        "drop_best_quarter_net_usd": -10.82818,
+        "quarters_usd": {
+          "1797723900": -12.69945,
+          "1797724800": -2.18295,
+          "1797725700": 11.25985,
+          "1797726600": -9.1059,
+          "1797727500": 27.70975,
+          "1797728400": 4.69707,
+          "1797729300": -1.544,
+          "1797730200": -1.2528
+        }
+      },
+      "200ms_half": {
+        "scheduled": 32,
+        "decisions": 32,
+        "statuses": {
+          "observed": 28,
+          "miss": 3,
+          "unknown_pm": 1
+        },
+        "unsettled": 0,
+        "wins": 13,
+        "losses": 15,
+        "cost_usd": 101.52515,
+        "fee_usd": 3.02515,
+        "payout_usd": 130,
+        "net_usd": 28.47485,
+        "per_market_usd": 0.88983906,
+        "at_limit_net_usd": 28.3727,
+        "unknown_charged_net_usd": 23.6503,
+        "drop_best_win_net_usd": 19.6238,
+        "drop_best_quarter_net_usd": 0.7651,
+        "quarters_usd": {
+          "1797723900": -12.69945,
+          "1797724800": -1.42795,
+          "1797725700": 6.235,
+          "1797726600": -9.3111,
+          "1797727500": 27.70975,
+          "1797728400": 3.9365,
+          "1797729300": -1.544,
+          "1797730200": 15.5761
+        }
+      }
+    },
+    "5m_only": {
+      "200ms": {
+        "scheduled": 24,
+        "decisions": 24,
+        "statuses": {
+          "observed": 21,
+          "miss": 2,
+          "unknown_pm": 1
+        },
+        "unsettled": 0,
+        "wins": 10,
+        "losses": 11,
+        "cost_usd": 71.68735,
+        "fee_usd": 2.18735,
+        "payout_usd": 100,
+        "net_usd": 28.31265,
+        "per_market_usd": 1.17969375,
+        "at_limit_net_usd": 28.2105,
+        "unknown_charged_net_usd": 23.4881,
+        "drop_best_win_net_usd": 19.4616,
+        "drop_best_quarter_net_usd": 6.18035,
+        "quarters_usd": {
+          "1797723900": -9.4925,
+          "1797724800": -1.42795,
+          "1797725700": 1.36,
+          "1797726600": -5.49455,
+          "1797727500": 22.1323,
+          "1797728400": 8.35905,
+          "1797729300": 2.576,
+          "1797730200": 10.3003
+        }
+      },
+      "150ms": {
+        "scheduled": 24,
+        "decisions": 24,
+        "statuses": {
+          "observed": 21,
+          "miss": 1,
+          "unknown_pm": 2
+        },
+        "unsettled": 0,
+        "wins": 10,
+        "losses": 11,
+        "cost_usd": 71.7895,
+        "fee_usd": 2.1895,
+        "payout_usd": 100,
+        "net_usd": 28.2105,
+        "per_market_usd": 1.1754375,
+        "at_limit_net_usd": 28.2105,
+        "unknown_charged_net_usd": 22.237,
+        "drop_best_win_net_usd": 19.35945,
+        "drop_best_quarter_net_usd": 6.0782,
+        "quarters_usd": {
+          "1797723900": -9.4925,
+          "1797724800": -1.42795,
+          "1797725700": 1.36,
+          "1797726600": -5.49455,
+          "1797727500": 22.1323,
+          "1797728400": 8.2569,
+          "1797729300": 2.576,
+          "1797730200": 10.3003
+        }
+      },
+      "350ms": {
+        "scheduled": 24,
+        "decisions": 24,
+        "statuses": {
+          "observed": 20,
+          "unknown_pm": 2,
+          "miss": 2
+        },
+        "unsettled": 0,
+        "wins": 9,
+        "losses": 11,
+        "cost_usd": 68.17515,
+        "fee_usd": 2.07515,
+        "payout_usd": 90,
+        "net_usd": 21.82485,
+        "per_market_usd": 0.90936875,
+        "at_limit_net_usd": 21.7227,
+        "unknown_charged_net_usd": 11.8753,
+        "drop_best_win_net_usd": 12.9738,
+        "drop_best_quarter_net_usd": -0.30745,
+        "quarters_usd": {
+          "1797723900": -9.4925,
+          "1797724800": -1.42795,
+          "1797725700": 1.36,
+          "1797726600": -5.49455,
+          "1797727500": 22.1323,
+          "1797728400": 8.35905,
+          "1797729300": 2.576,
+          "1797730200": 3.8125
+        }
+      },
+      "500ms": {
+        "scheduled": 24,
+        "decisions": 24,
+        "statuses": {
+          "observed": 18,
+          "miss": 4,
+          "unknown_pm": 2
+        },
+        "unsettled": 0,
+        "wins": 8,
+        "losses": 10,
+        "cost_usd": 58.0231,
+        "fee_usd": 1.8231,
+        "payout_usd": 80,
+        "net_usd": 21.9769,
+        "per_market_usd": 0.91570417,
+        "at_limit_net_usd": 21.7725,
+        "unknown_charged_net_usd": 12.02735,
+        "drop_best_win_net_usd": 13.12585,
+        "drop_best_quarter_net_usd": -0.1554,
+        "quarters_usd": {
+          "1797723900": -9.4925,
+          "1797724800": -6.30295,
+          "1797725700": 6.2848,
+          "1797726600": -5.49455,
+          "1797727500": 22.1323,
+          "1797728400": 8.4613,
+          "1797729300": 2.576,
+          "1797730200": 3.8125
+        }
+      },
+      "1000ms": {
+        "scheduled": 24,
+        "decisions": 24,
+        "statuses": {
+          "observed": 16,
+          "unknown_pm": 3,
+          "miss": 5
+        },
+        "unsettled": 0,
+        "wins": 7,
+        "losses": 9,
+        "cost_usd": 48.10488,
+        "fee_usd": 1.55488,
+        "payout_usd": 70,
+        "net_usd": 21.89512,
+        "per_market_usd": 0.91229667,
+        "at_limit_net_usd": 20.51625,
+        "unknown_charged_net_usd": 8.32682,
+        "drop_best_win_net_usd": 13.04407,
+        "drop_best_quarter_net_usd": -0.23718,
+        "quarters_usd": {
+          "1797723900": -9.4925,
+          "1797724800": -2.18295,
+          "1797725700": 6.2848,
+          "1797726600": -5.28935,
+          "1797727500": 22.1323,
+          "1797728400": 9.11962,
+          "1797729300": 2.576,
+          "1797730200": -1.2528
+        }
+      },
+      "200ms_half": {
+        "scheduled": 24,
+        "decisions": 24,
+        "statuses": {
+          "observed": 21,
+          "miss": 2,
+          "unknown_pm": 1
+        },
+        "unsettled": 0,
+        "wins": 10,
+        "losses": 11,
+        "cost_usd": 71.68735,
+        "fee_usd": 2.18735,
+        "payout_usd": 100,
+        "net_usd": 28.31265,
+        "per_market_usd": 1.17969375,
+        "at_limit_net_usd": 28.2105,
+        "unknown_charged_net_usd": 23.4881,
+        "drop_best_win_net_usd": 19.4616,
+        "drop_best_quarter_net_usd": 6.18035,
+        "quarters_usd": {
+          "1797723900": -9.4925,
+          "1797724800": -1.42795,
+          "1797725700": 1.36,
+          "1797726600": -5.49455,
+          "1797727500": 22.1323,
+          "1797728400": 8.35905,
+          "1797729300": 2.576,
+          "1797730200": 10.3003
+        }
+      }
+    },
+    "15m_only": {
+      "200ms": {
+        "scheduled": 8,
+        "decisions": 8,
+        "statuses": {
+          "observed": 7,
+          "miss": 1
+        },
+        "unsettled": 0,
+        "wins": 3,
+        "losses": 4,
+        "cost_usd": 29.8378,
+        "fee_usd": 0.8378,
+        "payout_usd": 30,
+        "net_usd": 0.1622,
+        "per_market_usd": 0.020275,
+        "at_limit_net_usd": 0.1622,
+        "unknown_charged_net_usd": 0.1622,
+        "drop_best_win_net_usd": -5.41525,
+        "drop_best_quarter_net_usd": -5.41525,
+        "quarters_usd": {
+          "1797723900": -3.20695,
+          "1797724800": 0.0,
+          "1797725700": 4.875,
+          "1797726600": -3.81655,
+          "1797727500": 5.57745,
+          "1797728400": -4.42255,
+          "1797729300": -4.12,
+          "1797730200": 5.2758
+        }
+      },
+      "150ms": {
+        "scheduled": 8,
+        "decisions": 8,
+        "statuses": {
+          "observed": 7,
+          "miss": 1
+        },
+        "unsettled": 0,
+        "wins": 3,
+        "losses": 4,
+        "cost_usd": 29.8378,
+        "fee_usd": 0.8378,
+        "payout_usd": 30,
+        "net_usd": 0.1622,
+        "per_market_usd": 0.020275,
+        "at_limit_net_usd": 0.1622,
+        "unknown_charged_net_usd": 0.1622,
+        "drop_best_win_net_usd": -5.41525,
+        "drop_best_quarter_net_usd": -5.41525,
+        "quarters_usd": {
+          "1797723900": -3.20695,
+          "1797724800": 0.0,
+          "1797725700": 4.875,
+          "1797726600": -3.81655,
+          "1797727500": 5.57745,
+          "1797728400": -4.42255,
+          "1797729300": -4.12,
+          "1797730200": 5.2758
+        }
+      },
+      "350ms": {
+        "scheduled": 8,
+        "decisions": 8,
+        "statuses": {
+          "observed": 6,
+          "miss": 1,
+          "unknown_pm": 1
+        },
+        "unsettled": 0,
+        "wins": 2,
+        "losses": 4,
+        "cost_usd": 24.7128,
+        "fee_usd": 0.7128,
+        "payout_usd": 20,
+        "net_usd": -4.7128,
+        "per_market_usd": -0.5891,
+        "at_limit_net_usd": -4.7128,
+        "unknown_charged_net_usd": -9.8378,
+        "drop_best_win_net_usd": -10.29025,
+        "drop_best_quarter_net_usd": -10.29025,
+        "quarters_usd": {
+          "1797723900": -3.20695,
+          "1797724800": 0.0,
+          "1797725700": 0.0,
+          "1797726600": -3.81655,
+          "1797727500": 5.57745,
+          "1797728400": -4.42255,
+          "1797729300": -4.12,
+          "1797730200": 5.2758
+        }
+      },
+      "500ms": {
+        "scheduled": 8,
+        "decisions": 8,
+        "statuses": {
+          "observed": 6,
+          "miss": 1,
+          "unknown_pm": 1
+        },
+        "unsettled": 0,
+        "wins": 2,
+        "losses": 4,
+        "cost_usd": 24.7128,
+        "fee_usd": 0.7128,
+        "payout_usd": 20,
+        "net_usd": -4.7128,
+        "per_market_usd": -0.5891,
+        "at_limit_net_usd": -4.7128,
+        "unknown_charged_net_usd": -9.8378,
+        "drop_best_win_net_usd": -10.29025,
+        "drop_best_quarter_net_usd": -10.29025,
+        "quarters_usd": {
+          "1797723900": -3.20695,
+          "1797724800": 0.0,
+          "1797725700": 0.0,
+          "1797726600": -3.81655,
+          "1797727500": 5.57745,
+          "1797728400": -4.42255,
+          "1797729300": -4.12,
+          "1797730200": 5.2758
+        }
+      },
+      "1000ms": {
+        "scheduled": 8,
+        "decisions": 8,
+        "statuses": {
+          "observed": 6,
+          "miss": 1,
+          "unknown_pm": 1
+        },
+        "unsettled": 0,
+        "wins": 2,
+        "losses": 4,
+        "cost_usd": 25.01355,
+        "fee_usd": 0.71355,
+        "payout_usd": 20,
+        "net_usd": -5.01355,
+        "per_market_usd": -0.62669375,
+        "at_limit_net_usd": -5.1136,
+        "unknown_charged_net_usd": -9.73775,
+        "drop_best_win_net_usd": -10.591,
+        "drop_best_quarter_net_usd": -10.591,
+        "quarters_usd": {
+          "1797723900": -3.20695,
+          "1797724800": 0.0,
+          "1797725700": 4.97505,
+          "1797726600": -3.81655,
+          "1797727500": 5.57745,
+          "1797728400": -4.42255,
+          "1797729300": -4.12,
+          "1797730200": 0.0
+        }
+      },
+      "200ms_half": {
+        "scheduled": 8,
+        "decisions": 8,
+        "statuses": {
+          "observed": 7,
+          "miss": 1
+        },
+        "unsettled": 0,
+        "wins": 3,
+        "losses": 4,
+        "cost_usd": 29.8378,
+        "fee_usd": 0.8378,
+        "payout_usd": 30,
+        "net_usd": 0.1622,
+        "per_market_usd": 0.020275,
+        "at_limit_net_usd": 0.1622,
+        "unknown_charged_net_usd": 0.1622,
+        "drop_best_win_net_usd": -5.41525,
+        "drop_best_quarter_net_usd": -5.41525,
+        "quarters_usd": {
+          "1797723900": -3.20695,
+          "1797724800": 0.0,
+          "1797725700": 4.875,
+          "1797726600": -3.81655,
+          "1797727500": 5.57745,
+          "1797728400": -4.42255,
+          "1797729300": -4.12,
+          "1797730200": 5.2758
+        }
+      }
+    },
+    "5m_offset": {
+      "200ms": {
+        "scheduled": 16,
+        "decisions": 16,
+        "statuses": {
+          "observed": 14,
+          "miss": 1,
+          "unknown_pm": 1
+        },
+        "unsettled": 0,
+        "wins": 8,
+        "losses": 6,
+        "cost_usd": 50.39355,
+        "fee_usd": 1.49355,
+        "payout_usd": 80,
+        "net_usd": 29.60645,
+        "per_market_usd": 1.85040313,
+        "at_limit_net_usd": 29.5043,
+        "unknown_charged_net_usd": 24.7819,
+        "drop_best_win_net_usd": 20.7554,
+        "drop_best_quarter_net_usd": 13.8604,
+        "quarters_usd": {
+          "1797723900": -8.13595,
+          "1797724800": 0.755,
+          "1797725700": 1.36,
+          "1797726600": -2.59375,
+          "1797727500": 15.74605,
+          "1797728400": 12.07425,
+          "1797729300": 5.4768,
+          "1797730200": 4.92405
+        }
+      },
+      "150ms": {
+        "scheduled": 16,
+        "decisions": 16,
+        "statuses": {
+          "observed": 14,
+          "unknown_pm": 2
+        },
+        "unsettled": 0,
+        "wins": 8,
+        "losses": 6,
+        "cost_usd": 50.4957,
+        "fee_usd": 1.4957,
+        "payout_usd": 80,
+        "net_usd": 29.5043,
+        "per_market_usd": 1.84401875,
+        "at_limit_net_usd": 29.5043,
+        "unknown_charged_net_usd": 23.5308,
+        "drop_best_win_net_usd": 20.65325,
+        "drop_best_quarter_net_usd": 13.75825,
+        "quarters_usd": {
+          "1797723900": -8.13595,
+          "1797724800": 0.755,
+          "1797725700": 1.36,
+          "1797726600": -2.59375,
+          "1797727500": 15.74605,
+          "1797728400": 11.9721,
+          "1797729300": 5.4768,
+          "1797730200": 4.92405
+        }
+      },
+      "350ms": {
+        "scheduled": 16,
+        "decisions": 16,
+        "statuses": {
+          "observed": 13,
+          "miss": 2,
+          "unknown_pm": 1
+        },
+        "unsettled": 0,
+        "wins": 7,
+        "losses": 6,
+        "cost_usd": 46.88135,
+        "fee_usd": 1.38135,
+        "payout_usd": 70,
+        "net_usd": 23.11865,
+        "per_market_usd": 1.44491563,
+        "at_limit_net_usd": 23.0165,
+        "unknown_charged_net_usd": 18.2941,
+        "drop_best_win_net_usd": 14.2676,
+        "drop_best_quarter_net_usd": 7.3726,
+        "quarters_usd": {
+          "1797723900": -8.13595,
+          "1797724800": 0.755,
+          "1797725700": 1.36,
+          "1797726600": -2.59375,
+          "1797727500": 15.74605,
+          "1797728400": 12.07425,
+          "1797729300": 5.4768,
+          "1797730200": -1.56375
+        }
+      },
+      "500ms": {
+        "scheduled": 16,
+        "decisions": 16,
+        "statuses": {
+          "observed": 11,
+          "miss": 4,
+          "unknown_pm": 1
+        },
+        "unsettled": 0,
+        "wins": 6,
+        "losses": 5,
+        "cost_usd": 36.7293,
+        "fee_usd": 1.1293,
+        "payout_usd": 60,
+        "net_usd": 23.2707,
+        "per_market_usd": 1.45441875,
+        "at_limit_net_usd": 23.0663,
+        "unknown_charged_net_usd": 18.44615,
+        "drop_best_win_net_usd": 14.41965,
+        "drop_best_quarter_net_usd": 7.52465,
+        "quarters_usd": {
+          "1797723900": -8.13595,
+          "1797724800": -4.12,
+          "1797725700": 6.2848,
+          "1797726600": -2.59375,
+          "1797727500": 15.74605,
+          "1797728400": 12.1765,
+          "1797729300": 5.4768,
+          "1797730200": -1.56375
+        }
+      },
+      "1000ms": {
+        "scheduled": 16,
+        "decisions": 16,
+        "statuses": {
+          "observed": 10,
+          "unknown_pm": 2,
+          "miss": 4
+        },
+        "unsettled": 0,
+        "wins": 6,
+        "losses": 4,
+        "cost_usd": 31.43483,
+        "fee_usd": 0.98483,
+        "payout_usd": 60,
+        "net_usd": 28.56517,
+        "per_market_usd": 1.78532313,
+        "at_limit_net_usd": 27.1863,
+        "unknown_charged_net_usd": 19.62062,
+        "drop_best_win_net_usd": 19.71412,
+        "drop_best_quarter_net_usd": 12.81912,
+        "quarters_usd": {
+          "1797723900": -8.13595,
+          "1797724800": 0.0,
+          "1797725700": 6.2848,
+          "1797726600": -2.38855,
+          "1797727500": 15.74605,
+          "1797728400": 12.83482,
+          "1797729300": 5.4768,
+          "1797730200": -1.2528
+        }
+      },
+      "200ms_half": {
+        "scheduled": 16,
+        "decisions": 16,
+        "statuses": {
+          "observed": 14,
+          "miss": 1,
+          "unknown_pm": 1
+        },
+        "unsettled": 0,
+        "wins": 8,
+        "losses": 6,
+        "cost_usd": 50.39355,
+        "fee_usd": 1.49355,
+        "payout_usd": 80,
+        "net_usd": 29.60645,
+        "per_market_usd": 1.85040313,
+        "at_limit_net_usd": 29.5043,
+        "unknown_charged_net_usd": 24.7819,
+        "drop_best_win_net_usd": 20.7554,
+        "drop_best_quarter_net_usd": 13.8604,
+        "quarters_usd": {
+          "1797723900": -8.13595,
+          "1797724800": 0.755,
+          "1797725700": 1.36,
+          "1797726600": -2.59375,
+          "1797727500": 15.74605,
+          "1797728400": 12.07425,
+          "1797729300": 5.4768,
+          "1797730200": 4.92405
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "mode": "live",
+  "overdue_audio_blocks": 1,
+  "slug": "utr-hatton-machado-2026-12-14",
+  "decision": "skip",
+  "reason": "no named withdrawal",
+  "first_alert_ms": null,
+  "signal_evaluation": null,
+  "audio": [
+    {
+      "received_ms": 1797788430435,
+      "detected_ms": 1797788431561,
+      "asr_ms": 328,
+      "peak": 2916,
+      "until_s": 3.99875,
+      "speech": false,
+      "signal": "none"
+    },
+    {
+      "received_ms": 1797788434828,
+      "detected_ms": 1797788435286,
+      "asr_ms": 35,
+      "peak": 2494,
+      "until_s": 7.9875,
+      "speech": false,
+      "signal": "none"
+    },
+    {
+      "received_ms": 1797788439277,
+      "detected_ms": 1797788440550,
+      "asr_ms": 89,
+      "peak": 2892,
+      "until_s": 11.96625,
+      "speech": false,
+      "signal": "none"
+    },
+    {
+      "received_ms": 1797788450096,
+      "detected_ms": 1797788451584,
+      "asr_ms": 49,
+      "peak": 3117,
+      "until_s": 15.955,
+      "speech": false,
+      "signal": "none"
+    },
+    {
+      "received_ms": 1797788455119,
+      "detected_ms": 1797788457650,
+      "asr_ms": 1559,
+      "peak": 2915,
+      "until_s": 19.95375,
+      "speech": true,
+      "signal": "none"
+    },
+    {
+      "received_ms": 1797788459857,
+      "detected_ms": 1797788465149,
+      "asr_ms": 3170,
+      "peak": 3109,
+      "until_s": 23.9525,
+      "speech": true,
+      "signal": "none"
+    },
+    {
+      "received_ms": 1797788474463,
+      "detected_ms": 1797788476289,
+      "asr_ms": 26,
+      "peak": 3173,
+      "until_s": 27.9525,
+      "speech": false,
+      "signal": "none"
+    },
+    {
+      "received_ms": 1797788479716,
+      "detected_ms": 1797788480456,
+      "asr_ms": 43,
+      "peak": 3228,
+      "until_s": 31.94125,
+      "speech": false,
+      "signal": "none"
+    },
+    {
+      "received_ms": 1797788484501,
+      "detected_ms": 1797788485897,
+      "asr_ms": 633,
+      "peak": 2965,
+      "until_s": 35.94,
+      "speech": true,
+      "signal": "none"
+    },
+    {
+      "received_ms": 1797788498598,
+      "detected_ms": 1797788499489,
+      "asr_ms": 22,
+      "peak": 2997,
+      "until_s": 39.94,
+      "speech": false,
+      "signal": "none"
+    },
+    {
+      "received_ms": 1797788503383,
+      "detected_ms": 1797788504032,
+      "asr_ms": 42,
+      "peak": 2764,
+      "until_s": 43.94,
+      "speech": false,
+      "signal": "none"
+    },
+    {
+      "received_ms": 1797788507954,
+      "detected_ms": 1797788508836,
+      "asr_ms": 67,
+      "peak": 2952,
+      "until_s": 47.94,
+      "speech": false,
+      "signal": "none"
+    },
+    {
+      "received_ms": 1797788518041,
+      "detected_ms": 1797788518483,
+      "asr_ms": 19,
+      "peak": 3362,
+      "until_s": 51.94,
+      "speech": false,
+      "signal": "none"
+    },
+    {
+      "received_ms": 1797788522879,
+      "detected_ms": 1797788524215,
+      "asr_ms": 42,
+      "peak": 2962,
+      "until_s": 55.92875,
+      "speech": false,
+      "signal": "none"
+    }
+  ],
+  "market_updates": 12,
+  "observed_tokens": 2,
+  "trades": 0,
+  "disconnects": 0,
+  "visible_depth_updates": 0,
+  "actual_order": false,
+  "device": "cuda",
+  "audio_input": "desktop_blocks",
+  "market_reconfirmed": true
+}

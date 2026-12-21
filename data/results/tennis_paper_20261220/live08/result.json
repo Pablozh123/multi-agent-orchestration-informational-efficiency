@@ -1,0 +1,15 @@
+{
+  "mode": "live",
+  "slug": "utr-leotepr-volz-2026-12-14",
+  "decision": "skip",
+  "reason": "no audio",
+  "first_alert_ms": null,
+  "signal_evaluation": null,
+  "audio": [],
+  "market_updates": 2,
+  "observed_tokens": 2,
+  "trades": 0,
+  "disconnects": 0,
+  "visible_depth_updates": 0,
+  "actual_order": false
+}

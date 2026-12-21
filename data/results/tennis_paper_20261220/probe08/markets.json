@@ -1,0 +1,143 @@
+{
+  "received_ms": 1797785796528,
+  "markets": [
+    {
+      "slug": "utr-avendan-admiraa-2026-12-14",
+      "outcomes": "[\"Miguel Avendano Cadena\", \"Amadatus Admiraal\"]",
+      "positionIds": [
+        "837696692893043302529078908922370167043475800566068892117689815878892257280",
+        "837696692893043302529078908922370167043475800566068892117689815878892257281"
+      ],
+      "conditionId": "0x01da1e9941c3cc22c9586086c9f872457c000000000000000000000000000000",
+      "gameStartTime": "2026-12-20 16:10:00+00",
+      "feeSchedule": {
+        "exponent": 1,
+        "rate": 0.05,
+        "takerOnly": true,
+        "rebateRate": 0.15
+      },
+      "secondsDelay": 1,
+      "orderMinSize": 5,
+      "description": "This market refers to the tennis match between Miguel Avendano Cadena and Amadatus Admiraal in the UTR PTT Carvoeiro Men 11, originally scheduled for December 14 at 5:00AM ET.\n\nThis market will resolve to 'Miguel Avendano Cadena' if Miguel Avendano Cadena advances against Amadatus Admiraal.\n\nThis market will resolve to 'Amadatus Admiraal' if Amadatus Admiraal advances against Miguel Avendano Cadena.\n\nIf the match is canceled (not played at all), ends in a tie, or a winner has not been determined by December 28, 2026, 11:59 PM ET (14 days after the scheduled start), this market will resolve to 50-50.\n\nIf the match begins but is not completed, and one player advances due to the opponent's retirement, default, or disqualification, this market will resolve to the player who advances.\n\nIf the match ends in a walkover (player withdraws before the start and the other advances automatically), this market will resolve to 50-50.\n\nThe primary resolution source will be official information from the UTR Sports. A consensus of credible reporting may also be used.\n\nIn cases where a player's listed name differs slightly from the name used by the resolution source, this market will resolve based on the underlying real-world player rather than exact name matching. Recognizable nicknames, shortened or full forms of a name, alternate or erroneous spellings, transliterations, added or omitted diacritics, middle names, initials, or generational suffixes (e.g., \"Jr.\"), reversed name order, and official name changes will be treated as referring to the same player, provided the intended player can be clearly and uniquely identified within the relevant team or competition. If a listed player name has no reasonable connection to any player registered for the relevant team or competition, or if it matches or could reasonably refer to more than one player in the relevant team or competition such that the intended player cannot be unambiguously determined, this market will resolve 50-50. This clause addresses name discrepancies only; whether the identified player participates is governed by the remaining rules of this market.",
+      "sportsMarketType": "moneyline",
+      "acceptingOrders": true,
+      "feesEnabled": true,
+      "version": "v2"
+    },
+    {
+      "slug": "utr-hatton-machado-2026-12-14",
+      "outcomes": "[\"Peter Hatton\", \"Miguel Angel Machado\"]",
+      "positionIds": [
+        "841742798608919917808996844086799631282471248922064899078356696064942145536",
+        "841742798608919917808996844086799631282471248922064899078356696064942145537"
+      ],
+      "conditionId": "0x01dc68d7a8b24a4862bb581e236b051869000000000000000000000000000000",
+      "gameStartTime": "2026-12-20 17:50:00+00",
+      "feeSchedule": {
+        "exponent": 1,
+        "rate": 0.05,
+        "takerOnly": true,
+        "rebateRate": 0.15
+      },
+      "secondsDelay": 1,
+      "orderMinSize": 5,
+      "description": "This market refers to the tennis match between Peter Hatton and Miguel Angel Machado in the UTR PTT Carvoeiro Men 11, originally scheduled for December 14 at 5:00AM ET.\n\nThis market will resolve to 'Peter Hatton' if Peter Hatton advances against Miguel Angel Machado.\n\nThis market will resolve to 'Miguel Angel Machado' if Miguel Angel Machado advances against Peter Hatton.\n\nIf the match is canceled (not played at all), ends in a tie, or a winner has not been determined by December 28, 2026, 11:59 PM ET (14 days after the scheduled start), this market will resolve to 50-50.\n\nIf the match begins but is not completed, and one player advances due to the opponent's retirement, default, or disqualification, this market will resolve to the player who advances.\n\nIf the match ends in a walkover (player withdraws before the start and the other advances automatically), this market will resolve to 50-50.\n\nThe primary resolution source will be official information from the UTR Sports. A consensus of credible reporting may also be used.\n\nIn cases where a player's listed name differs slightly from the name used by the resolution source, this market will resolve based on the underlying real-world player rather than exact name matching. Recognizable nicknames, shortened or full forms of a name, alternate or erroneous spellings, transliterations, added or omitted diacritics, middle names, initials, or generational suffixes (e.g., \"Jr.\"), reversed name order, and official name changes will be treated as referring to the same player, provided the intended player can be clearly and uniquely identified within the relevant team or competition. If a listed player name has no reasonable connection to any player registered for the relevant team or competition, or if it matches or could reasonably refer to more than one player in the relevant team or competition such that the intended player cannot be unambiguously determined, this market will resolve 50-50. This clause addresses name discrepancies only; whether the identified player participates is governed by the remaining rules of this market.",
+      "sportsMarketType": "moneyline",
+      "acceptingOrders": true,
+      "feesEnabled": true,
+      "version": "v2"
+    },
+    {
+      "slug": "utr-coman-alamin-2026-12-14",
+      "outcomes": "[\"Mihai Alexandru Coman\", \"Karim Al-Amin\"]",
+      "positionIds": [
+        "657963876320502462159362431800024001902461066528298190359315065824094453760",
+        "657963876320502462159362431800024001902461066528298190359315065824094453761"
+      ],
+      "conditionId": "0x017464f491dd328cf44d6b0cd00d91978d000000000000000000000000000000",
+      "gameStartTime": "2026-12-20 18:50:00+00",
+      "feeSchedule": {
+        "exponent": 1,
+        "rate": 0.05,
+        "takerOnly": true,
+        "rebateRate": 0.15
+      },
+      "secondsDelay": 1,
+      "orderMinSize": 5,
+      "description": "This market refers to the tennis match between Mihai Alexandru Coman and Karim Al-Amin in the UTR PTT Carvoeiro Men 11, originally scheduled for December 14 at 5:00AM ET.\n\nThis market will resolve to 'Mihai Alexandru Coman' if Mihai Alexandru Coman advances against Karim Al-Amin.\n\nThis market will resolve to 'Karim Al-Amin' if Karim Al-Amin advances against Mihai Alexandru Coman.\n\nIf the match is canceled (not played at all), ends in a tie, or a winner has not been determined by December 28, 2026, 11:59 PM ET (14 days after the scheduled start), this market will resolve to 50-50.\n\nIf the match begins but is not completed, and one player advances due to the opponent's retirement, default, or disqualification, this market will resolve to the player who advances.\n\nIf the match ends in a walkover (player withdraws before the start and the other advances automatically), this market will resolve to 50-50.\n\nThe primary resolution source will be official information from the UTR Sports. A consensus of credible reporting may also be used.\n\nIn cases where a player's listed name differs slightly from the name used by the resolution source, this market will resolve based on the underlying real-world player rather than exact name matching. Recognizable nicknames, shortened or full forms of a name, alternate or erroneous spellings, transliterations, added or omitted diacritics, middle names, initials, or generational suffixes (e.g., \"Jr.\"), reversed name order, and official name changes will be treated as referring to the same player, provided the intended player can be clearly and uniquely identified within the relevant team or competition. If a listed player name has no reasonable connection to any player registered for the relevant team or competition, or if it matches or could reasonably refer to more than one player in the relevant team or competition such that the intended player cannot be unambiguously determined, this market will resolve 50-50. This clause addresses name discrepancies only; whether the identified player participates is governed by the remaining rules of this market.",
+      "sportsMarketType": "moneyline",
+      "acceptingOrders": true,
+      "feesEnabled": true,
+      "version": "v2"
+    },
+    {
+      "slug": "utr-paardek-perezme-2026-12-14",
+      "outcomes": "[\"Stijn Paardekooper\", \"Alberto Perez Mellado\"]",
+      "positionIds": [
+        "834628060240753831411113832006529992636036526944488113330704635259663679488",
+        "834628060240753831411113832006529992636036526944488113330704635259663679489"
+      ],
+      "conditionId": "0x01d861fb5887360ad76889722accc4dddf000000000000000000000000000000",
+      "gameStartTime": "2026-12-20 16:40:00+00",
+      "feeSchedule": {
+        "exponent": 1,
+        "rate": 0.05,
+        "takerOnly": true,
+        "rebateRate": 0.15
+      },
+      "secondsDelay": 1,
+      "orderMinSize": 5,
+      "description": "This market refers to the tennis match between Stijn Paardekooper and Alberto Perez Mellado in the UTR PTT Carvoeiro Men 11, originally scheduled for December 14 at 5:00AM ET.\n\nThis market will resolve to 'Stijn Paardekooper' if Stijn Paardekooper advances against Alberto Perez Mellado.\n\nThis market will resolve to 'Alberto Perez Mellado' if Alberto Perez Mellado advances against Stijn Paardekooper.\n\nIf the match is canceled (not played at all), ends in a tie, or a winner has not been determined by December 28, 2026, 11:59 PM ET (14 days after the scheduled start), this market will resolve to 50-50.\n\nIf the match begins but is not completed, and one player advances due to the opponent's retirement, default, or disqualification, this market will resolve to the player who advances.\n\nIf the match ends in a walkover (player withdraws before the start and the other advances automatically), this market will resolve to 50-50.\n\nThe primary resolution source will be official information from the UTR Sports. A consensus of credible reporting may also be used.\n\nIn cases where a player's listed name differs slightly from the name used by the resolution source, this market will resolve based on the underlying real-world player rather than exact name matching. Recognizable nicknames, shortened or full forms of a name, alternate or erroneous spellings, transliterations, added or omitted diacritics, middle names, initials, or generational suffixes (e.g., \"Jr.\"), reversed name order, and official name changes will be treated as referring to the same player, provided the intended player can be clearly and uniquely identified within the relevant team or competition. If a listed player name has no reasonable connection to any player registered for the relevant team or competition, or if it matches or could reasonably refer to more than one player in the relevant team or competition such that the intended player cannot be unambiguously determined, this market will resolve 50-50. This clause addresses name discrepancies only; whether the identified player participates is governed by the remaining rules of this market.",
+      "sportsMarketType": "moneyline",
+      "acceptingOrders": true,
+      "feesEnabled": true,
+      "version": "v2"
+    },
+    {
+      "slug": "utr-leotepr-volz-2026-12-14",
+      "outcomes": "[\"Vasco Leote Prata\", \"Marcel Volz\"]",
+      "positionIds": [
+        "841423495623944902500527588518231504845302530177846847047146889658486489088",
+        "841423495623944902500527588518231504845302530177846847047146889658486489089"
+      ],
+      "conditionId": "0x01dc3a940d9239aa009f075a915dc33cd3000000000000000000000000000000",
+      "gameStartTime": "2026-12-20 17:40:00+00",
+      "feeSchedule": {
+        "exponent": 1,
+        "rate": 0.05,
+        "takerOnly": true,
+        "rebateRate": 0.15
+      },
+      "secondsDelay": 1,
+      "orderMinSize": 5,
+      "description": "This market refers to the tennis match between Vasco Leote Prata and Marcel Volz in the UTR PTT Carvoeiro Men 11, originally scheduled for December 14 at 5:00AM ET.\n\nThis market will resolve to 'Vasco Leote Prata' if Vasco Leote Prata advances against Marcel Volz.\n\nThis market will resolve to 'Marcel Volz' if Marcel Volz advances against Vasco Leote Prata.\n\nIf the match is canceled (not played at all), ends in a tie, or a winner has not been determined by December 28, 2026, 11:59 PM ET (14 days after the scheduled start), this market will resolve to 50-50.\n\nIf the match begins but is not completed, and one player advances due to the opponent's retirement, default, or disqualification, this market will resolve to the player who advances.\n\nIf the match ends in a walkover (player withdraws before the start and the other advances automatically), this market will resolve to 50-50.\n\nThe primary resolution source will be official information from the UTR Sports. A consensus of credible reporting may also be used.\n\nIn cases where a player's listed name differs slightly from the name used by the resolution source, this market will resolve based on the underlying real-world player rather than exact name matching. Recognizable nicknames, shortened or full forms of a name, alternate or erroneous spellings, transliterations, added or omitted diacritics, middle names, initials, or generational suffixes (e.g., \"Jr.\"), reversed name order, and official name changes will be treated as referring to the same player, provided the intended player can be clearly and uniquely identified within the relevant team or competition. If a listed player name has no reasonable connection to any player registered for the relevant team or competition, or if it matches or could reasonably refer to more than one player in the relevant team or competition such that the intended player cannot be unambiguously determined, this market will resolve 50-50. This clause addresses name discrepancies only; whether the identified player participates is governed by the remaining rules of this market.",
+      "sportsMarketType": "moneyline",
+      "acceptingOrders": true,
+      "feesEnabled": true,
+      "version": "v2"
+    },
+    {
+      "slug": "utr-romanov-matias-2026-12-14",
+      "outcomes": "[\"Leticia Romanova\", \"Madalena Matias\"]",
+      "positionIds": [
+        "695826715131234619400674806340140194607397603394988577863281388487935262720",
+        "695826715131234619400674806340140194607397603394988577863281388487935262721"
+      ],
+      "conditionId": "0x0189d2ef50d6908cd83e8026c0cca22e2f000000000000000000000000000000",
+      "gameStartTime": "2026-12-20 16:30:00+00",
+      "feeSchedule": {
+        "exponent": 1,
+        "rate": 0.05,
+        "takerOnly": true,
+        "rebateRate": 0.15
+      },
+      "secondsDelay": 1,
+      "orderMinSize": 5,
+      "description": "This market refers to the tennis match between Leticia Romanova and Madalena Matias in the UTR PTT Carvoeiro Women 11, originally scheduled for December 14 at 5:00AM ET.\n\nThis market will resolve to 'Leticia Romanova' if Leticia Romanova advances against Madalena Matias.\n\nThis market will resolve to 'Madalena Matias' if Madalena Matias advances against Leticia Romanova.\n\nIf the match is canceled (not played at all), ends in a tie, or a winner has not been determined by December 28, 2026, 11:59 PM ET (14 days after the scheduled start), this market will resolve to 50-50.\n\nIf the match begins but is not completed, and one player advances due to the opponent's retirement, default, or disqualification, this market will resolve to the player who advances.\n\nIf the match ends in a walkover (player withdraws before the start and the other advances automatically), this market will resolve to 50-50.\n\nThe primary resolution source will be official information from the UTR Sports. A consensus of credible reporting may also be used.\n\nIn cases where a player's listed name differs slightly from the name used by the resolution source, this market will resolve based on the underlying real-world player rather than exact name matching. Recognizable nicknames, shortened or full forms of a name, alternate or erroneous spellings, transliterations, added or omitted diacritics, middle names, initials, or generational suffixes (e.g., \"Jr.\"), reversed name order, and official name changes will be treated as referring to the same player, provided the intended player can be clearly and uniquely identified within the relevant team or competition. If a listed player name has no reasonable connection to any player registered for the relevant team or competition, or if it matches or could reasonably refer to more than one player in the relevant team or competition such that the intended player cannot be unambiguously determined, this market will resolve 50-50. This clause addresses name discrepancies only; whether the identified player participates is governed by the remaining rules of this market.",
+      "sportsMarketType": "moneyline",
+      "acceptingOrders": true,
+      "feesEnabled": true,
+      "version": "v2"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "mode": "live",
+  "overdue_audio_blocks": 0,
+  "slug": "utr-coman-alamin-2026-12-14",
+  "decision": "skip",
+  "reason": "no named withdrawal",
+  "first_alert_ms": null,
+  "signal_evaluation": null,
+  "audio": [
+    {
+      "received_ms": 1797789266812,
+      "detected_ms": 1797789267468,
+      "asr_ms": 448,
+      "peak": 2691,
+      "until_s": 4.0,
+      "speech": false,
+      "signal": "none"
+    },
+    {
+      "received_ms": 1797789271551,
+      "detected_ms": 1797789271926,
+      "asr_ms": 42,
+      "peak": 2253,
+      "until_s": 8.0,
+      "speech": false,
+      "signal": "none"
+    },
+    {
+      "received_ms": 1797789276003,
+      "detected_ms": 1797789278728,
+      "asr_ms": 2260,
+      "peak": 442,
+      "until_s": 11.98875,
+      "speech": true,
+      "signal": "none"
+    },
+    {
+      "received_ms": 1797789286372,
+      "detected_ms": 1797789286651,
+      "asr_ms": 21,
+      "peak": 485,
+      "until_s": 15.98875,
+      "speech": false,
+      "signal": "none"
+    },
+    {
+      "received_ms": 1797789290859,
+      "detected_ms": 1797789291265,
+      "asr_ms": 46,
+      "peak": 2591,
+      "until_s": 19.9875,
+      "speech": false,
+      "signal": "none"
+    },
+    {
+      "received_ms": 1797789295260,
+      "detected_ms": 1797789295539,
+      "asr_ms": 46,
+      "peak": 1470,
+      "until_s": 23.9875,
+      "speech": false,
+      "signal": "none"
+    },
+    {
+      "received_ms": 1797789305702,
+      "detected_ms": 1797789308912,
+      "asr_ms": 2591,
+      "peak": 1361,
+      "until_s": 27.98625,
+      "speech": true,
+      "signal": "none"
+    },
+    {
+      "received_ms": 1797789310454,
+      "detected_ms": 1797789313105,
+      "asr_ms": 2338,
+      "peak": 740,
+      "until_s": 31.97625,
+      "speech": true,
+      "signal": "none"
+    },
+    {
+      "received_ms": 1797789314952,
+      "detected_ms": 1797789317679,
+      "asr_ms": 2353,
+      "peak": 837,
+      "until_s": 35.975,
+      "speech": true,
+      "signal": "none"
+    },
+    {
+      "received_ms": 1797789327248,
+      "detected_ms": 1797789327865,
+      "asr_ms": 23,
+      "peak": 451,
+      "until_s": 39.97375,
+      "speech": false,
+      "signal": "none"
+    }
+  ],
+  "market_updates": 2,
+  "observed_tokens": 2,
+  "trades": 0,
+  "disconnects": 0,
+  "visible_depth_updates": 0,
+  "actual_order": false,
+  "device": "cuda",
+  "audio_input": "desktop_blocks",
+  "market_reconfirmed": true
+}

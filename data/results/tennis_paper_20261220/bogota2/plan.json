@@ -1,0 +1,27 @@
+{
+  "historical": true,
+  "source": "https://www.challengersegurosdelestado.com/prensa/files/boletin-15.pdf#page=3",
+  "timing": "Prior court order reconstructed retrospectively. Synthetic plan read at estimated sample start, not a historical detection.",
+  "observed_ms": 1796413502000,
+  "rows": [
+    {
+      "court": "Central",
+      "state": "live",
+      "players": [
+        "Valerio Aboian",
+        "Franco Agamenone"
+      ],
+      "start_ms": 1796413463466
+    },
+    {
+      "court": "Central",
+      "state": "upcoming",
+      "players": [
+        "Nicolas Jarry",
+        "Felipe Meligeni"
+      ],
+      "start_ms": 1796415600000,
+      "slug": "atp-jarry-alves-2026-12-04"
+    }
+  ]
+}

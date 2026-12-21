@@ -1,0 +1,11 @@
+{
+  "sha256": "0f429278643483a1b17acebfd41f9b65d5509ecd9db776674435caaa8f6ea244",
+  "prints_sha256": "815dca91d424fe2a3d92b010235351e5fe1e5b0436151e29a4274a23db38a068",
+  "rows": 10237,
+  "prints": 121,
+  "errors": [],
+  "ended_ms": 1796416193000,
+  "capped": false,
+  "prints_capped": false,
+  "clock": "exchange time only, no historical local receipt"
+}

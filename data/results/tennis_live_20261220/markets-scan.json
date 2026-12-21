@@ -1,0 +1,28 @@
+{
+  "observed_ms": 1797788786025,
+  "end_date_min": "2026-12-19T00:00:00Z",
+  "end_date_max": "2027-01-12T17:46:26Z",
+  "complete": true,
+  "events": 224,
+  "accepting_moneylines": 215,
+  "candidates": [
+    {
+      "slug": "utr-hatton-machado-2026-12-14",
+      "players": [
+        "Peter Hatton",
+        "Miguel Angel Machado"
+      ],
+      "start_ms": 1797789000000,
+      "event": "UTR: Peter Hatton vs. Miguel Angel Machado"
+    },
+    {
+      "slug": "utr-coman-alamin-2026-12-14",
+      "players": [
+        "Mihai Alexandru Coman",
+        "Karim Al-Amin"
+      ],
+      "start_ms": 1797792300000,
+      "event": "UTR: Mihai Alexandru Coman vs. Karim Al-Amin"
+    }
+  ]
+}

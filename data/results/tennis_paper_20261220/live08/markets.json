@@ -1,0 +1,33 @@
+{
+  "received_ms": 1797786292506,
+  "markets": [
+    {
+      "slug": "utr-leotepr-volz-2026-12-14",
+      "positionIds": [
+        "841423495623944902500527588518231504845302530177846847047146889658486489088",
+        "841423495623944902500527588518231504845302530177846847047146889658486489089"
+      ],
+      "conditionId": "0x01dc3a940d9239aa009f075a915dc33cd3000000000000000000000000000000",
+      "outcomes": "[\"Vasco Leote Prata\", \"Marcel Volz\"]",
+      "description": "This market refers to the tennis match between Vasco Leote Prata and Marcel Volz in the UTR PTT Carvoeiro Men 11, originally scheduled for December 14 at 5:00AM ET.\n\nThis market will resolve to 'Vasco Leote Prata' if Vasco Leote Prata advances against Marcel Volz.\n\nThis market will resolve to 'Marcel Volz' if Marcel Volz advances against Vasco Leote Prata.\n\nIf the match is canceled (not played at all), ends in a tie, or a winner has not been determined by December 28, 2026, 11:59 PM ET (14 days after the scheduled start), this market will resolve to 50-50.\n\nIf the match begins but is not completed, and one player advances due to the opponent's retirement, default, or disqualification, this market will resolve to the player who advances.\n\nIf the match ends in a walkover (player withdraws before the start and the other advances automatically), this market will resolve to 50-50.\n\nThe primary resolution source will be official information from the UTR Sports. A consensus of credible reporting may also be used.\n\nIn cases where a player's listed name differs slightly from the name used by the resolution source, this market will resolve based on the underlying real-world player rather than exact name matching. Recognizable nicknames, shortened or full forms of a name, alternate or erroneous spellings, transliterations, added or omitted diacritics, middle names, initials, or generational suffixes (e.g., \"Jr.\"), reversed name order, and official name changes will be treated as referring to the same player, provided the intended player can be clearly and uniquely identified within the relevant team or competition. If a listed player name has no reasonable connection to any player registered for the relevant team or competition, or if it matches or could reasonably refer to more than one player in the relevant team or competition such that the intended player cannot be unambiguously determined, this market will resolve 50-50. This clause addresses name discrepancies only; whether the identified player participates is governed by the remaining rules of this market.",
+      "gameStartTime": "2026-12-20 17:40:00+00",
+      "version": "v2",
+      "feesEnabled": true,
+      "feeSchedule": {
+        "exponent": 1,
+        "rate": 0.05,
+        "takerOnly": true,
+        "rebateRate": 0.15
+      },
+      "orderMinSize": 5,
+      "secondsDelay": 1,
+      "sportsMarketType": "moneyline",
+      "acceptingOrders": true
+    }
+  ],
+  "clock_offsets_ms": {
+    "deribit": 1396.0,
+    "coinbase": 1390.0,
+    "binance": 1394.0
+  }
+}

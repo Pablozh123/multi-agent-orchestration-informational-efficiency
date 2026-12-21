@@ -1,0 +1,65 @@
+{
+  "mode": "sample",
+  "slug": "utr-leotepr-volz-2026-12-14",
+  "decision": "skip",
+  "reason": "no named withdrawal",
+  "first_alert_ms": null,
+  "signal_evaluation": null,
+  "audio": [
+    {
+      "received_ms": 1797785831905,
+      "detected_ms": 1797785832013,
+      "asr_ms": 108,
+      "until_s": 4.0,
+      "speech": false,
+      "signal": "none"
+    },
+    {
+      "received_ms": 1797785835905,
+      "detected_ms": 1797785835922,
+      "asr_ms": 17,
+      "until_s": 8.0,
+      "speech": false,
+      "signal": "none"
+    },
+    {
+      "received_ms": 1797785839905,
+      "detected_ms": 1797785839936,
+      "asr_ms": 31,
+      "until_s": 12.0,
+      "speech": false,
+      "signal": "none"
+    },
+    {
+      "received_ms": 1797785843905,
+      "detected_ms": 1797785843946,
+      "asr_ms": 41,
+      "until_s": 16.0,
+      "speech": false,
+      "signal": "none"
+    },
+    {
+      "received_ms": 1797785847905,
+      "detected_ms": 1797785847949,
+      "asr_ms": 44,
+      "until_s": 20.0,
+      "speech": false,
+      "signal": "none"
+    },
+    {
+      "received_ms": 1797785851905,
+      "detected_ms": 1797785851965,
+      "asr_ms": 60,
+      "until_s": 24.0,
+      "speech": false,
+      "signal": "none"
+    }
+  ],
+  "market_updates": 2,
+  "observed_tokens": 2,
+  "trades": 0,
+  "disconnects": 0,
+  "visible_depth_updates": 0,
+  "actual_order": false,
+  "audio_sha256": "5a368871d3d361fd78500082ded6774225a0de08d21860c6f3da7bbbf0563a9e"
+}

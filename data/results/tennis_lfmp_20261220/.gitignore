@@ -1,0 +1,6 @@
+*.json
+*.html
+*.log
+archive/
+__pycache__/
+.pytest_cache/

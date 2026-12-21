@@ -1,0 +1,599 @@
+{
+  "observed_ms": 1797789157138,
+  "end_date_min": "2026-12-19T00:00:00Z",
+  "end_date_max": "2027-01-12T17:52:37Z",
+  "complete": true,
+  "events": 221,
+  "accepting_moneylines": 213,
+  "future_singles": 144,
+  "last_fair": 143,
+  "future": {
+    "0x017464f491dd328cf44d6b0cd00d91978d000000000000000000000000000000": {
+      "slug": "utr-coman-alamin-2026-12-14",
+      "last_fair": false
+    },
+    "0x0126487e1ce647123536a4b13a13211a46000000000000000000000000000000": {
+      "slug": "utr-olar-hannig-2026-12-19",
+      "last_fair": true
+    },
+    "0x01ab51b537acd13e1dd31553d77d9793d4000000000000000000000000000000": {
+      "slug": "utr-worthin-swaine-2026-12-20",
+      "last_fair": true
+    },
+    "0x01cb37e5e94db7f75b7f6912559f56b8e7000000000000000000000000000000": {
+      "slug": "utr-drayton-lawlor-2026-12-20",
+      "last_fair": true
+    },
+    "0x011b8415c0c54e7e28a0a007979708d8bd000000000000000000000000000000": {
+      "slug": "utr-shaw-curtis-2026-12-20",
+      "last_fair": true
+    },
+    "0x013965df970a29d72edbd55fd71bb83883000000000000000000000000000000": {
+      "slug": "utr-jeffers-gusicwa-2026-12-20",
+      "last_fair": true
+    },
+    "0x0192fa40a109a89d99388b3f0562f6e759000000000000000000000000000000": {
+      "slug": "utr-weir-redza-2026-12-20",
+      "last_fair": true
+    },
+    "0x0158250d22a468bffca7db005cc32fb6a5000000000000000000000000000000": {
+      "slug": "utr-prisadn-deboer-2026-12-20",
+      "last_fair": true
+    },
+    "0x01913998306e7aeb45391d7b78807eff2b000000000000000000000000000000": {
+      "slug": "utr-christi-piani-2026-12-20",
+      "last_fair": true
+    },
+    "0x01ee79e8072653cfa6fbae0a109da8708a000000000000000000000000000000": {
+      "slug": "utr-kellihe-barania-2026-12-20",
+      "last_fair": true
+    },
+    "0x010a412f4f28b3456e51f3e469fc5721d4000000000000000000000000000000": {
+      "slug": "utr-widdows-black-2026-12-20",
+      "last_fair": true
+    },
+    "0x01614c5cd22587ba459479710db787a1b3000000000000000000000000000000": {
+      "slug": "utr-bush-savic-2026-12-20",
+      "last_fair": true
+    },
+    "0x015d65c0fa77c59f569b8fd897fe89dc6a000000000000000000000000000000": {
+      "slug": "utr-rajecki-wong-2026-12-20",
+      "last_fair": true
+    },
+    "0x011255009f6f359d1b5377193576725dd5000000000000000000000000000000": {
+      "slug": "utr-burguet-maloney-2026-12-20",
+      "last_fair": true
+    },
+    "0x01e90efc52be5158283fe2f6bf489903c9000000000000000000000000000000": {
+      "slug": "utr-coats-blaydes-2026-12-20",
+      "last_fair": true
+    },
+    "0x01b3dcae671b1b78fee36bebe79318a723000000000000000000000000000000": {
+      "slug": "utr-hodkin-davies-2026-12-20",
+      "last_fair": true
+    },
+    "0x01d8c5b5fecae189f582bef39a8071a7a5000000000000000000000000000000": {
+      "slug": "itf-duerig1-makhlo2-2026-12-20",
+      "last_fair": true
+    },
+    "0x0184dcce6c444562acee7a615bfa1d297c000000000000000000000000000000": {
+      "slug": "itf-rebai1-corabr1-2026-12-20",
+      "last_fair": true
+    },
+    "0x01d1ade0bba1074315a4c6caa17b1873d0000000000000000000000000000000": {
+      "slug": "itf-gismon1-bendhi1-2026-12-20",
+      "last_fair": true
+    },
+    "0x015aaa114837be32c6e8799064df6fac22000000000000000000000000000000": {
+      "slug": "itf-fusil1-hamrou1-2026-12-20",
+      "last_fair": true
+    },
+    "0x01f4300d3d9f9334133d8e45967d4573ee000000000000000000000000000000": {
+      "slug": "itf-chetou1-alshat1-2026-12-20",
+      "last_fair": true
+    },
+    "0x016a37981fa5d5fd24f32e16cef78e9d42000000000000000000000000000000": {
+      "slug": "itf-kazano1-ritzer1-2026-12-20",
+      "last_fair": true
+    },
+    "0x019ed3dd813cf9af4c49941f4d3b8b954a000000000000000000000000000000": {
+      "slug": "itf-sapic1-amiri1-2026-12-20",
+      "last_fair": true
+    },
+    "0x0146db78fa8f33baa403c2a9dbc5629345000000000000000000000000000000": {
+      "slug": "itf-goi1-wasant1-2026-12-20",
+      "last_fair": true
+    },
+    "0x01ea46488f32742ca96e722cf0b561b47f000000000000000000000000000000": {
+      "slug": "itf-graf1-mauric1-2026-12-20",
+      "last_fair": true
+    },
+    "0x016b6f624a04b5cc9d6599d71e07a8ef99000000000000000000000000000000": {
+      "slug": "itf-berran1-michna1-2026-12-20",
+      "last_fair": true
+    },
+    "0x01c290e3c2c75918309e708d8b8e9a1f9a000000000000000000000000000000": {
+      "slug": "itf-garcia1-wu4-2026-12-20",
+      "last_fair": true
+    },
+    "0x010029a6271f447055674ab6e5ac03fc17000000000000000000000000000000": {
+      "slug": "itf-reilly1-garcia18-2026-12-20",
+      "last_fair": true
+    },
+    "0x01725fcddb7fc45aa529edd7a75ade1bcf000000000000000000000000000000": {
+      "slug": "itf-kosins1-olszak1-2026-12-20",
+      "last_fair": true
+    },
+    "0x015ef09bb326ff3cc638da0283c9978ac5000000000000000000000000000000": {
+      "slug": "itf-altukh1-dorokh1-2026-12-20",
+      "last_fair": true
+    },
+    "0x011248f47d1bab14ec4f7236e3a5fe00b2000000000000000000000000000000": {
+      "slug": "itf-chen8-ouesla1-2026-12-20",
+      "last_fair": true
+    },
+    "0x01716314c056d4fb7592f08565debfcece000000000000000000000000000000": {
+      "slug": "itf-dubini1-uranka1-2026-12-20",
+      "last_fair": true
+    },
+    "0x01e80386f8d550b38bd78fdd38a2916ab6000000000000000000000000000000": {
+      "slug": "itf-zuyev1-yousse2-2026-12-20",
+      "last_fair": true
+    },
+    "0x01f00c7787c301ae6f77c07c585277208c000000000000000000000000000000": {
+      "slug": "itf-saada1-choi3-2026-12-20",
+      "last_fair": true
+    },
+    "0x01f752cb8cb054d576b036e5d7d9f86d38000000000000000000000000000000": {
+      "slug": "itf-dy1-speer1-2026-12-20",
+      "last_fair": true
+    },
+    "0x0165d3dfab09a01c7cd217b2a635738e9a000000000000000000000000000000": {
+      "slug": "itf-grabia1-serazh1-2026-12-20",
+      "last_fair": true
+    },
+    "0x01551d8536511efc064a10fd4ac5c3fd77000000000000000000000000000000": {
+      "slug": "itf-brun1-heinri1-2026-12-20",
+      "last_fair": true
+    },
+    "0x01689767d1dacd4e43a08cf8376efe99f2000000000000000000000000000000": {
+      "slug": "itf-popirl1-devara1-2026-12-20",
+      "last_fair": true
+    },
+    "0x018d9243a687960c04f3c127c757f63f15000000000000000000000000000000": {
+      "slug": "utr-olofson-fiorell-2026-12-20",
+      "last_fair": true
+    },
+    "0x01a2e2042a138bb799ae91bf9823b38b1a000000000000000000000000000000": {
+      "slug": "utr-reynold-fauchet-2026-12-20",
+      "last_fair": true
+    },
+    "0x01382928d4a052c8d87cef27e9bbbe77c9000000000000000000000000000000": {
+      "slug": "utr-jackson-singeor-2026-12-20",
+      "last_fair": true
+    },
+    "0x01124defcd06abd923ac8ffae88179c465000000000000000000000000000000": {
+      "slug": "utr-woodson-shirur-2026-12-20",
+      "last_fair": true
+    },
+    "0x01eb0dfd43a3da4a87170fa2a71ca61576000000000000000000000000000000": {
+      "slug": "utr-grumet-day-2026-12-20",
+      "last_fair": true
+    },
+    "0x011ed0db0f479b04f7b203f90251d0fb34000000000000000000000000000000": {
+      "slug": "utr-marakht-pandey-2026-12-20",
+      "last_fair": true
+    },
+    "0x01e5b5ef5c9a73382c29fbd0aa57d64a40000000000000000000000000000000": {
+      "slug": "utr-chudejo-bredber-2026-12-20",
+      "last_fair": true
+    },
+    "0x01194d70cb00116c0dcca63b4cc36e67fa000000000000000000000000000000": {
+      "slug": "utr-tallaks-morazzi-2026-12-20",
+      "last_fair": true
+    },
+    "0x014559929852af153fbe97e1c4245c7b05000000000000000000000000000000": {
+      "slug": "utr-underwo-ventre-2026-12-20",
+      "last_fair": true
+    },
+    "0x017d25c1affd449b3b90bc390289d9eec8000000000000000000000000000000": {
+      "slug": "utr-chung-oconnel-2026-12-20",
+      "last_fair": true
+    },
+    "0x0191ebe0d259d81cf1b1a75141b5b67c5c000000000000000000000000000000": {
+      "slug": "itf-visaya1-vishen1-2026-12-21",
+      "last_fair": true
+    },
+    "0x01933493a1cdfb902abc04637ba624e8ac000000000000000000000000000000": {
+      "slug": "itf-dolzhe1-dembo1-2026-12-21",
+      "last_fair": true
+    },
+    "0x0172e3d09deea8e00602ed15394bfab00a000000000000000000000000000000": {
+      "slug": "itf-chang2-tanaka1-2026-12-21",
+      "last_fair": true
+    },
+    "0x0129211728dad7178bbde1c4336b4f9e5f000000000000000000000000000000": {
+      "slug": "itf-mehrot1-lee20-2026-12-21",
+      "last_fair": true
+    },
+    "0x0131165facaadb54dec6fbdf7726e554fc000000000000000000000000000000": {
+      "slug": "itf-agafon1-statha1-2026-12-21",
+      "last_fair": true
+    },
+    "0x0151d02a48c3a1b9409c46680f0fb83a9a000000000000000000000000000000": {
+      "slug": "itf-taguch1-grunew1-2026-12-21",
+      "last_fair": true
+    },
+    "0x01c264dfb0225cb02d47d9be3014e02aa5000000000000000000000000000000": {
+      "slug": "itf-tiurne1-trismu1-2026-12-21",
+      "last_fair": true
+    },
+    "0x017a0b27b84b2bdbe1fe740b92ace2f74c000000000000000000000000000000": {
+      "slug": "utr-bernale-center-2026-12-20",
+      "last_fair": true
+    },
+    "0x01bbe07ae901c605f2f6c1122349ea1077000000000000000000000000000000": {
+      "slug": "utr-keller-grechki-2026-12-20",
+      "last_fair": true
+    },
+    "0x017aba22cf9f3aa91ab252fe2c5947813b000000000000000000000000000000": {
+      "slug": "utr-lutkeme-dumitra-2026-12-20",
+      "last_fair": true
+    },
+    "0x01d6cfdaab8e801101372d4388c91f1b2b000000000000000000000000000000": {
+      "slug": "itf-jadhav2-sachde3-2026-12-21",
+      "last_fair": true
+    },
+    "0x01dd4143ac0241645bf0630b941c0eccae000000000000000000000000000000": {
+      "slug": "itf-farzam1-mundhe1-2026-12-21",
+      "last_fair": true
+    },
+    "0x016c72e5f80434457aa12d7ac397c53f56000000000000000000000000000000": {
+      "slug": "itf-nittur1-matsum1-2026-12-21",
+      "last_fair": true
+    },
+    "0x0179b5aca3caebb1c2089a043e5240548e000000000000000000000000000000": {
+      "slug": "itf-uchiji1-ingale2-2026-12-21",
+      "last_fair": true
+    },
+    "0x015d6623cbe0be5f3e1b7eec0cc6bb2b39000000000000000000000000000000": {
+      "slug": "itf-luikha1-tamhan1-2026-12-21",
+      "last_fair": true
+    },
+    "0x012a8eaa215eb0c0070003a0fc6b67337f000000000000000000000000000000": {
+      "slug": "itf-mikhai1-tzeng1-2026-12-21",
+      "last_fair": true
+    },
+    "0x0149a7f8652b2bad382f4bea32d75fad97000000000000000000000000000000": {
+      "slug": "itf-panwar1-rachap1-2026-12-21",
+      "last_fair": true
+    },
+    "0x01ab626a25a83e6712d31fb6b9d5654f04000000000000000000000000000000": {
+      "slug": "itf-yuldas1-kuwata1-2026-12-21",
+      "last_fair": true
+    },
+    "0x015b84cfd839d3182a0179c8439def8757000000000000000000000000000000": {
+      "slug": "itf-ugel1-galea1-2026-12-21",
+      "last_fair": true
+    },
+    "0x01098c694f07092d8592862101ecc05f80000000000000000000000000000000": {
+      "slug": "itf-natour1-tuna2-2026-12-21",
+      "last_fair": true
+    },
+    "0x019eff380c22bebe5f510af7ea33bd0eec000000000000000000000000000000": {
+      "slug": "itf-carave1-seitz1-2026-12-21",
+      "last_fair": true
+    },
+    "0x01f424a0d39adae16013df61616d93f34d000000000000000000000000000000": {
+      "slug": "itf-gospod1-yakush1-2026-12-21",
+      "last_fair": true
+    },
+    "0x01c66bdf978273ce47d339cbce37b5b85f000000000000000000000000000000": {
+      "slug": "itf-glushk1-nalban1-2026-12-21",
+      "last_fair": true
+    },
+    "0x01a6fde6494453cf8db217093f83f250a5000000000000000000000000000000": {
+      "slug": "itf-shaban1-kariml1-2026-12-21",
+      "last_fair": true
+    },
+    "0x01bd174445e336c7ce85f3328621232df1000000000000000000000000000000": {
+      "slug": "itf-angeli1-romano3-2026-12-21",
+      "last_fair": true
+    },
+    "0x011c79975814eb64c975035d036eab95cc000000000000000000000000000000": {
+      "slug": "itf-sribna1-tsomai1-2026-12-21",
+      "last_fair": true
+    },
+    "0x013f6dba5fc26e168a3d9811ac6f67437e000000000000000000000000000000": {
+      "slug": "itf-chisti1-afanas1-2026-12-21",
+      "last_fair": true
+    },
+    "0x01e6004401f023626227bb37fab00e173c000000000000000000000000000000": {
+      "slug": "itf-gschie1-tondel1-2026-12-21",
+      "last_fair": true
+    },
+    "0x01f07cce16af1a5cf674901be6eebf77bd000000000000000000000000000000": {
+      "slug": "itf-soeteb1-pescuc2-2026-12-21",
+      "last_fair": true
+    },
+    "0x01a80d3eadf4c5c81f916badfce78dbb12000000000000000000000000000000": {
+      "slug": "itf-kaynak1-bianch2-2026-12-21",
+      "last_fair": true
+    },
+    "0x017844850d1fe0cabc41ac2cf60a09474f000000000000000000000000000000": {
+      "slug": "itf-schebe1-cakil1-2026-12-21",
+      "last_fair": true
+    },
+    "0x014c34d3d78ef5d8ef2dea3fd956d31cf9000000000000000000000000000000": {
+      "slug": "itf-brotea1-zyryan1-2026-12-21",
+      "last_fair": true
+    },
+    "0x01a6ffec5fb2367c1eae34f1a0f1e9db15000000000000000000000000000000": {
+      "slug": "itf-karadz1-kuptso1-2026-12-21",
+      "last_fair": true
+    },
+    "0x01567050716bb2a7968f12fc9bca9d7e37000000000000000000000000000000": {
+      "slug": "itf-batkie1-akan1-2026-12-21",
+      "last_fair": true
+    },
+    "0x011ad24d5dd6769a6addcbbf2c1f35cd9c000000000000000000000000000000": {
+      "slug": "itf-stepan2-nedyal1-2026-12-21",
+      "last_fair": true
+    },
+    "0x0185f8ad5ad517b8c0a918ae5347711d5e000000000000000000000000000000": {
+      "slug": "itf-yevday1-perez2-2026-12-21",
+      "last_fair": true
+    },
+    "0x01f597b34185aaae865cd5da981a17ea11000000000000000000000000000000": {
+      "slug": "itf-sosedk1-meryum1-2026-12-21",
+      "last_fair": true
+    },
+    "0x015661906e4cca986aa28d1904a9d4ddf9000000000000000000000000000000": {
+      "slug": "itf-maksym1-gasano2-2026-12-21",
+      "last_fair": true
+    },
+    "0x01892448b6fe904221fa5dbd1c471ff635000000000000000000000000000000": {
+      "slug": "itf-huijse1-stryko1-2026-12-21",
+      "last_fair": true
+    },
+    "0x014be45b1aa6b0eb7bc18ccd1c573f4671000000000000000000000000000000": {
+      "slug": "itf-kazimi1-dogan1-2026-12-21",
+      "last_fair": true
+    },
+    "0x01d01ee75d6f6db4eb780ead9aff5400a4000000000000000000000000000000": {
+      "slug": "itf-voloso1-uluere1-2026-12-21",
+      "last_fair": true
+    },
+    "0x01ed6ed98e768be6870ad3680a9ab2dd51000000000000000000000000000000": {
+      "slug": "itf-shaydu1-tig1-2026-12-21",
+      "last_fair": true
+    },
+    "0x010b75c3db505d4724edad9c374b29e94b000000000000000000000000000000": {
+      "slug": "itf-mura1-noures1-2026-12-21",
+      "last_fair": true
+    },
+    "0x01a46f1ffa29d98c9b84c1b29fa39dc4ef000000000000000000000000000000": {
+      "slug": "itf-langer1-valdet1-2026-12-21",
+      "last_fair": true
+    },
+    "0x015a558f586733fb5dde444dddb5dabd5d000000000000000000000000000000": {
+      "slug": "itf-chetve1-consta2-2026-12-21",
+      "last_fair": true
+    },
+    "0x0165bc8e638fb804c4a6f8c031eb455c73000000000000000000000000000000": {
+      "slug": "itf-chesto1-silva15-2026-12-21",
+      "last_fair": true
+    },
+    "0x01b2e979c115282d710645dd0b397bf252000000000000000000000000000000": {
+      "slug": "itf-lorenz2-vita1-2026-12-21",
+      "last_fair": true
+    },
+    "0x011d34130debd9c921934974e17811ee2d000000000000000000000000000000": {
+      "slug": "itf-fufygi1-sayan1-2026-12-21",
+      "last_fair": true
+    },
+    "0x01be01ce7e335ce29f2407410afe8f719c000000000000000000000000000000": {
+      "slug": "itf-zelens1-tikus1-2026-12-21",
+      "last_fair": true
+    },
+    "0x016105757364c86e875656b9456acbff14000000000000000000000000000000": {
+      "slug": "utr-dean-krupkin-2026-12-21",
+      "last_fair": true
+    },
+    "0x015dbf210f25036d09948c0c3e5cc05344000000000000000000000000000000": {
+      "slug": "utr-schoema-binu-2026-12-21",
+      "last_fair": true
+    },
+    "0x019bdababe49766562226fe92f664fa8ea000000000000000000000000000000": {
+      "slug": "utr-gnjidic-freshwa-2026-12-21",
+      "last_fair": true
+    },
+    "0x01ec458bab0235a1073edf4fd84ee09542000000000000000000000000000000": {
+      "slug": "utr-saltman-zlotnik-2026-12-21",
+      "last_fair": true
+    },
+    "0x01a6a1997d0e2a190e78838eae296dd2cc000000000000000000000000000000": {
+      "slug": "utr-nagatom-nishika-2026-12-21",
+      "last_fair": true
+    },
+    "0x018675b098c18915855e8eca22a915a7ad000000000000000000000000000000": {
+      "slug": "utr-ueda-goto-2026-12-21",
+      "last_fair": true
+    },
+    "0x014fe0809e9515f242aab0e65cd8a0fa3e000000000000000000000000000000": {
+      "slug": "utr-tanaka-okude-2026-12-21",
+      "last_fair": true
+    },
+    "0x0132eaf86350539b7a77037602d0ec9463000000000000000000000000000000": {
+      "slug": "utr-nagatom-ito-2026-12-21",
+      "last_fair": true
+    },
+    "0x01a3816b38d35834ccaec162638118cb28000000000000000000000000000000": {
+      "slug": "utr-okude-kobayas-2026-12-21",
+      "last_fair": true
+    },
+    "0x01fd42c355e9d7650cf08c6eac768b7b5a000000000000000000000000000000": {
+      "slug": "utr-ueda-nakashi-2026-12-21",
+      "last_fair": true
+    },
+    "0x010c699b1c4a6bbf4c6caa332f075022a8000000000000000000000000000000": {
+      "slug": "utr-okude-horikaw-2026-12-21",
+      "last_fair": true
+    },
+    "0x01beaa3303fcbb64e0cc169b61c58ac23b000000000000000000000000000000": {
+      "slug": "utr-nakashi-goto-2026-12-21",
+      "last_fair": true
+    },
+    "0x01d1fd10fa3a5c7314c781f4429747144c000000000000000000000000000000": {
+      "slug": "utr-teso-nishika-2026-12-21",
+      "last_fair": true
+    },
+    "0x010beb2f0e8c2b363800386c89599114b7000000000000000000000000000000": {
+      "slug": "utr-teso-ito-2026-12-21",
+      "last_fair": true
+    },
+    "0x01af923eaacd921beb18e2dd4c4453c4c9000000000000000000000000000000": {
+      "slug": "utr-tanaka-kobayas-2026-12-21",
+      "last_fair": true
+    },
+    "0x01f468a557d2ff34072801517ae0b1486f000000000000000000000000000000": {
+      "slug": "utr-tanaka-horikaw-2026-12-21",
+      "last_fair": true
+    },
+    "0x0166d15246eb3b2f3869119479326cd702000000000000000000000000000000": {
+      "slug": "utr-horikaw-kobayas-2026-12-21",
+      "last_fair": true
+    },
+    "0x0164025cb8f9d83d26d8ef83dc8946bf7a000000000000000000000000000000": {
+      "slug": "utr-nishika-ito-2026-12-21",
+      "last_fair": true
+    },
+    "0x0137c58926c1519124171922e97c5e0a60000000000000000000000000000000": {
+      "slug": "utr-nagatom-teso-2026-12-21",
+      "last_fair": true
+    },
+    "0x01d154df97eeccd801462793f95d7f5d48000000000000000000000000000000": {
+      "slug": "utr-nakahar-pesci-2026-12-21",
+      "last_fair": true
+    },
+    "0x0194b73b101313ba4c50c05b9a2848314e000000000000000000000000000000": {
+      "slug": "utr-maeda-yamamot-2026-12-21",
+      "last_fair": true
+    },
+    "0x01746695e36e8995852bc0272c2cdec692000000000000000000000000000000": {
+      "slug": "utr-singh-yanagi-2026-12-21",
+      "last_fair": true
+    },
+    "0x01f8814273097546eb5a995fcdeaf5b92c000000000000000000000000000000": {
+      "slug": "utr-yamamot-wakamat-2026-12-21",
+      "last_fair": true
+    },
+    "0x01e54112bde83ac01329b8832a8399e9a9000000000000000000000000000000": {
+      "slug": "utr-shibano-miyazat-2026-12-21",
+      "last_fair": true
+    },
+    "0x0125a0d57c98a0bcab063bb8e6718a3804000000000000000000000000000000": {
+      "slug": "utr-mochizu-abe-2026-12-21",
+      "last_fair": true
+    },
+    "0x01dabb5be0585f7c805ffb5aeb1e719efd000000000000000000000000000000": {
+      "slug": "utr-singh-nakanis-2026-12-21",
+      "last_fair": true
+    },
+    "0x014070a80df9bfb9a03264a1071cae756d000000000000000000000000000000": {
+      "slug": "utr-abe-sakamot-2026-12-21",
+      "last_fair": true
+    },
+    "0x01fc38bbfafefafdfd94937ffb3ba860f1000000000000000000000000000000": {
+      "slug": "utr-takahas-miyazat-2026-12-21",
+      "last_fair": true
+    },
+    "0x012b41cb8509dad19bd56e7d2520c4027d000000000000000000000000000000": {
+      "slug": "utr-nakamae-abe-2026-12-21",
+      "last_fair": true
+    },
+    "0x01995ba9d8f7bd69c52aa5706d32a14196000000000000000000000000000000": {
+      "slug": "utr-maeda-hashimo-2026-12-21",
+      "last_fair": true
+    },
+    "0x013073725980a9ce394556b6831d25f822000000000000000000000000000000": {
+      "slug": "utr-mochizu-sakamot-2026-12-21",
+      "last_fair": true
+    },
+    "0x01ea9677cc121cda8a6afa9d9a0339ffe7000000000000000000000000000000": {
+      "slug": "utr-nakamot-nakanis-2026-12-21",
+      "last_fair": true
+    },
+    "0x01c049c5c19cdc6a70a6418039178e6635000000000000000000000000000000": {
+      "slug": "utr-singh-nakamot-2026-12-21",
+      "last_fair": true
+    },
+    "0x01dae3204ca00fe048588fc32d7d626f9a000000000000000000000000000000": {
+      "slug": "utr-maeda-wakamat-2026-12-21",
+      "last_fair": true
+    },
+    "0x012309f910505d27de5cd2304dabb7a7d0000000000000000000000000000000": {
+      "slug": "utr-nakamae-sakamot-2026-12-21",
+      "last_fair": true
+    },
+    "0x013afdd9e8d1ffb35407d1e7f40eaf9cd8000000000000000000000000000000": {
+      "slug": "utr-takahas-shibano-2026-12-21",
+      "last_fair": true
+    },
+    "0x01c1c7d6484fc9af144ae8f06b3cee3db1000000000000000000000000000000": {
+      "slug": "utr-wakamat-hashimo-2026-12-21",
+      "last_fair": true
+    },
+    "0x010eec38d87cccf44066e0a975db20a9f7000000000000000000000000000000": {
+      "slug": "utr-nakamae-mochizu-2026-12-21",
+      "last_fair": true
+    },
+    "0x0114a297fb5176485945b0dfc5bba7ae1b000000000000000000000000000000": {
+      "slug": "utr-nakamot-yanagi-2026-12-21",
+      "last_fair": true
+    },
+    "0x0151a337832c6ad880eb2c1bfa354b402c000000000000000000000000000000": {
+      "slug": "utr-yamamot-hashimo-2026-12-21",
+      "last_fair": true
+    },
+    "0x011c52dfc1ec889be6629cca8d756fdd45000000000000000000000000000000": {
+      "slug": "utr-yanagi-nakanis-2026-12-21",
+      "last_fair": true
+    },
+    "0x01abae10a959988e6d6bf09f9de68702a2000000000000000000000000000000": {
+      "slug": "utr-takahas-kuroda-2026-12-21",
+      "last_fair": true
+    },
+    "0x01adf889c0e261f4d9e9f568359c74d076000000000000000000000000000000": {
+      "slug": "utr-shibano-kuroda-2026-12-21",
+      "last_fair": true
+    },
+    "0x013b7b9b97019236522049d3f24a81214c000000000000000000000000000000": {
+      "slug": "utr-miyazat-kuroda-2026-12-21",
+      "last_fair": true
+    },
+    "0x01f072834128260d3c634d471341b2027e000000000000000000000000000000": {
+      "slug": "utr-horikaw-yaguchi-2026-12-21",
+      "last_fair": true
+    },
+    "0x0164856b7b3d031b65e5df2075ffcb1210000000000000000000000000000000": {
+      "slug": "utr-okude-yaguchi-2026-12-21",
+      "last_fair": true
+    },
+    "0x0100bdecc305f4854ea193d440a472eafc000000000000000000000000000000": {
+      "slug": "utr-tanaka-yaguchi-2026-12-21",
+      "last_fair": true
+    }
+  },
+  "candidates": [
+    {
+      "slug": "utr-coman-alamin-2026-12-14",
+      "players": [
+        "Mihai Alexandru Coman",
+        "Karim Al-Amin"
+      ],
+      "start_ms": 1797792300000,
+      "event": "UTR: Mihai Alexandru Coman vs. Karim Al-Amin"
+    }
+  ]
+}

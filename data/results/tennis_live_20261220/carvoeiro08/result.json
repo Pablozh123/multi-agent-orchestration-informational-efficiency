@@ -1,0 +1,47 @@
+{
+  "mode": "live",
+  "overdue_audio_blocks": 0,
+  "slug": "utr-leotepr-volz-2026-12-14",
+  "decision": "skip",
+  "reason": "no named withdrawal",
+  "first_alert_ms": null,
+  "signal_evaluation": null,
+  "audio": [
+    {
+      "received_ms": 1797787814874,
+      "detected_ms": 1797787815131,
+      "asr_ms": 118,
+      "peak": 3186,
+      "until_s": 3.99875,
+      "speech": false,
+      "signal": "none"
+    },
+    {
+      "received_ms": 1797787849208,
+      "detected_ms": 1797787849835,
+      "asr_ms": 505,
+      "peak": 2756,
+      "until_s": 7.9875,
+      "speech": true,
+      "signal": "none"
+    },
+    {
+      "received_ms": 1797787853259,
+      "detected_ms": 1797787853771,
+      "asr_ms": 386,
+      "peak": 2335,
+      "until_s": 11.97625,
+      "speech": true,
+      "signal": "none"
+    }
+  ],
+  "market_updates": 2,
+  "observed_tokens": 2,
+  "trades": 0,
+  "disconnects": 0,
+  "visible_depth_updates": 0,
+  "actual_order": false,
+  "device": "cuda",
+  "audio_input": "desktop_blocks",
+  "market_reconfirmed": true
+}

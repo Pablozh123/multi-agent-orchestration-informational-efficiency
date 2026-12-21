@@ -1,0 +1,10 @@
+{
+  "rows": 1,
+  "errors": [],
+  "capped": false,
+  "sha256": "3eb74f600bc3b3b9b22e720351d295e62303cde9f0d01e832ca47f75b574de41",
+  "prints": 0,
+  "prints_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "prints_capped": false,
+  "ended_ms": 1797786438211
+}

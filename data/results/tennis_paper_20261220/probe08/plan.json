@@ -1,0 +1,84 @@
+{
+  "observed_ms": 1797785818273,
+  "source": "https://www.utrprotennis.tv/en-int/page/schedule?date=2026-12-20",
+  "tournament": "Carvoeiro, 20.12.2026",
+  "rows": [
+    {
+      "court": "08",
+      "state": "live",
+      "start_ms": 1797783600000,
+      "players": [
+        "Miguel Avendano",
+        "Amadatus Admiraal"
+      ],
+      "url": "https://www.utrprotennis.tv/en-int/livestream/miguel-avendano-vs-amadatus-admiraal/2332421",
+      "slug": "utr-avendan-admiraa-2026-12-14"
+    },
+    {
+      "court": "08",
+      "state": "upcoming",
+      "start_ms": 1797788400000,
+      "players": [
+        "Vasco Leote",
+        "Marcel Volz"
+      ],
+      "url": "https://www.utrprotennis.tv/en-int/livestream/vasco-leote-vs-marcel-volz/2332423",
+      "slug": "utr-leotepr-volz-2026-12-14"
+    },
+    {
+      "court": "08",
+      "state": "upcoming",
+      "start_ms": 1797792600000,
+      "players": [
+        "Mihai Coman",
+        "Karim Al-Amin"
+      ],
+      "url": "https://www.utrprotennis.tv/en-int/livestream/mihai-coman-vs-karim-al-amin/2330892",
+      "slug": "utr-coman-alamin-2026-12-14"
+    },
+    {
+      "court": "09",
+      "state": "live",
+      "start_ms": 1797784200000,
+      "players": [
+        "Leticia Romanova",
+        "Madalena Matias"
+      ],
+      "url": "https://www.utrprotennis.tv/en-int/livestream/leticia-romanova-vs-madalena-matias/2332433",
+      "slug": "utr-romanov-matias-2026-12-14"
+    },
+    {
+      "court": "09",
+      "state": "upcoming",
+      "start_ms": 1797784800000,
+      "players": [
+        "Stijn Paardekooper",
+        "Alberto Perez"
+      ],
+      "url": "https://www.utrprotennis.tv/en-int/livestream/stijn-paardekooper-vs-alberto-perez/2332529",
+      "slug": "utr-paardek-perezme-2026-12-14"
+    },
+    {
+      "court": "09",
+      "state": "upcoming",
+      "start_ms": 1797789000000,
+      "players": [
+        "Peter Hatton",
+        "Miguel Machado"
+      ],
+      "url": "https://www.utrprotennis.tv/en-int/livestream/peter-hatton-vs-miguel-machado/2332426",
+      "slug": "utr-hatton-machado-2026-12-14"
+    },
+    {
+      "court": "09",
+      "state": "upcoming",
+      "start_ms": 1797793200000,
+      "players": [
+        "Marcos Castro",
+        "Oscar Martinez"
+      ],
+      "url": "https://www.utrprotennis.tv/en-int/livestream/marcos-castro-vs-oscar-martinez/2332419",
+      "slug": null
+    }
+  ]
+}
